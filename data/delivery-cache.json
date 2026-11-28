@@ -51,9 +51,10 @@
   },
   "ARMOR-NODE-SOLAR": {
    "art": true,
-   "at": "2026-11-28T01:47:10Z",
-   "exp": "2026-12-05T01:42:47Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/46094183538",
+   "at": "2026-11-28T18:41:02Z",
+   "checked": true,
+   "exp": "2026-12-05T18:39:47Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/46176777393",
    "wf": "firmware-build.yml"
   },
   "ARMOR-SERVER": {
@@ -262,7 +263,6 @@
   "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID": {
    "art": true,
    "at": "2026-11-28T13:12:30Z",
-   "checked": true,
    "exp": "2026-12-05T13:11:19Z",
    "url": "https://github.com/JuanenRac/TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID/actions/runs/46148122256",
    "wf": "apk-build.yml"
@@ -389,7 +389,7 @@
    }
   },
   "ARMOR-NODE-SOLAR": {
-   "fp": "dc642be62025cf0c",
+   "fp": "f1921cb7c23cd6ab",
    "on": "2026-11-28",
    "r": {
     "ak": 3,
@@ -398,7 +398,7 @@
    }
   },
   "ARMOR-NODE-SOLAR-HMI": {
-   "fp": "861b41b335eef183",
+   "fp": "93ee7aabe551b7d5",
    "on": "2026-11-28",
    "r": {
     "ak": 0,
@@ -758,7 +758,7 @@
    }
   },
   "TOOLS-GITHUB-ACTIONS-MONITOR": {
-   "fp": "6a34087a8522b714",
+   "fp": "3d3472492ebc45d9",
    "on": "2026-11-28",
    "r": {
     "ak": 1,
@@ -925,7 +925,7 @@
    }
   },
   "ARMOR-NODE-SOLAR": {
-   "fp": "dc642be62025cf0c",
+   "fp": "f1921cb7c23cd6ab",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -934,6 +934,20 @@
     "sch": [
      "armor-fw/1",
      "armor-fw/1 (hash)"
+    ],
+    "unk": 0,
+    "why": []
+   }
+  },
+  "ARMOR-NODE-SOLAR-HMI": {
+   "fp": "93ee7aabe551b7d5",
+   "r": {
+    "bad": 0,
+    "ho": 0,
+    "ok": 4,
+    "s": "verified",
+    "sch": [
+     "armor-fw/1"
     ],
     "unk": 0,
     "why": []
@@ -1586,7 +1600,7 @@
    }
   },
   "TOOLS-GITHUB-ACTIONS-MONITOR": {
-   "fp": "6a34087a8522b714",
+   "fp": "3d3472492ebc45d9",
    "r": {
     "bad": 0,
     "ho": 0,
