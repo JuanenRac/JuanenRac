@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-29T12:33:18Z",
+ "asof": "2026-11-29T18:46:11Z",
  "ci": {
   "checked": 748,
   "red": [],
@@ -8,38 +8,38 @@
  "compute": {
   "top": [
    {
-    "min24": 595,
-    "min7": 905,
+    "min24": 107,
+    "min7": 928,
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
-    "min24": 116,
-    "min7": 709,
-    "repo": "HYDRA-UMC-IOS-CONTROL"
-   },
-   {
-    "min24": 76,
-    "min7": 218,
+    "min24": 28,
+    "min7": 203,
     "repo": "ARMOR-DOCS"
    },
    {
-    "min24": 74,
-    "min7": 438,
-    "repo": "ARMOR-SERVER"
+    "min24": 11,
+    "min7": 308,
+    "repo": "ARMOR-IOS-CONTROL"
    },
    {
-    "min24": 56,
-    "min7": 519,
-    "repo": "HYDRA-UMC-DSI"
+    "min24": 9,
+    "min7": 919,
+    "repo": "URTC-FLASHER"
    },
    {
-    "min24": 50,
-    "min7": 573,
-    "repo": "HYDRA-UMC-VOICE-UI"
+    "min24": 7,
+    "min7": 296,
+    "repo": "HYDRA-UMC-DOCS"
+   },
+   {
+    "min24": 7,
+    "min7": 267,
+    "repo": "URTC-DOCS"
    }
   ],
-  "total24": 2157,
-  "total7": 46066,
+  "total24": 222,
+  "total7": 45979,
   "warn": false
  },
  "delivery": {
@@ -306,7 +306,7 @@
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 130
+  "gap_minutes": 375
  },
  "hygiene": {
   "allowed_missing": [],
@@ -677,7 +677,7 @@
    16389,
    38520,
    12936,
-   2157
+   222
   ],
   "red": [
    3,
