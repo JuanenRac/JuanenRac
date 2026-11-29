@@ -52,7 +52,6 @@
   "ARMOR-NODE-SOLAR": {
    "art": true,
    "at": "2026-11-28T18:41:02Z",
-   "checked": true,
    "exp": "2026-12-05T18:39:47Z",
    "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/46176777393",
    "wf": "firmware-build.yml"
@@ -741,7 +740,7 @@
   },
   "HYDRA-UMC-UPDATER": {
    "fp": "3ce3520b328e7e80",
-   "on": "2026-11-26",
+   "on": "2026-11-29",
    "r": {
     "ak": 0,
     "an": 1,
@@ -750,7 +749,7 @@
   },
   "HYDRA-UMC-WATCH": {
    "fp": "53857b3299faaf6f",
-   "on": "2026-11-26",
+   "on": "2026-11-29",
    "r": {
     "ak": 0,
     "an": 1,
