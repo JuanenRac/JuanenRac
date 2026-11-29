@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-29T10:11:55Z",
+ "asof": "2026-11-29T10:24:46Z",
  "ci": {
   "checked": 748,
   "red": [],
@@ -13,33 +13,33 @@
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
-    "min24": 414,
+    "min24": 324,
     "min7": 709,
     "repo": "HYDRA-UMC-IOS-CONTROL"
    },
    {
-    "min24": 155,
-    "min7": 607,
-    "repo": "HYDRA-UMC-SERVER"
-   },
-   {
-    "min24": 150,
+    "min24": 131,
     "min7": 438,
     "repo": "ARMOR-SERVER"
    },
    {
-    "min24": 149,
+    "min24": 110,
+    "min7": 607,
+    "repo": "HYDRA-UMC-SERVER"
+   },
+   {
+    "min24": 93,
     "min7": 527,
     "repo": "HYDRA-UMC-STUDIO"
    },
    {
-    "min24": 99,
-    "min7": 443,
-    "repo": "ARMOR-NODE-SOLAR-HMI"
+    "min24": 85,
+    "min7": 651,
+    "repo": "HYDRA-UMC-VISION-NODE"
    }
   ],
-  "total24": 3974,
-  "total7": 46142,
+  "total24": 3532,
+  "total7": 46141,
   "warn": false
  },
  "delivery": {
@@ -114,7 +114,7 @@
    "unpub": 0
   },
   "urtc": {
-   "cand": 0,
+   "cand": 1,
    "read": 11,
    "red": 0,
    "repos": 11,
@@ -306,7 +306,7 @@
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 490
+  "gap_minutes": 15
  },
  "hygiene": {
   "allowed_missing": [],
@@ -327,7 +327,7 @@
    "level": "bad",
    "p": {
     "bad": 4,
-    "cand": 4,
+    "cand": 5,
     "hyg": 4,
     "red": 0
    }
@@ -353,9 +353,10 @@
      "HYDRA-UMC",
      "HYDRA-UMC-IOS-CONTROL",
      "HYDRA-UMC-JOB-DISPATCHER",
-     "HYDRA-UMC-MQTT-BROKER"
+     "HYDRA-UMC-MQTT-BROKER",
+     "URTC"
     ],
-    "n": 4
+    "n": 5
    }
   },
   {
@@ -396,6 +397,12 @@
     "tag": "v0.3.2"
    },
    {
+    "entries": 7,
+    "published": "2026-11-27T10:23:39Z",
+    "repo": "URTC",
+    "tag": "v0.5.2"
+   },
+   {
     "entries": 5,
     "published": "2026-11-15T07:50:27Z",
     "repo": "HYDRA-UMC-JOB-DISPATCHER",
@@ -410,7 +417,7 @@
   ],
   "days": 2.0,
   "min_entries": 5,
-  "total": 4
+  "total": 5
  },
  "repos": 136,
  "schema": 1,
@@ -589,7 +596,7 @@
    1,
    7,
    3,
-   4
+   5
   ],
   "dates": [
    "2026-11-03",
@@ -670,7 +677,7 @@
    16389,
    38520,
    12936,
-   3974
+   3532
   ],
   "red": [
    3,
