@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-29T01:58:59Z",
+ "asof": "2026-11-29T02:06:15Z",
  "ci": {
   "checked": 749,
   "red": [],
@@ -13,7 +13,7 @@
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
-    "min24": 551,
+    "min24": 542,
     "min7": 709,
     "repo": "HYDRA-UMC-IOS-CONTROL"
    },
@@ -33,12 +33,12 @@
     "repo": "ARMOR-NODE-SOLAR-HMI"
    },
    {
-    "min24": 192,
-    "min7": 440,
-    "repo": "ARMOR-SERVER"
+    "min24": 190,
+    "min7": 562,
+    "repo": "HYDRA-UMC"
    }
   ],
-  "total24": 5779,
+  "total24": 5635,
   "total7": 46261,
   "warn": false
  },
@@ -306,7 +306,7 @@
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 305
+  "gap_minutes": 310
  },
  "hygiene": {
   "allowed_missing": [],
@@ -663,7 +663,7 @@
    16389,
    38520,
    12936,
-   5779
+   5635
   ],
   "red": [
    3,
