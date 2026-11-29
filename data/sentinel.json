@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-29T18:46:11Z",
+ "asof": "2026-11-29T18:56:04Z",
  "ci": {
   "checked": 748,
   "red": [],
@@ -13,7 +13,7 @@
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
-    "min24": 28,
+    "min24": 25,
     "min7": 203,
     "repo": "ARMOR-DOCS"
    },
@@ -29,16 +29,16 @@
    },
    {
     "min24": 7,
-    "min7": 296,
-    "repo": "HYDRA-UMC-DOCS"
-   },
-   {
-    "min24": 7,
     "min7": 267,
     "repo": "URTC-DOCS"
+   },
+   {
+    "min24": 6,
+    "min7": 507,
+    "repo": "URTC"
    }
   ],
-  "total24": 222,
+  "total24": 214,
   "total7": 45979,
   "warn": false
  },
@@ -306,7 +306,7 @@
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 375
+  "gap_minutes": 385
  },
  "hygiene": {
   "allowed_missing": [],
@@ -677,7 +677,7 @@
    16389,
    38520,
    12936,
-   222
+   214
   ],
   "red": [
    3,
