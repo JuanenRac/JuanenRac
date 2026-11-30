@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-30T01:22:19Z",
+ "asof": "2026-11-30T09:46:32Z",
  "ci": {
   "checked": 748,
   "red": [],
@@ -13,33 +13,33 @@
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
+    "min24": 16,
+    "min7": 489,
+    "repo": "HYDRA-UMC-SWARM-SYNC"
+   },
+   {
     "min24": 15,
     "min7": 203,
     "repo": "ARMOR-DOCS"
    },
    {
+    "min24": 14,
+    "min7": 148,
+    "repo": "HYDRA-UMC-WATCH"
+   },
+   {
+    "min24": 11,
+    "min7": 307,
+    "repo": "ARMOR-IOS-CONTROL"
+   },
+   {
     "min24": 9,
-    "min7": 895,
+    "min7": 871,
     "repo": "URTC-FLASHER"
-   },
-   {
-    "min24": 8,
-    "min7": 214,
-    "repo": "ARMOR-NODE-SOLAR"
-   },
-   {
-    "min24": 6,
-    "min7": 497,
-    "repo": "URTC"
-   },
-   {
-    "min24": 6,
-    "min7": 392,
-    "repo": "HYDRA-UMC-VISION-STREAMER"
    }
   ],
-  "total24": 109,
-  "total7": 45813,
+  "total24": 167,
+  "total7": 45532,
   "warn": false
  },
  "delivery": {
@@ -306,7 +306,7 @@
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 30
+  "gap_minutes": 505
  },
  "hygiene": {
   "allowed_missing": [],
@@ -688,7 +688,7 @@
    38520,
    12936,
    214,
-   109
+   167
   ],
   "red": [
    3,
