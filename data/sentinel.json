@@ -1,21 +1,31 @@
 {
- "asof": "2026-11-30T22:58:19Z",
+ "asof": "2026-11-30T23:43:54Z",
  "ci": {
-  "checked": 751,
+  "checked": 750,
   "red": [],
   "red_total": 0
  },
  "compute": {
   "top": [
    {
-    "min24": 194,
-    "min7": 194,
+    "min24": 197,
+    "min7": 197,
     "repo": "ARMOR-NODE-SOLAR-HMI"
    },
    {
-    "min24": 54,
-    "min7": 175,
+    "min24": 63,
+    "min7": 165,
     "repo": "ARMOR-NODE-SOLAR"
+   },
+   {
+    "min24": 56,
+    "min7": 332,
+    "repo": "ARMOR-SERVER"
+   },
+   {
+    "min24": 39,
+    "min7": 268,
+    "repo": "ARMOR-STUDIO"
    },
    {
     "min24": 37,
@@ -23,28 +33,18 @@
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
-    "min24": 36,
-    "min7": 385,
-    "repo": "ARMOR-SERVER"
-   },
-   {
     "min24": 30,
     "min7": 303,
     "repo": "HYDRA-UMC-DOCS"
-   },
-   {
-    "min24": 22,
-    "min7": 720,
-    "repo": "HYDRA-UMC-IOS-CONTROL"
    }
   ],
-  "total24": 652,
-  "total7": 44772,
+  "total24": 717,
+  "total7": 44652,
   "warn": false
  },
  "delivery": {
   "clmis": [
-   "ARMOR-NODE-SOLAR-HMI"
+   "ARMOR-NODE-SOLAR"
   ],
   "eco": {
    "armor": {
@@ -88,7 +88,7 @@
  },
  "ecosystems": {
   "armor": {
-   "cand": 0,
+   "cand": 1,
    "read": 21,
    "red": 0,
    "repos": 21,
@@ -124,6 +124,30 @@
   }
  },
  "events": [
+  {
+   "at": "2026-11-30T23:43:54Z",
+   "kind": "released",
+   "repo": "ARMOR-COMMON",
+   "tag": "v0.8.2.0"
+  },
+  {
+   "at": "2026-11-30T23:43:54Z",
+   "kind": "released",
+   "repo": "ARMOR-NODE-SOLAR-HMI",
+   "tag": "v0.0.5"
+  },
+  {
+   "at": "2026-11-30T23:43:54Z",
+   "kind": "released",
+   "repo": "ARMOR-SERVER",
+   "tag": "v0.8.3.4"
+  },
+  {
+   "at": "2026-11-30T23:43:54Z",
+   "kind": "released",
+   "repo": "ARMOR-STUDIO",
+   "tag": "v0.8.3.5"
+  },
   {
    "at": "2026-11-28T20:56:38Z",
    "kind": "released",
@@ -279,36 +303,12 @@
    "kind": "released",
    "repo": "EH3D-HYDRA-BRIDGE",
    "tag": "v0.0.4"
-  },
-  {
-   "at": "2026-11-28T04:20:25Z",
-   "kind": "released",
-   "repo": "EH3D-LAB-BRIDGE",
-   "tag": "v0.0.6"
-  },
-  {
-   "at": "2026-11-28T04:20:25Z",
-   "kind": "released",
-   "repo": "EH3D-MANUFACTURING-PROFILE",
-   "tag": "v0.0.6"
-  },
-  {
-   "at": "2026-11-28T04:20:25Z",
-   "kind": "released",
-   "repo": "EH3D-NODE-BUNGARD",
-   "tag": "v0.1.2"
-  },
-  {
-   "at": "2026-11-28T04:20:25Z",
-   "kind": "released",
-   "repo": "EH3D-NODE-BUNGARD-AUX",
-   "tag": "v0.1.3"
   }
  ],
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 515
+  "gap_minutes": 50
  },
  "hygiene": {
   "allowed_missing": [],
@@ -329,7 +329,7 @@
    "level": "bad",
    "p": {
     "bad": 4,
-    "cand": 6,
+    "cand": 7,
     "hyg": 4,
     "red": 0
    }
@@ -352,6 +352,7 @@
    "level": "warn",
    "p": {
     "list": [
+     "ARMOR-DOCS",
      "HYDRA-UMC",
      "HYDRA-UMC-IOS-CONTROL",
      "HYDRA-UMC-JOB-DISPATCHER",
@@ -359,7 +360,7 @@
      "HYDRA-UMC-STUDIO",
      "URTC"
     ],
-    "n": 6
+    "n": 7
    }
   },
   {
@@ -367,7 +368,7 @@
    "level": "warn",
    "p": {
     "list": [
-     "ARMOR-NODE-SOLAR-HMI"
+     "ARMOR-NODE-SOLAR"
     ],
     "n": 1
    }
@@ -423,6 +424,12 @@
    },
    {
     "entries": 5,
+    "published": "2026-11-27T22:20:13Z",
+    "repo": "ARMOR-DOCS",
+    "tag": "v0.8.2.4"
+   },
+   {
+    "entries": 5,
     "published": "2026-11-15T07:50:27Z",
     "repo": "HYDRA-UMC-JOB-DISPATCHER",
     "tag": "v0.3.1"
@@ -436,7 +443,7 @@
   ],
   "days": 2.0,
   "min_entries": 5,
-  "total": 6
+  "total": 7
  },
  "repos": 136,
  "schema": 1,
@@ -456,7 +463,7 @@
  },
  "tags": {
   "ARMOR-ANDROID-CONTROL": "v0.8.1.3",
-  "ARMOR-COMMON": "v0.8.1.9",
+  "ARMOR-COMMON": "v0.8.2.0",
   "ARMOR-DEVOPS": "v0.7.9",
   "ARMOR-DOCS": "v0.8.2.4",
   "ARMOR-HARDWARE": "v0.3.1",
@@ -467,11 +474,11 @@
   "ARMOR-NODE-HMI": "v0.5.2",
   "ARMOR-NODE-RADAR": "v0.8.1.6",
   "ARMOR-NODE-SOLAR": "v0.7.9",
-  "ARMOR-NODE-SOLAR-HMI": "v0.0.4",
-  "ARMOR-SERVER": "v0.8.3.3",
+  "ARMOR-NODE-SOLAR-HMI": "v0.0.5",
+  "ARMOR-SERVER": "v0.8.3.4",
   "ARMOR-SERVER-AI": "v0.3.5",
   "ARMOR-SIMULATOR": "v0.4.0",
-  "ARMOR-STUDIO": "v0.8.3.4",
+  "ARMOR-STUDIO": "v0.8.3.5",
   "ARMOR-UPDATER": "v0.2.5",
   "ARMOR-VISION": "v0.1.9",
   "ARMOR-VOICE-AI": "v0.3.8",
@@ -616,7 +623,7 @@
    7,
    3,
    5,
-   6
+   7
   ],
   "dates": [
    "2026-11-03",
@@ -700,7 +707,7 @@
    38520,
    12936,
    214,
-   652
+   717
   ],
   "red": [
    3,
@@ -734,9 +741,9 @@
  "unpublished": {
   "rows": [
    {
-    "repo": "ARMOR-NODE-SOLAR-HMI",
-    "tag": "v0.0.4",
-    "version": "0.0.5"
+    "repo": "ARMOR-NODE-SOLAR",
+    "tag": "v0.7.9",
+    "version": "0.8.0.0"
    }
   ],
   "total": 1

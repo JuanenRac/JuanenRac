@@ -51,17 +51,18 @@
   },
   "ARMOR-NODE-SOLAR": {
    "art": true,
-   "at": "2026-11-30T20:28:15Z",
+   "at": "2026-11-30T23:44:23Z",
    "checked": true,
-   "exp": "2026-12-07T20:27:10Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/46505588159",
+   "exp": "2026-12-07T23:42:43Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/46538575268",
    "wf": "firmware-build.yml"
   },
   "ARMOR-SERVER": {
    "art": true,
-   "at": "2026-11-28T10:36:42Z",
-   "exp": "2026-12-05T10:35:56Z",
-   "url": "https://github.com/JuanenRac/ARMOR-SERVER/actions/runs/46135917392",
+   "at": "2026-11-30T23:30:17Z",
+   "checked": true,
+   "exp": "2026-12-07T23:29:35Z",
+   "url": "https://github.com/JuanenRac/ARMOR-SERVER/actions/runs/46537043654",
    "wf": "package-build.yml"
   },
   "ARMOR-SERVER-AI": {
@@ -73,9 +74,10 @@
   },
   "ARMOR-STUDIO": {
    "art": true,
-   "at": "2026-11-28T10:30:02Z",
-   "exp": "2026-12-05T10:28:44Z",
-   "url": "https://github.com/JuanenRac/ARMOR-STUDIO/actions/runs/46135183931",
+   "at": "2026-11-30T23:35:41Z",
+   "checked": true,
+   "exp": "2026-12-07T23:35:02Z",
+   "url": "https://github.com/JuanenRac/ARMOR-STUDIO/actions/runs/46537821584",
    "wf": "package-build.yml"
   },
   "ARMOR-VOICE-AI": {
@@ -407,8 +409,8 @@
    }
   },
   "ARMOR-SERVER": {
-   "fp": "1d414e54f580fad3",
-   "on": "2026-11-28",
+   "fp": "eeb55d71aafdef6e",
+   "on": "2026-11-30",
    "r": {
     "ak": 1,
     "an": 1,
@@ -425,8 +427,8 @@
    }
   },
   "ARMOR-STUDIO": {
-   "fp": "58e1bd93f93355d3",
-   "on": "2026-11-28",
+   "fp": "254873bc3df662b6",
+   "on": "2026-11-30",
    "r": {
     "ak": 1,
     "an": 1,
@@ -954,7 +956,7 @@
    }
   },
   "ARMOR-SERVER": {
-   "fp": "1d414e54f580fad3",
+   "fp": "eeb55d71aafdef6e",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -986,7 +988,7 @@
    }
   },
   "ARMOR-STUDIO": {
-   "fp": "58e1bd93f93355d3",
+   "fp": "254873bc3df662b6",
    "r": {
     "bad": 0,
     "ho": 0,

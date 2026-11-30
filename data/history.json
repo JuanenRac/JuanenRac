@@ -18502,11 +18502,11 @@
   },
   {
    "actions": {
-    "fail": 21,
-    "min": 652,
-    "ok": 473,
-    "other": 7,
-    "runs": 501
+    "fail": 20,
+    "min": 717,
+    "ok": 523,
+    "other": 8,
+    "runs": 551
    },
    "areas": {
     "armor": {
@@ -18530,7 +18530,7 @@
      "tests": 90
     },
     "electro-hobby-3d": {
-     "ci": 75,
+     "ci": 100,
      "docs": 100,
      "hardware": 100,
      "production": 0,
@@ -18564,7 +18564,7 @@
    "progress": {
     "armor": 67,
     "eh3d": 50,
-    "electro-hobby-3d": 46,
+    "electro-hobby-3d": 47,
     "hydra-umc": 60,
     "urtc": 57
    },
@@ -18575,7 +18575,7 @@
     ],
     "ARMOR-COMMON": [
      2,
-     "0.8.1.9"
+     "0.8.2.0"
     ],
     "ARMOR-DEVOPS": [
      2,
@@ -18615,15 +18615,15 @@
     ],
     "ARMOR-NODE-SOLAR": [
      1,
-     "0.7.9"
+     "0.8.0.0"
     ],
     "ARMOR-NODE-SOLAR-HMI": [
-     0,
+     1,
      "0.0.5"
     ],
     "ARMOR-SERVER": [
      2,
-     "0.8.3.3"
+     "0.8.3.4"
     ],
     "ARMOR-SERVER-AI": [
      2,
@@ -18635,7 +18635,7 @@
     ],
     "ARMOR-STUDIO": [
      2,
-     "0.8.3.4"
+     "0.8.3.5"
     ],
     "ARMOR-UPDATER": [
      2,
@@ -19115,9 +19115,9 @@
     ]
    },
    "sentinel": {
-    "cand": 6,
+    "cand": 7,
     "gaps": 4,
-    "min": 652,
+    "min": 717,
     "red": 0
    },
    "tests": {
