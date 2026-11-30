@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-29T18:56:04Z",
+ "asof": "2026-11-30T00:53:45Z",
  "ci": {
   "checked": 748,
   "red": [],
@@ -8,38 +8,38 @@
  "compute": {
   "top": [
    {
-    "min24": 107,
+    "min24": 31,
     "min7": 928,
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
-    "min24": 25,
+    "min24": 15,
     "min7": 203,
     "repo": "ARMOR-DOCS"
    },
    {
-    "min24": 11,
-    "min7": 308,
-    "repo": "ARMOR-IOS-CONTROL"
-   },
-   {
     "min24": 9,
-    "min7": 919,
+    "min7": 895,
     "repo": "URTC-FLASHER"
    },
    {
-    "min24": 7,
-    "min7": 267,
-    "repo": "URTC-DOCS"
+    "min24": 8,
+    "min7": 214,
+    "repo": "ARMOR-NODE-SOLAR"
    },
    {
     "min24": 6,
-    "min7": 507,
+    "min7": 497,
     "repo": "URTC"
+   },
+   {
+    "min24": 6,
+    "min7": 392,
+    "repo": "HYDRA-UMC-VISION-STREAMER"
    }
   ],
-  "total24": 214,
-  "total7": 45979,
+  "total24": 110,
+  "total7": 45813,
   "warn": false
  },
  "delivery": {
@@ -107,7 +107,7 @@
    "unpub": 0
   },
   "hydra-umc": {
-   "cand": 4,
+   "cand": 5,
    "read": 59,
    "red": 0,
    "repos": 59,
@@ -306,7 +306,7 @@
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 385
+  "gap_minutes": 360
  },
  "hygiene": {
   "allowed_missing": [],
@@ -327,7 +327,7 @@
    "level": "bad",
    "p": {
     "bad": 4,
-    "cand": 5,
+    "cand": 6,
     "hyg": 4,
     "red": 0
    }
@@ -354,9 +354,10 @@
      "HYDRA-UMC-IOS-CONTROL",
      "HYDRA-UMC-JOB-DISPATCHER",
      "HYDRA-UMC-MQTT-BROKER",
+     "HYDRA-UMC-STUDIO",
      "URTC"
     ],
-    "n": 5
+    "n": 6
    }
   },
   {
@@ -398,6 +399,12 @@
    },
    {
     "entries": 7,
+    "published": "2026-11-27T21:56:12Z",
+    "repo": "HYDRA-UMC-STUDIO",
+    "tag": "v0.8.2.6"
+   },
+   {
+    "entries": 7,
     "published": "2026-11-27T10:23:39Z",
     "repo": "URTC",
     "tag": "v0.5.2"
@@ -417,7 +424,7 @@
   ],
   "days": 2.0,
   "min_entries": 5,
-  "total": 5
+  "total": 6
  },
  "repos": 136,
  "schema": 1,
@@ -596,7 +603,8 @@
    1,
    7,
    3,
-   5
+   5,
+   6
   ],
   "dates": [
    "2026-11-03",
@@ -623,7 +631,8 @@
    "2026-11-26",
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
   "gaps": [
    0,
@@ -649,6 +658,7 @@
    4,
    5,
    5,
+   4,
    4,
    4
   ],
@@ -677,7 +687,8 @@
    16389,
    38520,
    12936,
-   214
+   214,
+   110
   ],
   "red": [
    3,
@@ -701,6 +712,7 @@
    0,
    1,
    1,
+   0,
    0,
    0,
    0,
