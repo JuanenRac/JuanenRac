@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-30T09:46:32Z",
+ "asof": "2026-11-30T10:39:13Z",
  "ci": {
   "checked": 748,
   "red": [],
@@ -33,13 +33,13 @@
     "repo": "ARMOR-IOS-CONTROL"
    },
    {
-    "min24": 9,
-    "min7": 871,
-    "repo": "URTC-FLASHER"
+    "min24": 8,
+    "min7": 211,
+    "repo": "ARMOR-NODE-SOLAR"
    }
   ],
-  "total24": 167,
-  "total7": 45532,
+  "total24": 153,
+  "total7": 45517,
   "warn": false
  },
  "delivery": {
@@ -306,7 +306,7 @@
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 505
+  "gap_minutes": 55
  },
  "hygiene": {
   "allowed_missing": [],
@@ -688,7 +688,7 @@
    38520,
    12936,
    214,
-   167
+   153
   ],
   "red": [
    3,
