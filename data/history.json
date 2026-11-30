@@ -18503,10 +18503,10 @@
   {
    "actions": {
     "fail": 0,
-    "min": 110,
-    "ok": 174,
+    "min": 109,
+    "ok": 165,
     "other": 5,
-    "runs": 179
+    "runs": 170
    },
    "areas": {
     "armor": {
@@ -19117,7 +19117,7 @@
    "sentinel": {
     "cand": 6,
     "gaps": 4,
-    "min": 110,
+    "min": 109,
     "red": 0
    },
    "tests": {

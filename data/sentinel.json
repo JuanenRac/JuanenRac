@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-30T00:53:45Z",
+ "asof": "2026-11-30T01:22:19Z",
  "ci": {
   "checked": 748,
   "red": [],
@@ -38,7 +38,7 @@
     "repo": "HYDRA-UMC-VISION-STREAMER"
    }
   ],
-  "total24": 110,
+  "total24": 109,
   "total7": 45813,
   "warn": false
  },
@@ -306,7 +306,7 @@
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 360
+  "gap_minutes": 30
  },
  "hygiene": {
   "allowed_missing": [],
@@ -688,7 +688,7 @@
    38520,
    12936,
    214,
-   110
+   109
   ],
   "red": [
    3,
