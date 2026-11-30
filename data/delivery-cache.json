@@ -51,9 +51,10 @@
   },
   "ARMOR-NODE-SOLAR": {
    "art": true,
-   "at": "2026-11-28T18:41:02Z",
-   "exp": "2026-12-05T18:39:47Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/46176777393",
+   "at": "2026-11-30T20:28:15Z",
+   "checked": true,
+   "exp": "2026-12-07T20:27:10Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/46505588159",
    "wf": "firmware-build.yml"
   },
   "ARMOR-SERVER": {
@@ -397,8 +398,8 @@
    }
   },
   "ARMOR-NODE-SOLAR-HMI": {
-   "fp": "93ee7aabe551b7d5",
-   "on": "2026-11-28",
+   "fp": "ccea8e1195948b2c",
+   "on": "2026-11-30",
    "r": {
     "ak": 0,
     "an": 3,
@@ -939,11 +940,11 @@
    }
   },
   "ARMOR-NODE-SOLAR-HMI": {
-   "fp": "93ee7aabe551b7d5",
+   "fp": "ccea8e1195948b2c",
    "r": {
     "bad": 0,
     "ho": 0,
-    "ok": 4,
+    "ok": 5,
     "s": "verified",
     "sch": [
      "armor-fw/1"

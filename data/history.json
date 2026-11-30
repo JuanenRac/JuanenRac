@@ -18502,11 +18502,11 @@
   },
   {
    "actions": {
-    "fail": 4,
-    "min": 147,
-    "ok": 226,
-    "other": 2,
-    "runs": 232
+    "fail": 21,
+    "min": 652,
+    "ok": 473,
+    "other": 7,
+    "runs": 501
    },
    "areas": {
     "armor": {
@@ -18619,7 +18619,7 @@
     ],
     "ARMOR-NODE-SOLAR-HMI": [
      0,
-     "0.0.4"
+     "0.0.5"
     ],
     "ARMOR-SERVER": [
      2,
@@ -19117,7 +19117,7 @@
    "sentinel": {
     "cand": 6,
     "gaps": 4,
-    "min": 147,
+    "min": 652,
     "red": 0
    },
    "tests": {

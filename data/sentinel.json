@@ -1,52 +1,54 @@
 {
- "asof": "2026-11-30T14:23:53Z",
+ "asof": "2026-11-30T22:58:19Z",
  "ci": {
-  "checked": 749,
+  "checked": 751,
   "red": [],
   "red_total": 0
  },
  "compute": {
   "top": [
    {
-    "min24": 16,
-    "min7": 489,
-    "repo": "HYDRA-UMC-SWARM-SYNC"
+    "min24": 194,
+    "min7": 194,
+    "repo": "ARMOR-NODE-SOLAR-HMI"
    },
    {
-    "min24": 14,
-    "min7": 148,
-    "repo": "HYDRA-UMC-WATCH"
-   },
-   {
-    "min24": 13,
-    "min7": 210,
-    "repo": "ARMOR-DOCS"
-   },
-   {
-    "min24": 11,
-    "min7": 307,
-    "repo": "ARMOR-IOS-CONTROL"
-   },
-   {
-    "min24": 9,
-    "min7": 855,
-    "repo": "URTC-FLASHER"
-   },
-   {
-    "min24": 8,
-    "min7": 210,
+    "min24": 54,
+    "min7": 175,
     "repo": "ARMOR-NODE-SOLAR"
+   },
+   {
+    "min24": 37,
+    "min7": 919,
+    "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
+   },
+   {
+    "min24": 36,
+    "min7": 385,
+    "repo": "ARMOR-SERVER"
+   },
+   {
+    "min24": 30,
+    "min7": 303,
+    "repo": "HYDRA-UMC-DOCS"
+   },
+   {
+    "min24": 22,
+    "min7": 720,
+    "repo": "HYDRA-UMC-IOS-CONTROL"
    }
   ],
-  "total24": 147,
-  "total7": 45360,
+  "total24": 652,
+  "total7": 44772,
   "warn": false
  },
  "delivery": {
-  "clmis": [],
+  "clmis": [
+   "ARMOR-NODE-SOLAR-HMI"
+  ],
   "eco": {
    "armor": {
-    "clmis": 0,
+    "clmis": 1,
     "nonotes": 0,
     "read": 21,
     "repos": 21,
@@ -90,7 +92,7 @@
    "read": 21,
    "red": 0,
    "repos": 21,
-   "unpub": 0
+   "unpub": 1
   },
   "eh3d": {
    "cand": 0,
@@ -306,7 +308,7 @@
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 225
+  "gap_minutes": 515
  },
  "hygiene": {
   "allowed_missing": [],
@@ -358,6 +360,16 @@
      "URTC"
     ],
     "n": 6
+   }
+  },
+  {
+   "key": "unpub",
+   "level": "warn",
+   "p": {
+    "list": [
+     "ARMOR-NODE-SOLAR-HMI"
+    ],
+    "n": 1
    }
   },
   {
@@ -688,7 +700,7 @@
    38520,
    12936,
    214,
-   147
+   652
   ],
   "red": [
    3,
@@ -720,7 +732,13 @@
   ]
  },
  "unpublished": {
-  "rows": [],
-  "total": 0
+  "rows": [
+   {
+    "repo": "ARMOR-NODE-SOLAR-HMI",
+    "tag": "v0.0.4",
+    "version": "0.0.5"
+   }
+  ],
+  "total": 1
  }
 }
