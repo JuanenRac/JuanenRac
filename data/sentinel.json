@@ -1,50 +1,51 @@
 {
- "asof": "2026-11-30T23:43:54Z",
+ "asof": "2026-12-01T11:44:10Z",
  "ci": {
-  "checked": 750,
+  "checked": 747,
   "red": [],
   "red_total": 0
  },
  "compute": {
   "top": [
    {
-    "min24": 197,
-    "min7": 197,
-    "repo": "ARMOR-NODE-SOLAR-HMI"
-   },
-   {
-    "min24": 63,
-    "min7": 165,
-    "repo": "ARMOR-NODE-SOLAR"
-   },
-   {
-    "min24": 56,
-    "min7": 332,
+    "min24": 287,
+    "min7": 287,
     "repo": "ARMOR-SERVER"
    },
    {
-    "min24": 39,
-    "min7": 268,
+    "min24": 217,
+    "min7": 217,
+    "repo": "ARMOR-NODE-SOLAR-HMI"
+   },
+   {
+    "min24": 216,
+    "min7": 216,
     "repo": "ARMOR-STUDIO"
    },
    {
-    "min24": 37,
-    "min7": 919,
-    "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
+    "min24": 203,
+    "min7": 203,
+    "repo": "ARMOR-NODE-SOLAR"
    },
    {
-    "min24": 30,
-    "min7": 303,
-    "repo": "HYDRA-UMC-DOCS"
+    "min24": 165,
+    "min7": 213,
+    "repo": "ARMOR-NODE-HMI"
+   },
+   {
+    "min24": 146,
+    "min7": 146,
+    "repo": "ARMOR-COMMON"
    }
   ],
-  "total24": 717,
-  "total7": 44652,
+  "total24": 2529,
+  "total7": 43675,
   "warn": false
  },
  "delivery": {
   "clmis": [
-   "ARMOR-NODE-SOLAR"
+   "ARMOR-NODE-SOLAR-HMI",
+   "EH3D-STENCILCAM"
   ],
   "eco": {
    "armor": {
@@ -55,7 +56,7 @@
     "tagahead": 0
    },
    "eh3d": {
-    "clmis": 0,
+    "clmis": 1,
     "nonotes": 0,
     "read": 41,
     "repos": 41,
@@ -88,7 +89,7 @@
  },
  "ecosystems": {
   "armor": {
-   "cand": 1,
+   "cand": 0,
    "read": 21,
    "red": 0,
    "repos": 21,
@@ -124,6 +125,102 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-01T11:44:10Z",
+   "kind": "released",
+   "repo": "ARMOR-COMMON",
+   "tag": "v0.8.2.1"
+  },
+  {
+   "at": "2026-12-01T11:44:10Z",
+   "kind": "released",
+   "repo": "ARMOR-DOCS",
+   "tag": "v0.8.2.6"
+  },
+  {
+   "at": "2026-12-01T11:44:10Z",
+   "kind": "released",
+   "repo": "ARMOR-NODE-HMI",
+   "tag": "v0.5.3"
+  },
+  {
+   "at": "2026-12-01T11:44:10Z",
+   "kind": "released",
+   "repo": "ARMOR-NODE-RADAR",
+   "tag": "v0.8.1.7"
+  },
+  {
+   "at": "2026-12-01T11:44:10Z",
+   "kind": "released",
+   "repo": "ARMOR-NODE-SOLAR",
+   "tag": "v0.8.0.2"
+  },
+  {
+   "at": "2026-12-01T11:44:10Z",
+   "kind": "released",
+   "repo": "ARMOR-NODE-SOLAR-HMI",
+   "tag": "v0.0.6"
+  },
+  {
+   "at": "2026-12-01T11:44:10Z",
+   "kind": "released",
+   "repo": "ARMOR-SERVER",
+   "tag": "v0.8.3.5"
+  },
+  {
+   "at": "2026-12-01T11:44:10Z",
+   "kind": "released",
+   "repo": "ARMOR-STUDIO",
+   "tag": "v0.8.3.6"
+  },
+  {
+   "at": "2026-12-01T11:44:10Z",
+   "kind": "released",
+   "repo": "EH3D-BUNGARD-GUI",
+   "tag": "v0.3.5"
+  },
+  {
+   "at": "2026-12-01T11:44:10Z",
+   "kind": "released",
+   "repo": "EH3D-DRILLPRO",
+   "tag": "v0.2.7"
+  },
+  {
+   "at": "2026-12-01T11:44:10Z",
+   "kind": "released",
+   "repo": "EH3D-GERBERVIEWER",
+   "tag": "v0.1.3"
+  },
+  {
+   "at": "2026-12-01T11:44:10Z",
+   "kind": "released",
+   "repo": "EH3D-IOS-CONTROL",
+   "tag": "v0.2.1"
+  },
+  {
+   "at": "2026-12-01T11:44:10Z",
+   "kind": "released",
+   "repo": "EH3D-ISOCAM",
+   "tag": "v0.2.2"
+  },
+  {
+   "at": "2026-12-01T11:44:10Z",
+   "kind": "released",
+   "repo": "EH3D-ROUTEPRO",
+   "tag": "v0.2.4"
+  },
+  {
+   "at": "2026-12-01T11:44:10Z",
+   "kind": "released",
+   "repo": "EH3D-STUDIO",
+   "tag": "v0.2.5"
+  },
+  {
+   "at": "2026-12-01T11:44:10Z",
+   "kind": "released",
+   "repo": "ELECTRO-HOBBY-3D-UPDATER",
+   "tag": "v0.1.7"
+  },
   {
    "at": "2026-11-30T23:43:54Z",
    "kind": "released",
@@ -207,108 +304,12 @@
    "kind": "released",
    "repo": "ARMOR-STUDIO",
    "tag": "v0.8.3.4"
-  },
-  {
-   "at": "2026-11-28T12:19:13Z",
-   "kind": "released",
-   "repo": "EH3D-ANDROID-CONTROL",
-   "tag": "v0.2.2"
-  },
-  {
-   "at": "2026-11-28T12:19:13Z",
-   "kind": "released",
-   "repo": "EH3D-SERVER",
-   "tag": "v0.3.0"
-  },
-  {
-   "at": "2026-11-28T12:19:13Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-SDK",
-   "tag": "v0.7.8"
-  },
-  {
-   "at": "2026-11-28T12:19:13Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-STUDIO-KIT",
-   "tag": "v0.0.6"
-  },
-  {
-   "at": "2026-11-28T12:19:13Z",
-   "kind": "released",
-   "repo": "TOOLS-GITHUB-ACTIONS-MONITOR",
-   "tag": "v2.2.0"
-  },
-  {
-   "at": "2026-11-28T04:20:25Z",
-   "kind": "released",
-   "repo": "ARMOR-IOS-CONTROL",
-   "tag": "v0.1.0"
-  },
-  {
-   "at": "2026-11-28T04:20:25Z",
-   "kind": "released",
-   "repo": "ARMOR-NODE-SOLAR",
-   "tag": "v0.7.8"
-  },
-  {
-   "at": "2026-11-28T04:20:25Z",
-   "kind": "released",
-   "repo": "ARMOR-SERVER",
-   "tag": "v0.8.3.2"
-  },
-  {
-   "at": "2026-11-28T04:20:25Z",
-   "kind": "released",
-   "repo": "EH3D-AUTOLEVEL",
-   "tag": "v0.1.5"
-  },
-  {
-   "at": "2026-11-28T04:20:25Z",
-   "kind": "released",
-   "repo": "EH3D-CAM-DEBUGGER",
-   "tag": "v0.1.1"
-  },
-  {
-   "at": "2026-11-28T04:20:25Z",
-   "kind": "released",
-   "repo": "EH3D-COMMON",
-   "tag": "v0.4.1"
-  },
-  {
-   "at": "2026-11-28T04:20:25Z",
-   "kind": "released",
-   "repo": "EH3D-DESIGN-HISTORY",
-   "tag": "v0.0.6"
-  },
-  {
-   "at": "2026-11-28T04:20:25Z",
-   "kind": "released",
-   "repo": "EH3D-DESIGN-VERIFIER",
-   "tag": "v0.0.6"
-  },
-  {
-   "at": "2026-11-28T04:20:25Z",
-   "kind": "released",
-   "repo": "EH3D-DOCS",
-   "tag": "v0.1.6"
-  },
-  {
-   "at": "2026-11-28T04:20:25Z",
-   "kind": "released",
-   "repo": "EH3D-GERBERVIEWER",
-   "tag": "v0.1.2"
-  },
-  {
-   "at": "2026-11-28T04:20:25Z",
-   "kind": "released",
-   "repo": "EH3D-HYDRA-BRIDGE",
-   "tag": "v0.0.4"
   }
  ],
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 50
+  "gap_minutes": 725
  },
  "hygiene": {
   "allowed_missing": [],
@@ -329,7 +330,7 @@
    "level": "bad",
    "p": {
     "bad": 4,
-    "cand": 7,
+    "cand": 6,
     "hyg": 4,
     "red": 0
    }
@@ -352,7 +353,6 @@
    "level": "warn",
    "p": {
     "list": [
-     "ARMOR-DOCS",
      "HYDRA-UMC",
      "HYDRA-UMC-IOS-CONTROL",
      "HYDRA-UMC-JOB-DISPATCHER",
@@ -360,7 +360,7 @@
      "HYDRA-UMC-STUDIO",
      "URTC"
     ],
-    "n": 7
+    "n": 6
    }
   },
   {
@@ -368,7 +368,7 @@
    "level": "warn",
    "p": {
     "list": [
-     "ARMOR-NODE-SOLAR"
+     "ARMOR-NODE-SOLAR-HMI"
     ],
     "n": 1
    }
@@ -424,12 +424,6 @@
    },
    {
     "entries": 5,
-    "published": "2026-11-27T22:20:13Z",
-    "repo": "ARMOR-DOCS",
-    "tag": "v0.8.2.4"
-   },
-   {
-    "entries": 5,
     "published": "2026-11-15T07:50:27Z",
     "repo": "HYDRA-UMC-JOB-DISPATCHER",
     "tag": "v0.3.1"
@@ -443,7 +437,7 @@
   ],
   "days": 2.0,
   "min_entries": 5,
-  "total": 7
+  "total": 6
  },
  "repos": 136,
  "schema": 1,
@@ -463,28 +457,28 @@
  },
  "tags": {
   "ARMOR-ANDROID-CONTROL": "v0.8.1.3",
-  "ARMOR-COMMON": "v0.8.2.0",
+  "ARMOR-COMMON": "v0.8.2.1",
   "ARMOR-DEVOPS": "v0.7.9",
-  "ARMOR-DOCS": "v0.8.2.4",
+  "ARMOR-DOCS": "v0.8.2.6",
   "ARMOR-HARDWARE": "v0.3.1",
   "ARMOR-IOS-CONTROL": "v0.1.0",
   "ARMOR-NETWORK": "v0.1.9",
   "ARMOR-NODE-ALARM": "v0.6.2",
   "ARMOR-NODE-ELECTRICAL": "v0.6.3",
-  "ARMOR-NODE-HMI": "v0.5.2",
-  "ARMOR-NODE-RADAR": "v0.8.1.6",
-  "ARMOR-NODE-SOLAR": "v0.7.9",
-  "ARMOR-NODE-SOLAR-HMI": "v0.0.5",
-  "ARMOR-SERVER": "v0.8.3.4",
+  "ARMOR-NODE-HMI": "v0.5.3",
+  "ARMOR-NODE-RADAR": "v0.8.1.7",
+  "ARMOR-NODE-SOLAR": "v0.8.0.2",
+  "ARMOR-NODE-SOLAR-HMI": "v0.0.6",
+  "ARMOR-SERVER": "v0.8.3.5",
   "ARMOR-SERVER-AI": "v0.3.5",
   "ARMOR-SIMULATOR": "v0.4.0",
-  "ARMOR-STUDIO": "v0.8.3.5",
+  "ARMOR-STUDIO": "v0.8.3.6",
   "ARMOR-UPDATER": "v0.2.5",
   "ARMOR-VISION": "v0.1.9",
   "ARMOR-VOICE-AI": "v0.3.8",
   "EH3D-ANDROID-CONTROL": "v0.2.2",
   "EH3D-AUTOLEVEL": "v0.1.5",
-  "EH3D-BUNGARD-GUI": "v0.3.4",
+  "EH3D-BUNGARD-GUI": "v0.3.5",
   "EH3D-CAM-DEBUGGER": "v0.1.1",
   "EH3D-COMMON": "v0.4.1",
   "EH3D-COMPONENT-INTELLIGENCE": "v0.0.6",
@@ -493,11 +487,11 @@
   "EH3D-DESIGN-HISTORY": "v0.0.6",
   "EH3D-DESIGN-VERIFIER": "v0.0.6",
   "EH3D-DOCS": "v0.1.6",
-  "EH3D-DRILLPRO": "v0.2.6",
-  "EH3D-GERBERVIEWER": "v0.1.2",
+  "EH3D-DRILLPRO": "v0.2.7",
+  "EH3D-GERBERVIEWER": "v0.1.3",
   "EH3D-HYDRA-BRIDGE": "v0.0.4",
-  "EH3D-IOS-CONTROL": "v0.2.0",
-  "EH3D-ISOCAM": "v0.2.1",
+  "EH3D-IOS-CONTROL": "v0.2.1",
+  "EH3D-ISOCAM": "v0.2.2",
   "EH3D-LAB-BRIDGE": "v0.0.6",
   "EH3D-MANUFACTURING-PROFILE": "v0.0.6",
   "EH3D-NODE-BUNGARD": "v0.1.2",
@@ -513,17 +507,17 @@
   "EH3D-PHOENIX-PCB": "v0.2.0",
   "EH3D-PHOENIX-PNP": "v0.1.7",
   "EH3D-PROJECT-PASSPORT": "v0.0.6",
-  "EH3D-ROUTEPRO": "v0.2.3",
+  "EH3D-ROUTEPRO": "v0.2.4",
   "EH3D-SERVER": "v0.3.0",
   "EH3D-STENCILCAM": "v0.1.6",
-  "EH3D-STUDIO": "v0.2.4",
+  "EH3D-STUDIO": "v0.2.5",
   "EH3D-SUITE-LAUNCHER": "v0.0.9",
   "EH3D-THERMAL-LAB": "v0.0.5",
   "EH3D-TOOL-MANAGER": "v0.1.4",
   "EH3D-UPDATER": "v0.1.2",
   "EH3D-VALIDATION-LAB": "v0.0.6",
   "EH3D-VISION-STUDIO": "v0.1.6",
-  "ELECTRO-HOBBY-3D-UPDATER": "v0.1.6",
+  "ELECTRO-HOBBY-3D-UPDATER": "v0.1.7",
   "HYDRA-UMC": "v0.3.2",
   "HYDRA-UMC-ANDROID-CONTROL": "v0.8.0.9",
   "HYDRA-UMC-ANOMALY-DETECTOR": "v0.2.6",
@@ -623,7 +617,8 @@
    7,
    3,
    5,
-   7
+   7,
+   6
   ],
   "dates": [
    "2026-11-03",
@@ -651,7 +646,8 @@
    "2026-11-27",
    "2026-11-28",
    "2026-11-29",
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ],
   "gaps": [
    0,
@@ -677,6 +673,7 @@
    4,
    5,
    5,
+   4,
    4,
    4,
    4
@@ -707,7 +704,8 @@
    38520,
    12936,
    214,
-   717
+   717,
+   2529
   ],
   "red": [
    3,
@@ -735,15 +733,16 @@
    0,
    0,
    0,
+   0,
    0
   ]
  },
  "unpublished": {
   "rows": [
    {
-    "repo": "ARMOR-NODE-SOLAR",
-    "tag": "v0.7.9",
-    "version": "0.8.0.0"
+    "repo": "ARMOR-NODE-SOLAR-HMI",
+    "tag": "v0.0.6",
+    "version": "0.0.7"
    }
   ],
   "total": 1
