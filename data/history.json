@@ -19255,11 +19255,11 @@
   },
   {
    "actions": {
-    "fail": 58,
-    "min": 2957,
-    "ok": 1304,
-    "other": 53,
-    "runs": 1415
+    "fail": 115,
+    "min": 17314,
+    "ok": 2410,
+    "other": 110,
+    "runs": 2635
    },
    "areas": {
     "armor": {
@@ -19328,7 +19328,7 @@
     ],
     "ARMOR-COMMON": [
      2,
-     "0.8.2.1"
+     "0.8.2.2"
     ],
     "ARMOR-DEVOPS": [
      2,
@@ -19348,7 +19348,7 @@
     ],
     "ARMOR-NETWORK": [
      2,
-     "0.1.9"
+     "0.2.0"
     ],
     "ARMOR-NODE-ALARM": [
      1,
@@ -19368,7 +19368,7 @@
     ],
     "ARMOR-NODE-SOLAR": [
      1,
-     "0.8.0.2"
+     "0.8.0.3"
     ],
     "ARMOR-NODE-SOLAR-HMI": [
      1,
@@ -19376,7 +19376,7 @@
     ],
     "ARMOR-SERVER": [
      2,
-     "0.8.3.5"
+     "0.8.3.7"
     ],
     "ARMOR-SERVER-AI": [
      2,
@@ -19384,11 +19384,11 @@
     ],
     "ARMOR-SIMULATOR": [
      2,
-     "0.4.0"
+     "0.4.1"
     ],
     "ARMOR-STUDIO": [
      2,
-     "0.8.3.6"
+     "0.8.3.8"
     ],
     "ARMOR-UPDATER": [
      2,
@@ -19408,7 +19408,7 @@
     ],
     "EH3D-ANDROID-CONTROL": [
      0,
-     "0.2.2"
+     "0.2.3"
     ],
     "EH3D-AUTOLEVEL": [
      1,
@@ -19416,7 +19416,7 @@
     ],
     "EH3D-BUNGARD-GUI": [
      1,
-     "0.3.5"
+     "0.3.6"
     ],
     "EH3D-CAM-DEBUGGER": [
      1,
@@ -19456,7 +19456,7 @@
     ],
     "EH3D-GERBERVIEWER": [
      1,
-     "0.1.3"
+     "0.1.4"
     ],
     "EH3D-HYDRA-BRIDGE": [
      0,
@@ -19532,19 +19532,19 @@
     ],
     "EH3D-ROUTEPRO": [
      1,
-     "0.2.4"
+     "0.2.5"
     ],
     "EH3D-SERVER": [
      1,
-     "0.3.0"
+     "0.3.1"
     ],
     "EH3D-STENCILCAM": [
      1,
-     "0.1.7"
+     "0.1.8"
     ],
     "EH3D-STUDIO": [
      1,
-     "0.2.5"
+     "0.2.6"
     ],
     "EH3D-SUITE-LAUNCHER": [
      1,
@@ -19748,7 +19748,7 @@
     ],
     "HYDRA-UMC-SERVER": [
      1,
-     "0.8.3.5"
+     "0.8.3.6"
     ],
     "HYDRA-UMC-STUDIO": [
      1,
@@ -19844,7 +19844,7 @@
     ],
     "URTC-GATEWAY": [
      0,
-     "0.1.1"
+     "0.1.2"
     ],
     "URTC-SMART-RACK": [
      1,
@@ -19852,7 +19852,7 @@
     ],
     "URTC-TESTER": [
      1,
-     "0.5.9"
+     "0.6.0"
     ],
     "URTC-UPDATER": [
      2,
@@ -19868,69 +19868,69 @@
     ]
    },
    "sentinel": {
-    "cand": 8,
-    "gaps": 4,
-    "min": 2957,
-    "red": 0
+    "cand": 19,
+    "gaps": 2,
+    "min": 17314,
+    "red": 5
    },
    "tests": {
-    "ARMOR-ANDROID-CONTROL": 627,
+    "ARMOR-ANDROID-CONTROL": 641,
     "ARMOR-COMMON": 666,
     "ARMOR-DEVOPS": 516,
     "ARMOR-DOCS": 568,
     "ARMOR-HARDWARE": 128,
-    "ARMOR-IOS-CONTROL": 557,
-    "ARMOR-NETWORK": 337,
+    "ARMOR-IOS-CONTROL": 571,
+    "ARMOR-NETWORK": 339,
     "ARMOR-NODE-ALARM": 41,
     "ARMOR-NODE-ELECTRICAL": 40,
-    "ARMOR-NODE-HMI": 48,
+    "ARMOR-NODE-HMI": 51,
     "ARMOR-NODE-RADAR": 35,
     "ARMOR-NODE-SOLAR": 59,
     "ARMOR-SERVER": 1491,
     "ARMOR-SERVER-AI": 213,
     "ARMOR-SIMULATOR": 428,
-    "ARMOR-STUDIO": 2060,
-    "ARMOR-UPDATER": 503,
+    "ARMOR-STUDIO": 2072,
+    "ARMOR-UPDATER": 505,
     "ARMOR-VISION": 385,
     "ARMOR-VOICE-AI": 259,
     "ARMOR-WATCH": 124,
-    "EH3D-ANDROID-CONTROL": 506,
-    "EH3D-AUTOLEVEL": 307,
+    "EH3D-ANDROID-CONTROL": 510,
+    "EH3D-AUTOLEVEL": 308,
     "EH3D-BUNGARD-GUI": 718,
-    "EH3D-CAM-DEBUGGER": 247,
+    "EH3D-CAM-DEBUGGER": 248,
     "EH3D-COMMON": 1247,
     "EH3D-COMPONENT-INTELLIGENCE": 3,
-    "EH3D-CORE-LIBS": 591,
+    "EH3D-CORE-LIBS": 600,
     "EH3D-DESIGN-EXPLORER": 68,
     "EH3D-DESIGN-HISTORY": 68,
     "EH3D-DESIGN-VERIFIER": 68,
     "EH3D-DOCS": 643,
     "EH3D-DRILLPRO": 530,
-    "EH3D-GERBERVIEWER": 263,
+    "EH3D-GERBERVIEWER": 271,
     "EH3D-HYDRA-BRIDGE": 80,
-    "EH3D-IOS-CONTROL": 513,
-    "EH3D-ISOCAM": 627,
+    "EH3D-IOS-CONTROL": 516,
+    "EH3D-ISOCAM": 631,
     "EH3D-LAB-BRIDGE": 68,
     "EH3D-MANUFACTURING-PROFILE": 68,
     "EH3D-NODE-PNP-FEEDER": 112,
     "EH3D-NODE-PNP-HEAD": 103,
     "EH3D-PHOENIX-3DP": 1275,
-    "EH3D-PHOENIX-CAD": 1832,
+    "EH3D-PHOENIX-CAD": 1833,
     "EH3D-PHOENIX-CNC": 1289,
     "EH3D-PHOENIX-LASER": 1136,
-    "EH3D-PHOENIX-PCB": 5577,
-    "EH3D-PHOENIX-PNP": 2013,
+    "EH3D-PHOENIX-PCB": 5597,
+    "EH3D-PHOENIX-PNP": 2016,
     "EH3D-PROJECT-PASSPORT": 68,
     "EH3D-ROUTEPRO": 199,
-    "EH3D-SERVER": 1265,
-    "EH3D-STENCILCAM": 355,
-    "EH3D-STUDIO": 714,
-    "EH3D-SUITE-LAUNCHER": 228,
+    "EH3D-SERVER": 1274,
+    "EH3D-STENCILCAM": 370,
+    "EH3D-STUDIO": 722,
+    "EH3D-SUITE-LAUNCHER": 229,
     "EH3D-THERMAL-LAB": 68,
-    "EH3D-TOOL-MANAGER": 286,
+    "EH3D-TOOL-MANAGER": 287,
     "EH3D-UPDATER": 709,
     "EH3D-VALIDATION-LAB": 63,
-    "EH3D-VISION-STUDIO": 972,
+    "EH3D-VISION-STUDIO": 974,
     "ELECTRO-HOBBY-3D-UPDATER": 85,
     "HYDRA-UMC": 1525,
     "HYDRA-UMC-ANDROID-CONTROL": 875,

@@ -16,55 +16,58 @@
   },
   "ARMOR-NETWORK": {
    "art": true,
-   "at": "2026-11-19T16:36:43Z",
-   "exp": "2026-12-19T16:35:55Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NETWORK/actions/runs/44567750663",
+   "at": "2026-12-01T22:22:42Z",
+   "checked": true,
+   "exp": "2026-12-08T22:09:12Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NETWORK/actions/runs/46753265371",
    "wf": "package-build.yml"
   },
   "ARMOR-NODE-ALARM": {
    "art": true,
-   "at": "2026-12-01T11:48:06Z",
+   "at": "2026-12-01T19:18:57Z",
    "checked": true,
-   "exp": "2026-12-08T11:46:39Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-ALARM/actions/runs/46638836341",
+   "exp": "2026-12-08T19:17:31Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-ALARM/actions/runs/46723830112",
    "wf": "firmware-build.yml"
   },
   "ARMOR-NODE-ELECTRICAL": {
    "art": true,
-   "at": "2026-12-01T12:20:13Z",
+   "at": "2026-12-01T12:41:25Z",
    "checked": true,
-   "exp": "2026-12-08T12:18:47Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-ELECTRICAL/actions/runs/46644217923",
+   "exp": "2026-12-08T12:40:08Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-ELECTRICAL/actions/runs/46647743654",
    "wf": "firmware-build.yml"
   },
   "ARMOR-NODE-HMI": {
    "art": true,
-   "at": "2026-12-01T10:05:20Z",
-   "exp": "2026-12-08T10:04:40Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-HMI/actions/runs/46622190261",
+   "at": "2026-12-01T12:43:55Z",
+   "checked": true,
+   "exp": "2026-12-08T12:42:26Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-HMI/actions/runs/46647764058",
    "wf": "firmware-build.yml"
   },
   "ARMOR-NODE-RADAR": {
    "art": true,
-   "at": "2026-12-01T11:48:09Z",
+   "at": "2026-12-01T19:16:20Z",
    "checked": true,
-   "exp": "2026-12-08T11:46:11Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-RADAR/actions/runs/46638829417",
+   "exp": "2026-12-08T19:14:21Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-RADAR/actions/runs/46723379524",
    "wf": "firmware-build.yml"
   },
   "ARMOR-NODE-SOLAR": {
    "art": true,
-   "at": "2026-12-01T12:20:12Z",
+   "at": "2026-12-01T19:17:20Z",
    "checked": true,
-   "exp": "2026-12-08T12:18:27Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/46644204533",
+   "exp": "2026-12-08T19:14:22Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/46723337914",
    "wf": "firmware-build.yml"
   },
   "ARMOR-SERVER": {
    "art": true,
-   "at": "2026-12-01T08:22:52Z",
-   "exp": "2026-12-08T08:22:02Z",
-   "url": "https://github.com/JuanenRac/ARMOR-SERVER/actions/runs/46606207102",
+   "at": "2026-12-01T21:04:28Z",
+   "checked": true,
+   "exp": "2026-12-08T21:03:21Z",
+   "url": "https://github.com/JuanenRac/ARMOR-SERVER/actions/runs/46744534684",
    "wf": "package-build.yml"
   },
   "ARMOR-SERVER-AI": {
@@ -76,9 +79,10 @@
   },
   "ARMOR-STUDIO": {
    "art": true,
-   "at": "2026-12-01T08:23:06Z",
-   "exp": "2026-12-08T08:22:21Z",
-   "url": "https://github.com/JuanenRac/ARMOR-STUDIO/actions/runs/46606212453",
+   "at": "2026-12-01T16:19:36Z",
+   "checked": true,
+   "exp": "2026-12-08T16:16:55Z",
+   "url": "https://github.com/JuanenRac/ARMOR-STUDIO/actions/runs/46688277407",
    "wf": "package-build.yml"
   },
   "ARMOR-VOICE-AI": {
@@ -97,9 +101,10 @@
   },
   "EH3D-ANDROID-CONTROL": {
    "art": true,
-   "at": "2026-11-28T04:58:33Z",
-   "exp": "2026-12-05T04:57:50Z",
-   "url": "https://github.com/JuanenRac/EH3D-ANDROID-CONTROL/actions/runs/46109664408",
+   "at": "2026-12-01T15:17:24Z",
+   "checked": true,
+   "exp": "2026-12-08T15:16:13Z",
+   "url": "https://github.com/JuanenRac/EH3D-ANDROID-CONTROL/actions/runs/46676384480",
    "wf": "apk-build.yml"
   },
   "EH3D-NODE-BUNGARD": {
@@ -202,10 +207,11 @@
   },
   "HYDRA-UMC-SERVER": {
    "art": true,
-   "at": "2026-11-27T21:56:58Z",
-   "exp": "2026-12-04T21:55:10Z",
-   "url": "https://github.com/JuanenRac/HYDRA-UMC-SERVER/actions/runs/46073254548",
-   "wf": "package-build.yml"
+   "at": "2026-12-01T22:01:53Z",
+   "checked": true,
+   "exp": "2026-12-08T21:28:48Z",
+   "url": "https://github.com/JuanenRac/HYDRA-UMC-SERVER/actions/runs/46748127047",
+   "wf": "dist-build.yml"
   },
   "HYDRA-UMC-STUDIO": {
    "art": true,
@@ -265,9 +271,10 @@
   },
   "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID": {
    "art": true,
-   "at": "2026-11-28T13:12:30Z",
-   "exp": "2026-12-05T13:11:19Z",
-   "url": "https://github.com/JuanenRac/TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID/actions/runs/46148122256",
+   "at": "2026-12-01T20:47:18Z",
+   "checked": true,
+   "exp": "2026-12-08T20:44:07Z",
+   "url": "https://github.com/JuanenRac/TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID/actions/runs/46740327042",
    "wf": "apk-build.yml"
   },
   "URTC": {
@@ -392,7 +399,7 @@
    }
   },
   "ARMOR-NODE-SOLAR": {
-   "fp": "e3c06d305a620f38",
+   "fp": "43566c8dae6f7b10",
    "on": "2026-12-01",
    "r": {
     "ak": 3,
@@ -401,7 +408,7 @@
    }
   },
   "ARMOR-NODE-SOLAR-HMI": {
-   "fp": "de67f7d50065f9af",
+   "fp": "b4a922142c0bba11",
    "on": "2026-12-01",
    "r": {
     "ak": 0,
@@ -410,7 +417,7 @@
    }
   },
   "ARMOR-SERVER": {
-   "fp": "290abcb45e55f587",
+   "fp": "09850219f7e1ad59",
    "on": "2026-12-01",
    "r": {
     "ak": 1,
@@ -428,7 +435,7 @@
    }
   },
   "ARMOR-STUDIO": {
-   "fp": "98c5cb34012eefa4",
+   "fp": "a45b9c4d4044f689",
    "on": "2026-12-01",
    "r": {
     "ak": 1,
@@ -446,7 +453,7 @@
    }
   },
   "EH3D-ANDROID-CONTROL": {
-   "fp": "5d9843366d7a9337",
+   "fp": "c16d967ae732a21a",
    "on": "2026-12-01",
    "r": {
     "ak": 0,
@@ -464,7 +471,7 @@
    }
   },
   "EH3D-BUNGARD-GUI": {
-   "fp": "6d9e4b686afc5c2a",
+   "fp": "f69e39c98799a1cb",
    "on": "2026-12-01",
    "r": {
     "ak": 3,
@@ -491,7 +498,7 @@
    }
   },
   "EH3D-GERBERVIEWER": {
-   "fp": "13a0a859b98887de",
+   "fp": "787dd561843f1057",
    "on": "2026-12-01",
    "r": {
     "ak": 3,
@@ -599,7 +606,7 @@
    }
   },
   "EH3D-ROUTEPRO": {
-   "fp": "05f833e7f2e6aca0",
+   "fp": "00ef88c2aa9ade28",
    "on": "2026-12-01",
    "r": {
     "ak": 3,
@@ -608,8 +615,8 @@
    }
   },
   "EH3D-SERVER": {
-   "fp": "c224d1fd1c076e7f",
-   "on": "2026-11-28",
+   "fp": "88412e19cdfbbf87",
+   "on": "2026-12-01",
    "r": {
     "ak": 3,
     "an": 3,
@@ -617,7 +624,7 @@
    }
   },
   "EH3D-STENCILCAM": {
-   "fp": "6c2996e86d0bdfff",
+   "fp": "7cacd94d7538322a",
    "on": "2026-12-01",
    "r": {
     "ak": 3,
@@ -626,7 +633,7 @@
    }
   },
   "EH3D-STUDIO": {
-   "fp": "3673b84928149395",
+   "fp": "c0a273d87c50af04",
    "on": "2026-12-01",
    "r": {
     "ak": 1,
@@ -695,15 +702,6 @@
     "ak": 1,
     "an": 1,
     "at": "present"
-   }
-  },
-  "HYDRA-UMC-SERVER": {
-   "fp": "53dee8243be9ba79",
-   "on": "2026-11-30",
-   "r": {
-    "ak": 1,
-    "an": 2,
-    "at": "partial"
    }
   },
   "HYDRA-UMC-STUDIO": {
@@ -928,7 +926,7 @@
    }
   },
   "ARMOR-NODE-SOLAR": {
-   "fp": "e3c06d305a620f38",
+   "fp": "43566c8dae6f7b10",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -943,7 +941,7 @@
    }
   },
   "ARMOR-NODE-SOLAR-HMI": {
-   "fp": "de67f7d50065f9af",
+   "fp": "b4a922142c0bba11",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -957,7 +955,7 @@
    }
   },
   "ARMOR-SERVER": {
-   "fp": "290abcb45e55f587",
+   "fp": "09850219f7e1ad59",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -989,7 +987,7 @@
    }
   },
   "ARMOR-STUDIO": {
-   "fp": "98c5cb34012eefa4",
+   "fp": "a45b9c4d4044f689",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1021,7 +1019,7 @@
    }
   },
   "EH3D-ANDROID-CONTROL": {
-   "fp": "5d9843366d7a9337",
+   "fp": "c16d967ae732a21a",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1049,7 +1047,7 @@
    }
   },
   "EH3D-BUNGARD-GUI": {
-   "fp": "6d9e4b686afc5c2a",
+   "fp": "f69e39c98799a1cb",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1091,7 +1089,7 @@
    }
   },
   "EH3D-GERBERVIEWER": {
-   "fp": "13a0a859b98887de",
+   "fp": "787dd561843f1057",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1259,7 +1257,7 @@
    }
   },
   "EH3D-ROUTEPRO": {
-   "fp": "05f833e7f2e6aca0",
+   "fp": "00ef88c2aa9ade28",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1273,7 +1271,7 @@
    }
   },
   "EH3D-SERVER": {
-   "fp": "c224d1fd1c076e7f",
+   "fp": "88412e19cdfbbf87",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1287,7 +1285,7 @@
    }
   },
   "EH3D-STENCILCAM": {
-   "fp": "6c2996e86d0bdfff",
+   "fp": "7cacd94d7538322a",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1301,7 +1299,7 @@
    }
   },
   "EH3D-STUDIO": {
-   "fp": "3673b84928149395",
+   "fp": "c0a273d87c50af04",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1496,22 +1494,6 @@
     ],
     "unk": 0,
     "why": []
-   }
-  },
-  "HYDRA-UMC-SERVER": {
-   "fp": "53dee8243be9ba79",
-   "r": {
-    "bad": 1,
-    "ho": 0,
-    "ok": 1,
-    "s": "invalid",
-    "sch": [
-     "hydra-pc-pkg/1"
-    ],
-    "unk": 0,
-    "why": [
-     "mismatch"
-    ]
    }
   },
   "HYDRA-UMC-STUDIO": {
