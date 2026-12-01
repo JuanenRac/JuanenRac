@@ -23,48 +23,46 @@
   },
   "ARMOR-NODE-ALARM": {
    "art": true,
-   "at": "2026-12-01T10:04:50Z",
+   "at": "2026-12-01T11:48:06Z",
    "checked": true,
-   "exp": "2026-12-08T10:03:38Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-ALARM/actions/runs/46622170644",
+   "exp": "2026-12-08T11:46:39Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-ALARM/actions/runs/46638836341",
    "wf": "firmware-build.yml"
   },
   "ARMOR-NODE-ELECTRICAL": {
    "art": true,
-   "at": "2026-12-01T10:04:43Z",
+   "at": "2026-12-01T12:20:13Z",
    "checked": true,
-   "exp": "2026-12-08T10:03:18Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-ELECTRICAL/actions/runs/46622156085",
+   "exp": "2026-12-08T12:18:47Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-ELECTRICAL/actions/runs/46644217923",
    "wf": "firmware-build.yml"
   },
   "ARMOR-NODE-HMI": {
    "art": true,
    "at": "2026-12-01T10:05:20Z",
-   "checked": true,
    "exp": "2026-12-08T10:04:40Z",
    "url": "https://github.com/JuanenRac/ARMOR-NODE-HMI/actions/runs/46622190261",
    "wf": "firmware-build.yml"
   },
   "ARMOR-NODE-RADAR": {
    "art": true,
-   "at": "2026-12-01T10:04:50Z",
+   "at": "2026-12-01T11:48:09Z",
    "checked": true,
-   "exp": "2026-12-08T10:03:33Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-RADAR/actions/runs/46622179125",
+   "exp": "2026-12-08T11:46:11Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-RADAR/actions/runs/46638829417",
    "wf": "firmware-build.yml"
   },
   "ARMOR-NODE-SOLAR": {
    "art": true,
-   "at": "2026-12-01T11:20:35Z",
+   "at": "2026-12-01T12:20:12Z",
    "checked": true,
-   "exp": "2026-12-08T11:16:59Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/46634037538",
+   "exp": "2026-12-08T12:18:27Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/46644204533",
    "wf": "firmware-build.yml"
   },
   "ARMOR-SERVER": {
    "art": true,
    "at": "2026-12-01T08:22:52Z",
-   "checked": true,
    "exp": "2026-12-08T08:22:02Z",
    "url": "https://github.com/JuanenRac/ARMOR-SERVER/actions/runs/46606207102",
    "wf": "package-build.yml"
@@ -79,7 +77,6 @@
   "ARMOR-STUDIO": {
    "art": true,
    "at": "2026-12-01T08:23:06Z",
-   "checked": true,
    "exp": "2026-12-08T08:22:21Z",
    "url": "https://github.com/JuanenRac/ARMOR-STUDIO/actions/runs/46606212453",
    "wf": "package-build.yml"
@@ -620,8 +617,8 @@
    }
   },
   "EH3D-STENCILCAM": {
-   "fp": "00d80b2f477d3154",
-   "on": "2026-11-28",
+   "fp": "6c2996e86d0bdfff",
+   "on": "2026-12-01",
    "r": {
     "ak": 3,
     "an": 3,
@@ -1290,7 +1287,7 @@
    }
   },
   "EH3D-STENCILCAM": {
-   "fp": "00d80b2f477d3154",
+   "fp": "6c2996e86d0bdfff",
    "r": {
     "bad": 0,
     "ho": 0,

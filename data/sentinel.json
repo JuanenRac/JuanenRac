@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-01T11:44:10Z",
+ "asof": "2026-12-01T12:19:25Z",
  "ci": {
   "checked": 747,
   "red": [],
@@ -13,6 +13,21 @@
     "repo": "ARMOR-SERVER"
    },
    {
+    "min24": 260,
+    "min7": 261,
+    "repo": "ARMOR-NODE-HMI"
+   },
+   {
+    "min24": 241,
+    "min7": 241,
+    "repo": "ARMOR-NODE-SOLAR"
+   },
+   {
+    "min24": 225,
+    "min7": 726,
+    "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
+   },
+   {
     "min24": 217,
     "min7": 217,
     "repo": "ARMOR-NODE-SOLAR-HMI"
@@ -21,31 +36,15 @@
     "min24": 216,
     "min7": 216,
     "repo": "ARMOR-STUDIO"
-   },
-   {
-    "min24": 203,
-    "min7": 203,
-    "repo": "ARMOR-NODE-SOLAR"
-   },
-   {
-    "min24": 165,
-    "min7": 213,
-    "repo": "ARMOR-NODE-HMI"
-   },
-   {
-    "min24": 146,
-    "min7": 146,
-    "repo": "ARMOR-COMMON"
    }
   ],
-  "total24": 2529,
-  "total7": 43675,
+  "total24": 2957,
+  "total7": 43826,
   "warn": false
  },
  "delivery": {
   "clmis": [
-   "ARMOR-NODE-SOLAR-HMI",
-   "EH3D-STENCILCAM"
+   "ARMOR-NODE-SOLAR-HMI"
   ],
   "eco": {
    "armor": {
@@ -56,7 +55,7 @@
     "tagahead": 0
    },
    "eh3d": {
-    "clmis": 1,
+    "clmis": 0,
     "nonotes": 0,
     "read": 41,
     "repos": 41,
@@ -89,7 +88,7 @@
  },
  "ecosystems": {
   "armor": {
-   "cand": 0,
+   "cand": 2,
    "read": 21,
    "red": 0,
    "repos": 21,
@@ -125,6 +124,12 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-01T12:19:25Z",
+   "kind": "released",
+   "repo": "EH3D-STENCILCAM",
+   "tag": "v0.1.7"
+  },
   {
    "at": "2026-12-01T11:44:10Z",
    "kind": "released",
@@ -298,18 +303,12 @@
    "kind": "released",
    "repo": "ARMOR-SERVER",
    "tag": "v0.8.3.3"
-  },
-  {
-   "at": "2026-11-28T12:19:13Z",
-   "kind": "released",
-   "repo": "ARMOR-STUDIO",
-   "tag": "v0.8.3.4"
   }
  ],
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 725
+  "gap_minutes": 40
  },
  "hygiene": {
   "allowed_missing": [],
@@ -330,7 +329,7 @@
    "level": "bad",
    "p": {
     "bad": 4,
-    "cand": 6,
+    "cand": 8,
     "hyg": 4,
     "red": 0
    }
@@ -353,6 +352,8 @@
    "level": "warn",
    "p": {
     "list": [
+     "ARMOR-NODE-ALARM",
+     "ARMOR-NODE-ELECTRICAL",
      "HYDRA-UMC",
      "HYDRA-UMC-IOS-CONTROL",
      "HYDRA-UMC-JOB-DISPATCHER",
@@ -360,7 +361,7 @@
      "HYDRA-UMC-STUDIO",
      "URTC"
     ],
-    "n": 6
+    "n": 8
    }
   },
   {
@@ -424,6 +425,18 @@
    },
    {
     "entries": 5,
+    "published": "2026-11-27T23:19:14Z",
+    "repo": "ARMOR-NODE-ALARM",
+    "tag": "v0.6.2"
+   },
+   {
+    "entries": 5,
+    "published": "2026-11-27T21:37:21Z",
+    "repo": "ARMOR-NODE-ELECTRICAL",
+    "tag": "v0.6.3"
+   },
+   {
+    "entries": 5,
     "published": "2026-11-15T07:50:27Z",
     "repo": "HYDRA-UMC-JOB-DISPATCHER",
     "tag": "v0.3.1"
@@ -437,7 +450,7 @@
   ],
   "days": 2.0,
   "min_entries": 5,
-  "total": 6
+  "total": 8
  },
  "repos": 136,
  "schema": 1,
@@ -509,7 +522,7 @@
   "EH3D-PROJECT-PASSPORT": "v0.0.6",
   "EH3D-ROUTEPRO": "v0.2.4",
   "EH3D-SERVER": "v0.3.0",
-  "EH3D-STENCILCAM": "v0.1.6",
+  "EH3D-STENCILCAM": "v0.1.7",
   "EH3D-STUDIO": "v0.2.5",
   "EH3D-SUITE-LAUNCHER": "v0.0.9",
   "EH3D-THERMAL-LAB": "v0.0.5",
@@ -618,7 +631,7 @@
    3,
    5,
    7,
-   6
+   8
   ],
   "dates": [
    "2026-11-03",
@@ -705,7 +718,7 @@
    12936,
    214,
    717,
-   2529
+   2957
   ],
   "red": [
    3,
