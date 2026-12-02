@@ -4,6 +4,8 @@ All notable changes to this profile repository are documented here.
 
 ## [Unreleased]
 
+## [0.0.2] - Dashboard parity across all five groups, Sentinel supply chain and delivery cards, updater pins
+
 - **ARMOR-NODE-SOLAR-HMI in the catalogue:** the solar touch screen is listed in the project table of the eight READMEs, with its description in the eight languages from the single descriptions file, and named in the architecture text; its roadmap card says that the firmware compiles and has never run on a board.
 - **Roadmap boards follow the newest releases:** the cards of the solar equipment, the solar touch screen, the signed release of the global stop, the update manifests and the tool-head captures say what is released and what still waits for real hardware.
 - **Roadmap boards brought up to date:** the HYDRA-UMC, URTC and A.R.M.O.R. definitions carry the state and the cause of the latest work, with the open problems of the solar node listed as open and nothing physical claimed as validated.
