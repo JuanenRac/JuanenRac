@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-03T03:05:01Z",
+ "asof": "2026-12-03T12:00:32Z",
  "ci": {
-  "checked": 760,
+  "checked": 766,
   "red": [
    {
-    "repo": "ARMOR-DOCS",
-    "since": "2026-12-03T02:14:49Z",
-    "streak": 1,
+    "repo": "HYDRA-UMC-DOCS",
+    "since": "2026-12-03T09:28:46Z",
+    "streak": 2,
     "wf": "nightly.yml"
    }
   ],
@@ -15,49 +15,45 @@
  "compute": {
   "top": [
    {
-    "min24": 2135,
-    "min7": 3965,
+    "min24": 1960,
+    "min7": 2232,
     "repo": "URTC-DOCS"
    },
    {
-    "min24": 2022,
-    "min7": 2022,
-    "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
-   },
-   {
-    "min24": 1724,
-    "min7": 1724,
+    "min24": 1216,
+    "min7": 1216,
     "repo": "HYDRA-UMC-DOCS"
    },
    {
-    "min24": 1176,
-    "min7": 1375,
+    "min24": 1177,
+    "min7": 1177,
+    "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
+   },
+   {
+    "min24": 882,
+    "min7": 1207,
     "repo": "EH3D-PHOENIX-PCB"
    },
    {
-    "min24": 1094,
-    "min7": 1094,
+    "min24": 861,
+    "min7": 1101,
     "repo": "ARMOR-DOCS"
    },
    {
-    "min24": 950,
-    "min7": 1138,
-    "repo": "ARMOR-DEVOPS"
+    "min24": 371,
+    "min7": 979,
+    "repo": "HYDRA-UMC-ANDROID-CONTROL"
    }
   ],
-  "total24": 33421,
-  "total7": 77349,
+  "total24": 14428,
+  "total7": 72648,
   "warn": true
  },
  "delivery": {
-  "clmis": [
-   "ARMOR-ANDROID-CONTROL",
-   "HYDRA-UMC-SDK",
-   "URTC-TESTER"
-  ],
+  "clmis": [],
   "eco": {
    "armor": {
-    "clmis": 1,
+    "clmis": 0,
     "nonotes": 0,
     "read": 21,
     "repos": 21,
@@ -78,14 +74,14 @@
     "tagahead": 0
    },
    "hydra-umc": {
-    "clmis": 1,
+    "clmis": 0,
     "nonotes": 0,
     "read": 59,
     "repos": 59,
     "tagahead": 0
    },
    "urtc": {
-    "clmis": 1,
+    "clmis": 0,
     "nonotes": 0,
     "read": 11,
     "repos": 11,
@@ -97,11 +93,11 @@
  },
  "ecosystems": {
   "armor": {
-   "cand": 0,
+   "cand": 1,
    "read": 21,
-   "red": 1,
+   "red": 0,
    "repos": 21,
-   "unpub": 1
+   "unpub": 0
   },
   "eh3d": {
    "cand": 0,
@@ -120,19 +116,73 @@
   "hydra-umc": {
    "cand": 2,
    "read": 59,
-   "red": 0,
+   "red": 1,
    "repos": 59,
-   "unpub": 1
+   "unpub": 0
   },
   "urtc": {
-   "cand": 2,
+   "cand": 0,
    "read": 11,
    "red": 0,
    "repos": 11,
-   "unpub": 1
+   "unpub": 0
   }
  },
  "events": [
+  {
+   "at": "2026-12-03T12:00:32Z",
+   "kind": "red_new",
+   "repo": "HYDRA-UMC-DOCS",
+   "wf": "nightly.yml"
+  },
+  {
+   "at": "2026-12-03T12:00:32Z",
+   "kind": "red_ok",
+   "repo": "ARMOR-DOCS",
+   "wf": "nightly.yml"
+  },
+  {
+   "at": "2026-12-03T12:00:32Z",
+   "kind": "released",
+   "repo": "ARMOR-ANDROID-CONTROL",
+   "tag": "v0.8.1.4"
+  },
+  {
+   "at": "2026-12-03T12:00:32Z",
+   "kind": "released",
+   "repo": "ARMOR-WATCH",
+   "tag": "v0.0.4"
+  },
+  {
+   "at": "2026-12-03T12:00:32Z",
+   "kind": "released",
+   "repo": "HYDRA-UMC-ANDROID-CONTROL",
+   "tag": "v0.8.1.1"
+  },
+  {
+   "at": "2026-12-03T12:00:32Z",
+   "kind": "released",
+   "repo": "HYDRA-UMC-SDK",
+   "tag": "v0.7.9"
+  },
+  {
+   "at": "2026-12-03T12:00:32Z",
+   "kind": "released",
+   "repo": "HYDRA-UMC-WATCH",
+   "tag": "v0.3.7"
+  },
+  {
+   "at": "2026-12-03T12:00:32Z",
+   "kind": "released",
+   "repo": "URTC",
+   "tag": "v0.5.3"
+  },
+  {
+   "at": "2026-12-03T12:00:32Z",
+   "kind": "released",
+   "repo": "URTC-TESTER",
+   "tag": "v0.6.0"
+  },
   {
    "at": "2026-12-03T03:05:01Z",
    "kind": "red_new",
@@ -258,66 +308,12 @@
    "kind": "released",
    "repo": "HYDRA-UMC-SAFETY-ZONES",
    "tag": "v0.2.8"
-  },
-  {
-   "at": "2026-12-03T03:05:01Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-SYNTHETIC-DATA-GEN",
-   "tag": "v0.1.7"
-  },
-  {
-   "at": "2026-12-03T03:05:01Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-VISUAL-SERVOING-API",
-   "tag": "v0.2.7"
-  },
-  {
-   "at": "2026-12-03T03:05:01Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-VOICE-UI",
-   "tag": "v0.2.7"
-  },
-  {
-   "at": "2026-12-03T03:05:01Z",
-   "kind": "released",
-   "repo": "URTC-DOCS",
-   "tag": "v0.2.1"
-  },
-  {
-   "at": "2026-12-03T03:05:01Z",
-   "kind": "released",
-   "repo": "URTC-FLASHER",
-   "tag": "v0.6.2"
-  },
-  {
-   "at": "2026-12-02T11:34:38Z",
-   "kind": "red_ok",
-   "repo": "ARMOR-DOCS",
-   "wf": "nightly.yml"
-  },
-  {
-   "at": "2026-12-02T11:34:38Z",
-   "kind": "released",
-   "repo": "ARMOR-NODE-SOLAR-HMI",
-   "tag": "v0.0.8"
-  },
-  {
-   "at": "2026-12-02T11:34:38Z",
-   "kind": "released",
-   "repo": "EH3D-DESIGN-VERIFIER",
-   "tag": "v0.0.7"
-  },
-  {
-   "at": "2026-12-02T11:34:38Z",
-   "kind": "released",
-   "repo": "EH3D-LAB-BRIDGE",
-   "tag": "v0.0.7"
   }
  ],
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 935
+  "gap_minutes": 540
  },
  "hygiene": {
   "allowed_missing": [],
@@ -336,7 +332,7 @@
    "level": "bad",
    "p": {
     "bad": 3,
-    "cand": 4,
+    "cand": 3,
     "hyg": 2,
     "red": 1
    }
@@ -355,10 +351,10 @@
   },
   {
    "key": "red",
-   "level": "warn",
+   "level": "bad",
    "p": {
     "list": [
-     "ARMOR-DOCS"
+     "HYDRA-UMC-DOCS"
     ],
     "n": 1
    }
@@ -368,22 +364,9 @@
    "level": "warn",
    "p": {
     "list": [
+     "ARMOR-DOCS",
      "HYDRA-UMC",
-     "HYDRA-UMC-STUDIO",
-     "URTC",
-     "URTC-TESTER"
-    ],
-    "n": 4
-   }
-  },
-  {
-   "key": "unpub",
-   "level": "warn",
-   "p": {
-    "list": [
-     "ARMOR-ANDROID-CONTROL",
-     "HYDRA-UMC-SDK",
-     "URTC-TESTER"
+     "HYDRA-UMC-STUDIO"
     ],
     "n": 3
    }
@@ -411,7 +394,7 @@
    "key": "compute",
    "level": "warn",
    "p": {
-    "min": 33421
+    "min": 14428
    }
   }
  ],
@@ -419,33 +402,27 @@
  "releases": {
   "candidates": [
    {
-    "entries": 13,
+    "entries": 14,
     "published": "2026-11-27T03:51:02Z",
     "repo": "HYDRA-UMC",
     "tag": "v0.3.2"
    },
    {
-    "entries": 13,
+    "entries": 14,
     "published": "2026-11-27T21:56:12Z",
     "repo": "HYDRA-UMC-STUDIO",
     "tag": "v0.8.2.6"
    },
    {
-    "entries": 13,
-    "published": "2026-11-27T10:23:39Z",
-    "repo": "URTC",
-    "tag": "v0.5.2"
-   },
-   {
-    "entries": 7,
-    "published": "2026-11-27T02:02:04Z",
-    "repo": "URTC-TESTER",
-    "tag": "v0.5.9"
+    "entries": 8,
+    "published": "2026-12-01T09:07:19Z",
+    "repo": "ARMOR-DOCS",
+    "tag": "v0.8.2.6"
    }
   ],
   "days": 2.0,
   "min_entries": 5,
-  "total": 4
+  "total": 3
  },
  "repos": 136,
  "schema": 1,
@@ -456,14 +433,14 @@
    "HYDRA-UMC-STUDIO",
    "HYDRA-UMC-TWIN"
   ],
-  "none": 70,
-  "norelease": 3,
+  "none": 71,
+  "norelease": 2,
   "unverifiable": 25,
   "unverified": 0,
   "verified": 35
  },
  "tags": {
-  "ARMOR-ANDROID-CONTROL": "v0.8.1.3",
+  "ARMOR-ANDROID-CONTROL": "v0.8.1.4",
   "ARMOR-COMMON": "v0.8.2.2",
   "ARMOR-DEVOPS": "v0.8.0.0",
   "ARMOR-DOCS": "v0.8.2.6",
@@ -483,6 +460,7 @@
   "ARMOR-UPDATER": "v0.2.6",
   "ARMOR-VISION": "v0.2.0",
   "ARMOR-VOICE-AI": "v0.3.9",
+  "ARMOR-WATCH": "v0.0.4",
   "EH3D-ANDROID-CONTROL": "v0.2.3",
   "EH3D-AUTOLEVEL": "v0.1.7",
   "EH3D-BUNGARD-GUI": "v0.3.6",
@@ -526,7 +504,7 @@
   "EH3D-VISION-STUDIO": "v0.1.7",
   "ELECTRO-HOBBY-3D-UPDATER": "v0.1.7",
   "HYDRA-UMC": "v0.3.2",
-  "HYDRA-UMC-ANDROID-CONTROL": "v0.8.1.0",
+  "HYDRA-UMC-ANDROID-CONTROL": "v0.8.1.1",
   "HYDRA-UMC-ANOMALY-DETECTOR": "v0.2.6",
   "HYDRA-UMC-BRIDGE-AMR": "v0.2.3",
   "HYDRA-UMC-BRIDGE-CNC": "v0.3.0",
@@ -566,7 +544,7 @@
   "HYDRA-UMC-PHYSICS-REPLICA": "v0.1.6",
   "HYDRA-UMC-PRODUCTION-REPORTS": "v0.2.3",
   "HYDRA-UMC-SAFETY-ZONES": "v0.2.8",
-  "HYDRA-UMC-SDK": "v0.7.8",
+  "HYDRA-UMC-SDK": "v0.7.9",
   "HYDRA-UMC-SEMANTIC-PLANNER": "v0.2.2",
   "HYDRA-UMC-SERVER": "v0.8.3.6",
   "HYDRA-UMC-STUDIO": "v0.8.2.6",
@@ -583,16 +561,16 @@
   "HYDRA-UMC-VISUAL-SERVOING-API": "v0.2.7",
   "HYDRA-UMC-VLA-ENGINE": "v0.2.6",
   "HYDRA-UMC-VOICE-UI": "v0.2.7",
-  "HYDRA-UMC-WATCH": "v0.3.6",
+  "HYDRA-UMC-WATCH": "v0.3.7",
   "TOOLS-GITHUB-ACTIONS-MONITOR": "v2.2.1",
-  "URTC": "v0.5.2",
+  "URTC": "v0.5.3",
   "URTC-COMMON": "v0.3.3",
   "URTC-DEVTOOLS": "v0.0.9",
   "URTC-DOCS": "v0.2.1",
   "URTC-FLASHER": "v0.6.2",
   "URTC-GATEWAY": "v0.1.2",
   "URTC-SMART-RACK": "v0.3.0",
-  "URTC-TESTER": "v0.5.9",
+  "URTC-TESTER": "v0.6.0",
   "URTC-UPDATER": "v0.3.5",
   "URTC-VISION-TOOL": "v0.2.4",
   "URTC-WEB-STUDIO": "v0.5.6"
@@ -627,7 +605,7 @@
    7,
    19,
    15,
-   4
+   3
   ],
   "dates": [
    "2026-11-03",
@@ -720,7 +698,7 @@
    717,
    17314,
    44488,
-   33421
+   14428
   ],
   "red": [
    3,
@@ -755,23 +733,7 @@
   ]
  },
  "unpublished": {
-  "rows": [
-   {
-    "repo": "ARMOR-ANDROID-CONTROL",
-    "tag": "v0.8.1.3",
-    "version": "0.8.1.4"
-   },
-   {
-    "repo": "HYDRA-UMC-SDK",
-    "tag": "v0.7.8",
-    "version": "0.7.9"
-   },
-   {
-    "repo": "URTC-TESTER",
-    "tag": "v0.5.9",
-    "version": "0.6.0"
-   }
-  ],
-  "total": 3
+  "rows": [],
+  "total": 0
  }
 }

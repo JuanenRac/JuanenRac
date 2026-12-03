@@ -20761,11 +20761,11 @@
   },
   {
    "actions": {
-    "fail": 118,
-    "min": 33421,
-    "ok": 3659,
-    "other": 56,
-    "runs": 3833
+    "fail": 89,
+    "min": 14428,
+    "ok": 1994,
+    "other": 42,
+    "runs": 2125
    },
    "areas": {
     "armor": {
@@ -20779,7 +20779,7 @@
      "tests": 100
     },
     "eh3d": {
-     "ci": 98,
+     "ci": 100,
      "docs": 100,
      "hardware": 0,
      "production": 0,
@@ -20789,7 +20789,7 @@
      "tests": 90
     },
     "electro-hobby-3d": {
-     "ci": 100,
+     "ci": 75,
      "docs": 100,
      "hardware": 100,
      "production": 0,
@@ -20799,7 +20799,7 @@
      "tests": 75
     },
     "hydra-umc": {
-     "ci": 100,
+     "ci": 98,
      "docs": 100,
      "hardware": 13,
      "production": 8,
@@ -20809,7 +20809,7 @@
      "tests": 100
     },
     "urtc": {
-     "ci": 100,
+     "ci": 91,
      "docs": 100,
      "hardware": 0,
      "production": 9,
@@ -20822,10 +20822,10 @@
    "date": "2026-12-03",
    "progress": {
     "armor": 68,
-    "eh3d": 50,
-    "electro-hobby-3d": 48,
+    "eh3d": 51,
+    "electro-hobby-3d": 49,
     "hydra-umc": 60,
-    "urtc": 57
+    "urtc": 56
    },
    "repos": {
     "ARMOR-ANDROID-CONTROL": [
@@ -21086,7 +21086,7 @@
     ],
     "HYDRA-UMC-ANDROID-CONTROL": [
      1,
-     "0.8.1.0"
+     "0.8.1.1"
     ],
     "HYDRA-UMC-ANOMALY-DETECTOR": [
      1,
@@ -21314,7 +21314,7 @@
     ],
     "HYDRA-UMC-WATCH": [
      1,
-     "0.3.6"
+     "0.3.7"
     ],
     "TOOLS-GITHUB-ACTIONS-MONITOR": [
      1,
@@ -21330,7 +21330,7 @@
     ],
     "URTC": [
      1,
-     "0.5.2"
+     "0.5.3"
     ],
     "URTC-COMMON": [
      1,
@@ -21374,9 +21374,9 @@
     ]
    },
    "sentinel": {
-    "cand": 4,
+    "cand": 3,
     "gaps": 2,
-    "min": 33421,
+    "min": 14428,
     "red": 1
    },
    "tests": {
@@ -21388,7 +21388,7 @@
     "ARMOR-IOS-CONTROL": 582,
     "ARMOR-NETWORK": 376,
     "ARMOR-NODE-ALARM": 42,
-    "ARMOR-NODE-ELECTRICAL": 41,
+    "ARMOR-NODE-ELECTRICAL": 42,
     "ARMOR-NODE-HMI": 54,
     "ARMOR-NODE-RADAR": 37,
     "ARMOR-NODE-SOLAR": 64,
@@ -21420,12 +21420,12 @@
     "EH3D-MANUFACTURING-PROFILE": 68,
     "EH3D-NODE-PNP-FEEDER": 112,
     "EH3D-NODE-PNP-HEAD": 103,
-    "EH3D-PHOENIX-3DP": 1324,
-    "EH3D-PHOENIX-CAD": 1907,
-    "EH3D-PHOENIX-CNC": 1343,
-    "EH3D-PHOENIX-LASER": 1157,
+    "EH3D-PHOENIX-3DP": 1351,
+    "EH3D-PHOENIX-CAD": 1939,
+    "EH3D-PHOENIX-CNC": 1359,
+    "EH3D-PHOENIX-LASER": 1172,
     "EH3D-PHOENIX-PCB": 5692,
-    "EH3D-PHOENIX-PNP": 2107,
+    "EH3D-PHOENIX-PNP": 2121,
     "EH3D-PROJECT-PASSPORT": 68,
     "EH3D-ROUTEPRO": 200,
     "EH3D-SERVER": 1274,
@@ -21506,9 +21506,9 @@
     "URTC-FLASHER": 1017,
     "URTC-GATEWAY": 447,
     "URTC-SMART-RACK": 811,
-    "URTC-TESTER": 1199,
+    "URTC-TESTER": 1260,
     "URTC-UPDATER": 779,
-    "URTC-VISION-TOOL": 267,
+    "URTC-VISION-TOOL": 274,
     "URTC-WEB-STUDIO": 1862
    }
   }
