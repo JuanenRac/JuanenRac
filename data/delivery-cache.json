@@ -3,7 +3,6 @@
   "ARMOR-ANDROID-CONTROL": {
    "art": true,
    "at": "2026-12-03T03:24:22Z",
-   "checked": true,
    "exp": "2026-12-10T03:22:11Z",
    "url": "https://github.com/JuanenRac/ARMOR-ANDROID-CONTROL/actions/runs/47026621711",
    "wf": "apk-build.yml"
@@ -137,7 +136,6 @@
   "HYDRA-UMC-ANDROID-CONTROL": {
    "art": true,
    "at": "2026-12-03T10:24:24Z",
-   "checked": true,
    "exp": "2026-12-10T10:22:01Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-ANDROID-CONTROL/actions/runs/47084290395",
    "wf": "binaries-build.yml"
@@ -257,16 +255,16 @@
   "HYDRA-UMC-WATCH": {
    "art": true,
    "at": "2026-12-03T11:15:04Z",
-   "checked": true,
    "exp": "2026-12-10T11:14:19Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-WATCH/actions/runs/47093364395",
    "wf": "binaries-build.yml"
   },
   "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID": {
    "art": true,
-   "at": "2026-12-02T21:03:39Z",
-   "exp": "2026-12-09T20:58:14Z",
-   "url": "https://github.com/JuanenRac/TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID/actions/runs/46967149559",
+   "at": "2026-12-03T13:19:07Z",
+   "checked": true,
+   "exp": "2026-12-10T13:17:46Z",
+   "url": "https://github.com/JuanenRac/TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID/actions/runs/47113437450",
    "wf": "apk-build.yml"
   },
   "URTC": {
@@ -300,7 +298,6 @@
   "URTC-TESTER": {
    "art": true,
    "at": "2026-12-03T07:19:52Z",
-   "checked": true,
    "exp": "2026-12-10T07:18:55Z",
    "url": "https://github.com/JuanenRac/URTC-TESTER/actions/runs/47056485631",
    "wf": "exe-build.yml"
