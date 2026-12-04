@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-04T13:10:08Z",
+ "asof": "2026-12-04T16:28:51Z",
  "ci": {
-  "checked": 787,
+  "checked": 788,
   "red": [
    {
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR",
-    "since": "2026-12-04T09:24:53Z",
-    "streak": 1,
+    "since": "2026-12-04T14:24:41Z",
+    "streak": 2,
     "wf": "release-build.yml"
    }
   ],
@@ -15,13 +15,13 @@
  "compute": {
   "top": [
    {
-    "min24": 1630,
-    "min7": 1630,
+    "min24": 1665,
+    "min7": 1665,
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
-    "min24": 1381,
-    "min7": 1399,
+    "min24": 1361,
+    "min7": 1401,
     "repo": "HYDRA-UMC-DOCS"
    },
    {
@@ -30,34 +30,32 @@
     "repo": "HYDRA-UMC-SUITE"
    },
    {
-    "min24": 844,
-    "min7": 844,
+    "min24": 853,
+    "min7": 853,
     "repo": "HYDRA-UMC-IOS-CONTROL"
    },
    {
-    "min24": 825,
-    "min7": 825,
+    "min24": 834,
+    "min7": 856,
     "repo": "EH3D-PHOENIX-PCB"
    },
    {
-    "min24": 646,
-    "min7": 646,
-    "repo": "ARMOR-NODE-HMI"
+    "min24": 532,
+    "min7": 596,
+    "repo": "HYDRA-UMC-PRODUCTION-REPORTS"
    }
   ],
-  "total24": 22123,
-  "total7": 53946,
+  "total24": 20704,
+  "total7": 51598,
   "warn": true
  },
  "delivery": {
   "clmis": [
-   "ARMOR-NODE-SOLAR-HMI",
-   "ARMOR-SERVER",
    "TOOLS-GITHUB-ACTIONS-MONITOR"
   ],
   "eco": {
    "armor": {
-    "clmis": 2,
+    "clmis": 0,
     "nonotes": 0,
     "read": 21,
     "repos": 21,
@@ -101,7 +99,7 @@
    "read": 21,
    "red": 0,
    "repos": 21,
-   "unpub": 2
+   "unpub": 0
   },
   "eh3d": {
    "cand": 0,
@@ -125,7 +123,7 @@
    "unpub": 0
   },
   "urtc": {
-   "cand": 0,
+   "cand": 1,
    "read": 11,
    "red": 0,
    "repos": 11,
@@ -133,6 +131,36 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-04T16:28:51Z",
+   "kind": "released",
+   "repo": "ARMOR-NODE-SOLAR-HMI",
+   "tag": "v0.1.1"
+  },
+  {
+   "at": "2026-12-04T16:28:51Z",
+   "kind": "released",
+   "repo": "ARMOR-SERVER",
+   "tag": "v0.8.3.9"
+  },
+  {
+   "at": "2026-12-04T16:28:51Z",
+   "kind": "released",
+   "repo": "ARMOR-STUDIO",
+   "tag": "v0.8.4.0"
+  },
+  {
+   "at": "2026-12-04T16:28:51Z",
+   "kind": "released",
+   "repo": "EH3D-ISOCAM",
+   "tag": "v0.2.3"
+  },
+  {
+   "at": "2026-12-04T16:28:51Z",
+   "kind": "released",
+   "repo": "EH3D-STENCILCAM",
+   "tag": "v0.1.9"
+  },
   {
    "at": "2026-12-04T13:10:08Z",
    "kind": "red_new",
@@ -282,42 +310,12 @@
    "kind": "released",
    "repo": "ARMOR-STUDIO",
    "tag": "v0.8.3.9"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "EH3D-ANDROID-CONTROL",
-   "tag": "v0.2.4"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "EH3D-IOS-CONTROL",
-   "tag": "v0.2.2"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "EH3D-PHOENIX-3DP",
-   "tag": "v0.1.3"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "EH3D-PHOENIX-CNC",
-   "tag": "v0.2.9"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "EH3D-PHOENIX-LASER",
-   "tag": "v0.2.1"
   }
  ],
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 285
+  "gap_minutes": 200
  },
  "hygiene": {
   "allowed_missing": [],
@@ -336,7 +334,7 @@
    "level": "bad",
    "p": {
     "bad": 3,
-    "cand": 1,
+    "cand": 2,
     "hyg": 2,
     "red": 1
    }
@@ -355,7 +353,7 @@
   },
   {
    "key": "red",
-   "level": "warn",
+   "level": "bad",
    "p": {
     "list": [
      "TOOLS-GITHUB-ACTIONS-MONITOR"
@@ -368,9 +366,10 @@
    "level": "warn",
    "p": {
     "list": [
-     "ARMOR-DEVOPS"
+     "ARMOR-DEVOPS",
+     "URTC-FLASHER"
     ],
-    "n": 1
+    "n": 2
    }
   },
   {
@@ -378,11 +377,9 @@
    "level": "warn",
    "p": {
     "list": [
-     "ARMOR-NODE-SOLAR-HMI",
-     "ARMOR-SERVER",
      "TOOLS-GITHUB-ACTIONS-MONITOR"
     ],
-    "n": 3
+    "n": 1
    }
   },
   {
@@ -408,7 +405,7 @@
    "key": "compute",
    "level": "warn",
    "p": {
-    "min": 22123
+    "min": 20704
    }
   }
  ],
@@ -420,11 +417,17 @@
     "published": "2026-12-02T02:27:03Z",
     "repo": "ARMOR-DEVOPS",
     "tag": "v0.8.0.0"
+   },
+   {
+    "entries": 5,
+    "published": "2026-12-02T15:47:11Z",
+    "repo": "URTC-FLASHER",
+    "tag": "v0.6.2"
    }
   ],
   "days": 2.0,
   "min_entries": 5,
-  "total": 1
+  "total": 2
  },
  "repos": 136,
  "schema": 1,
@@ -435,9 +438,9 @@
    "HYDRA-UMC-STUDIO",
    "HYDRA-UMC-TWIN"
   ],
-  "none": 71,
+  "none": 72,
   "norelease": 2,
-  "unverifiable": 25,
+  "unverifiable": 24,
   "unverified": 0,
   "verified": 35
  },
@@ -454,11 +457,11 @@
   "ARMOR-NODE-HMI": "v0.5.6",
   "ARMOR-NODE-RADAR": "v0.8.1.9",
   "ARMOR-NODE-SOLAR": "v0.8.0.5",
-  "ARMOR-NODE-SOLAR-HMI": "v0.1.0",
-  "ARMOR-SERVER": "v0.8.3.8",
+  "ARMOR-NODE-SOLAR-HMI": "v0.1.1",
+  "ARMOR-SERVER": "v0.8.3.9",
   "ARMOR-SERVER-AI": "v0.3.6",
   "ARMOR-SIMULATOR": "v0.4.1",
-  "ARMOR-STUDIO": "v0.8.3.9",
+  "ARMOR-STUDIO": "v0.8.4.0",
   "ARMOR-UPDATER": "v0.2.6",
   "ARMOR-VISION": "v0.2.0",
   "ARMOR-VOICE-AI": "v0.3.9",
@@ -478,7 +481,7 @@
   "EH3D-GERBERVIEWER": "v0.1.4",
   "EH3D-HYDRA-BRIDGE": "v0.0.4",
   "EH3D-IOS-CONTROL": "v0.2.2",
-  "EH3D-ISOCAM": "v0.2.2",
+  "EH3D-ISOCAM": "v0.2.3",
   "EH3D-LAB-BRIDGE": "v0.0.7",
   "EH3D-MANUFACTURING-PROFILE": "v0.0.7",
   "EH3D-NODE-BUNGARD": "v0.1.2",
@@ -496,7 +499,7 @@
   "EH3D-PROJECT-PASSPORT": "v0.0.7",
   "EH3D-ROUTEPRO": "v0.2.5",
   "EH3D-SERVER": "v0.3.3",
-  "EH3D-STENCILCAM": "v0.1.8",
+  "EH3D-STENCILCAM": "v0.1.9",
   "EH3D-STUDIO": "v0.2.7",
   "EH3D-SUITE-LAUNCHER": "v0.1.0",
   "EH3D-THERMAL-LAB": "v0.0.6",
@@ -608,7 +611,7 @@
    19,
    15,
    4,
-   1
+   2
   ],
   "dates": [
    "2026-11-03",
@@ -704,7 +707,7 @@
    17314,
    44488,
    9498,
-   22123
+   20704
   ],
   "red": [
    3,
@@ -742,21 +745,11 @@
  "unpublished": {
   "rows": [
    {
-    "repo": "ARMOR-NODE-SOLAR-HMI",
-    "tag": "v0.1.0",
-    "version": "0.1.1"
-   },
-   {
-    "repo": "ARMOR-SERVER",
-    "tag": "v0.8.3.8",
-    "version": "0.8.3.9"
-   },
-   {
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR",
     "tag": "v2.2.1",
     "version": "2.2.3"
    }
   ],
-  "total": 3
+  "total": 1
  }
 }

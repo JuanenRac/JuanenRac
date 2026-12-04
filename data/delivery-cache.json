@@ -59,7 +59,6 @@
   "ARMOR-SERVER": {
    "art": true,
    "at": "2026-12-04T13:06:15Z",
-   "checked": true,
    "exp": "2026-12-11T13:04:36Z",
    "url": "https://github.com/JuanenRac/ARMOR-SERVER/actions/runs/47339898701",
    "wf": "package-build.yml"
@@ -73,9 +72,10 @@
   },
   "ARMOR-STUDIO": {
    "art": true,
-   "at": "2026-12-03T19:25:36Z",
-   "exp": "2026-12-10T19:17:14Z",
-   "url": "https://github.com/JuanenRac/ARMOR-STUDIO/actions/runs/47183057906",
+   "at": "2026-12-04T15:14:59Z",
+   "checked": true,
+   "exp": "2026-12-11T15:14:13Z",
+   "url": "https://github.com/JuanenRac/ARMOR-STUDIO/actions/runs/47362481843",
    "wf": "package-build.yml"
   },
   "ARMOR-VOICE-AI": {
@@ -130,7 +130,6 @@
   "HYDRA-UMC": {
    "art": true,
    "at": "2026-12-04T10:52:31Z",
-   "checked": true,
    "exp": "2026-12-11T10:28:42Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC/actions/runs/47315710356",
    "wf": "firmware-build.yml"
@@ -399,7 +398,7 @@
    }
   },
   "ARMOR-NODE-SOLAR-HMI": {
-   "fp": "3dbcbb557db5c07b",
+   "fp": "f8c7eacdb93ef40c",
    "on": "2026-12-04",
    "r": {
     "ak": 0,
@@ -408,7 +407,7 @@
    }
   },
   "ARMOR-SERVER": {
-   "fp": "011b48a80fa18a52",
+   "fp": "45cdeab4d2a72783",
    "on": "2026-12-04",
    "r": {
     "ak": 1,
@@ -426,7 +425,7 @@
    }
   },
   "ARMOR-STUDIO": {
-   "fp": "cd26946fe3f6b309",
+   "fp": "f90ae456d2adbd31",
    "on": "2026-12-04",
    "r": {
     "ak": 1,
@@ -507,8 +506,8 @@
    }
   },
   "EH3D-ISOCAM": {
-   "fp": "d2c9b76d9b7030b1",
-   "on": "2026-12-01",
+   "fp": "d336101912374880",
+   "on": "2026-12-04",
    "r": {
     "ak": 3,
     "an": 3,
@@ -617,15 +616,6 @@
   "EH3D-SERVER": {
    "fp": "298504dbb71aea7a",
    "on": "2026-12-04",
-   "r": {
-    "ak": 3,
-    "an": 3,
-    "at": "present"
-   }
-  },
-  "EH3D-STENCILCAM": {
-   "fp": "7cacd94d7538322a",
-   "on": "2026-12-01",
    "r": {
     "ak": 3,
     "an": 3,
@@ -959,7 +949,7 @@
    }
   },
   "ARMOR-NODE-SOLAR-HMI": {
-   "fp": "3dbcbb557db5c07b",
+   "fp": "f8c7eacdb93ef40c",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -973,7 +963,7 @@
    }
   },
   "ARMOR-SERVER": {
-   "fp": "011b48a80fa18a52",
+   "fp": "45cdeab4d2a72783",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1005,7 +995,7 @@
    }
   },
   "ARMOR-STUDIO": {
-   "fp": "cd26946fe3f6b309",
+   "fp": "f90ae456d2adbd31",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1121,7 +1111,7 @@
    }
   },
   "EH3D-ISOCAM": {
-   "fp": "d2c9b76d9b7030b1",
+   "fp": "d336101912374880",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1297,20 +1287,6 @@
     "s": "unverifiable",
     "sch": [],
     "unk": 5,
-    "why": [
-     "family"
-    ]
-   }
-  },
-  "EH3D-STENCILCAM": {
-   "fp": "7cacd94d7538322a",
-   "r": {
-    "bad": 0,
-    "ho": 0,
-    "ok": 0,
-    "s": "unverifiable",
-    "sch": [],
-    "unk": 6,
     "why": [
      "family"
     ]
