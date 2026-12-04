@@ -21514,11 +21514,11 @@
   },
   {
    "actions": {
-    "fail": 137,
-    "min": 20824,
-    "ok": 3696,
-    "other": 67,
-    "runs": 3900
+    "fail": 138,
+    "min": 20973,
+    "ok": 3748,
+    "other": 64,
+    "runs": 3950
    },
    "areas": {
     "armor": {
@@ -21562,7 +21562,7 @@
      "tests": 100
     },
     "urtc": {
-     "ci": 91,
+     "ci": 100,
      "docs": 100,
      "hardware": 0,
      "production": 9,
@@ -21578,7 +21578,7 @@
     "eh3d": 51,
     "electro-hobby-3d": 49,
     "hydra-umc": 60,
-    "urtc": 56
+    "urtc": 57
    },
    "repos": {
     "ARMOR-ANDROID-CONTROL": [
@@ -22115,7 +22115,7 @@
     ],
     "URTC-UPDATER": [
      2,
-     "0.3.5"
+     "0.3.6"
     ],
     "URTC-VISION-TOOL": [
      1,
@@ -22129,8 +22129,8 @@
    "sentinel": {
     "cand": 1,
     "gaps": 2,
-    "min": 20824,
-    "red": 2
+    "min": 20973,
+    "red": 1
    },
    "tests": {
     "ARMOR-ANDROID-CONTROL": 658,

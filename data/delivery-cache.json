@@ -24,7 +24,6 @@
   "ARMOR-NODE-ALARM": {
    "art": true,
    "at": "2026-12-04T06:35:30Z",
-   "checked": true,
    "exp": "2026-12-11T06:33:12Z",
    "url": "https://github.com/JuanenRac/ARMOR-NODE-ALARM/actions/runs/47281618222",
    "wf": "firmware-build.yml"
@@ -32,7 +31,6 @@
   "ARMOR-NODE-ELECTRICAL": {
    "art": true,
    "at": "2026-12-04T05:30:40Z",
-   "checked": true,
    "exp": "2026-12-11T05:25:10Z",
    "url": "https://github.com/JuanenRac/ARMOR-NODE-ELECTRICAL/actions/runs/47272999223",
    "wf": "firmware-build.yml"
@@ -40,7 +38,6 @@
   "ARMOR-NODE-HMI": {
    "art": true,
    "at": "2026-12-04T05:40:33Z",
-   "checked": true,
    "exp": "2026-12-11T05:32:27Z",
    "url": "https://github.com/JuanenRac/ARMOR-NODE-HMI/actions/runs/47273715193",
    "wf": "firmware-build.yml"
@@ -48,7 +45,6 @@
   "ARMOR-NODE-RADAR": {
    "art": true,
    "at": "2026-12-04T06:42:10Z",
-   "checked": true,
    "exp": "2026-12-11T06:39:34Z",
    "url": "https://github.com/JuanenRac/ARMOR-NODE-RADAR/actions/runs/47281905946",
    "wf": "firmware-build.yml"
@@ -56,7 +52,6 @@
   "ARMOR-NODE-SOLAR": {
    "art": true,
    "at": "2026-12-04T05:31:37Z",
-   "checked": true,
    "exp": "2026-12-11T05:27:16Z",
    "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/47273085529",
    "wf": "firmware-build.yml"
@@ -225,7 +220,6 @@
   "HYDRA-UMC-SUITE": {
    "art": true,
    "at": "2026-12-04T04:58:52Z",
-   "checked": true,
    "exp": "2026-12-11T04:58:18Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-SUITE/actions/runs/47270363741",
    "wf": "package-build.yml"
@@ -309,9 +303,10 @@
   },
   "URTC-UPDATER": {
    "art": true,
-   "at": "2026-12-02T10:51:55Z",
-   "exp": "2026-12-09T10:35:38Z",
-   "url": "https://github.com/JuanenRac/URTC-UPDATER/actions/runs/46861518660",
+   "at": "2026-12-04T08:06:55Z",
+   "checked": true,
+   "exp": "2026-12-11T08:05:59Z",
+   "url": "https://github.com/JuanenRac/URTC-UPDATER/actions/runs/47294303852",
    "wf": "package-build.yml"
   },
   "URTC-VISION-TOOL": {
@@ -835,8 +830,8 @@
    }
   },
   "URTC-UPDATER": {
-   "fp": "0b654607892ec661",
-   "on": "2026-12-02",
+   "fp": "f50b7b1a77865013",
+   "on": "2026-12-04",
    "r": {
     "ak": 3,
     "an": 3,
@@ -1734,7 +1729,7 @@
    }
   },
   "URTC-UPDATER": {
-   "fp": "0b654607892ec661",
+   "fp": "f50b7b1a77865013",
    "r": {
     "bad": 0,
     "ho": 0,
