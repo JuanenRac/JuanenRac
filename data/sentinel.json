@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-04T16:28:51Z",
+ "asof": "2026-12-04T17:04:45Z",
  "ci": {
   "checked": 788,
   "red": [
@@ -15,8 +15,8 @@
  "compute": {
   "top": [
    {
-    "min24": 1665,
-    "min7": 1665,
+    "min24": 1704,
+    "min7": 1704,
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
@@ -30,14 +30,14 @@
     "repo": "HYDRA-UMC-SUITE"
    },
    {
-    "min24": 853,
-    "min7": 853,
-    "repo": "HYDRA-UMC-IOS-CONTROL"
-   },
-   {
     "min24": 834,
     "min7": 856,
     "repo": "EH3D-PHOENIX-PCB"
+   },
+   {
+    "min24": 820,
+    "min7": 835,
+    "repo": "HYDRA-UMC-IOS-CONTROL"
    },
    {
     "min24": 532,
@@ -45,8 +45,8 @@
     "repo": "HYDRA-UMC-PRODUCTION-REPORTS"
    }
   ],
-  "total24": 20704,
-  "total7": 51598,
+  "total24": 20719,
+  "total7": 51624,
   "warn": true
  },
  "delivery": {
@@ -315,7 +315,7 @@
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 200
+  "gap_minutes": 40
  },
  "hygiene": {
   "allowed_missing": [],
@@ -405,7 +405,7 @@
    "key": "compute",
    "level": "warn",
    "p": {
-    "min": 20704
+    "min": 20719
    }
   }
  ],
@@ -438,9 +438,9 @@
    "HYDRA-UMC-STUDIO",
    "HYDRA-UMC-TWIN"
   ],
-  "none": 72,
+  "none": 71,
   "norelease": 2,
-  "unverifiable": 24,
+  "unverifiable": 25,
   "unverified": 0,
   "verified": 35
  },
@@ -707,7 +707,7 @@
    17314,
    44488,
    9498,
-   20704
+   20719
   ],
   "red": [
    3,
