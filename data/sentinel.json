@@ -1,14 +1,8 @@
 {
- "asof": "2026-12-04T04:51:49Z",
+ "asof": "2026-12-04T07:46:19Z",
  "ci": {
   "checked": 784,
   "red": [
-   {
-    "repo": "ARMOR-DOCS",
-    "since": "2026-12-04T04:29:08Z",
-    "streak": 1,
-    "wf": "nightly.yml"
-   },
    {
     "repo": "HYDRA-UMC-DOCS",
     "since": "2026-12-04T04:49:15Z",
@@ -17,38 +11,38 @@
    },
    {
     "repo": "URTC-DOCS",
-    "since": "2026-12-04T04:49:32Z",
-    "streak": 1,
+    "since": "2026-12-04T05:59:03Z",
+    "streak": 2,
     "wf": "nightly.yml"
    }
   ],
-  "red_total": 3
+  "red_total": 2
  },
  "compute": {
   "top": [
    {
-    "min24": 1695,
-    "min7": 1695,
+    "min24": 1762,
+    "min7": 1762,
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
-    "min24": 994,
-    "min7": 994,
-    "repo": "HYDRA-UMC-SUITE"
-   },
-   {
-    "min24": 845,
-    "min7": 845,
+    "min24": 908,
+    "min7": 908,
     "repo": "ARMOR-NODE-SOLAR"
    },
    {
-    "min24": 823,
-    "min7": 904,
+    "min24": 896,
+    "min7": 920,
     "repo": "HYDRA-UMC-IOS-CONTROL"
    },
    {
-    "min24": 744,
-    "min7": 744,
+    "min24": 889,
+    "min7": 889,
+    "repo": "HYDRA-UMC-SUITE"
+   },
+   {
+    "min24": 681,
+    "min7": 681,
     "repo": "ARMOR-NODE-HMI"
    },
    {
@@ -57,18 +51,17 @@
     "repo": "EH3D-PHOENIX-PCB"
    }
   ],
-  "total24": 18318,
-  "total7": 66148,
+  "total24": 20890,
+  "total7": 61710,
   "warn": true
  },
  "delivery": {
   "clmis": [
-   "ARMOR-NODE-SOLAR-HMI",
-   "HYDRA-UMC-SUITE"
+   "TOOLS-GITHUB-ACTIONS-MONITOR"
   ],
   "eco": {
    "armor": {
-    "clmis": 1,
+    "clmis": 0,
     "nonotes": 0,
     "read": 21,
     "repos": 21,
@@ -82,14 +75,14 @@
     "tagahead": 0
    },
    "electro-hobby-3d": {
-    "clmis": 0,
+    "clmis": 1,
     "nonotes": 0,
     "read": 4,
     "repos": 4,
     "tagahead": 0
    },
    "hydra-umc": {
-    "clmis": 1,
+    "clmis": 0,
     "nonotes": 0,
     "read": 59,
     "repos": 59,
@@ -108,11 +101,11 @@
  },
  "ecosystems": {
   "armor": {
-   "cand": 2,
+   "cand": 0,
    "read": 21,
-   "red": 1,
+   "red": 0,
    "repos": 21,
-   "unpub": 1
+   "unpub": 0
   },
   "eh3d": {
    "cand": 0,
@@ -126,14 +119,14 @@
    "read": 4,
    "red": 0,
    "repos": 4,
-   "unpub": 0
+   "unpub": 1
   },
   "hydra-umc": {
    "cand": 1,
    "read": 59,
    "red": 1,
    "repos": 59,
-   "unpub": 1
+   "unpub": 0
   },
   "urtc": {
    "cand": 0,
@@ -144,6 +137,54 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-04T07:46:19Z",
+   "kind": "red_ok",
+   "repo": "ARMOR-DOCS",
+   "wf": "nightly.yml"
+  },
+  {
+   "at": "2026-12-04T07:46:19Z",
+   "kind": "released",
+   "repo": "ARMOR-NODE-ALARM",
+   "tag": "v0.6.4"
+  },
+  {
+   "at": "2026-12-04T07:46:19Z",
+   "kind": "released",
+   "repo": "ARMOR-NODE-ELECTRICAL",
+   "tag": "v0.6.5"
+  },
+  {
+   "at": "2026-12-04T07:46:19Z",
+   "kind": "released",
+   "repo": "ARMOR-NODE-HMI",
+   "tag": "v0.5.6"
+  },
+  {
+   "at": "2026-12-04T07:46:19Z",
+   "kind": "released",
+   "repo": "ARMOR-NODE-RADAR",
+   "tag": "v0.8.1.9"
+  },
+  {
+   "at": "2026-12-04T07:46:19Z",
+   "kind": "released",
+   "repo": "ARMOR-NODE-SOLAR",
+   "tag": "v0.8.0.5"
+  },
+  {
+   "at": "2026-12-04T07:46:19Z",
+   "kind": "released",
+   "repo": "ARMOR-NODE-SOLAR-HMI",
+   "tag": "v0.1.0"
+  },
+  {
+   "at": "2026-12-04T07:46:19Z",
+   "kind": "released",
+   "repo": "HYDRA-UMC-SUITE",
+   "tag": "v0.8.1.1"
+  },
   {
    "at": "2026-12-04T04:51:49Z",
    "kind": "red_new",
@@ -275,60 +316,12 @@
    "kind": "released",
    "repo": "HYDRA-UMC-OS",
    "tag": "v0.6.7"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-PRODUCTION-REPORTS",
-   "tag": "v0.2.4"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-STUDIO",
-   "tag": "v0.8.2.7"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "URTC-COMMON",
-   "tag": "v0.3.4"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "URTC-DEVTOOLS",
-   "tag": "v0.1.0"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "URTC-GATEWAY",
-   "tag": "v0.1.3"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "URTC-TESTER",
-   "tag": "v0.6.1"
-  },
-  {
-   "at": "2026-12-03T13:28:58Z",
-   "kind": "red_ok",
-   "repo": "HYDRA-UMC-DOCS",
-   "wf": "nightly.yml"
-  },
-  {
-   "at": "2026-12-03T12:00:32Z",
-   "kind": "red_new",
-   "repo": "HYDRA-UMC-DOCS",
-   "wf": "nightly.yml"
   }
  ],
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 925
+  "gap_minutes": 175
  },
  "hygiene": {
   "allowed_missing": [],
@@ -346,10 +339,10 @@
    "key": "head",
    "level": "bad",
    "p": {
-    "bad": 2,
-    "cand": 3,
+    "bad": 3,
+    "cand": 1,
     "hyg": 2,
-    "red": 3
+    "red": 2
    }
   },
   {
@@ -357,22 +350,22 @@
    "level": "bad",
    "p": {
     "list": [
+     "HYDRA-UMC-OS",
      "HYDRA-UMC-STUDIO",
      "HYDRA-UMC-TWIN"
     ],
-    "n": 2
+    "n": 3
    }
   },
   {
    "key": "red",
-   "level": "warn",
+   "level": "bad",
    "p": {
     "list": [
-     "ARMOR-DOCS",
      "HYDRA-UMC-DOCS",
      "URTC-DOCS"
     ],
-    "n": 3
+    "n": 2
    }
   },
   {
@@ -380,11 +373,9 @@
    "level": "warn",
    "p": {
     "list": [
-     "ARMOR-NODE-ELECTRICAL",
-     "ARMOR-NODE-SOLAR",
      "HYDRA-UMC"
     ],
-    "n": 3
+    "n": 1
    }
   },
   {
@@ -392,10 +383,9 @@
    "level": "warn",
    "p": {
     "list": [
-     "ARMOR-NODE-SOLAR-HMI",
-     "HYDRA-UMC-SUITE"
+     "TOOLS-GITHUB-ACTIONS-MONITOR"
     ],
-    "n": 2
+    "n": 1
    }
   },
   {
@@ -421,7 +411,7 @@
    "key": "compute",
    "level": "warn",
    "p": {
-    "min": 18318
+    "min": 20890
    }
   }
  ],
@@ -433,33 +423,22 @@
     "published": "2026-11-27T03:51:02Z",
     "repo": "HYDRA-UMC",
     "tag": "v0.3.2"
-   },
-   {
-    "entries": 8,
-    "published": "2026-12-02T02:43:15Z",
-    "repo": "ARMOR-NODE-SOLAR",
-    "tag": "v0.8.0.4"
-   },
-   {
-    "entries": 5,
-    "published": "2026-12-02T03:37:02Z",
-    "repo": "ARMOR-NODE-ELECTRICAL",
-    "tag": "v0.6.4"
    }
   ],
   "days": 2.0,
   "min_entries": 5,
-  "total": 3
+  "total": 1
  },
  "repos": 136,
  "schema": 1,
  "signatures": {
-  "invalid": 2,
+  "invalid": 3,
   "invalid_repos": [
+   "HYDRA-UMC-OS",
    "HYDRA-UMC-STUDIO",
    "HYDRA-UMC-TWIN"
   ],
-  "none": 73,
+  "none": 72,
   "norelease": 2,
   "unverifiable": 24,
   "unverified": 0,
@@ -473,12 +452,12 @@
   "ARMOR-HARDWARE": "v0.3.1",
   "ARMOR-IOS-CONTROL": "v0.1.1",
   "ARMOR-NETWORK": "v0.2.0",
-  "ARMOR-NODE-ALARM": "v0.6.3",
-  "ARMOR-NODE-ELECTRICAL": "v0.6.4",
-  "ARMOR-NODE-HMI": "v0.5.5",
-  "ARMOR-NODE-RADAR": "v0.8.1.8",
-  "ARMOR-NODE-SOLAR": "v0.8.0.4",
-  "ARMOR-NODE-SOLAR-HMI": "v0.0.9",
+  "ARMOR-NODE-ALARM": "v0.6.4",
+  "ARMOR-NODE-ELECTRICAL": "v0.6.5",
+  "ARMOR-NODE-HMI": "v0.5.6",
+  "ARMOR-NODE-RADAR": "v0.8.1.9",
+  "ARMOR-NODE-SOLAR": "v0.8.0.5",
+  "ARMOR-NODE-SOLAR-HMI": "v0.1.0",
   "ARMOR-SERVER": "v0.8.3.7",
   "ARMOR-SERVER-AI": "v0.3.6",
   "ARMOR-SIMULATOR": "v0.4.1",
@@ -575,7 +554,7 @@
   "HYDRA-UMC-SERVER": "v0.8.3.6",
   "HYDRA-UMC-STUDIO": "v0.8.2.7",
   "HYDRA-UMC-STUDIO-KIT": "v0.0.6",
-  "HYDRA-UMC-SUITE": "v0.8.1.0",
+  "HYDRA-UMC-SUITE": "v0.8.1.1",
   "HYDRA-UMC-SWARM-SYNC": "v0.2.2",
   "HYDRA-UMC-SYNTHETIC-DATA-GEN": "v0.1.7",
   "HYDRA-UMC-TELEMETRY-COLLECTOR": "v0.2.4",
@@ -632,7 +611,7 @@
    19,
    15,
    4,
-   3
+   1
   ],
   "dates": [
    "2026-11-03",
@@ -728,7 +707,7 @@
    17314,
    44488,
    9498,
-   18318
+   20890
   ],
   "red": [
    3,
@@ -760,22 +739,17 @@
    5,
    0,
    0,
-   3
+   2
   ]
  },
  "unpublished": {
   "rows": [
    {
-    "repo": "ARMOR-NODE-SOLAR-HMI",
-    "tag": "v0.0.9",
-    "version": "0.1.0"
-   },
-   {
-    "repo": "HYDRA-UMC-SUITE",
-    "tag": "v0.8.1.0",
-    "version": "0.8.1.1"
+    "repo": "TOOLS-GITHUB-ACTIONS-MONITOR",
+    "tag": "v2.2.1",
+    "version": "2.2.3"
    }
   ],
-  "total": 2
+  "total": 1
  }
 }
