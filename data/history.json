@@ -21514,11 +21514,11 @@
   },
   {
    "actions": {
-    "fail": 138,
-    "min": 20973,
-    "ok": 3748,
-    "other": 64,
-    "runs": 3950
+    "fail": 148,
+    "min": 22123,
+    "ok": 3977,
+    "other": 71,
+    "runs": 4196
    },
    "areas": {
     "armor": {
@@ -21552,7 +21552,7 @@
      "tests": 75
     },
     "hydra-umc": {
-     "ci": 98,
+     "ci": 100,
      "docs": 100,
      "hardware": 13,
      "production": 8,
@@ -21631,11 +21631,11 @@
     ],
     "ARMOR-NODE-SOLAR-HMI": [
      1,
-     "0.1.0"
+     "0.1.1"
     ],
     "ARMOR-SERVER": [
      2,
-     "0.8.3.7"
+     "0.8.3.9"
     ],
     "ARMOR-SERVER-AI": [
      2,
@@ -21683,7 +21683,7 @@
     ],
     "EH3D-COMMON": [
      1,
-     "0.4.3"
+     "0.4.4"
     ],
     "EH3D-COMPONENT-INTELLIGENCE": [
      0,
@@ -21767,7 +21767,7 @@
     ],
     "EH3D-PHOENIX-CAD": [
      0,
-     "0.1.8"
+     "0.1.9"
     ],
     "EH3D-PHOENIX-CNC": [
      1,
@@ -21795,7 +21795,7 @@
     ],
     "EH3D-SERVER": [
      1,
-     "0.3.2"
+     "0.3.3"
     ],
     "EH3D-STENCILCAM": [
      1,
@@ -21835,7 +21835,7 @@
     ],
     "HYDRA-UMC": [
      0,
-     "0.3.2"
+     "0.3.3"
     ],
     "HYDRA-UMC-ANDROID-CONTROL": [
      1,
@@ -22129,7 +22129,7 @@
    "sentinel": {
     "cand": 1,
     "gaps": 2,
-    "min": 20973,
+    "min": 22123,
     "red": 1
    },
    "tests": {
@@ -22157,7 +22157,7 @@
     "EH3D-AUTOLEVEL": 344,
     "EH3D-BUNGARD-GUI": 719,
     "EH3D-CAM-DEBUGGER": 250,
-    "EH3D-COMMON": 1247,
+    "EH3D-COMMON": 1250,
     "EH3D-COMPONENT-INTELLIGENCE": 3,
     "EH3D-CORE-LIBS": 600,
     "EH3D-DESIGN-EXPLORER": 68,
@@ -22173,12 +22173,12 @@
     "EH3D-MANUFACTURING-PROFILE": 68,
     "EH3D-NODE-PNP-FEEDER": 112,
     "EH3D-NODE-PNP-HEAD": 103,
-    "EH3D-PHOENIX-3DP": 1443,
-    "EH3D-PHOENIX-CAD": 1975,
-    "EH3D-PHOENIX-CNC": 1432,
-    "EH3D-PHOENIX-LASER": 1262,
+    "EH3D-PHOENIX-3DP": 1445,
+    "EH3D-PHOENIX-CAD": 1981,
+    "EH3D-PHOENIX-CNC": 1445,
+    "EH3D-PHOENIX-LASER": 1275,
     "EH3D-PHOENIX-PCB": 5692,
-    "EH3D-PHOENIX-PNP": 2170,
+    "EH3D-PHOENIX-PNP": 2173,
     "EH3D-PROJECT-PASSPORT": 68,
     "EH3D-ROUTEPRO": 200,
     "EH3D-SERVER": 1274,
@@ -22253,11 +22253,11 @@
     "TOOLS-GITHUB-ACTIONS-MONITOR": 6911,
     "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID": 153,
     "URTC": 322,
-    "URTC-COMMON": 3654,
+    "URTC-COMMON": 3664,
     "URTC-DEVTOOLS": 180,
     "URTC-DOCS": 291,
     "URTC-FLASHER": 1017,
-    "URTC-GATEWAY": 449,
+    "URTC-GATEWAY": 453,
     "URTC-SMART-RACK": 811,
     "URTC-TESTER": 1242,
     "URTC-UPDATER": 942,

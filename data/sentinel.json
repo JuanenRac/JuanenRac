@@ -1,13 +1,13 @@
 {
- "asof": "2026-12-04T08:26:00Z",
+ "asof": "2026-12-04T13:10:08Z",
  "ci": {
-  "checked": 784,
+  "checked": 787,
   "red": [
    {
-    "repo": "HYDRA-UMC-DOCS",
-    "since": "2026-12-04T07:59:36Z",
-    "streak": 2,
-    "wf": "nightly.yml"
+    "repo": "TOOLS-GITHUB-ACTIONS-MONITOR",
+    "since": "2026-12-04T09:24:53Z",
+    "streak": 1,
+    "wf": "release-build.yml"
    }
   ],
   "red_total": 1
@@ -15,47 +15,49 @@
  "compute": {
   "top": [
    {
-    "min24": 1761,
-    "min7": 1761,
+    "min24": 1630,
+    "min7": 1630,
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
-    "min24": 908,
-    "min7": 908,
-    "repo": "ARMOR-NODE-SOLAR"
+    "min24": 1381,
+    "min7": 1399,
+    "repo": "HYDRA-UMC-DOCS"
    },
    {
-    "min24": 896,
-    "min7": 920,
-    "repo": "HYDRA-UMC-IOS-CONTROL"
-   },
-   {
-    "min24": 889,
-    "min7": 889,
+    "min24": 882,
+    "min7": 882,
     "repo": "HYDRA-UMC-SUITE"
    },
    {
-    "min24": 689,
-    "min7": 689,
-    "repo": "ARMOR-NODE-HMI"
+    "min24": 844,
+    "min7": 844,
+    "repo": "HYDRA-UMC-IOS-CONTROL"
    },
    {
-    "min24": 645,
-    "min7": 1067,
+    "min24": 825,
+    "min7": 825,
     "repo": "EH3D-PHOENIX-PCB"
+   },
+   {
+    "min24": 646,
+    "min7": 646,
+    "repo": "ARMOR-NODE-HMI"
    }
   ],
-  "total24": 20973,
-  "total7": 61425,
+  "total24": 22123,
+  "total7": 53946,
   "warn": true
  },
  "delivery": {
   "clmis": [
+   "ARMOR-NODE-SOLAR-HMI",
+   "ARMOR-SERVER",
    "TOOLS-GITHUB-ACTIONS-MONITOR"
   ],
   "eco": {
    "armor": {
-    "clmis": 0,
+    "clmis": 2,
     "nonotes": 0,
     "read": 21,
     "repos": 21,
@@ -95,11 +97,11 @@
  },
  "ecosystems": {
   "armor": {
-   "cand": 0,
+   "cand": 1,
    "read": 21,
    "red": 0,
    "repos": 21,
-   "unpub": 0
+   "unpub": 2
   },
   "eh3d": {
    "cand": 0,
@@ -111,14 +113,14 @@
   "electro-hobby-3d": {
    "cand": 0,
    "read": 4,
-   "red": 0,
+   "red": 1,
    "repos": 4,
    "unpub": 1
   },
   "hydra-umc": {
-   "cand": 1,
+   "cand": 0,
    "read": 59,
-   "red": 1,
+   "red": 0,
    "repos": 59,
    "unpub": 0
   },
@@ -131,6 +133,48 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-04T13:10:08Z",
+   "kind": "red_new",
+   "repo": "TOOLS-GITHUB-ACTIONS-MONITOR",
+   "wf": "release-build.yml"
+  },
+  {
+   "at": "2026-12-04T13:10:08Z",
+   "kind": "red_ok",
+   "repo": "HYDRA-UMC-DOCS",
+   "wf": "nightly.yml"
+  },
+  {
+   "at": "2026-12-04T13:10:08Z",
+   "kind": "released",
+   "repo": "ARMOR-SERVER",
+   "tag": "v0.8.3.8"
+  },
+  {
+   "at": "2026-12-04T13:10:08Z",
+   "kind": "released",
+   "repo": "EH3D-COMMON",
+   "tag": "v0.4.4"
+  },
+  {
+   "at": "2026-12-04T13:10:08Z",
+   "kind": "released",
+   "repo": "EH3D-PHOENIX-CAD",
+   "tag": "v0.1.9"
+  },
+  {
+   "at": "2026-12-04T13:10:08Z",
+   "kind": "released",
+   "repo": "EH3D-SERVER",
+   "tag": "v0.3.3"
+  },
+  {
+   "at": "2026-12-04T13:10:08Z",
+   "kind": "released",
+   "repo": "HYDRA-UMC",
+   "tag": "v0.3.3"
+  },
   {
    "at": "2026-12-04T08:26:00Z",
    "kind": "red_ok",
@@ -268,54 +312,12 @@
    "kind": "released",
    "repo": "EH3D-PHOENIX-LASER",
    "tag": "v0.2.1"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "EH3D-PHOENIX-PCB",
-   "tag": "v0.2.2"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "EH3D-PHOENIX-PNP",
-   "tag": "v0.1.9"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "EH3D-STUDIO",
-   "tag": "v0.2.7"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-ANOMALY-DETECTOR",
-   "tag": "v0.2.7"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-BRIDGE-OPENPNP",
-   "tag": "v0.2.8"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-DEVELOPER-NODE",
-   "tag": "v0.0.6"
-  },
-  {
-   "at": "2026-12-04T04:51:49Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-EDITOR-STL",
-   "tag": "v0.2.3"
   }
  ],
  "health": {
-  "age_minutes": 10,
+  "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 30
+  "gap_minutes": 285
  },
  "hygiene": {
   "allowed_missing": [],
@@ -353,10 +355,10 @@
   },
   {
    "key": "red",
-   "level": "bad",
+   "level": "warn",
    "p": {
     "list": [
-     "HYDRA-UMC-DOCS"
+     "TOOLS-GITHUB-ACTIONS-MONITOR"
     ],
     "n": 1
    }
@@ -366,7 +368,7 @@
    "level": "warn",
    "p": {
     "list": [
-     "HYDRA-UMC"
+     "ARMOR-DEVOPS"
     ],
     "n": 1
    }
@@ -376,9 +378,11 @@
    "level": "warn",
    "p": {
     "list": [
+     "ARMOR-NODE-SOLAR-HMI",
+     "ARMOR-SERVER",
      "TOOLS-GITHUB-ACTIONS-MONITOR"
     ],
-    "n": 1
+    "n": 3
    }
   },
   {
@@ -404,7 +408,7 @@
    "key": "compute",
    "level": "warn",
    "p": {
-    "min": 20973
+    "min": 22123
    }
   }
  ],
@@ -412,10 +416,10 @@
  "releases": {
   "candidates": [
    {
-    "entries": 18,
-    "published": "2026-11-27T03:51:02Z",
-    "repo": "HYDRA-UMC",
-    "tag": "v0.3.2"
+    "entries": 5,
+    "published": "2026-12-02T02:27:03Z",
+    "repo": "ARMOR-DEVOPS",
+    "tag": "v0.8.0.0"
    }
   ],
   "days": 2.0,
@@ -451,7 +455,7 @@
   "ARMOR-NODE-RADAR": "v0.8.1.9",
   "ARMOR-NODE-SOLAR": "v0.8.0.5",
   "ARMOR-NODE-SOLAR-HMI": "v0.1.0",
-  "ARMOR-SERVER": "v0.8.3.7",
+  "ARMOR-SERVER": "v0.8.3.8",
   "ARMOR-SERVER-AI": "v0.3.6",
   "ARMOR-SIMULATOR": "v0.4.1",
   "ARMOR-STUDIO": "v0.8.3.9",
@@ -463,7 +467,7 @@
   "EH3D-AUTOLEVEL": "v0.1.7",
   "EH3D-BUNGARD-GUI": "v0.3.6",
   "EH3D-CAM-DEBUGGER": "v0.1.2",
-  "EH3D-COMMON": "v0.4.3",
+  "EH3D-COMMON": "v0.4.4",
   "EH3D-COMPONENT-INTELLIGENCE": "v0.0.7",
   "EH3D-CORE-LIBS": "v0.1.6",
   "EH3D-DESIGN-EXPLORER": "v0.0.7",
@@ -484,14 +488,14 @@
   "EH3D-NODE-PNP-FEEDER": "v0.0.4",
   "EH3D-NODE-PNP-HEAD": "v0.0.4",
   "EH3D-PHOENIX-3DP": "v0.1.3",
-  "EH3D-PHOENIX-CAD": "v0.1.8",
+  "EH3D-PHOENIX-CAD": "v0.1.9",
   "EH3D-PHOENIX-CNC": "v0.2.9",
   "EH3D-PHOENIX-LASER": "v0.2.1",
   "EH3D-PHOENIX-PCB": "v0.2.2",
   "EH3D-PHOENIX-PNP": "v0.1.9",
   "EH3D-PROJECT-PASSPORT": "v0.0.7",
   "EH3D-ROUTEPRO": "v0.2.5",
-  "EH3D-SERVER": "v0.3.2",
+  "EH3D-SERVER": "v0.3.3",
   "EH3D-STENCILCAM": "v0.1.8",
   "EH3D-STUDIO": "v0.2.7",
   "EH3D-SUITE-LAUNCHER": "v0.1.0",
@@ -501,7 +505,7 @@
   "EH3D-VALIDATION-LAB": "v0.0.7",
   "EH3D-VISION-STUDIO": "v0.1.7",
   "ELECTRO-HOBBY-3D-UPDATER": "v0.1.7",
-  "HYDRA-UMC": "v0.3.2",
+  "HYDRA-UMC": "v0.3.3",
   "HYDRA-UMC-ANDROID-CONTROL": "v0.8.1.1",
   "HYDRA-UMC-ANOMALY-DETECTOR": "v0.2.7",
   "HYDRA-UMC-BRIDGE-AMR": "v0.2.3",
@@ -700,7 +704,7 @@
    17314,
    44488,
    9498,
-   20973
+   22123
   ],
   "red": [
    3,
@@ -738,11 +742,21 @@
  "unpublished": {
   "rows": [
    {
+    "repo": "ARMOR-NODE-SOLAR-HMI",
+    "tag": "v0.1.0",
+    "version": "0.1.1"
+   },
+   {
+    "repo": "ARMOR-SERVER",
+    "tag": "v0.8.3.8",
+    "version": "0.8.3.9"
+   },
+   {
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR",
     "tag": "v2.2.1",
     "version": "2.2.3"
    }
   ],
-  "total": 1
+  "total": 3
  }
 }

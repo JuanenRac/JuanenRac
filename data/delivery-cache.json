@@ -58,9 +58,10 @@
   },
   "ARMOR-SERVER": {
    "art": true,
-   "at": "2026-12-01T21:04:28Z",
-   "exp": "2026-12-08T21:03:21Z",
-   "url": "https://github.com/JuanenRac/ARMOR-SERVER/actions/runs/46744534684",
+   "at": "2026-12-04T13:06:15Z",
+   "checked": true,
+   "exp": "2026-12-11T13:04:36Z",
+   "url": "https://github.com/JuanenRac/ARMOR-SERVER/actions/runs/47339898701",
    "wf": "package-build.yml"
   },
   "ARMOR-SERVER-AI": {
@@ -128,9 +129,10 @@
   },
   "HYDRA-UMC": {
    "art": true,
-   "at": "2026-11-28T10:09:58Z",
-   "exp": "2026-12-05T10:08:35Z",
-   "url": "https://github.com/JuanenRac/HYDRA-UMC/actions/runs/46132469918",
+   "at": "2026-12-04T10:52:31Z",
+   "checked": true,
+   "exp": "2026-12-11T10:28:42Z",
+   "url": "https://github.com/JuanenRac/HYDRA-UMC/actions/runs/47315710356",
    "wf": "firmware-build.yml"
   },
   "HYDRA-UMC-ANDROID-CONTROL": {
@@ -304,7 +306,6 @@
   "URTC-UPDATER": {
    "art": true,
    "at": "2026-12-04T08:06:55Z",
-   "checked": true,
    "exp": "2026-12-11T08:05:59Z",
    "url": "https://github.com/JuanenRac/URTC-UPDATER/actions/runs/47294303852",
    "wf": "package-build.yml"
@@ -407,8 +408,8 @@
    }
   },
   "ARMOR-SERVER": {
-   "fp": "09850219f7e1ad59",
-   "on": "2026-12-01",
+   "fp": "011b48a80fa18a52",
+   "on": "2026-12-04",
    "r": {
     "ak": 1,
     "an": 1,
@@ -560,8 +561,8 @@
    }
   },
   "EH3D-PHOENIX-CAD": {
-   "fp": "11e7bad2f7f0c647",
-   "on": "2026-12-03",
+   "fp": "48fdb7033817540e",
+   "on": "2026-12-04",
    "r": {
     "ak": 3,
     "an": 3,
@@ -614,8 +615,8 @@
    }
   },
   "EH3D-SERVER": {
-   "fp": "a6c5fe3e8f21540d",
-   "on": "2026-12-02",
+   "fp": "298504dbb71aea7a",
+   "on": "2026-12-04",
    "r": {
     "ak": 3,
     "an": 3,
@@ -668,8 +669,8 @@
    }
   },
   "HYDRA-UMC": {
-   "fp": "2607f77beb8cf2cc",
-   "on": "2026-11-27",
+   "fp": "c3c5f5bfecc5cfbb",
+   "on": "2026-12-04",
    "r": {
     "ak": 3,
     "an": 3,
@@ -972,7 +973,7 @@
    }
   },
   "ARMOR-SERVER": {
-   "fp": "09850219f7e1ad59",
+   "fp": "011b48a80fa18a52",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1204,7 +1205,7 @@
    }
   },
   "EH3D-PHOENIX-CAD": {
-   "fp": "11e7bad2f7f0c647",
+   "fp": "48fdb7033817540e",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1288,7 +1289,7 @@
    }
   },
   "EH3D-SERVER": {
-   "fp": "a6c5fe3e8f21540d",
+   "fp": "298504dbb71aea7a",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1372,7 +1373,7 @@
    }
   },
   "HYDRA-UMC": {
-   "fp": "2607f77beb8cf2cc",
+   "fp": "c3c5f5bfecc5cfbb",
    "r": {
     "bad": 0,
     "ho": 0,
