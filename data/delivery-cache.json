@@ -51,9 +51,10 @@
   },
   "ARMOR-NODE-SOLAR": {
    "art": true,
-   "at": "2026-12-04T05:31:37Z",
-   "exp": "2026-12-11T05:27:16Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/47273085529",
+   "at": "2026-12-04T21:50:10Z",
+   "checked": true,
+   "exp": "2026-12-11T21:48:41Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/47431683888",
    "wf": "firmware-build.yml"
   },
   "ARMOR-SERVER": {
@@ -164,7 +165,8 @@
   "HYDRA-UMC-ORCHESTRATOR": {
    "art": true,
    "at": "2026-11-27T19:54:30Z",
-   "exp": "2026-12-04T19:51:11Z",
+   "checked": true,
+   "exp": "2026-12-27T19:52:00Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-ORCHESTRATOR/actions/runs/46058973723",
    "wf": "binaries-build.yml"
   },
@@ -241,7 +243,8 @@
   "HYDRA-UMC-TWIN": {
    "art": true,
    "at": "2026-11-27T18:32:32Z",
-   "exp": "2026-12-04T18:28:23Z",
+   "checked": true,
+   "exp": "2026-12-27T18:31:32Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-TWIN/actions/runs/46048917929",
    "wf": "binaries-build.yml"
   },
@@ -275,16 +278,18 @@
   },
   "URTC-COMMON": {
    "art": true,
-   "at": "2026-12-03T20:20:25Z",
-   "exp": "2026-12-10T20:19:39Z",
-   "url": "https://github.com/JuanenRac/URTC-COMMON/actions/runs/47194677367",
+   "at": "2026-12-04T19:34:04Z",
+   "checked": true,
+   "exp": "2026-12-11T19:33:20Z",
+   "url": "https://github.com/JuanenRac/URTC-COMMON/actions/runs/47409466995",
    "wf": "release-files-build.yml"
   },
   "URTC-FLASHER": {
    "art": true,
-   "at": "2026-12-02T12:38:57Z",
-   "exp": "2026-12-09T12:34:34Z",
-   "url": "https://github.com/JuanenRac/URTC-FLASHER/actions/runs/46875670502",
+   "at": "2026-12-04T19:59:00Z",
+   "checked": true,
+   "exp": "2026-12-11T19:58:07Z",
+   "url": "https://github.com/JuanenRac/URTC-FLASHER/actions/runs/47413234067",
    "wf": "exe-build.yml"
   },
   "URTC-SMART-RACK": {
@@ -388,7 +393,7 @@
    }
   },
   "ARMOR-NODE-SOLAR": {
-   "fp": "e3693beb14e19042",
+   "fp": "cb5104d2f1acf6f9",
    "on": "2026-12-04",
    "r": {
     "ak": 3,
@@ -397,7 +402,7 @@
    }
   },
   "ARMOR-NODE-SOLAR-HMI": {
-   "fp": "f8c7eacdb93ef40c",
+   "fp": "6f44342316da880f",
    "on": "2026-12-04",
    "r": {
     "ak": 0,
@@ -487,8 +492,8 @@
    }
   },
   "EH3D-DRILLPRO": {
-   "fp": "b4ccd5302272da3a",
-   "on": "2026-12-01",
+   "fp": "9f37594733a6dc00",
+   "on": "2026-12-04",
    "r": {
     "ak": 3,
     "an": 3,
@@ -586,7 +591,7 @@
    }
   },
   "EH3D-PHOENIX-PCB": {
-   "fp": "d64ce0006f6cc181",
+   "fp": "d3f3a1e3d0d7ed97",
    "on": "2026-12-04",
    "r": {
     "ak": 3,
@@ -604,8 +609,8 @@
    }
   },
   "EH3D-ROUTEPRO": {
-   "fp": "00ef88c2aa9ade28",
-   "on": "2026-12-01",
+   "fp": "ac7e30442e10f4ed",
+   "on": "2026-12-04",
    "r": {
     "ak": 3,
     "an": 3,
@@ -775,8 +780,8 @@
    }
   },
   "TOOLS-GITHUB-ACTIONS-MONITOR": {
-   "fp": "3d3472492ebc45d9",
-   "on": "2026-11-28",
+   "fp": "9a8e0fd98f24d0de",
+   "on": "2026-12-04",
    "r": {
     "ak": 1,
     "an": 1,
@@ -793,7 +798,7 @@
    }
   },
   "URTC-COMMON": {
-   "fp": "f877bf1aa556e58b",
+   "fp": "163d61c5d526ae23",
    "on": "2026-12-04",
    "r": {
     "ak": 2,
@@ -802,8 +807,8 @@
    }
   },
   "URTC-FLASHER": {
-   "fp": "f48907689d5e16a8",
-   "on": "2026-12-03",
+   "fp": "6e8e5671d2959178",
+   "on": "2026-12-04",
    "r": {
     "ak": 1,
     "an": 1,
@@ -942,7 +947,7 @@
    }
   },
   "ARMOR-NODE-SOLAR": {
-   "fp": "e3693beb14e19042",
+   "fp": "cb5104d2f1acf6f9",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -957,7 +962,7 @@
    }
   },
   "ARMOR-NODE-SOLAR-HMI": {
-   "fp": "f8c7eacdb93ef40c",
+   "fp": "6f44342316da880f",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1091,7 +1096,7 @@
    }
   },
   "EH3D-DRILLPRO": {
-   "fp": "b4ccd5302272da3a",
+   "fp": "9f37594733a6dc00",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1245,7 +1250,7 @@
    }
   },
   "EH3D-PHOENIX-PCB": {
-   "fp": "d64ce0006f6cc181",
+   "fp": "d3f3a1e3d0d7ed97",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1273,7 +1278,7 @@
    }
   },
   "EH3D-ROUTEPRO": {
-   "fp": "00ef88c2aa9ade28",
+   "fp": "ac7e30442e10f4ed",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1644,7 +1649,7 @@
    }
   },
   "TOOLS-GITHUB-ACTIONS-MONITOR": {
-   "fp": "3d3472492ebc45d9",
+   "fp": "9a8e0fd98f24d0de",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1672,7 +1677,7 @@
    }
   },
   "URTC-COMMON": {
-   "fp": "f877bf1aa556e58b",
+   "fp": "163d61c5d526ae23",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1686,7 +1691,7 @@
    }
   },
   "URTC-FLASHER": {
-   "fp": "f48907689d5e16a8",
+   "fp": "6e8e5671d2959178",
    "r": {
     "bad": 0,
     "ho": 0,

@@ -21514,11 +21514,11 @@
   },
   {
    "actions": {
-    "fail": 150,
-    "min": 20719,
-    "ok": 3890,
-    "other": 53,
-    "runs": 4093
+    "fail": 130,
+    "min": 18579,
+    "ok": 3401,
+    "other": 31,
+    "runs": 3562
    },
    "areas": {
     "armor": {
@@ -21627,11 +21627,11 @@
     ],
     "ARMOR-NODE-SOLAR": [
      1,
-     "0.8.0.5"
+     "0.8.0.6"
     ],
     "ARMOR-NODE-SOLAR-HMI": [
      1,
-     "0.1.1"
+     "0.1.2"
     ],
     "ARMOR-SERVER": [
      2,
@@ -21711,7 +21711,7 @@
     ],
     "EH3D-DRILLPRO": [
      1,
-     "0.2.7"
+     "0.2.8"
     ],
     "EH3D-GERBERVIEWER": [
      1,
@@ -21779,7 +21779,7 @@
     ],
     "EH3D-PHOENIX-PCB": [
      0,
-     "0.2.2"
+     "0.2.3"
     ],
     "EH3D-PHOENIX-PNP": [
      1,
@@ -21791,7 +21791,7 @@
     ],
     "EH3D-ROUTEPRO": [
      1,
-     "0.2.5"
+     "0.2.6"
     ],
     "EH3D-SERVER": [
      1,
@@ -22087,7 +22087,7 @@
     ],
     "URTC-COMMON": [
      1,
-     "0.3.4"
+     "0.3.5"
     ],
     "URTC-DEVTOOLS": [
      0,
@@ -22099,7 +22099,7 @@
     ],
     "URTC-FLASHER": [
      1,
-     "0.6.2"
+     "0.6.3"
     ],
     "URTC-GATEWAY": [
      0,
@@ -22127,15 +22127,15 @@
     ]
    },
    "sentinel": {
-    "cand": 2,
+    "cand": 1,
     "gaps": 2,
-    "min": 20719,
-    "red": 1
+    "min": 18579,
+    "red": 2
    },
    "tests": {
     "ARMOR-ANDROID-CONTROL": 658,
     "ARMOR-COMMON": 745,
-    "ARMOR-DEVOPS": 629,
+    "ARMOR-DEVOPS": 633,
     "ARMOR-DOCS": 573,
     "ARMOR-HARDWARE": 129,
     "ARMOR-IOS-CONTROL": 583,
@@ -22177,7 +22177,7 @@
     "EH3D-PHOENIX-CAD": 1984,
     "EH3D-PHOENIX-CNC": 1445,
     "EH3D-PHOENIX-LASER": 1275,
-    "EH3D-PHOENIX-PCB": 5692,
+    "EH3D-PHOENIX-PCB": 5693,
     "EH3D-PHOENIX-PNP": 2182,
     "EH3D-PROJECT-PASSPORT": 68,
     "EH3D-ROUTEPRO": 201,
@@ -22252,7 +22252,7 @@
     "HYDRA-UMC-WATCH": 224,
     "TOOLS-GITHUB-ACTIONS-MONITOR": 6911,
     "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID": 153,
-    "URTC": 322,
+    "URTC": 323,
     "URTC-COMMON": 3664,
     "URTC-DEVTOOLS": 180,
     "URTC-DOCS": 291,
