@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-04T07:46:19Z",
+ "asof": "2026-12-04T07:56:37Z",
  "ci": {
   "checked": 784,
   "red": [
@@ -21,8 +21,8 @@
  "compute": {
   "top": [
    {
-    "min24": 1762,
-    "min7": 1762,
+    "min24": 1761,
+    "min7": 1761,
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
@@ -47,12 +47,12 @@
    },
    {
     "min24": 571,
-    "min7": 1043,
+    "min7": 1012,
     "repo": "EH3D-PHOENIX-PCB"
    }
   ],
-  "total24": 20890,
-  "total7": 61710,
+  "total24": 20824,
+  "total7": 61574,
   "warn": true
  },
  "delivery": {
@@ -138,49 +138,49 @@
  },
  "events": [
   {
-   "at": "2026-12-04T07:46:19Z",
+   "at": "2026-12-04T07:56:37Z",
    "kind": "red_ok",
    "repo": "ARMOR-DOCS",
    "wf": "nightly.yml"
   },
   {
-   "at": "2026-12-04T07:46:19Z",
+   "at": "2026-12-04T07:56:37Z",
    "kind": "released",
    "repo": "ARMOR-NODE-ALARM",
    "tag": "v0.6.4"
   },
   {
-   "at": "2026-12-04T07:46:19Z",
+   "at": "2026-12-04T07:56:37Z",
    "kind": "released",
    "repo": "ARMOR-NODE-ELECTRICAL",
    "tag": "v0.6.5"
   },
   {
-   "at": "2026-12-04T07:46:19Z",
+   "at": "2026-12-04T07:56:37Z",
    "kind": "released",
    "repo": "ARMOR-NODE-HMI",
    "tag": "v0.5.6"
   },
   {
-   "at": "2026-12-04T07:46:19Z",
+   "at": "2026-12-04T07:56:37Z",
    "kind": "released",
    "repo": "ARMOR-NODE-RADAR",
    "tag": "v0.8.1.9"
   },
   {
-   "at": "2026-12-04T07:46:19Z",
+   "at": "2026-12-04T07:56:37Z",
    "kind": "released",
    "repo": "ARMOR-NODE-SOLAR",
    "tag": "v0.8.0.5"
   },
   {
-   "at": "2026-12-04T07:46:19Z",
+   "at": "2026-12-04T07:56:37Z",
    "kind": "released",
    "repo": "ARMOR-NODE-SOLAR-HMI",
    "tag": "v0.1.0"
   },
   {
-   "at": "2026-12-04T07:46:19Z",
+   "at": "2026-12-04T07:56:37Z",
    "kind": "released",
    "repo": "HYDRA-UMC-SUITE",
    "tag": "v0.8.1.1"
@@ -321,7 +321,7 @@
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 175
+  "gap_minutes": 185
  },
  "hygiene": {
   "allowed_missing": [],
@@ -411,7 +411,7 @@
    "key": "compute",
    "level": "warn",
    "p": {
-    "min": 20890
+    "min": 20824
    }
   }
  ],
@@ -438,9 +438,9 @@
    "HYDRA-UMC-STUDIO",
    "HYDRA-UMC-TWIN"
   ],
-  "none": 72,
+  "none": 71,
   "norelease": 2,
-  "unverifiable": 24,
+  "unverifiable": 25,
   "unverified": 0,
   "verified": 35
  },
@@ -707,7 +707,7 @@
    17314,
    44488,
    9498,
-   20890
+   20824
   ],
   "red": [
    3,
