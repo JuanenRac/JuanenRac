@@ -52,7 +52,6 @@
   "ARMOR-NODE-SOLAR": {
    "art": true,
    "at": "2026-12-04T21:50:10Z",
-   "checked": true,
    "exp": "2026-12-11T21:48:41Z",
    "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/47431683888",
    "wf": "firmware-build.yml"
@@ -165,7 +164,6 @@
   "HYDRA-UMC-ORCHESTRATOR": {
    "art": true,
    "at": "2026-11-27T19:54:30Z",
-   "checked": true,
    "exp": "2026-12-27T19:52:00Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-ORCHESTRATOR/actions/runs/46058973723",
    "wf": "binaries-build.yml"
@@ -243,7 +241,6 @@
   "HYDRA-UMC-TWIN": {
    "art": true,
    "at": "2026-11-27T18:32:32Z",
-   "checked": true,
    "exp": "2026-12-27T18:31:32Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-TWIN/actions/runs/46048917929",
    "wf": "binaries-build.yml"
@@ -279,7 +276,6 @@
   "URTC-COMMON": {
    "art": true,
    "at": "2026-12-04T19:34:04Z",
-   "checked": true,
    "exp": "2026-12-11T19:33:20Z",
    "url": "https://github.com/JuanenRac/URTC-COMMON/actions/runs/47409466995",
    "wf": "release-files-build.yml"
@@ -287,7 +283,6 @@
   "URTC-FLASHER": {
    "art": true,
    "at": "2026-12-04T19:59:00Z",
-   "checked": true,
    "exp": "2026-12-11T19:58:07Z",
    "url": "https://github.com/JuanenRac/URTC-FLASHER/actions/runs/47413234067",
    "wf": "exe-build.yml"
