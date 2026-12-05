@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-05T04:41:57Z",
+ "asof": "2026-12-05T07:47:51Z",
  "ci": {
   "checked": 788,
   "red": [],
@@ -8,14 +8,9 @@
  "compute": {
   "top": [
    {
-    "min24": 1297,
+    "min24": 1199,
     "min7": 1401,
     "repo": "HYDRA-UMC-DOCS"
-   },
-   {
-    "min24": 1101,
-    "min7": 1736,
-    "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
     "min24": 600,
@@ -23,23 +18,28 @@
     "repo": "EH3D-PHOENIX-PCB"
    },
    {
-    "min24": 294,
+    "min24": 419,
+    "min7": 1736,
+    "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
+   },
+   {
+    "min24": 246,
     "min7": 683,
     "repo": "URTC-DOCS"
    },
    {
-    "min24": 242,
-    "min7": 502,
-    "repo": "HYDRA-UMC-STUDIO"
+    "min24": 211,
+    "min7": 393,
+    "repo": "EH3D-PHOENIX-CAD"
    },
    {
-    "min24": 236,
-    "min7": 835,
-    "repo": "HYDRA-UMC-IOS-CONTROL"
+    "min24": 194,
+    "min7": 804,
+    "repo": "EH3D-SERVER"
    }
   ],
-  "total24": 9843,
-  "total7": 46854,
+  "total24": 5866,
+  "total7": 46810,
   "warn": false
  },
  "delivery": {
@@ -306,7 +306,7 @@
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 270
+  "gap_minutes": 190
  },
  "hygiene": {
   "allowed_missing": [],
@@ -664,7 +664,7 @@
    44488,
    9498,
    18579,
-   9843
+   5866
   ],
   "red": [
    5,

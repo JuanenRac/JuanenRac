@@ -22267,15 +22267,15 @@
   },
   {
    "actions": {
-    "fail": 123,
-    "min": 9843,
-    "ok": 2738,
-    "other": 24,
-    "runs": 2885
+    "fail": 75,
+    "min": 5866,
+    "ok": 1862,
+    "other": 21,
+    "runs": 1958
    },
    "areas": {
     "armor": {
-     "ci": 95,
+     "ci": 100,
      "docs": 100,
      "hardware": 35,
      "production": 57,
@@ -22882,7 +22882,7 @@
    "sentinel": {
     "cand": 1,
     "gaps": 2,
-    "min": 9843,
+    "min": 5866,
     "red": 0
    },
    "tests": {
