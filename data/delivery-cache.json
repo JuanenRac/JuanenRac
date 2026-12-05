@@ -9,9 +9,10 @@
   },
   "ARMOR-DEVOPS": {
    "art": true,
-   "at": "2026-12-02T00:30:48Z",
-   "exp": "2026-12-09T00:30:06Z",
-   "url": "https://github.com/JuanenRac/ARMOR-DEVOPS/actions/runs/46779379280",
+   "at": "2026-12-05T09:06:11Z",
+   "checked": true,
+   "exp": "2026-12-12T09:05:39Z",
+   "url": "https://github.com/JuanenRac/ARMOR-DEVOPS/actions/runs/47502418828",
    "wf": "package-build.yml"
   },
   "ARMOR-NETWORK": {
@@ -37,9 +38,10 @@
   },
   "ARMOR-NODE-HMI": {
    "art": true,
-   "at": "2026-12-04T05:40:33Z",
-   "exp": "2026-12-11T05:32:27Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-HMI/actions/runs/47273715193",
+   "at": "2026-12-05T09:14:50Z",
+   "checked": true,
+   "exp": "2026-12-12T09:11:55Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-HMI/actions/runs/47502523144",
    "wf": "firmware-build.yml"
   },
   "ARMOR-NODE-RADAR": {
@@ -51,16 +53,18 @@
   },
   "ARMOR-NODE-SOLAR": {
    "art": true,
-   "at": "2026-12-04T21:50:10Z",
-   "exp": "2026-12-11T21:48:41Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/47431683888",
+   "at": "2026-12-05T09:26:22Z",
+   "checked": true,
+   "exp": "2026-12-12T09:24:44Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/47503818177",
    "wf": "firmware-build.yml"
   },
   "ARMOR-SERVER": {
    "art": true,
-   "at": "2026-12-04T13:06:15Z",
-   "exp": "2026-12-11T13:04:36Z",
-   "url": "https://github.com/JuanenRac/ARMOR-SERVER/actions/runs/47339898701",
+   "at": "2026-12-05T09:02:53Z",
+   "checked": true,
+   "exp": "2026-12-12T09:01:59Z",
+   "url": "https://github.com/JuanenRac/ARMOR-SERVER/actions/runs/47502088009",
    "wf": "package-build.yml"
   },
   "ARMOR-SERVER-AI": {
@@ -72,9 +76,10 @@
   },
   "ARMOR-STUDIO": {
    "art": true,
-   "at": "2026-12-04T15:14:59Z",
-   "exp": "2026-12-11T15:14:13Z",
-   "url": "https://github.com/JuanenRac/ARMOR-STUDIO/actions/runs/47362481843",
+   "at": "2026-12-05T09:03:58Z",
+   "checked": true,
+   "exp": "2026-12-12T09:03:04Z",
+   "url": "https://github.com/JuanenRac/ARMOR-STUDIO/actions/runs/47502152646",
    "wf": "package-build.yml"
   },
   "ARMOR-VOICE-AI": {
@@ -169,9 +174,10 @@
    "wf": "binaries-build.yml"
   },
   "HYDRA-UMC-OS": {
-   "art": true,
+   "art": false,
    "at": "2026-11-05T11:04:22Z",
-   "exp": "2026-12-05T11:04:15Z",
+   "checked": true,
+   "exp": "",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-OS/actions/runs/42015723936",
    "wf": "package-build.yml"
   },
@@ -213,7 +219,8 @@
   "HYDRA-UMC-STUDIO-KIT": {
    "art": true,
    "at": "2026-11-28T09:53:35Z",
-   "exp": "2026-12-05T09:47:14Z",
+   "checked": true,
+   "exp": "2026-12-28T09:48:23Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-STUDIO-KIT/actions/runs/46131801043",
    "wf": "dist-build.yml"
   },
@@ -296,9 +303,10 @@
   },
   "URTC-TESTER": {
    "art": true,
-   "at": "2026-12-03T20:25:13Z",
-   "exp": "2026-12-10T20:22:57Z",
-   "url": "https://github.com/JuanenRac/URTC-TESTER/actions/runs/47194698653",
+   "at": "2026-12-05T09:05:22Z",
+   "checked": true,
+   "exp": "2026-12-12T09:04:29Z",
+   "url": "https://github.com/JuanenRac/URTC-TESTER/actions/runs/47502081019",
    "wf": "exe-build.yml"
   },
   "URTC-UPDATER": {
@@ -334,8 +342,8 @@
    }
   },
   "ARMOR-DEVOPS": {
-   "fp": "75f34e25f34cfbeb",
-   "on": "2026-12-02",
+   "fp": "ea257177e342dacd",
+   "on": "2026-12-05",
    "r": {
     "ak": 1,
     "an": 1,
@@ -370,8 +378,8 @@
    }
   },
   "ARMOR-NODE-HMI": {
-   "fp": "e0e8b3b5d0d4bada",
-   "on": "2026-12-04",
+   "fp": "5ac8123a2f2be66a",
+   "on": "2026-12-05",
    "r": {
     "ak": 3,
     "an": 3,
@@ -388,8 +396,8 @@
    }
   },
   "ARMOR-NODE-SOLAR": {
-   "fp": "cb5104d2f1acf6f9",
-   "on": "2026-12-04",
+   "fp": "b449aa65e5d957ca",
+   "on": "2026-12-05",
    "r": {
     "ak": 3,
     "an": 3,
@@ -397,8 +405,8 @@
    }
   },
   "ARMOR-NODE-SOLAR-HMI": {
-   "fp": "6f44342316da880f",
-   "on": "2026-12-04",
+   "fp": "f10da6bb3b145107",
+   "on": "2026-12-05",
    "r": {
     "ak": 0,
     "an": 3,
@@ -406,8 +414,8 @@
    }
   },
   "ARMOR-SERVER": {
-   "fp": "45cdeab4d2a72783",
-   "on": "2026-12-04",
+   "fp": "1561a9014afc93ef",
+   "on": "2026-12-05",
    "r": {
     "ak": 1,
     "an": 1,
@@ -424,8 +432,8 @@
    }
   },
   "ARMOR-STUDIO": {
-   "fp": "f90ae456d2adbd31",
-   "on": "2026-12-04",
+   "fp": "c9a9adcd1e04558b",
+   "on": "2026-12-05",
    "r": {
     "ak": 1,
     "an": 1,
@@ -820,8 +828,8 @@
    }
   },
   "URTC-TESTER": {
-   "fp": "b4e0c84fc4f0075f",
-   "on": "2026-12-04",
+   "fp": "f1cabae337f1012d",
+   "on": "2026-12-05",
    "r": {
     "ak": 1,
     "an": 1,
@@ -850,7 +858,7 @@
  "schema": 1,
  "signatures": {
   "ARMOR-DEVOPS": {
-   "fp": "75f34e25f34cfbeb",
+   "fp": "ea257177e342dacd",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -912,7 +920,7 @@
    }
   },
   "ARMOR-NODE-HMI": {
-   "fp": "e0e8b3b5d0d4bada",
+   "fp": "5ac8123a2f2be66a",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -942,7 +950,7 @@
    }
   },
   "ARMOR-NODE-SOLAR": {
-   "fp": "cb5104d2f1acf6f9",
+   "fp": "b449aa65e5d957ca",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -957,7 +965,7 @@
    }
   },
   "ARMOR-NODE-SOLAR-HMI": {
-   "fp": "6f44342316da880f",
+   "fp": "f10da6bb3b145107",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -971,7 +979,7 @@
    }
   },
   "ARMOR-SERVER": {
-   "fp": "45cdeab4d2a72783",
+   "fp": "1561a9014afc93ef",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1003,7 +1011,7 @@
    }
   },
   "ARMOR-STUDIO": {
-   "fp": "f90ae456d2adbd31",
+   "fp": "c9a9adcd1e04558b",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1714,7 +1722,7 @@
    }
   },
   "URTC-TESTER": {
-   "fp": "b4e0c84fc4f0075f",
+   "fp": "f1cabae337f1012d",
    "r": {
     "bad": 0,
     "ho": 0,
