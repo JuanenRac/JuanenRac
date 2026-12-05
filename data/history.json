@@ -22267,11 +22267,11 @@
   },
   {
    "actions": {
-    "fail": 129,
-    "min": 18356,
-    "ok": 3331,
-    "other": 28,
-    "runs": 3488
+    "fail": 123,
+    "min": 9843,
+    "ok": 2738,
+    "other": 24,
+    "runs": 2885
    },
    "areas": {
     "armor": {
@@ -22882,8 +22882,8 @@
    "sentinel": {
     "cand": 1,
     "gaps": 2,
-    "min": 18356,
-    "red": 2
+    "min": 9843,
+    "red": 0
    },
    "tests": {
     "ARMOR-ANDROID-CONTROL": 658,

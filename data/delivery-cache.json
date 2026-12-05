@@ -101,14 +101,16 @@
   "EH3D-NODE-BUNGARD": {
    "art": true,
    "at": "2026-11-28T03:44:42Z",
-   "exp": "2026-12-05T03:43:46Z",
+   "checked": true,
+   "exp": "2026-12-28T03:44:06Z",
    "url": "https://github.com/JuanenRac/EH3D-NODE-BUNGARD/actions/runs/46104033364",
    "wf": "firmware-build.yml"
   },
   "EH3D-NODE-BUNGARD-AUX": {
    "art": true,
    "at": "2026-11-28T03:51:34Z",
-   "exp": "2026-12-05T03:50:32Z",
+   "checked": true,
+   "exp": "2026-12-28T03:51:03Z",
    "url": "https://github.com/JuanenRac/EH3D-NODE-BUNGARD-AUX/actions/runs/46104531592",
    "wf": "firmware-build.yml"
   },
@@ -143,7 +145,8 @@
   "HYDRA-UMC-HIL-BRIDGE": {
    "art": true,
    "at": "2026-11-28T00:53:01Z",
-   "exp": "2026-12-05T00:51:00Z",
+   "checked": true,
+   "exp": "2026-12-28T00:52:24Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-HIL-BRIDGE/actions/runs/46089728264",
    "wf": "binaries-build.yml"
   },
@@ -185,14 +188,16 @@
   "HYDRA-UMC-PATH-PLANNER-3D": {
    "art": true,
    "at": "2026-11-28T00:53:32Z",
-   "exp": "2026-12-05T00:52:22Z",
+   "checked": true,
+   "exp": "2026-12-28T00:53:06Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-PATH-PLANNER-3D/actions/runs/46089731420",
    "wf": "binaries-build.yml"
   },
   "HYDRA-UMC-PHYSICS-REPLICA": {
    "art": true,
    "at": "2026-11-28T00:52:31Z",
-   "exp": "2026-12-05T00:50:14Z",
+   "checked": true,
+   "exp": "2026-12-28T00:50:51Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-PHYSICS-REPLICA/actions/runs/46089724647",
    "wf": "binaries-build.yml"
   },
