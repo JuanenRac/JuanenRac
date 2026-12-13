@@ -52,9 +52,6 @@ on:
         default: true
         type: boolean
 
-  schedule:
-    - cron: "0 6 * * 1"
-
 permissions: {}
 
 concurrency:

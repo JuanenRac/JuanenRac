@@ -4,6 +4,8 @@ All notable changes to this profile repository are documented here.
 
 ## [Unreleased]
 
+- **No workflow of this repository starts by itself any more:** the timers (the dashboard twice an hour, the refresh keeper every fifteen minutes, the code counter, the CI watch, the health matrix, the link check, the release digest, the roadmap seeding and the label sync) and the notices that other repositories sent to rebuild the dashboard are removed. GitHub Actions works on this repository's own software when it changes, or when a person starts a task.
+
 ## [0.0.2] - Dashboard parity across all five groups, Sentinel supply chain and delivery cards, updater pins
 
 - **ARMOR-NODE-SOLAR-HMI in the catalogue:** the solar touch screen is listed in the project table of the eight READMEs, with its description in the eight languages from the single descriptions file, and named in the architecture text; its roadmap card says that the firmware compiles and has never run on a board.

@@ -13,8 +13,6 @@
 name: Ecosystem release digest
 
 on:
-  schedule:
-    - cron: "23 18 * * 0"
   workflow_dispatch:
     inputs:
       days:

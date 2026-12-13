@@ -16,9 +16,6 @@
 name: Keep the dashboard current
 
 on:
-  schedule:
-    # Off the busy minutes (:00, :15, :30, :45), four looks an hour: if GitHub drops one, the next is fifteen minutes later.
-    - cron: "6,21,36,51 * * * *"
   workflow_dispatch:
 
 # One look at a time; a look that finds another one running just ends.

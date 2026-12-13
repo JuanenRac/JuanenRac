@@ -281,8 +281,8 @@ class WorkflowTests(unittest.TestCase):
         cls.text = (ROOT / ".github" / "workflows" / "build-dashboard.yml").read_text(encoding="utf-8")
         cls.gate = cls.text.split("\n  gate:\n", 1)[1].split("\n  build:\n", 1)[0]
 
-    def test_the_event_is_accepted_and_goes_through_the_gate(self):
-        self.assertIn("      - ecosystem_build_finished\n", self.text)
+    def test_no_other_repository_can_start_it_and_the_gate_stays(self):
+        self.assertNotIn("\n  repository_dispatch:", self.text)
         self.assertIn("    needs: gate\n    if: needs.gate.outputs.go == 'true'\n", self.text)
 
     def test_the_gate_is_read_only_and_uses_no_secret_and_no_third_party_action(self):

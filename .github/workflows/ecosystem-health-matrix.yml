@@ -15,8 +15,6 @@
 name: Ecosystem health matrix
 
 on:
-  schedule:
-    - cron: "11 6 * * 3"
   workflow_dispatch:
     inputs:
       dry_run:

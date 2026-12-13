@@ -96,10 +96,12 @@ class BuildDashboardTests(unittest.TestCase):
     def triggers(self) -> str:
         return self.text.split("\npermissions:", 1)[0]
 
-    def test_it_runs_on_pull_requests_and_still_on_main_schedule_and_dispatch(self):
+    def test_it_runs_on_changes_and_by_hand_only(self):
         triggers = self.triggers()
-        for trigger in ("pull_request:", "push:", "schedule:", "workflow_dispatch:", "repository_dispatch:"):
+        for trigger in ("pull_request:", "push:", "workflow_dispatch:"):
             self.assertIn(f"\n  {trigger}", triggers)
+        for trigger in ("schedule:", "repository_dispatch:", "workflow_run:"):
+            self.assertNotIn(f"\n  {trigger}", triggers)
 
     def test_two_jobs_and_only_the_publishing_one_writes(self):
         self.assertEqual(list(self.jobs), ["gate", "build", "publish"])
@@ -150,12 +152,9 @@ class CadenceTests(unittest.TestCase):
         self.assertIn("queue: ${{ steps.decide.outputs.queue }}", self.build)
         self.assertIn("DASHBOARD_BUILD_QUEUE_SECONDS: ${{ needs.gate.outputs.queue }}", self.build)
 
-    def test_the_keeper_looks_at_least_every_fifteen_minutes_off_the_busy_minutes(self):
-        match = re.search(r'cron: "([\d,]+) \* \* \* \*"', self.keeper)
-        self.assertIsNotNone(match)
-        minutes = [int(m) for m in match.group(1).split(",")]
-        self.assertTrue(all(b - a <= 15 for a, b in zip(minutes, minutes[1:] + [minutes[0] + 60])), minutes)
-        self.assertFalse(set(minutes) & {0, 15, 30, 45})
+    def test_no_workflow_of_this_repository_runs_on_a_timer(self):
+        for path in FILES:
+            self.assertNotRegex(path.read_text(encoding="utf-8"), r"(?m)^  schedule:", path.name)
 
     def test_the_keeper_only_dispatches_the_build_and_writes_nothing_else(self):
         self.assertEqual(self.keeper.count("gh workflow run"), 2)

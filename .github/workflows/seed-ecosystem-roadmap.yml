@@ -8,8 +8,6 @@ name: Seed HYDRA-UMC Roadmap
 # Runs by hand for one board, and every day for all four. The daily run applies the definitions that are on main
 # (it creates the missing cards and touches only the cards the definitions list), so the boards keep up with them.
 on:
-  schedule:
-    - cron: '17 4 * * *'
   workflow_dispatch:
     inputs:
       roadmap:

@@ -293,9 +293,9 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("--reconcile-status", text)
         self.assertIn("tools/roadmap_defs.py", text)
 
-    def test_the_workflow_runs_every_day_for_the_four_boards_with_named_jobs(self):
+    def test_the_workflow_runs_by_hand_for_the_four_boards_with_named_jobs(self):
         text = (ROOT / ".github" / "workflows" / "seed-ecosystem-roadmap.yml").read_text(encoding="utf-8")
-        self.assertRegex(text, r"(?m)^  schedule:\n    - cron: '\d+ \d+ \* \* \*'")
+        self.assertNotRegex(text, r"(?m)^  schedule:")
         self.assertIn("workflow_dispatch:", text)
         self.assertIn('boards=["hydra-umc","urtc","armor","eh3d"]', text)
         self.assertIn("name: Seed ${{ matrix.board }}", text)

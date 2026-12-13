@@ -62,10 +62,9 @@ class Chain(unittest.TestCase):
     build = (ROOT / ".github" / "workflows" / "build-dashboard.yml").read_text(encoding="utf-8")
     count = (ROOT / ".github" / "workflows" / "code-stats.yml").read_text(encoding="utf-8")
 
-    def test_the_dashboard_follows_the_counter(self):
-        self.assertIn("workflow_run:", self.build)
-        self.assertIn('- "Count the code of the ecosystems"', self.build)
-        self.assertIn("completed", self.build.split("workflow_run:", 1)[1][:200])
+    def test_neither_one_starts_by_itself(self):
+        self.assertNotIn("\n  workflow_run:", self.build)
+        self.assertNotIn("\n  schedule:", self.count)
         self.assertIn("name: Count the code of the ecosystems", self.count)
 
     def test_no_loop(self):

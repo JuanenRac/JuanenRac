@@ -60,28 +60,6 @@ name: Build ecosystem status dashboard
 on:
   workflow_dispatch:
 
-  # Immediate refresh requested by a project after a push to its main branch.
-  # Payload data is informational only: the generator still discovers and
-  # validates every public manifest itself before publishing the dashboard.
-  repository_dispatch:
-    types:
-      - ecosystem_project_updated
-      # A build of a repository of the ecosystem has ended (sent by that repository's own dashboard-dispatch.yml, see docs/DASHBOARD_UPDATES.md).
-      # The "gate" job lets it through only for a repository of this owner and not more often than the minimum interval, so a busy day of builds cannot
-      # chain regenerations.
-      - ecosystem_build_finished
-
-  # The code counter (code-stats.yml) commits data/code-stats.json and data/scripts-stats.json with the token of its own workflow, which does not start a push run.
-  # The dashboard is therefore rebuilt when the counter has finished, so the Code, Changelog and Scripts tabs never go out without the figures it just wrote.
-  # No loop: the counter runs on a schedule or by hand only, and nothing here starts it.
-  # Reviewed and accepted for the workflow_run rule of the analyzer: the triggering run belongs to this repository and never runs on a pull request, no job checks out or
-  # executes code of that run (the checkout is the default branch), nothing of its payload is used as data, and only the "publish" job writes (contents: write).
-  workflow_run: # zizmor: ignore[dangerous-triggers] trusted same-repository run, no checkout or data taken from it
-    workflows:
-      - "Count the code of the ecosystems"
-    types:
-      - completed
-
   push:
     branches:
       - main
@@ -114,22 +92,6 @@ on:
       - "code-stats-config.json"
       - "docs/evidence-schema.json"
       - ".github/workflows/build-dashboard.yml"
-
-  schedule:
-    # Safety-net discovery twice an hour: a newly pushed manifest repository
-    # appears without editing this repository or maintaining a project list.
-    # The push-triggered refresh (repository_dispatch from each project's own
-    # dashboard-dispatch.yml, which needs the ECOSYSTEM_DASHBOARD_DISPATCH_TOKEN
-    # secret) is the real, immediate path, so the schedule only has to catch
-    # what a dispatch missed. Two slots an hour instead of three: GitHub skips
-    # some scheduled runs when busy (a single hourly slot once went hours
-    # without running), but three regenerations an hour mostly produced
-    # back-to-back bot commits for the same change.
-    #
-    # GitHub drops scheduled runs when it is busy, and one run is serialized behind the one before it, so the schedule alone left the central panel
-    # (its sentinel file) an hour or two behind more than once. dashboard-keeper.yml now looks every fifteen minutes and starts a build by dispatch
-    # when none is running or waiting and the last one is more than twenty-five minutes old.
-    - cron: "17,47 * * * *"
 
 # Prevent two dashboard builds from modifying main at the same time. A pull request
 # has a group of its own, so it can neither wait for nor replace a publishing run.

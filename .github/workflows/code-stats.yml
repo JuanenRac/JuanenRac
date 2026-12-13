@@ -24,9 +24,6 @@ name: Count the code of the ecosystems
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "37 3 * * *"
-
 concurrency:
   group: code-stats
   cancel-in-progress: false
