@@ -10,7 +10,6 @@
   "ARMOR-DEVOPS": {
    "art": true,
    "at": "2026-12-14T04:06:28Z",
-   "checked": true,
    "exp": "2026-12-21T04:05:55Z",
    "url": "https://github.com/JuanenRac/ARMOR-DEVOPS/actions/runs/49209835270",
    "wf": "package-build.yml"
@@ -18,7 +17,6 @@
   "ARMOR-NETWORK": {
    "art": true,
    "at": "2026-12-14T03:54:09Z",
-   "checked": true,
    "exp": "2026-12-21T03:53:17Z",
    "url": "https://github.com/JuanenRac/ARMOR-NETWORK/actions/runs/49208379638",
    "wf": "package-build.yml"
@@ -26,7 +24,6 @@
   "ARMOR-NODE-ALARM": {
    "art": true,
    "at": "2026-12-14T04:26:21Z",
-   "checked": true,
    "exp": "2026-12-21T04:25:01Z",
    "url": "https://github.com/JuanenRac/ARMOR-NODE-ALARM/actions/runs/49211777751",
    "wf": "firmware-build.yml"
@@ -34,7 +31,6 @@
   "ARMOR-NODE-ELECTRICAL": {
    "art": true,
    "at": "2026-12-14T04:42:06Z",
-   "checked": true,
    "exp": "2026-12-21T04:25:12Z",
    "url": "https://github.com/JuanenRac/ARMOR-NODE-ELECTRICAL/actions/runs/49211782523",
    "wf": "firmware-build.yml"
@@ -42,7 +38,6 @@
   "ARMOR-NODE-HMI": {
    "art": true,
    "at": "2026-12-14T09:45:59Z",
-   "checked": true,
    "exp": "2026-12-21T09:44:46Z",
    "url": "https://github.com/JuanenRac/ARMOR-NODE-HMI/actions/runs/49256511164",
    "wf": "firmware-build.yml"
@@ -50,7 +45,6 @@
   "ARMOR-NODE-RADAR": {
    "art": true,
    "at": "2026-12-14T04:55:09Z",
-   "checked": true,
    "exp": "2026-12-21T04:54:03Z",
    "url": "https://github.com/JuanenRac/ARMOR-NODE-RADAR/actions/runs/49215071831",
    "wf": "firmware-build.yml"
@@ -58,7 +52,6 @@
   "ARMOR-NODE-SOLAR": {
    "art": true,
    "at": "2026-12-14T09:45:05Z",
-   "checked": true,
    "exp": "2026-12-21T09:43:39Z",
    "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/49256517474",
    "wf": "firmware-build.yml"
@@ -73,7 +66,6 @@
   "ARMOR-SERVER-AI": {
    "art": true,
    "at": "2026-12-14T03:53:53Z",
-   "checked": true,
    "exp": "2026-12-21T03:53:17Z",
    "url": "https://github.com/JuanenRac/ARMOR-SERVER-AI/actions/runs/49208384019",
    "wf": "package-build.yml"
@@ -88,7 +80,6 @@
   "ARMOR-VOICE-AI": {
    "art": true,
    "at": "2026-12-14T04:06:45Z",
-   "checked": true,
    "exp": "2026-12-21T04:06:06Z",
    "url": "https://github.com/JuanenRac/ARMOR-VOICE-AI/actions/runs/49209839950",
    "wf": "package-build.yml"
@@ -96,7 +87,6 @@
   "ARMOR-WATCH": {
    "art": true,
    "at": "2026-12-14T10:37:57Z",
-   "checked": true,
    "exp": "2026-12-21T10:36:43Z",
    "url": "https://github.com/JuanenRac/ARMOR-WATCH/actions/runs/49266345112",
    "wf": "apk-build.yml"
@@ -125,7 +115,6 @@
   "EH3D-NODE-BUNGARD-HMI": {
    "art": true,
    "at": "2026-12-14T13:38:55Z",
-   "checked": true,
    "exp": "2026-12-21T13:38:03Z",
    "url": "https://github.com/JuanenRac/EH3D-NODE-BUNGARD-HMI/actions/runs/49298464538",
    "wf": "firmware-build.yml"
@@ -133,7 +122,6 @@
   "EH3D-NODE-HMI-GUI": {
    "art": true,
    "at": "2026-12-14T13:32:34Z",
-   "checked": true,
    "exp": "2026-12-21T13:31:45Z",
    "url": "https://github.com/JuanenRac/EH3D-NODE-HMI-GUI/actions/runs/49297223778",
    "wf": "firmware-build.yml"
@@ -148,7 +136,6 @@
   "HYDRA-UMC-ANDROID-CONTROL": {
    "art": true,
    "at": "2026-12-14T16:42:28Z",
-   "checked": true,
    "exp": "2026-12-21T16:41:45Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-ANDROID-CONTROL/actions/runs/49336855495",
    "wf": "binaries-build.yml"
@@ -163,7 +150,6 @@
   "HYDRA-UMC-JOB-DISPATCHER": {
    "art": true,
    "at": "2026-12-14T17:00:24Z",
-   "checked": true,
    "exp": "2026-12-21T16:59:35Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-JOB-DISPATCHER/actions/runs/49341741886",
    "wf": "binaries-build.yml"
@@ -171,7 +157,6 @@
   "HYDRA-UMC-NODE-HEALING": {
    "art": true,
    "at": "2026-12-14T17:05:40Z",
-   "checked": true,
    "exp": "2026-12-21T17:04:55Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-NODE-HEALING/actions/runs/49342924448",
    "wf": "binaries-build.yml"
@@ -179,7 +164,6 @@
   "HYDRA-UMC-ORCHESTRATOR": {
    "art": true,
    "at": "2026-12-14T17:10:35Z",
-   "checked": true,
    "exp": "2026-12-21T17:09:47Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-ORCHESTRATOR/actions/runs/49343882107",
    "wf": "binaries-build.yml"
@@ -202,7 +186,6 @@
   "HYDRA-UMC-PATH-PLANNER-3D": {
    "art": true,
    "at": "2026-12-14T17:14:12Z",
-   "checked": true,
    "exp": "2026-12-21T17:13:31Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-PATH-PLANNER-3D/actions/runs/49344814061",
    "wf": "binaries-build.yml"
@@ -210,7 +193,6 @@
   "HYDRA-UMC-PHYSICS-REPLICA": {
    "art": true,
    "at": "2026-12-14T17:18:34Z",
-   "checked": true,
    "exp": "2026-12-21T17:17:52Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-PHYSICS-REPLICA/actions/runs/49345762643",
    "wf": "binaries-build.yml"
@@ -218,7 +200,6 @@
   "HYDRA-UMC-SERVER": {
    "art": true,
    "at": "2026-12-14T15:30:22Z",
-   "checked": true,
    "exp": "2026-12-21T15:29:23Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-SERVER/actions/runs/49322190774",
    "wf": "dist-build.yml"
@@ -226,7 +207,6 @@
   "HYDRA-UMC-STUDIO": {
    "art": true,
    "at": "2026-12-14T16:09:08Z",
-   "checked": true,
    "exp": "2026-12-21T16:08:08Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-STUDIO/actions/runs/49330553667",
    "wf": "dist-build.yml"
@@ -241,7 +221,6 @@
   "HYDRA-UMC-SUITE": {
    "art": true,
    "at": "2026-12-14T16:28:25Z",
-   "checked": true,
    "exp": "2026-12-21T16:23:40Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-SUITE/actions/runs/49333095973",
    "wf": "exe-build.yml"
@@ -249,7 +228,6 @@
   "HYDRA-UMC-SWARM-SYNC": {
    "art": true,
    "at": "2026-12-14T17:24:20Z",
-   "checked": true,
    "exp": "2026-12-21T17:23:20Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-SWARM-SYNC/actions/runs/49346673231",
    "wf": "binaries-build.yml"
@@ -264,7 +242,6 @@
   "HYDRA-UMC-TWIN": {
    "art": true,
    "at": "2026-12-14T17:30:01Z",
-   "checked": true,
    "exp": "2026-12-21T17:29:14Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-TWIN/actions/runs/49348027866",
    "wf": "binaries-build.yml"
@@ -279,7 +256,6 @@
   "HYDRA-UMC-WATCH": {
    "art": true,
    "at": "2026-12-14T15:49:32Z",
-   "checked": true,
    "exp": "2026-12-21T15:48:53Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-WATCH/actions/runs/49325878946",
    "wf": "binaries-build.yml"
@@ -302,7 +278,6 @@
   "URTC-COMMON": {
    "art": true,
    "at": "2026-12-14T11:19:01Z",
-   "checked": true,
    "exp": "2026-12-21T11:18:04Z",
    "url": "https://github.com/JuanenRac/URTC-COMMON/actions/runs/49273936447",
    "wf": "release-files-build.yml"
@@ -310,7 +285,6 @@
   "URTC-FLASHER": {
    "art": true,
    "at": "2026-12-14T14:05:22Z",
-   "checked": true,
    "exp": "2026-12-21T14:04:31Z",
    "url": "https://github.com/JuanenRac/URTC-FLASHER/actions/runs/49303790861",
    "wf": "exe-build.yml"
@@ -318,7 +292,6 @@
   "URTC-SMART-RACK": {
    "art": true,
    "at": "2026-12-14T11:19:51Z",
-   "checked": true,
    "exp": "2026-12-21T11:18:58Z",
    "url": "https://github.com/JuanenRac/URTC-SMART-RACK/actions/runs/49273943528",
    "wf": "firmware-build.yml"
@@ -326,7 +299,6 @@
   "URTC-TESTER": {
    "art": true,
    "at": "2026-12-14T14:18:57Z",
-   "checked": true,
    "exp": "2026-12-21T14:17:42Z",
    "url": "https://github.com/JuanenRac/URTC-TESTER/actions/runs/49306463252",
    "wf": "exe-build.yml"
@@ -334,7 +306,6 @@
   "URTC-UPDATER": {
    "art": true,
    "at": "2026-12-14T14:32:45Z",
-   "checked": true,
    "exp": "2026-12-21T14:31:58Z",
    "url": "https://github.com/JuanenRac/URTC-UPDATER/actions/runs/49309932747",
    "wf": "package-build.yml"
@@ -342,7 +313,6 @@
   "URTC-VISION-TOOL": {
    "art": true,
    "at": "2026-12-14T13:36:28Z",
-   "checked": true,
    "exp": "2026-12-21T13:35:44Z",
    "url": "https://github.com/JuanenRac/URTC-VISION-TOOL/actions/runs/49298489255",
    "wf": "firmware-build.yml"
@@ -831,6 +801,51 @@
    "r": {
     "ak": 2,
     "an": 2,
+    "at": "present"
+   }
+  },
+  "URTC-FLASHER": {
+   "fp": "6fdca2ec8edca617",
+   "on": "2026-12-15",
+   "r": {
+    "ak": 1,
+    "an": 1,
+    "at": "present"
+   }
+  },
+  "URTC-SMART-RACK": {
+   "fp": "e9fdb8ab916ab799",
+   "on": "2026-12-15",
+   "r": {
+    "ak": 1,
+    "an": 1,
+    "at": "present"
+   }
+  },
+  "URTC-TESTER": {
+   "fp": "ce95a90834986151",
+   "on": "2026-12-15",
+   "r": {
+    "ak": 1,
+    "an": 1,
+    "at": "present"
+   }
+  },
+  "URTC-UPDATER": {
+   "fp": "f696056059be4a3c",
+   "on": "2026-12-15",
+   "r": {
+    "ak": 3,
+    "an": 3,
+    "at": "present"
+   }
+  },
+  "URTC-VISION-TOOL": {
+   "fp": "2986f76e5f4e0c0f",
+   "on": "2026-12-15",
+   "r": {
+    "ak": 1,
+    "an": 1,
     "at": "present"
    }
   }
