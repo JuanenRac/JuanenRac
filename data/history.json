@@ -26032,15 +26032,15 @@
   },
   {
    "actions": {
-    "fail": 91,
-    "min": 6847,
-    "ok": 1752,
-    "other": 82,
-    "runs": 1925
+    "fail": 54,
+    "min": 7446,
+    "ok": 1876,
+    "other": 19,
+    "runs": 1949
    },
    "areas": {
     "armor": {
-     "ci": 100,
+     "ci": 95,
      "docs": 100,
      "hardware": 35,
      "production": 57,
@@ -26050,7 +26050,7 @@
      "tests": 100
     },
     "eh3d": {
-     "ci": 95,
+     "ci": 98,
      "docs": 100,
      "hardware": 0,
      "production": 0,
@@ -26060,7 +26060,7 @@
      "tests": 90
     },
     "electro-hobby-3d": {
-     "ci": 75,
+     "ci": 100,
      "docs": 100,
      "hardware": 100,
      "production": 0,
@@ -26094,7 +26094,7 @@
    "progress": {
     "armor": 69,
     "eh3d": 50,
-    "electro-hobby-3d": 47,
+    "electro-hobby-3d": 49,
     "hydra-umc": 60,
     "urtc": 57
    },
@@ -26149,7 +26149,7 @@
     ],
     "ARMOR-NODE-SOLAR-HMI": [
      1,
-     "0.2.8"
+     "0.2.9"
     ],
     "ARMOR-SERVER": [
      2,
@@ -26309,7 +26309,7 @@
     ],
     "EH3D-ROUTEPRO": [
      1,
-     "0.2.6"
+     "0.2.7"
     ],
     "EH3D-SERVER": [
      1,
@@ -26646,9 +26646,9 @@
    },
    "sentinel": {
     "cand": 23,
-    "gaps": 90,
-    "min": 6847,
-    "red": 34
+    "gaps": 2,
+    "min": 7446,
+    "red": 16
    },
    "tests": {
     "ARMOR-ANDROID-CONTROL": 744,
