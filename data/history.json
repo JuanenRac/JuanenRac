@@ -26785,11 +26785,11 @@
   },
   {
    "actions": {
-    "fail": 102,
-    "min": 9524,
-    "ok": 3130,
-    "other": 52,
-    "runs": 3284
+    "fail": 77,
+    "min": 4460,
+    "ok": 1949,
+    "other": 15,
+    "runs": 2041
    },
    "areas": {
     "armor": {
@@ -26817,13 +26817,13 @@
      "docs": 100,
      "hardware": 100,
      "production": 0,
-     "releases": 75,
+     "releases": 100,
      "simulation": 50,
      "software": 50,
      "tests": 75
     },
     "hydra-umc": {
-     "ci": 98,
+     "ci": 100,
      "docs": 100,
      "hardware": 13,
      "production": 8,
@@ -26847,7 +26847,7 @@
    "progress": {
     "armor": 69,
     "eh3d": 50,
-    "electro-hobby-3d": 49,
+    "electro-hobby-3d": 50,
     "hydra-umc": 60,
     "urtc": 57
    },
@@ -26862,7 +26862,7 @@
     ],
     "ARMOR-DEVOPS": [
      2,
-     "0.8.0.4"
+     "0.8.0.5"
     ],
     "ARMOR-DOCS": [
      2,
@@ -26902,7 +26902,7 @@
     ],
     "ARMOR-NODE-SOLAR-HMI": [
      1,
-     "0.3.1"
+     "0.3.2"
     ],
     "ARMOR-SERVER": [
      2,
@@ -26978,7 +26978,7 @@
     ],
     "EH3D-DOCS": [
      1,
-     "0.1.8"
+     "0.1.9"
     ],
     "EH3D-DRILLPRO": [
      1,
@@ -26990,7 +26990,7 @@
     ],
     "EH3D-HYDRA-BRIDGE": [
      0,
-     "0.0.4"
+     "0.0.5"
     ],
     "EH3D-IOS-CONTROL": [
      0,
@@ -27106,7 +27106,7 @@
     ],
     "HYDRA-UMC": [
      0,
-     "0.3.5"
+     "0.3.6"
     ],
     "HYDRA-UMC-ANDROID-CONTROL": [
      1,
@@ -27358,7 +27358,7 @@
     ],
     "URTC-COMMON": [
      1,
-     "0.3.6"
+     "0.3.7"
     ],
     "URTC-DEVTOOLS": [
      0,
@@ -27398,16 +27398,16 @@
     ]
    },
    "sentinel": {
-    "cand": 0,
-    "gaps": 2,
-    "min": 9524,
-    "red": 3
+    "cand": 5,
+    "gaps": 104,
+    "min": 4460,
+    "red": 4
    },
    "tests": {
-    "ARMOR-ANDROID-CONTROL": 744,
-    "ARMOR-COMMON": 786,
+    "ARMOR-ANDROID-CONTROL": 748,
+    "ARMOR-COMMON": 792,
     "ARMOR-DEVOPS": 671,
-    "ARMOR-DOCS": 574,
+    "ARMOR-DOCS": 576,
     "ARMOR-HARDWARE": 129,
     "ARMOR-IOS-CONTROL": 630,
     "ARMOR-NETWORK": 376,
@@ -27415,7 +27415,7 @@
     "ARMOR-NODE-ELECTRICAL": 44,
     "ARMOR-NODE-HMI": 72,
     "ARMOR-NODE-RADAR": 39,
-    "ARMOR-NODE-SOLAR": 90,
+    "ARMOR-NODE-SOLAR": 93,
     "ARMOR-SERVER": 1491,
     "ARMOR-SERVER-AI": 246,
     "ARMOR-SIMULATOR": 457,
@@ -27521,17 +27521,17 @@
     "HYDRA-UMC-VLA-ENGINE": 507,
     "HYDRA-UMC-VOICE-UI": 633,
     "HYDRA-UMC-WATCH": 224,
-    "TOOLS-GITHUB-ACTIONS-MONITOR": 6980,
+    "TOOLS-GITHUB-ACTIONS-MONITOR": 6995,
     "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID": 153,
-    "URTC": 334,
-    "URTC-COMMON": 3701,
-    "URTC-DEVTOOLS": 180,
-    "URTC-DOCS": 297,
-    "URTC-FLASHER": 1041,
-    "URTC-GATEWAY": 472,
+    "URTC": 345,
+    "URTC-COMMON": 3702,
+    "URTC-DEVTOOLS": 183,
+    "URTC-DOCS": 304,
+    "URTC-FLASHER": 1044,
+    "URTC-GATEWAY": 475,
     "URTC-SMART-RACK": 811,
-    "URTC-TESTER": 1244,
-    "URTC-UPDATER": 950,
+    "URTC-TESTER": 1247,
+    "URTC-UPDATER": 953,
     "URTC-VISION-TOOL": 294,
     "URTC-WEB-STUDIO": 1892
    }
