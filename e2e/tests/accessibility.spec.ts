@@ -21,6 +21,7 @@ for (const theme of ["dark", "light"]) {
           await page.locator("#lang-select").selectOption(lang);
           await gotoTab(page, id);
           if (id === "architecture") {
+            test.setTimeout(180_000); // seven views, each checked on its own
             const found: string[] = [];
             for (const view of ["hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"]) {
               await page.locator(`[data-arch-view="${view}"]`).click();
