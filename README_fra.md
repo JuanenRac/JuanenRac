@@ -44,7 +44,7 @@ Chaque ligne est une partie de ce dépôt et le feu dit où elle en est aujourd'
 
 **Electro Hobby 3D** est l'atelier de JuanenRac : de l'électronique, de la robotique et du logiciel conçus, construits, programmés et testés au même endroit. Chaque dépôt se décrit par un manifeste, a sa propre documentation et dit ce qui a été essayé ou non sur du matériel réel.
 
-[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) est **l'outil de mise à jour des quatre écosystèmes qui en ont un** : une fenêtre et une ligne de commande qui passent la main à l'outil de chaque écosystème, lesquels découvrent, installent et mettent à jour ses dépôts. Chaque écosystème ci-dessous nomme le sien.
+[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) est **l'outil de mise à jour des six écosystèmes qui en ont un** : une fenêtre et une ligne de commande qui passent la main à l'outil de chaque écosystème, lesquels découvrent, installent et mettent à jour ses dépôts. Chaque écosystème ci-dessous nomme le sien.
 
 | Écosystème | Ce que c'est | Outil de mise à jour |
 |---|---|---|
@@ -52,8 +52,8 @@ Chaque ligne est une partie de ce dépôt et le feu dit où elle en est aujourd'
 | **URTC** | Firmware et outils pour les organes terminaux d'un robot | [URTC-UPDATER](https://github.com/JuanenRac/URTC-UPDATER) |
 | **A.R.M.O.R.** | Sécurité périmétrique et domotique | [ARMOR-UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER) |
 | **EH3D Fabrication Suite** | Prototypage de circuits imprimés, FAO, CNC et laser, pick and place | [EH3D-UPDATER](https://github.com/JuanenRac/EH3D-UPDATER) |
-| **SYNWAVE** | Émetteur et excitateur numérique FM et DAB | Aucun pour l'instant |
-| **NEXUSWAVE** | Plateforme de radiodiffusion FM analogique sur la bande de base MPX | Aucun pour l'instant |
+| **SYNWAVE** | Émetteur et excitateur numérique FM et DAB | [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) (pas encore de version publiée) |
+| **NEXUSWAVE** | Plateforme de radiodiffusion FM analogique sur la bande de base MPX | [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) (pas encore de version publiée) |
 
 Un septième groupe, **Outils (Tools)**, a sa propre section plus bas.
 
@@ -621,7 +621,7 @@ Calculé pour tout l'écosystème à partir de données réelles, jamais à la m
 
 **SYNWAVE** est un projet d'émetteur et d'excitateur numérique FM et DAB : serveur, studio web, panneau local, clients mobiles et montre, la chaîne du signal, FPGA, RF et le matériel autour. Les fréquences et puissances sont des objectifs de conception, pas des résultats mesurés.
 
-**Outil de mise à jour :** aucun pour l'instant ; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) ne gère pas encore cet écosystème.
+**Outil de mise à jour :** [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) (version 0.0.1, un squelette) détecte, installe et met à jour les dépôts de cet écosystème, et [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) lui passe la main. Aucun dépôt n'a encore de version publiée : sur son canal par défaut, il n'installe donc rien.
 
 <!-- progress:synwave -->
 `\[███▊░░░░░░░░░░░░░░░░] 19%` — Calculé à partir de données réelles : la maturité et la preuve que chacun de ses 24 dépôts déclare dans son propre manifeste, plus ses versions publiées, ses tests, son CI au vert et sa documentation en huit langues. Le jalon de 100 % est un écosystème entièrement intégré fonctionnant sur du matériel réel.
@@ -693,6 +693,7 @@ Calculé pour tout l'écosystème à partir de données réelles, jamais à la m
 | [SYNWAVE-OS](https://github.com/JuanenRac/SYNWAVE-OS) | 0.0.1 | L'image Linux du module de calcul, avec ses services, ses mises à jour et sa récupération. |
 | [SYNWAVE-INFRA](https://github.com/JuanenRac/SYNWAVE-INFRA) | 0.0.1 | Livraison : empaquetage, signature, listes de composants, déploiement et retour arrière. |
 | [SYNWAVE-TOOLS](https://github.com/JuanenRac/SYNWAVE-TOOLS) | 0.0.1 | Outils de développement : validateurs, diagnostic, analyse de journaux et aides de laboratoire. |
+| [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) | 0.0.1 | Détecte, installe et met à jour les dépôts SYNWAVE ; un squelette, sans version publiée à installer pour l'instant. |
 | [SYNWAVE-TEST](https://github.com/JuanenRac/SYNWAVE-TEST) | 0.0.1 | Simulateurs, vecteurs de conformité et bancs d'essai pour tout l'écosystème. |
 | [SYNWAVE-SDK](https://github.com/JuanenRac/SYNWAVE-SDK) | 0.0.1 | Bibliothèques clientes pour les programmes qui utilisent l'API publique de SYNWAVE. |
 
@@ -712,7 +713,7 @@ Calculé pour tout l'écosystème à partir de données réelles, jamais à la m
 
 **NEXUSWAVE** est un projet de plateforme de radiodiffusion FM analogique : audio IP, traitement, MPX stéréo et RDS sur la bande de base MPX, surveillance et supervision des émetteurs par des nœuds de terrain, un serveur et un studio web. Il ne génère ni n'amplifie de RF.
 
-**Outil de mise à jour :** aucun pour l'instant ; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) ne gère pas encore cet écosystème.
+**Outil de mise à jour :** [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) (version 0.0.1, un squelette) détecte, installe et met à jour les dépôts de cet écosystème, et [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) lui passe la main. Aucun dépôt n'a encore de version publiée : sur son canal par défaut, il n'installe donc rien.
 
 <!-- progress:nexuswave -->
 `\[████░░░░░░░░░░░░░░░░] 20%` — Calculé à partir de données réelles : la maturité et la preuve que chacun de ses 22 dépôts déclare dans son propre manifeste, plus ses versions publiées, ses tests, son CI au vert et sa documentation en huit langues. Le jalon de 100 % est un écosystème entièrement intégré fonctionnant sur du matériel réel.
@@ -784,6 +785,7 @@ Calculé pour tout l'écosystème à partir de données réelles, jamais à la m
 | [NEXUSWAVE-ANDROID](https://github.com/JuanenRac/NEXUSWAVE-ANDROID) | 0.0.1 | Exploitation et supervision à distance sur Android. |
 | [NEXUSWAVE-WATCH-ANDROID](https://github.com/JuanenRac/NEXUSWAVE-WATCH-ANDROID) | 0.0.1 | État et alarmes sur une montre Wear OS. |
 | [NEXUSWAVE-TOOLS](https://github.com/JuanenRac/NEXUSWAVE-TOOLS) | 0.0.1 | Utilitaires de test, de diagnostic et de maintenance. |
+| [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) | 0.0.1 | Détecte, installe et met à jour les dépôts NEXUSWAVE ; un squelette, sans version publiée à installer pour l'instant. |
 
 ---
 
@@ -795,7 +797,7 @@ Calculé pour tout l'écosystème à partir de données réelles, jamais à la m
 
 En dehors des six écosystèmes, il existe un septième groupe : des outils indépendants qui se suffisent à eux-mêmes et s'enrichissent avec le temps.
 
-**Outil de mise à jour :** aucun en propre ; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) est l'un de ses outils et passe la main à l'outil de mise à jour de chacun des quatre écosystèmes qui en ont un.
+**Outil de mise à jour :** aucun en propre ; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) est l'un de ses outils et passe la main à l'outil de mise à jour de chacun des six écosystèmes qui en ont un.
 
 <!-- progress:electro-hobby-3d -->
 `\[██████████░░░░░░░░░░] 50%` — Calculé à partir de données réelles : la maturité et la preuve que chacun de ses 4 dépôts déclare dans son propre manifeste, plus ses versions publiées, ses tests, son CI au vert et sa documentation en huit langues. Le jalon de 100 % est un écosystème entièrement intégré fonctionnant sur du matériel réel.

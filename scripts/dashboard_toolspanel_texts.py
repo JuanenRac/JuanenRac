@@ -119,14 +119,14 @@ _ROWS: dict[str, tuple[str, str, str, str, str, str, str, str]] = {
         "尚未发布:将某个时段与前一时段比较(失败运行占比、时长、警报解决时间、评分)、支持表格、纯文本、JSON、NDJSON 和 CSV 格式的运维命令行、监视命令、Shell 补全,以及面向墙面屏幕、字体更大且高对比度的展台配置。本仪表盘以自己的方式采用了哨兵的思路:哨兵标签页中的供应链和交付卡片。",
         "Ainda não publicado: a comparação de um período com o anterior (percentagem de execuções falhadas, duração, tempo de resolução dos alertas, pontuação), uma linha de comandos de operador com formatos de tabela, texto simples, JSON, NDJSON e CSV, um comando de vigilância, preenchimento automático da shell e um perfil de quiosque com letra maior e alto contraste para ecrãs de parede. Este painel adota à sua maneira as ideias das sentinelas: os cartões Cadeia de abastecimento e Entrega do separador Sentinela."),
     "tl_upd_body": (
-        "One window and one command line that hand over to the updater of each ecosystem (HYDRA-UMC-UPDATER, URTC-UPDATER, ARMOR-UPDATER and EH3D-UPDATER).",
-        "La ventana y la línea de órdenes únicas que ceden el trabajo al actualizador de cada ecosistema (HYDRA-UMC-UPDATER, URTC-UPDATER, ARMOR-UPDATER y EH3D-UPDATER).",
-        "Das eine Fenster und die eine Kommandozeile, die an den Updater jedes Ökosystems übergeben (HYDRA-UMC-UPDATER, URTC-UPDATER, ARMOR-UPDATER und EH3D-UPDATER).",
-        "La fenêtre et la ligne de commande uniques qui passent la main à l'outil de mise à jour de chaque écosystème (HYDRA-UMC-UPDATER, URTC-UPDATER, ARMOR-UPDATER et EH3D-UPDATER).",
-        "L'unica finestra e riga di comando che passano il lavoro all'aggiornatore di ogni ecosistema (HYDRA-UMC-UPDATER, URTC-UPDATER, ARMOR-UPDATER ed EH3D-UPDATER).",
-        "各エコシステムのアップデーター(HYDRA-UMC-UPDATER、URTC-UPDATER、ARMOR-UPDATER、EH3D-UPDATER)に処理を引き渡す、共通のウィンドウとコマンドライン。",
-        "统一的窗口和命令行,把工作交给各个生态系统的更新器(HYDRA-UMC-UPDATER、URTC-UPDATER、ARMOR-UPDATER 和 EH3D-UPDATER)。",
-        "A janela e a linha de comandos únicas que passam o trabalho ao atualizador de cada ecossistema (HYDRA-UMC-UPDATER, URTC-UPDATER, ARMOR-UPDATER e EH3D-UPDATER)."),
+        "One window and one command line that hand over to the updater of each ecosystem (HYDRA-UMC-UPDATER, URTC-UPDATER, ARMOR-UPDATER, EH3D-UPDATER, SYNWAVE-UPDATER and NEXUSWAVE-UPDATER).",
+        "La ventana y la línea de órdenes únicas que ceden el trabajo al actualizador de cada ecosistema (HYDRA-UMC-UPDATER, URTC-UPDATER, ARMOR-UPDATER, EH3D-UPDATER, SYNWAVE-UPDATER y NEXUSWAVE-UPDATER).",
+        "Das eine Fenster und die eine Kommandozeile, die an den Updater jedes Ökosystems übergeben (HYDRA-UMC-UPDATER, URTC-UPDATER, ARMOR-UPDATER, EH3D-UPDATER, SYNWAVE-UPDATER und NEXUSWAVE-UPDATER).",
+        "La fenêtre et la ligne de commande uniques qui passent la main à l'outil de mise à jour de chaque écosystème (HYDRA-UMC-UPDATER, URTC-UPDATER, ARMOR-UPDATER, EH3D-UPDATER, SYNWAVE-UPDATER et NEXUSWAVE-UPDATER).",
+        "L'unica finestra e riga di comando che passano il lavoro all'aggiornatore di ogni ecosistema (HYDRA-UMC-UPDATER, URTC-UPDATER, ARMOR-UPDATER, EH3D-UPDATER, SYNWAVE-UPDATER e NEXUSWAVE-UPDATER).",
+        "各エコシステムのアップデーター(HYDRA-UMC-UPDATER、URTC-UPDATER、ARMOR-UPDATER、EH3D-UPDATER、SYNWAVE-UPDATER、NEXUSWAVE-UPDATER)に処理を引き渡す、共通のウィンドウとコマンドライン。",
+        "统一的窗口和命令行,把工作交给各个生态系统的更新器(HYDRA-UMC-UPDATER、URTC-UPDATER、ARMOR-UPDATER、EH3D-UPDATER、SYNWAVE-UPDATER 和 NEXUSWAVE-UPDATER)。",
+        "A janela e a linha de comandos únicas que passam o trabalho ao atualizador de cada ecossistema (HYDRA-UMC-UPDATER, URTC-UPDATER, ARMOR-UPDATER, EH3D-UPDATER, SYNWAVE-UPDATER e NEXUSWAVE-UPDATER)."),
 }
 
 TEXTS: dict[str, dict[str, str]] = {code: {key: row[index] for key, row in _ROWS.items()} for index, code in enumerate(LANGUAGES)}
