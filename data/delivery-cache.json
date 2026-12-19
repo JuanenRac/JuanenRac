@@ -168,6 +168,14 @@
    "url": "https://github.com/JuanenRac/HYDRA-UMC-ORCHESTRATOR/actions/runs/49343882107",
    "wf": "binaries-build.yml"
   },
+  "HYDRA-UMC-OS": {
+   "art": false,
+   "at": "2026-11-05T11:04:22Z",
+   "checked": true,
+   "exp": "",
+   "url": "https://github.com/JuanenRac/HYDRA-UMC-OS/actions/runs/42015723936",
+   "wf": "package-build.yml"
+  },
   "HYDRA-UMC-OS-REBUILDER": {
    "art": true,
    "at": "2026-12-14T16:52:15Z",
@@ -251,6 +259,22 @@
    "exp": "2026-12-21T15:48:53Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-WATCH/actions/runs/49325878946",
    "wf": "binaries-build.yml"
+  },
+  "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID": {
+   "art": true,
+   "at": "2026-12-03T22:23:15Z",
+   "checked": true,
+   "exp": "2027-01-02T22:22:36Z",
+   "url": "https://github.com/JuanenRac/TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID/actions/runs/47215958868",
+   "wf": "apk-build.yml"
+  },
+  "URTC": {
+   "art": false,
+   "at": "2026-11-13T06:59:36Z",
+   "checked": true,
+   "exp": "",
+   "url": "https://github.com/JuanenRac/URTC/actions/runs/43382065628",
+   "wf": "firmware-build.yml"
   },
   "URTC-COMMON": {
    "art": true,
@@ -637,8 +661,8 @@
    }
   },
   "EH3D-PHOENIX-PCB": {
-   "fp": "fa2ca65d84a52937",
-   "on": "2026-12-17",
+   "fp": "1c8b7fad5316e741",
+   "on": "2026-12-19",
    "r": {
     "ak": 3,
     "an": 3,
@@ -1426,7 +1450,7 @@
    }
   },
   "EH3D-PHOENIX-PCB": {
-   "fp": "fa2ca65d84a52937",
+   "fp": "1c8b7fad5316e741",
    "r": {
     "bad": 0,
     "ho": 0,

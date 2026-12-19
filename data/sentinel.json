@@ -1,7 +1,7 @@
 {
- "asof": "2026-12-19T13:40:25Z",
+ "asof": "2026-12-19T13:55:35Z",
  "ci": {
-  "checked": 644,
+  "checked": 805,
   "red": [
    {
     "repo": "ARMOR-NODE-ALARM",
@@ -21,7 +21,7 @@
  "compute": {
   "top": [
    {
-    "min24": 836,
+    "min24": 806,
     "min7": 1111,
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
@@ -36,7 +36,7 @@
     "repo": "HYDRA-UMC-SUITE"
    },
    {
-    "min24": 542,
+    "min24": 523,
     "min7": 542,
     "repo": "HYDRA-UMC-ANDROID-CONTROL"
    },
@@ -46,23 +46,20 @@
     "repo": "ARMOR-NODE-SOLAR-HMI"
    },
    {
-    "min24": 367,
+    "min24": 348,
     "min7": 381,
     "repo": "HYDRA-UMC"
    }
   ],
-  "total24": 11937,
-  "total7": 21170,
+  "total24": 11903,
+  "total7": 21235,
   "warn": false
  },
  "delivery": {
   "clmis": [
-   "ARMOR-COMMON",
-   "ARMOR-IOS-CONTROL",
    "ARMOR-NODE-HMI",
    "ARMOR-SERVER",
    "ARMOR-STUDIO",
-   "EH3D-PHOENIX-PCB",
    "HYDRA-UMC-SUITE",
    "URTC",
    "URTC-COMMON",
@@ -72,14 +69,14 @@
   ],
   "eco": {
    "armor": {
-    "clmis": 5,
+    "clmis": 3,
     "nonotes": 0,
     "read": 21,
     "repos": 21,
     "tagahead": 0
    },
    "eh3d": {
-    "clmis": 1,
+    "clmis": 0,
     "nonotes": 0,
     "read": 41,
     "repos": 41,
@@ -132,7 +129,7 @@
    "read": 21,
    "red": 2,
    "repos": 21,
-   "unpub": 5
+   "unpub": 3
   },
   "eh3d": {
    "cand": 0,
@@ -178,6 +175,24 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-19T13:55:35Z",
+   "kind": "released",
+   "repo": "ARMOR-COMMON",
+   "tag": "v0.8.3.0"
+  },
+  {
+   "at": "2026-12-19T13:55:35Z",
+   "kind": "released",
+   "repo": "ARMOR-IOS-CONTROL",
+   "tag": "v0.1.6"
+  },
+  {
+   "at": "2026-12-19T13:55:35Z",
+   "kind": "released",
+   "repo": "EH3D-PHOENIX-PCB",
+   "tag": "v0.3.0"
+  },
   {
    "at": "2026-12-19T13:40:25Z",
    "kind": "released",
@@ -339,41 +354,105 @@
    "kind": "released",
    "repo": "EH3D-IOS-CONTROL",
    "tag": "v0.2.7"
-  },
-  {
-   "at": "2026-12-19T10:37:27Z",
-   "kind": "released",
-   "repo": "EH3D-ISOCAM",
-   "tag": "v0.2.6"
-  },
-  {
-   "at": "2026-12-19T10:37:27Z",
-   "kind": "released",
-   "repo": "EH3D-NODE-BUNGARD",
-   "tag": "v0.1.5"
-  },
-  {
-   "at": "2026-12-19T10:37:27Z",
-   "kind": "released",
-   "repo": "EH3D-SERVER",
-   "tag": "v0.3.5"
   }
  ],
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 55
+  "gap_minutes": 20
  },
  "hygiene": {
-  "allowed_missing": [],
-  "gaps": 2,
+  "allowed_missing": [
+   "ARMOR-HARDWARE",
+   "ARMOR-NETWORK",
+   "ARMOR-NODE-ALARM",
+   "ARMOR-NODE-ELECTRICAL",
+   "ARMOR-NODE-RADAR",
+   "ARMOR-SERVER-AI",
+   "ARMOR-SIMULATOR",
+   "ARMOR-VISION",
+   "EH3D-ANDROID-CONTROL",
+   "EH3D-AUTOLEVEL",
+   "EH3D-BUNGARD-GUI",
+   "EH3D-CAM-DEBUGGER",
+   "EH3D-COMMON",
+   "EH3D-COMPONENT-INTELLIGENCE",
+   "EH3D-CORE-LIBS",
+   "EH3D-DESIGN-EXPLORER",
+   "EH3D-DESIGN-HISTORY",
+   "EH3D-DESIGN-VERIFIER",
+   "EH3D-DOCS",
+   "EH3D-DRILLPRO",
+   "EH3D-GERBERVIEWER",
+   "EH3D-HYDRA-BRIDGE",
+   "EH3D-IOS-CONTROL",
+   "EH3D-ISOCAM",
+   "EH3D-LAB-BRIDGE",
+   "EH3D-MANUFACTURING-PROFILE",
+   "EH3D-NODE-BUNGARD",
+   "EH3D-NODE-BUNGARD-AUX",
+   "EH3D-NODE-BUNGARD-HMI",
+   "EH3D-NODE-HMI-GUI",
+   "EH3D-NODE-PNP-FEEDER",
+   "EH3D-NODE-PNP-HEAD",
+   "EH3D-PHOENIX-3DP",
+   "EH3D-PHOENIX-CAD",
+   "EH3D-PHOENIX-CNC",
+   "EH3D-PHOENIX-LASER",
+   "EH3D-PHOENIX-PCB",
+   "EH3D-PHOENIX-PNP",
+   "EH3D-PROJECT-PASSPORT",
+   "EH3D-ROUTEPRO"
+  ],
+  "gaps": 83,
   "ruleset_checked": 184,
   "ruleset_missing": [
    "EH3D-NODE-PNP-FEEDER",
    "EH3D-NODE-PNP-HEAD"
   ],
-  "settings_checked": 0,
-  "sha_missing": []
+  "settings_checked": 184,
+  "sha_missing": [
+   "ARMOR-HARDWARE",
+   "ARMOR-NETWORK",
+   "ARMOR-NODE-ALARM",
+   "ARMOR-NODE-ELECTRICAL",
+   "ARMOR-NODE-RADAR",
+   "ARMOR-SERVER-AI",
+   "ARMOR-SIMULATOR",
+   "ARMOR-VISION",
+   "EH3D-ANDROID-CONTROL",
+   "EH3D-AUTOLEVEL",
+   "EH3D-BUNGARD-GUI",
+   "EH3D-CAM-DEBUGGER",
+   "EH3D-COMMON",
+   "EH3D-COMPONENT-INTELLIGENCE",
+   "EH3D-CORE-LIBS",
+   "EH3D-DESIGN-EXPLORER",
+   "EH3D-DESIGN-HISTORY",
+   "EH3D-DESIGN-VERIFIER",
+   "EH3D-DOCS",
+   "EH3D-DRILLPRO",
+   "EH3D-GERBERVIEWER",
+   "EH3D-HYDRA-BRIDGE",
+   "EH3D-IOS-CONTROL",
+   "EH3D-ISOCAM",
+   "EH3D-LAB-BRIDGE",
+   "EH3D-MANUFACTURING-PROFILE",
+   "EH3D-NODE-BUNGARD",
+   "EH3D-NODE-BUNGARD-AUX",
+   "EH3D-NODE-BUNGARD-HMI",
+   "EH3D-NODE-HMI-GUI",
+   "EH3D-NODE-PNP-FEEDER",
+   "EH3D-NODE-PNP-HEAD",
+   "EH3D-PHOENIX-3DP",
+   "EH3D-PHOENIX-CAD",
+   "EH3D-PHOENIX-CNC",
+   "EH3D-PHOENIX-LASER",
+   "EH3D-PHOENIX-PCB",
+   "EH3D-PHOENIX-PNP",
+   "EH3D-PROJECT-PASSPORT",
+   "EH3D-ROUTEPRO"
+  ]
  },
  "parte": [
   {
@@ -382,7 +461,7 @@
    "p": {
     "bad": 0,
     "cand": 1,
-    "hyg": 2,
+    "hyg": 83,
     "red": 2
    }
   },
@@ -412,8 +491,6 @@
    "level": "warn",
    "p": {
     "list": [
-     "ARMOR-COMMON",
-     "ARMOR-IOS-CONTROL",
      "ARMOR-NODE-HMI",
      "ARMOR-SERVER",
      "ARMOR-STUDIO",
@@ -424,7 +501,7 @@
      "URTC-UPDATER",
      "URTC-VISION-TOOL"
     ],
-    "n": 11
+    "n": 9
    }
   },
   {
@@ -436,14 +513,6 @@
      "EH3D-NODE-PNP-HEAD"
     ],
     "n": 2
-   }
-  },
-  {
-   "key": "settings",
-   "level": "info",
-   "p": {
-    "m": 184,
-    "n": 0
    }
   }
  ],
@@ -474,11 +543,11 @@
  },
  "tags": {
   "ARMOR-ANDROID-CONTROL": "v0.8.1.8",
-  "ARMOR-COMMON": "v0.8.2.9",
+  "ARMOR-COMMON": "v0.8.3.0",
   "ARMOR-DEVOPS": "v0.8.0.5",
   "ARMOR-DOCS": "v0.8.3.2",
   "ARMOR-HARDWARE": "v0.3.2",
-  "ARMOR-IOS-CONTROL": "v0.1.5",
+  "ARMOR-IOS-CONTROL": "v0.1.6",
   "ARMOR-NETWORK": "v0.2.1",
   "ARMOR-NODE-ALARM": "v0.6.7",
   "ARMOR-NODE-ELECTRICAL": "v0.6.8",
@@ -522,7 +591,7 @@
   "EH3D-PHOENIX-CAD": "v0.2.2",
   "EH3D-PHOENIX-CNC": "v0.3.3",
   "EH3D-PHOENIX-LASER": "v0.2.4",
-  "EH3D-PHOENIX-PCB": "v0.2.9",
+  "EH3D-PHOENIX-PCB": "v0.3.0",
   "EH3D-PHOENIX-PNP": "v0.2.3",
   "EH3D-PROJECT-PASSPORT": "v0.0.9",
   "EH3D-ROUTEPRO": "v0.2.7",
@@ -704,7 +773,7 @@
    135,
    2,
    104,
-   2
+   83
   ],
   "min": [
    159,
@@ -736,7 +805,7 @@
    0,
    7446,
    4460,
-   11937
+   11903
   ],
   "red": [
    0,
@@ -773,16 +842,6 @@
  },
  "unpublished": {
   "rows": [
-   {
-    "repo": "ARMOR-COMMON",
-    "tag": "v0.8.2.9",
-    "version": "0.8.3.0"
-   },
-   {
-    "repo": "ARMOR-IOS-CONTROL",
-    "tag": "v0.1.5",
-    "version": "0.1.6"
-   },
    {
     "repo": "ARMOR-NODE-HMI",
     "tag": "v0.6.1",
@@ -829,6 +888,6 @@
     "version": "0.2.6"
    }
   ],
-  "total": 11
+  "total": 9
  }
 }

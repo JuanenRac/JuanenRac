@@ -27539,10 +27539,10 @@
   {
    "actions": {
     "fail": 78,
-    "min": 11937,
-    "ok": 2752,
-    "other": 45,
-    "runs": 2875
+    "min": 11903,
+    "ok": 2726,
+    "other": 42,
+    "runs": 2846
    },
    "areas": {
     "armor": {
@@ -27593,7 +27593,7 @@
      "releases": 0,
      "simulation": 0,
      "software": 0,
-     "tests": 95
+     "tests": 96
     },
     "synwave": {
      "ci": 100,
@@ -27603,7 +27603,7 @@
      "releases": 0,
      "simulation": 0,
      "software": 0,
-     "tests": 79
+     "tests": 80
     },
     "urtc": {
      "ci": 100,
@@ -28366,8 +28366,8 @@
    },
    "sentinel": {
     "cand": 1,
-    "gaps": 2,
-    "min": 11937,
+    "gaps": 83,
+    "min": 11903,
     "red": 2
    },
    "tests": {
@@ -28395,13 +28395,13 @@
     "EH3D-AUTOLEVEL": 338,
     "EH3D-BUNGARD-GUI": 737,
     "EH3D-CAM-DEBUGGER": 272,
-    "EH3D-COMMON": 1409,
+    "EH3D-COMMON": 1472,
     "EH3D-COMPONENT-INTELLIGENCE": 3,
-    "EH3D-CORE-LIBS": 679,
+    "EH3D-CORE-LIBS": 681,
     "EH3D-DESIGN-EXPLORER": 68,
     "EH3D-DESIGN-HISTORY": 68,
     "EH3D-DESIGN-VERIFIER": 68,
-    "EH3D-DOCS": 662,
+    "EH3D-DOCS": 664,
     "EH3D-DRILLPRO": 542,
     "EH3D-GERBERVIEWER": 284,
     "EH3D-HYDRA-BRIDGE": 93,
