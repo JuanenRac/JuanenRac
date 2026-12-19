@@ -6,6 +6,7 @@ All notable changes to this profile repository are documented here.
 
 - **A roadmap board for Tools, the seventh group:** both roadmap workflows accept `tools`, with its own families, hardware dependencies, evidence levels and cards for the Actions monitor, its phone and watch apps and the updater of the suite, written from what their repositories publish. The dashboard reads that board under the Tools group, and the HYDRA-UMC coverage report no longer lists the `TOOLS-` repositories as its own.
 - **The accessibility check of the architecture tab has time for its seven views:** with seven ecosystem groups it could pass the default limit of a test and fail without any finding.
+- **The core of the profile banner has seven points:** one for each ecosystem group, in its colour, where there were four.
 
 - **Status of six cards of the EH3D roadmap board:** the 2D geometry card is done, four cards are in progress and the installation with the updater from the real GitHub is blocked until there is a clean computer of each operating system.
 - **Two new ecosystems, SYNWAVE (fifth) and NEXUSWAVE (sixth); Tools is now the seventh:** the eight READMEs carry their sections (banner, honest first-stage note, progress and status blocks and the catalogue of 24 and 22 repositories with their descriptions in the eight languages), the updater table lists them without an updater and the badge says six ecosystems plus Tools.
