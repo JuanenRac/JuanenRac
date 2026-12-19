@@ -72,6 +72,8 @@ on:
       - "scripts/ecosystem_progress.py"
       - "scripts/ecosystem_integrity_test.py"
       - "scripts/sync_readme_descriptions.py"
+      - "scripts/repo_icons.py"
+      - "scripts/repo_icon_glyphs.py"
       - "ecosystem-descriptions.json"
       - "scripts/catalog_check.py"
       - "ecosystem-catalog.json"
@@ -309,6 +311,12 @@ jobs:
         run: |
           python scripts/sync_readme_descriptions.py --check
 
+      # The icon in front of every repository of those tables, and its file in
+      # icons/repos: a repository new in a table gets one from its name.
+      - name: Draw the repository icons
+        run: |
+          python scripts/repo_icons.py
+
       # The progress bar of every ecosystem is calculated from the maturity and
       # the evidence each repository declares in its own manifest (see
       # scripts/ecosystem_progress.py), never typed by hand.
@@ -384,6 +392,7 @@ jobs:
           for readme in README.md README_spa.md README_fra.md README_ita.md README_deu.md README_zho.md README_jpn.md README_por.md; do
             cp "$readme" "$out/$readme"
           done
+          cp -r icons/repos "$out/icons"
 
       - name: Keep the generated files for the publishing job
         if: github.event_name != 'pull_request'
@@ -452,7 +461,11 @@ jobs:
             for readme in "${readmes[@]}"; do
               cp "$workdir/$readme" "$readme"
             done
+            rm -rf icons/repos
+            mkdir -p icons
+            cp -r "$workdir/icons" icons/repos
             git add docs/index.html docs/.nojekyll "${readmes[@]}"
+            git add -A icons/repos
             for extra in "${extras[@]}"; do
               if [ -f "$extra" ]; then git add "$extra"; fi
             done
