@@ -1170,7 +1170,7 @@ def definition_problems(items, updates: dict[str, dict], renames: dict[str, str]
     says nothing about what blocks it, and a Done card that claims hardware evidence for something physical without it."""
     problems: list[str] = []
     options = {field: {name for name, _ in values} for field, values in select_fields.items()}
-    software_evidence = {"Documentation", "Local test", "Simulator", "Host harness", "Browser"}
+    software_evidence = {"Documentation", "Local test", "Simulator", "Host harness", "Browser", "Emulator", "Live account"}
     seen: set[str] = set()
     for item in items:
         title = item["title"]
@@ -1241,7 +1241,7 @@ _PREFIXES: tuple[str, ...] | None = None   # None: the HYDRA-UMC board, which co
 
 def _belongs(name: str) -> bool:
     if _PREFIXES is None:
-        return not name.startswith(("URTC", "ARMOR", "EH3D", "SYNWAVE", "NEXUSWAVE", "ELECTRO-HOBBY-3D"))
+        return not name.startswith(("URTC", "ARMOR", "EH3D", "SYNWAVE", "NEXUSWAVE", "TOOLS", "ELECTRO-HOBBY-3D"))
     return name.startswith(_PREFIXES)
 
 
