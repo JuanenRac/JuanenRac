@@ -462,7 +462,7 @@ A.R.M.O.R. segue la stessa regola già applicata dalla dashboard di HYDRA-UMC: u
 |Repository|Versione|Descrizione|
 |-|-|-|
 |<img src="icons/repos/ARMOR-STUDIO.svg" width="40" height="45" alt="">&nbsp;[ARMOR-STUDIO](https://github.com/JuanenRac/ARMOR-STUDIO)|0.8.4.7|Console operativa: allarmi, dispositivi, automazioni, cronologia, PTZ, mappa radar, menu solare ed elettrico, aggiornamenti dei nodi e progettista 2D/3D.|
-|<img src="icons/repos/ARMOR-ANDROID-CONTROL.svg" width="40" height="45" alt="">&nbsp;[ARMOR-ANDROID-CONTROL](https://github.com/JuanenRac/ARMOR-ANDROID-CONTROL)|0.8.1.8|Client Android per l'operatore: inserire e disinserire, allarmi, dispositivi, radar in tempo reale, solare, cronologia, notifiche, assistente vocale e configuratore dei nodi.|
+|<img src="icons/repos/ARMOR-ANDROID-CONTROL.svg" width="40" height="45" alt="">&nbsp;[ARMOR-ANDROID-CONTROL](https://github.com/JuanenRac/ARMOR-ANDROID-CONTROL)|0.8.1.9|Client Android per l'operatore: inserire e disinserire, allarmi, dispositivi, radar in tempo reale, solare, cronologia, notifiche, assistente vocale e configuratore dei nodi.|
 |<img src="icons/repos/ARMOR-IOS-CONTROL.svg" width="40" height="45" alt="">&nbsp;[ARMOR-IOS-CONTROL](https://github.com/JuanenRac/ARMOR-IOS-CONTROL)|0.1.6|Client operatore per iPhone: stato, inserimento, allarmi, centrali di allarme, telecamere e l'assistente, in otto lingue.|
 |<img src="icons/repos/ARMOR-WATCH.svg" width="40" height="45" alt="">&nbsp;[ARMOR-WATCH](https://github.com/JuanenRac/ARMOR-WATCH)|0.0.6|Client per orologio minimo: mostra gli avvisi di allarme inviati dal telefono e conferma un allarme con un tocco; nessuna sessione né chiavi sull'orologio.|
 
@@ -731,7 +731,7 @@ Calcolato per l'intero ecosistema da dati reali, mai a mano; una spia diventa ve
 | Integrazione continua | 🟢 | `██████████ 100%` | 23 repository su 23 hanno l'ultima esecuzione della CI sul ramo principale verde. |
 | Versioni pubblicate | 🔴 | `░░░░░░░░░░ 0%` | 0 repository su 23 hanno pubblicato almeno una versione. |
 | Documentazione | 🟢 | `██████████ 100%` | 23 repository su 23 hanno il README nelle otto lingue. |
-| Simulazione | 🔴 | `░░░░░░░░░░ 0%` | 0 repository su 23 sono stati verificati almeno in un simulatore. |
+| Simulazione | 🔴 | `▍░░░░░░░░░ 4%` | 1 repository su 23 sono stati verificati almeno in un simulatore. |
 | Hardware reale | 🔴 | `░░░░░░░░░░ 0%` | 0 dei 8 repository che dipendono dall'hardware sono stati verificati al banco o sul campo; gli altri non hanno mai funzionato con l'apparecchiatura reale. |
 | Produzione | 🔴 | `░░░░░░░░░░ 0%` | 0 repository su 23 sono consolidati o in produzione. |
 <!-- /status:nexuswave -->
@@ -831,7 +831,7 @@ Il gruppo raccoglie i programmi che stanno sopra gli ecosistemi e non ne richied
 | <img src="icons/repos/TOOLS-GITHUB-ACTIONS-MONITOR.svg" width="40" height="45" alt="">&nbsp;[TOOLS-GITHUB-ACTIONS-MONITOR](https://github.com/JuanenRac/TOOLS-GITHUB-ACTIONS-MONITOR) | 2.2.4 | Controlla i workflow GitHub Actions di tutti i tuoi repository e mostra su una pagina locale, in otto lingue, cosa è rosso, bloccato o in attesa, con metriche per Grafana. |
 | <img src="icons/repos/TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID.svg" width="40" height="45" alt="">&nbsp;[TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID](https://github.com/JuanenRac/TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID) | 0.1.4 | App Android del monitor: leggi sul telefono lo stato e gli avvisi del tuo monitor (solo struttura di base; non è ancora stato costruito nulla). |
 | <img src="icons/repos/TOOLS-GITHUB-ACTIONS-MONITOR-WATCH.svg" width="40" height="45" alt="">&nbsp;[TOOLS-GITHUB-ACTIONS-MONITOR-WATCH](https://github.com/JuanenRac/TOOLS-GITHUB-ACTIONS-MONITOR-WATCH) | 0.0.2 | Compagno per smartwatch (Wear OS) dell'app Android: uno sguardo allo stato della CI e agli avvisi (solo struttura di base; non è ancora stato costruito nulla). |
-| <img src="icons/repos/ELECTRO-HOBBY-3D-UPDATER.svg" width="40" height="45" alt="">&nbsp;[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) | 0.1.9 | L'unica finestra e riga di comando che passano il lavoro all'aggiornatore di ogni ecosistema. |
+| <img src="icons/repos/ELECTRO-HOBBY-3D-UPDATER.svg" width="40" height="45" alt="">&nbsp;[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) | 0.2.0 | L'unica finestra e riga di comando che passano il lavoro all'aggiornatore di ogni ecosistema. |
 
 \---
 

@@ -462,7 +462,7 @@ A.R.M.O.R.は、HYDRA-UMCのダッシュボードですでに適用されてい�
 |リポジトリ|バージョン|説明|
 |-|-|-|
 |<img src="icons/repos/ARMOR-STUDIO.svg" width="40" height="45" alt="">&nbsp;[ARMOR-STUDIO](https://github.com/JuanenRac/ARMOR-STUDIO)|0.8.4.7|運用コンソール。警報、機器、自動化、履歴、PTZ、レーダーマップ、太陽光・電気メニュー、ノード更新、2D/3D デザイナー。|
-|<img src="icons/repos/ARMOR-ANDROID-CONTROL.svg" width="40" height="45" alt="">&nbsp;[ARMOR-ANDROID-CONTROL](https://github.com/JuanenRac/ARMOR-ANDROID-CONTROL)|0.8.1.8|Android 用のオペレータークライアント。警戒の設定・解除、警報、機器、ライブレーダー、太陽光、履歴、通知、音声アシスタント、ノード設定。|
+|<img src="icons/repos/ARMOR-ANDROID-CONTROL.svg" width="40" height="45" alt="">&nbsp;[ARMOR-ANDROID-CONTROL](https://github.com/JuanenRac/ARMOR-ANDROID-CONTROL)|0.8.1.9|Android 用のオペレータークライアント。警戒の設定・解除、警報、機器、ライブレーダー、太陽光、履歴、通知、音声アシスタント、ノード設定。|
 |<img src="icons/repos/ARMOR-IOS-CONTROL.svg" width="40" height="45" alt="">&nbsp;[ARMOR-IOS-CONTROL](https://github.com/JuanenRac/ARMOR-IOS-CONTROL)|0.1.6|iPhone 用オペレータークライアント：状態、武装、アラーム、アラームパネル、カメラ、アシスタント。8 言語対応。|
 |<img src="icons/repos/ARMOR-WATCH.svg" width="40" height="45" alt="">&nbsp;[ARMOR-WATCH](https://github.com/JuanenRac/ARMOR-WATCH)|0.0.6|最小構成のウォッチクライアント：スマートフォンが送るアラーム通知を表示し、1タップでアラームを確認。ウォッチにセッションや鍵は置きません。|
 
@@ -731,7 +731,7 @@ A.R.M.O.R.は、HYDRA-UMCのダッシュボードですでに適用されてい�
 | 継続的インテグレーション | 🟢 | `██████████ 100%` | 23 件中 23 件のリポジトリで、メインブランチの直近の CI 実行が成功しています。 |
 | 公開リリース | 🔴 | `░░░░░░░░░░ 0%` | 23 件中 0 件のリポジトリが、少なくとも 1 つのリリースを公開しています。 |
 | ドキュメント | 🟢 | `██████████ 100%` | 23 件中 23 件のリポジトリに、8 言語すべての README があります。 |
-| シミュレーション | 🔴 | `░░░░░░░░░░ 0%` | 23 件中 0 件のリポジトリが、少なくともシミュレーターで検証されています。 |
+| シミュレーション | 🔴 | `▍░░░░░░░░░ 4%` | 23 件中 1 件のリポジトリが、少なくともシミュレーターで検証されています。 |
 | 実機 | 🔴 | `░░░░░░░░░░ 0%` | ハードウェアに依存する 8 件のうち 0 件が、ベンチまたは現場で検証されています。残りは実機で動かしたことがありません。 |
 | 本番運用 | 🔴 | `░░░░░░░░░░ 0%` | 23 件中 0 件のリポジトリが、確立済みまたは本番運用の段階です。 |
 <!-- /status:nexuswave -->
@@ -831,7 +831,7 @@ A.R.M.O.R.は、HYDRA-UMCのダッシュボードですでに適用されてい�
 | <img src="icons/repos/TOOLS-GITHUB-ACTIONS-MONITOR.svg" width="40" height="45" alt="">&nbsp;[TOOLS-GITHUB-ACTIONS-MONITOR](https://github.com/JuanenRac/TOOLS-GITHUB-ACTIONS-MONITOR) | 2.2.4 | 所有するすべてのリポジトリの GitHub Actions ワークフローを監視し、赤いもの・止まっているもの・待機中のものをローカルの1ページに8言語で表示します。Grafana 用のメトリクス付き。 |
 | <img src="icons/repos/TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID.svg" width="40" height="45" alt="">&nbsp;[TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID](https://github.com/JuanenRac/TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID) | 0.1.4 | モニターの Android アプリ：自分のモニターの状態とアラートをスマートフォンで確認します（骨組みのみ。まだ何も作られていません）。 |
 | <img src="icons/repos/TOOLS-GITHUB-ACTIONS-MONITOR-WATCH.svg" width="40" height="45" alt="">&nbsp;[TOOLS-GITHUB-ACTIONS-MONITOR-WATCH](https://github.com/JuanenRac/TOOLS-GITHUB-ACTIONS-MONITOR-WATCH) | 0.0.2 | Android アプリのスマートウォッチ（Wear OS）版：CI の状態とアラートをひと目で確認します（骨組みのみ。まだ何も作られていません）。 |
-| <img src="icons/repos/ELECTRO-HOBBY-3D-UPDATER.svg" width="40" height="45" alt="">&nbsp;[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) | 0.1.9 | 各エコシステムのアップデーターに処理を引き渡す、共通のウィンドウとコマンドライン。 |
+| <img src="icons/repos/ELECTRO-HOBBY-3D-UPDATER.svg" width="40" height="45" alt="">&nbsp;[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) | 0.2.0 | 各エコシステムのアップデーターに処理を引き渡す、共通のウィンドウとコマンドライン。 |
 
 \---
 
