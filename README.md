@@ -733,7 +733,7 @@ Calculated for the whole ecosystem from real data, never typed by hand; a light 
 | Releases | 🔴 | `░░░░░░░░░░ 0%` | 0 of 22 repositories have published at least one release. |
 | Documentation | 🟢 | `██████████ 100%` | 22 of 22 repositories have the README in the eight languages. |
 | Simulation | 🔴 | `░░░░░░░░░░ 0%` | 0 of 22 repositories have been checked at least in a simulator. |
-| Real hardware | 🔴 | `░░░░░░░░░░ 0%` | 0 of the 22 repositories that depend on hardware have been checked on a bench or in the field; the rest have never run on the real thing. |
+| Real hardware | 🔴 | `░░░░░░░░░░ 0%` | 0 of the 9 repositories that depend on hardware have been checked on a bench or in the field; the rest have never run on the real thing. |
 | Production | 🔴 | `░░░░░░░░░░ 0%` | 0 of 22 repositories are established or in production. |
 <!-- /status:nexuswave -->
 

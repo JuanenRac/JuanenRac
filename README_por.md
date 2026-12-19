@@ -731,7 +731,7 @@ Calculado para todo o ecossistema com dados reais, nunca à mão; uma luz passa 
 | Versões publicadas | 🔴 | `░░░░░░░░░░ 0%` | 0 de 22 repositórios publicaram pelo menos uma versão. |
 | Documentação | 🟢 | `██████████ 100%` | 22 de 22 repositórios têm o README nas oito línguas. |
 | Simulação | 🔴 | `░░░░░░░░░░ 0%` | 0 de 22 repositórios foram verificados pelo menos num simulador. |
-| Hardware real | 🔴 | `░░░░░░░░░░ 0%` | 0 dos 22 repositórios que dependem de hardware foram verificados em bancada ou no terreno; os restantes nunca funcionaram com o equipamento real. |
+| Hardware real | 🔴 | `░░░░░░░░░░ 0%` | 0 dos 9 repositórios que dependem de hardware foram verificados em bancada ou no terreno; os restantes nunca funcionaram com o equipamento real. |
 | Produção | 🔴 | `░░░░░░░░░░ 0%` | 0 de 22 repositórios estão consolidados ou em produção. |
 <!-- /status:nexuswave -->
 

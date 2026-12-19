@@ -27538,11 +27538,11 @@
   },
   {
    "actions": {
-    "fail": 87,
-    "min": 10713,
-    "ok": 2407,
-    "other": 41,
-    "runs": 2535
+    "fail": 85,
+    "min": 10779,
+    "ok": 2574,
+    "other": 42,
+    "runs": 2701
    },
    "areas": {
     "armor": {
@@ -27556,7 +27556,7 @@
      "tests": 100
     },
     "eh3d": {
-     "ci": 95,
+     "ci": 100,
      "docs": 100,
      "hardware": 0,
      "production": 0,
@@ -28199,6 +28199,10 @@
      0,
      "0.0.1"
     ],
+    "NEXUSWAVE-UPDATER": [
+     0,
+     "0.0.1"
+    ],
     "NEXUSWAVE-WATCH-ANDROID": [
      0,
      "0.0.1"
@@ -28295,6 +28299,10 @@
      0,
      "0.0.1"
     ],
+    "SYNWAVE-UPDATER": [
+     0,
+     "0.0.1"
+    ],
     "SYNWAVE-WATCH-ANDROID": [
      0,
      "0.0.1"
@@ -28358,8 +28366,8 @@
    },
    "sentinel": {
     "cand": 2,
-    "gaps": 85,
-    "min": 10713,
+    "gaps": 2,
+    "min": 10779,
     "red": 2
    },
    "tests": {
@@ -28375,7 +28383,7 @@
     "ARMOR-NODE-HMI": 72,
     "ARMOR-NODE-RADAR": 39,
     "ARMOR-NODE-SOLAR": 93,
-    "ARMOR-SERVER": 1678,
+    "ARMOR-SERVER": 1685,
     "ARMOR-SERVER-AI": 248,
     "ARMOR-SIMULATOR": 457,
     "ARMOR-STUDIO": 2348,
@@ -28420,7 +28428,7 @@
     "EH3D-UPDATER": 808,
     "EH3D-VALIDATION-LAB": 63,
     "EH3D-VISION-STUDIO": 974,
-    "ELECTRO-HOBBY-3D-UPDATER": 150,
+    "ELECTRO-HOBBY-3D-UPDATER": 149,
     "HYDRA-UMC": 1587,
     "HYDRA-UMC-ANDROID-CONTROL": 908,
     "HYDRA-UMC-ANOMALY-DETECTOR": 589,

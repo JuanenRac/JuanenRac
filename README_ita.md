@@ -731,7 +731,7 @@ Calcolato per l'intero ecosistema da dati reali, mai a mano; una spia diventa ve
 | Versioni pubblicate | 🔴 | `░░░░░░░░░░ 0%` | 0 repository su 22 hanno pubblicato almeno una versione. |
 | Documentazione | 🟢 | `██████████ 100%` | 22 repository su 22 hanno il README nelle otto lingue. |
 | Simulazione | 🔴 | `░░░░░░░░░░ 0%` | 0 repository su 22 sono stati verificati almeno in un simulatore. |
-| Hardware reale | 🔴 | `░░░░░░░░░░ 0%` | 0 dei 22 repository che dipendono dall'hardware sono stati verificati al banco o sul campo; gli altri non hanno mai funzionato con l'apparecchiatura reale. |
+| Hardware reale | 🔴 | `░░░░░░░░░░ 0%` | 0 dei 9 repository che dipendono dall'hardware sono stati verificati al banco o sul campo; gli altri non hanno mai funzionato con l'apparecchiatura reale. |
 | Produzione | 🔴 | `░░░░░░░░░░ 0%` | 0 repository su 22 sono consolidati o in produzione. |
 <!-- /status:nexuswave -->
 

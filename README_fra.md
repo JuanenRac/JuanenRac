@@ -731,7 +731,7 @@ Calculé pour tout l'écosystème à partir de données réelles, jamais à la m
 | Versions publiées | 🔴 | `░░░░░░░░░░ 0%` | 0 dépôts sur 22 ont publié au moins une version. |
 | Documentation | 🟢 | `██████████ 100%` | 22 dépôts sur 22 ont le README dans les huit langues. |
 | Simulation | 🔴 | `░░░░░░░░░░ 0%` | 0 dépôts sur 22 ont été vérifiés au moins dans un simulateur. |
-| Matériel réel | 🔴 | `░░░░░░░░░░ 0%` | 0 des 22 dépôts qui dépendent du matériel ont été vérifiés au banc ou sur le terrain ; les autres n'ont jamais fonctionné avec l'équipement réel. |
+| Matériel réel | 🔴 | `░░░░░░░░░░ 0%` | 0 des 9 dépôts qui dépendent du matériel ont été vérifiés au banc ou sur le terrain ; les autres n'ont jamais fonctionné avec l'équipement réel. |
 | Production | 🔴 | `░░░░░░░░░░ 0%` | 0 dépôts sur 22 sont établis ou en production. |
 <!-- /status:nexuswave -->
 

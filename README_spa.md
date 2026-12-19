@@ -731,7 +731,7 @@ Calculado para todo el ecosistema con datos reales, nunca a mano; una bombilla p
 | Versiones publicadas | 🔴 | `░░░░░░░░░░ 0%` | 0 de 22 repositorios han publicado al menos una versión. |
 | Documentación | 🟢 | `██████████ 100%` | 22 de 22 repositorios tienen el README en los ocho idiomas. |
 | Simulación | 🔴 | `░░░░░░░░░░ 0%` | 0 de 22 repositorios se han comprobado al menos en un simulador. |
-| Hardware real | 🔴 | `░░░░░░░░░░ 0%` | 0 de los 22 repositorios que dependen de hardware se han comprobado en banco o en campo; el resto nunca ha funcionado con el equipo real. |
+| Hardware real | 🔴 | `░░░░░░░░░░ 0%` | 0 de los 9 repositorios que dependen de hardware se han comprobado en banco o en campo; el resto nunca ha funcionado con el equipo real. |
 | Producción | 🔴 | `░░░░░░░░░░ 0%` | 0 de 22 repositorios están consolidados o en producción. |
 <!-- /status:nexuswave -->
 
