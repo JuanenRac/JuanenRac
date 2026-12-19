@@ -23,7 +23,7 @@ from collections.abc import Mapping
 
 
 API_URL = "https://api.github.com/graphql"
-ROADMAP_NAMES = ("hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave")
+ROADMAP_NAMES = ("hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "tools")
 PROJECT_TITLE = "HYDRA-UMC Roadmap"
 PROJECT_DESCRIPTION = "Central planning board for actionable HYDRA-UMC and URTC ecosystem work."
 PROJECT_README = """# HYDRA-UMC Roadmap

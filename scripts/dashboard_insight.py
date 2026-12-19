@@ -415,7 +415,7 @@ def dependencies(manifests: Mapping[str, Mapping | None], eco_by_name: Mapping[s
 # 4. Milestones
 # ---------------------------------------------------------------------------
 
-_ECO_OF_TITLE = (("hydra", "hydra-umc"), ("urtc", "urtc"), ("a.r.m.o.r", "armor"), ("armor", "armor"), ("eh3d", "eh3d"), ("synwave", "synwave"), ("nexuswave", "nexuswave"))
+_ECO_OF_TITLE = (("hydra", "hydra-umc"), ("urtc", "urtc"), ("a.r.m.o.r", "armor"), ("armor", "armor"), ("eh3d", "eh3d"), ("synwave", "synwave"), ("nexuswave", "nexuswave"), ("tools roadmap", "electro-hobby-3d"))
 
 
 def parse_projects(payload: object) -> dict[str, list[dict]] | None:
@@ -472,7 +472,7 @@ def planned_items(tools_dir: object) -> dict[str, list[dict]] | None:
 
     for eco, board in roadmap_defs.ROADMAPS.items():
         for item in board["items"]:
-            keep(eco, item)
+            keep("electro-hobby-3d" if eco == "tools" else eco, item)   # the board key is not the key of the dashboard group
     seen: set[str] = set()
     updates = getattr(seed, "HYDRA_STATUS_UPDATES", {}) or {}
     for group in ("SEED_ITEMS", "DELIVERED_ITEMS", "NEXT_ITEMS", "HARDWARE_ITEMS", "CURRENT_ITEMS", "WAVE_ITEMS", "LATEST_ITEMS", "RECENT_ITEMS"):

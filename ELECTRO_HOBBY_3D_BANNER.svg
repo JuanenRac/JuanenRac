@@ -126,10 +126,13 @@
         0%, 100% { transform: scale(1); filter: drop-shadow(0 0 4px currentColor); }
         50% { transform: scale(1.15); filter: drop-shadow(0 0 10px currentColor); }
       }
-      .node-top { transform-origin: 140px 125px; animation: nodePulse 2s ease-in-out infinite; color: #00E5FF; }
-      .node-right { transform-origin: 190px 175px; animation: nodePulse 2.2s ease-in-out infinite 0.3s; color: #FFD54F; }
-      .node-bottom { transform-origin: 140px 225px; animation: nodePulse 1.8s ease-in-out infinite 0.6s; color: #69F0AE; }
-      .node-left { transform-origin: 90px 175px; animation: nodePulse 2.4s ease-in-out infinite 0.2s; color: #40C4FF; }
+      .node-hydra { transform-origin: 140.0px 125.0px; animation: nodePulse 2.0s ease-in-out infinite 0.0s; color: #00E5FF; }
+      .node-urtc { transform-origin: 179.1px 143.8px; animation: nodePulse 2.2s ease-in-out infinite 0.3s; color: #FFD54F; }
+      .node-armor { transform-origin: 188.7px 186.1px; animation: nodePulse 1.8s ease-in-out infinite 0.6s; color: #69F0AE; }
+      .node-eh3d { transform-origin: 161.7px 220.0px; animation: nodePulse 2.4s ease-in-out infinite 0.2s; color: #40C4FF; }
+      .node-synwave { transform-origin: 118.3px 220.0px; animation: nodePulse 2.1s ease-in-out infinite 0.5s; color: #FF5464; }
+      .node-nexuswave { transform-origin: 91.3px 186.1px; animation: nodePulse 1.9s ease-in-out infinite 0.1s; color: #7DD3FC; }
+      .node-tools { transform-origin: 100.9px 143.8px; animation: nodePulse 2.3s ease-in-out infinite 0.4s; color: #CFD8DC; }
 
       @keyframes traceFlow {
         from { stroke-dashoffset: 60; }
@@ -210,28 +213,46 @@
     <circle cx="140" cy="175" r="18" fill="#050B14" stroke="url(#cyanGrad)" stroke-width="3" filter="url(#glowCyan)"/>
     <circle cx="140" cy="175" r="7" fill="url(#goldGrad)" filter="url(#glowGold)"/>
 
-    <g class="node-top">
-      <line x1="140" y1="157" x2="140" y2="138" stroke="#00E5FF" stroke-width="2"/>
-      <circle cx="140" cy="125" r="14" fill="#050B14" stroke="url(#cyanGrad)" stroke-width="2.5" filter="url(#glowCyan)"/>
-      <circle cx="140" cy="125" r="5" fill="#00E5FF"/>
+    <g class="node-hydra">
+      <line x1="140.0" y1="157.0" x2="140.0" y2="138.0" stroke="#00E5FF" stroke-width="2"/>
+      <circle cx="140.0" cy="125.0" r="13" fill="#050B14" stroke="url(#cyanGrad)" stroke-width="2.5" filter="url(#glowCyan)"/>
+      <circle cx="140.0" cy="125.0" r="4.5" fill="#00E5FF"/>
     </g>
 
-    <g class="node-right">
-      <line x1="158" y1="175" x2="176" y2="175" stroke="#FFD54F" stroke-width="2"/>
-      <circle cx="190" cy="175" r="14" fill="#050B14" stroke="url(#goldGrad)" stroke-width="2.5" filter="url(#glowGold)"/>
-      <circle cx="190" cy="175" r="5" fill="#FFD54F"/>
+    <g class="node-urtc">
+      <line x1="154.1" y1="163.8" x2="168.9" y2="151.9" stroke="#FFD54F" stroke-width="2"/>
+      <circle cx="179.1" cy="143.8" r="13" fill="#050B14" stroke="url(#goldGrad)" stroke-width="2.5" filter="url(#glowGold)"/>
+      <circle cx="179.1" cy="143.8" r="4.5" fill="#FFD54F"/>
     </g>
 
-    <g class="node-bottom">
-      <line x1="140" y1="193" x2="140" y2="212" stroke="#69F0AE" stroke-width="2"/>
-      <circle cx="140" cy="225" r="14" fill="#050B14" stroke="url(#greenGrad)" stroke-width="2.5" filter="url(#glowGreen)"/>
-      <circle cx="140" cy="225" r="5" fill="#69F0AE"/>
+    <g class="node-armor">
+      <line x1="157.5" y1="179.0" x2="176.1" y2="183.2" stroke="#69F0AE" stroke-width="2"/>
+      <circle cx="188.7" cy="186.1" r="13" fill="#050B14" stroke="url(#greenGrad)" stroke-width="2.5" filter="url(#glowGreen)"/>
+      <circle cx="188.7" cy="186.1" r="4.5" fill="#69F0AE"/>
     </g>
 
-    <g class="node-left">
-      <line x1="122" y1="175" x2="104" y2="175" stroke="#40C4FF" stroke-width="2"/>
-      <circle cx="90" cy="175" r="14" fill="#050B14" stroke="url(#blueGrad)" stroke-width="2.5" filter="url(#glowBlue)"/>
-      <circle cx="90" cy="175" r="5" fill="#40C4FF"/>
+    <g class="node-eh3d">
+      <line x1="147.8" y1="191.2" x2="156.1" y2="208.3" stroke="#40C4FF" stroke-width="2"/>
+      <circle cx="161.7" cy="220.0" r="13" fill="#050B14" stroke="url(#blueGrad)" stroke-width="2.5" filter="url(#glowBlue)"/>
+      <circle cx="161.7" cy="220.0" r="4.5" fill="#40C4FF"/>
+    </g>
+
+    <g class="node-synwave">
+      <line x1="132.2" y1="191.2" x2="123.9" y2="208.3" stroke="#FF5464" stroke-width="2"/>
+      <circle cx="118.3" cy="220.0" r="13" fill="#050B14" stroke="url(#redGrad)" stroke-width="2.5"/>
+      <circle cx="118.3" cy="220.0" r="4.5" fill="#FF5464"/>
+    </g>
+
+    <g class="node-nexuswave">
+      <line x1="122.5" y1="179.0" x2="103.9" y2="183.2" stroke="#7DD3FC" stroke-width="2"/>
+      <circle cx="91.3" cy="186.1" r="13" fill="#050B14" stroke="url(#silverBlueGrad)" stroke-width="2.5"/>
+      <circle cx="91.3" cy="186.1" r="4.5" fill="#7DD3FC"/>
+    </g>
+
+    <g class="node-tools">
+      <line x1="125.9" y1="163.8" x2="111.1" y2="151.9" stroke="#CFD8DC" stroke-width="2"/>
+      <circle cx="100.9" cy="143.8" r="13" fill="#050B14" stroke="url(#steelGrad)" stroke-width="2.5"/>
+      <circle cx="100.9" cy="143.8" r="4.5" fill="#CFD8DC"/>
     </g>
   </g>
 

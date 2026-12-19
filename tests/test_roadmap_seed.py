@@ -16,7 +16,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import bootstrap_ecosystem_project as bootstrap  # noqa: E402
 import seed_ecosystem_roadmap as seed  # noqa: E402
 
-BOARDS = ("hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave")
+BOARDS = ("hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "tools")
 
 
 def load(board: str):
@@ -81,7 +81,7 @@ class DefinitionTests(unittest.TestCase):
                     self.assertNotIn(item.get("blocked_by", "None"), ("", "None"), (board, item["title"]))
 
     def test_nothing_physical_is_done_on_software_evidence(self):
-        software = {"Documentation", "Local test", "Simulator", "Host harness", "Browser"}
+        software = {"Documentation", "Local test", "Simulator", "Host harness", "Browser", "Emulator", "Live account"}
         for board in BOARDS:
             module, _ = load(board)
             for item in module.SEED_ITEMS:
@@ -297,7 +297,7 @@ class WorkflowTests(unittest.TestCase):
         text = (ROOT / ".github" / "workflows" / "seed-ecosystem-roadmap.yml").read_text(encoding="utf-8")
         self.assertNotRegex(text, r"(?m)^  schedule:")
         self.assertIn("workflow_dispatch:", text)
-        self.assertIn('boards=["hydra-umc","urtc","armor","eh3d","synwave","nexuswave"]', text)
+        self.assertIn('boards=["hydra-umc","urtc","armor","eh3d","synwave","nexuswave","tools"]', text)
         self.assertIn("name: Seed ${{ matrix.board }}", text)
         self.assertIn("group: roadmap-seed-${{ matrix.board }}", text)
         self.assertIn("cancel-in-progress: false", text)
