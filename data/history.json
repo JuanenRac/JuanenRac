@@ -27538,11 +27538,11 @@
   },
   {
    "actions": {
-    "fail": 82,
-    "min": 10054,
-    "ok": 2187,
-    "other": 40,
-    "runs": 2309
+    "fail": 87,
+    "min": 10713,
+    "ok": 2407,
+    "other": 41,
+    "runs": 2535
    },
    "areas": {
     "armor": {
@@ -27556,7 +27556,7 @@
      "tests": 100
     },
     "eh3d": {
-     "ci": 100,
+     "ci": 95,
      "docs": 100,
      "hardware": 0,
      "production": 0,
@@ -27777,11 +27777,11 @@
     ],
     "EH3D-LAB-BRIDGE": [
      0,
-     "0.0.8"
+     "0.0.9"
     ],
     "EH3D-MANUFACTURING-PROFILE": [
      0,
-     "0.0.8"
+     "0.0.9"
     ],
     "EH3D-NODE-BUNGARD": [
      1,
@@ -27801,11 +27801,11 @@
     ],
     "EH3D-NODE-PNP-FEEDER": [
      0,
-     "0.0.5"
+     "0.0.6"
     ],
     "EH3D-NODE-PNP-HEAD": [
      0,
-     "0.0.5"
+     "0.0.6"
     ],
     "EH3D-PHOENIX-3DP": [
      1,
@@ -27813,15 +27813,15 @@
     ],
     "EH3D-PHOENIX-CAD": [
      0,
-     "0.2.1"
+     "0.2.2"
     ],
     "EH3D-PHOENIX-CNC": [
      1,
-     "0.3.2"
+     "0.3.3"
     ],
     "EH3D-PHOENIX-LASER": [
      1,
-     "0.2.3"
+     "0.2.4"
     ],
     "EH3D-PHOENIX-PCB": [
      0,
@@ -27861,7 +27861,7 @@
     ],
     "EH3D-TOOL-MANAGER": [
      1,
-     "0.1.6"
+     "0.1.7"
     ],
     "EH3D-UPDATER": [
      1,
@@ -28358,9 +28358,9 @@
    },
    "sentinel": {
     "cand": 2,
-    "gaps": 2,
-    "min": 10054,
-    "red": 3
+    "gaps": 85,
+    "min": 10713,
+    "red": 2
    },
    "tests": {
     "ARMOR-ANDROID-CONTROL": 748,
@@ -28420,7 +28420,7 @@
     "EH3D-UPDATER": 808,
     "EH3D-VALIDATION-LAB": 63,
     "EH3D-VISION-STUDIO": 974,
-    "ELECTRO-HOBBY-3D-UPDATER": 118,
+    "ELECTRO-HOBBY-3D-UPDATER": 150,
     "HYDRA-UMC": 1587,
     "HYDRA-UMC-ANDROID-CONTROL": 908,
     "HYDRA-UMC-ANOMALY-DETECTOR": 589,

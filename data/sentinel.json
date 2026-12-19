@@ -1,7 +1,7 @@
 {
- "asof": "2026-12-19T10:37:27Z",
+ "asof": "2026-12-19T11:24:51Z",
  "ci": {
-  "checked": 631,
+  "checked": 800,
   "red": [
    {
     "repo": "ARMOR-NODE-ALARM",
@@ -14,26 +14,20 @@
     "since": "2026-12-17T09:36:25Z",
     "streak": 1,
     "wf": "screens.yml"
-   },
-   {
-    "repo": "URTC-DOCS",
-    "since": "2026-12-19T09:30:26Z",
-    "streak": 1,
-    "wf": "nightly.yml"
    }
   ],
-  "red_total": 3
+  "red_total": 2
  },
  "compute": {
   "top": [
    {
-    "min24": 838,
+    "min24": 836,
     "min7": 1111,
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
-    "min24": 659,
-    "min7": 738,
+    "min24": 704,
+    "min7": 783,
     "repo": "URTC"
    },
    {
@@ -57,12 +51,13 @@
     "repo": "ARMOR-NODE-SOLAR-HMI"
    }
   ],
-  "total24": 10054,
-  "total7": 18434,
+  "total24": 10713,
+  "total7": 19206,
   "warn": false
  },
  "delivery": {
   "clmis": [
+   "EH3D-PHOENIX-CNC",
    "URTC-UPDATER"
   ],
   "eco": {
@@ -74,7 +69,7 @@
     "tagahead": 0
    },
    "eh3d": {
-    "clmis": 0,
+    "clmis": 1,
     "nonotes": 0,
     "read": 41,
     "repos": 41,
@@ -167,12 +162,60 @@
   "urtc": {
    "cand": 2,
    "read": 11,
-   "red": 1,
+   "red": 0,
    "repos": 11,
    "unpub": 1
   }
  },
  "events": [
+  {
+   "at": "2026-12-19T11:24:51Z",
+   "kind": "red_ok",
+   "repo": "URTC-DOCS",
+   "wf": "nightly.yml"
+  },
+  {
+   "at": "2026-12-19T11:24:51Z",
+   "kind": "released",
+   "repo": "EH3D-LAB-BRIDGE",
+   "tag": "v0.0.9"
+  },
+  {
+   "at": "2026-12-19T11:24:51Z",
+   "kind": "released",
+   "repo": "EH3D-MANUFACTURING-PROFILE",
+   "tag": "v0.0.9"
+  },
+  {
+   "at": "2026-12-19T11:24:51Z",
+   "kind": "released",
+   "repo": "EH3D-NODE-PNP-FEEDER",
+   "tag": "v0.0.6"
+  },
+  {
+   "at": "2026-12-19T11:24:51Z",
+   "kind": "released",
+   "repo": "EH3D-NODE-PNP-HEAD",
+   "tag": "v0.0.6"
+  },
+  {
+   "at": "2026-12-19T11:24:51Z",
+   "kind": "released",
+   "repo": "EH3D-PHOENIX-CAD",
+   "tag": "v0.2.2"
+  },
+  {
+   "at": "2026-12-19T11:24:51Z",
+   "kind": "released",
+   "repo": "EH3D-PHOENIX-LASER",
+   "tag": "v0.2.4"
+  },
+  {
+   "at": "2026-12-19T11:24:51Z",
+   "kind": "released",
+   "repo": "EH3D-TOOL-MANAGER",
+   "tag": "v0.1.7"
+  },
   {
    "at": "2026-12-19T10:37:27Z",
    "kind": "red_new",
@@ -304,71 +347,105 @@
    "kind": "released",
    "repo": "EH3D-VISION-STUDIO",
    "tag": "v0.1.9"
-  },
-  {
-   "at": "2026-12-19T10:37:27Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC",
-   "tag": "v0.3.6"
-  },
-  {
-   "at": "2026-12-19T10:37:27Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-ANDROID-CONTROL",
-   "tag": "v0.8.1.3"
-  },
-  {
-   "at": "2026-12-19T10:37:27Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-ANOMALY-DETECTOR",
-   "tag": "v0.2.9"
-  },
-  {
-   "at": "2026-12-19T10:37:27Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-DASHBOARD-AI",
-   "tag": "v0.2.8"
-  },
-  {
-   "at": "2026-12-19T10:37:27Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-DATALAKE",
-   "tag": "v0.3.0"
-  },
-  {
-   "at": "2026-12-19T10:37:27Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-DETECTION-HEF",
-   "tag": "v0.2.4"
-  },
-  {
-   "at": "2026-12-19T10:37:27Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-DEV-SERVER",
-   "tag": "v0.3.1"
-  },
-  {
-   "at": "2026-12-19T10:37:27Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-EDITOR-STL",
-   "tag": "v0.2.5"
   }
  ],
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 820
+  "gap_minutes": 50
  },
  "hygiene": {
-  "allowed_missing": [],
-  "gaps": 2,
+  "allowed_missing": [
+   "ARMOR-HARDWARE",
+   "ARMOR-NETWORK",
+   "ARMOR-NODE-ALARM",
+   "ARMOR-NODE-ELECTRICAL",
+   "ARMOR-NODE-HMI",
+   "ARMOR-NODE-RADAR",
+   "ARMOR-SERVER",
+   "ARMOR-SERVER-AI",
+   "ARMOR-SIMULATOR",
+   "ARMOR-VISION",
+   "EH3D-ANDROID-CONTROL",
+   "EH3D-AUTOLEVEL",
+   "EH3D-BUNGARD-GUI",
+   "EH3D-CAM-DEBUGGER",
+   "EH3D-COMMON",
+   "EH3D-COMPONENT-INTELLIGENCE",
+   "EH3D-CORE-LIBS",
+   "EH3D-DESIGN-EXPLORER",
+   "EH3D-DESIGN-HISTORY",
+   "EH3D-DESIGN-VERIFIER",
+   "EH3D-DOCS",
+   "EH3D-DRILLPRO",
+   "EH3D-GERBERVIEWER",
+   "EH3D-HYDRA-BRIDGE",
+   "EH3D-IOS-CONTROL",
+   "EH3D-ISOCAM",
+   "EH3D-LAB-BRIDGE",
+   "EH3D-MANUFACTURING-PROFILE",
+   "EH3D-NODE-BUNGARD",
+   "EH3D-NODE-BUNGARD-AUX",
+   "EH3D-NODE-BUNGARD-HMI",
+   "EH3D-NODE-HMI-GUI",
+   "EH3D-NODE-PNP-FEEDER",
+   "EH3D-NODE-PNP-HEAD",
+   "EH3D-PHOENIX-3DP",
+   "EH3D-PHOENIX-CAD",
+   "EH3D-PHOENIX-LASER",
+   "EH3D-PHOENIX-PCB",
+   "EH3D-PHOENIX-PNP",
+   "EH3D-PROJECT-PASSPORT"
+  ],
+  "gaps": 85,
   "ruleset_checked": 182,
   "ruleset_missing": [
    "EH3D-NODE-PNP-FEEDER",
    "EH3D-NODE-PNP-HEAD"
   ],
-  "settings_checked": 0,
-  "sha_missing": []
+  "settings_checked": 182,
+  "sha_missing": [
+   "ARMOR-HARDWARE",
+   "ARMOR-NETWORK",
+   "ARMOR-NODE-ALARM",
+   "ARMOR-NODE-ELECTRICAL",
+   "ARMOR-NODE-HMI",
+   "ARMOR-NODE-RADAR",
+   "ARMOR-SERVER",
+   "ARMOR-SERVER-AI",
+   "ARMOR-SIMULATOR",
+   "ARMOR-VISION",
+   "EH3D-ANDROID-CONTROL",
+   "EH3D-AUTOLEVEL",
+   "EH3D-BUNGARD-GUI",
+   "EH3D-CAM-DEBUGGER",
+   "EH3D-COMMON",
+   "EH3D-COMPONENT-INTELLIGENCE",
+   "EH3D-CORE-LIBS",
+   "EH3D-DESIGN-EXPLORER",
+   "EH3D-DESIGN-HISTORY",
+   "EH3D-DESIGN-VERIFIER",
+   "EH3D-DOCS",
+   "EH3D-DRILLPRO",
+   "EH3D-GERBERVIEWER",
+   "EH3D-HYDRA-BRIDGE",
+   "EH3D-IOS-CONTROL",
+   "EH3D-ISOCAM",
+   "EH3D-LAB-BRIDGE",
+   "EH3D-MANUFACTURING-PROFILE",
+   "EH3D-NODE-BUNGARD",
+   "EH3D-NODE-BUNGARD-AUX",
+   "EH3D-NODE-BUNGARD-HMI",
+   "EH3D-NODE-HMI-GUI",
+   "EH3D-NODE-PNP-FEEDER",
+   "EH3D-NODE-PNP-HEAD",
+   "EH3D-PHOENIX-3DP",
+   "EH3D-PHOENIX-CAD",
+   "EH3D-PHOENIX-LASER",
+   "EH3D-PHOENIX-PCB",
+   "EH3D-PHOENIX-PNP",
+   "EH3D-PROJECT-PASSPORT"
+  ]
  },
  "parte": [
   {
@@ -377,8 +454,8 @@
    "p": {
     "bad": 2,
     "cand": 2,
-    "hyg": 2,
-    "red": 3
+    "hyg": 85,
+    "red": 2
    }
   },
   {
@@ -398,10 +475,9 @@
    "p": {
     "list": [
      "ARMOR-NODE-ALARM",
-     "ARMOR-NODE-SOLAR-HMI",
-     "URTC-DOCS"
+     "ARMOR-NODE-SOLAR-HMI"
     ],
-    "n": 3
+    "n": 2
    }
   },
   {
@@ -435,14 +511,6 @@
     ],
     "n": 2
    }
-  },
-  {
-   "key": "settings",
-   "level": "info",
-   "p": {
-    "m": 182,
-    "n": 0
-   }
   }
  ],
  "read": 182,
@@ -473,9 +541,9 @@
    "HYDRA-UMC-OS",
    "HYDRA-UMC-TWIN"
   ],
-  "none": 66,
+  "none": 62,
   "norelease": 47,
-  "unverifiable": 31,
+  "unverifiable": 35,
   "unverified": 0,
   "verified": 36
  },
@@ -517,18 +585,18 @@
   "EH3D-HYDRA-BRIDGE": "v0.0.5",
   "EH3D-IOS-CONTROL": "v0.2.7",
   "EH3D-ISOCAM": "v0.2.6",
-  "EH3D-LAB-BRIDGE": "v0.0.8",
-  "EH3D-MANUFACTURING-PROFILE": "v0.0.8",
+  "EH3D-LAB-BRIDGE": "v0.0.9",
+  "EH3D-MANUFACTURING-PROFILE": "v0.0.9",
   "EH3D-NODE-BUNGARD": "v0.1.5",
   "EH3D-NODE-BUNGARD-AUX": "v0.1.4",
   "EH3D-NODE-BUNGARD-HMI": "v0.2.1",
   "EH3D-NODE-HMI-GUI": "v0.2.0",
-  "EH3D-NODE-PNP-FEEDER": "v0.0.5",
-  "EH3D-NODE-PNP-HEAD": "v0.0.5",
+  "EH3D-NODE-PNP-FEEDER": "v0.0.6",
+  "EH3D-NODE-PNP-HEAD": "v0.0.6",
   "EH3D-PHOENIX-3DP": "v0.1.8",
-  "EH3D-PHOENIX-CAD": "v0.2.1",
+  "EH3D-PHOENIX-CAD": "v0.2.2",
   "EH3D-PHOENIX-CNC": "v0.3.2",
-  "EH3D-PHOENIX-LASER": "v0.2.3",
+  "EH3D-PHOENIX-LASER": "v0.2.4",
   "EH3D-PHOENIX-PCB": "v0.2.9",
   "EH3D-PHOENIX-PNP": "v0.2.2",
   "EH3D-PROJECT-PASSPORT": "v0.0.9",
@@ -538,7 +606,7 @@
   "EH3D-STUDIO": "v0.3.2",
   "EH3D-SUITE-LAUNCHER": "v0.1.1",
   "EH3D-THERMAL-LAB": "v0.0.7",
-  "EH3D-TOOL-MANAGER": "v0.1.6",
+  "EH3D-TOOL-MANAGER": "v0.1.7",
   "EH3D-UPDATER": "v0.1.3",
   "EH3D-VALIDATION-LAB": "v0.0.8",
   "EH3D-VISION-STUDIO": "v0.1.9",
@@ -711,7 +779,7 @@
    135,
    2,
    104,
-   2
+   85
   ],
   "min": [
    159,
@@ -743,7 +811,7 @@
    0,
    7446,
    4460,
-   10054
+   10713
   ],
   "red": [
    0,
@@ -775,7 +843,7 @@
    13,
    16,
    4,
-   3
+   2
   ]
  },
  "unpublished": {
