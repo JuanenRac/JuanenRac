@@ -166,6 +166,11 @@ class MessageTests(unittest.TestCase):
         self.assertEqual(sigs.messages("hydra", sigs.Asset("tool.exe", 1, sha, ""), "v1.0.0", sha, ".sig"), [])
         self.assertEqual(sigs.messages("eh3d", package, "v0.5.5", sha, ".sig"), [])
 
+    def test_cm5_component_package(self):
+        sha = "ef" * 32
+        found = sigs.messages("hydra", sigs.Asset("hydra-os-agent-0.7.1.tgz", 3, sha, ""), "v0.7.1", sha, ".sig")
+        self.assertIn(("hydra-pkg/1", f"hydra-pkg/1|os-agent|0.7.1|{sha}".encode()), found)
+
     def test_families_by_name(self):
         self.assertEqual([sigs.family_of(n) for n in ("ARMOR-SERVER", "URTC", "URTC-COMMON", "HYDRA-UMC", "HYDRA-UMC-SUITE", "EH3D-SERVER", "JuanenRac", "URTCX")],
                          ["armor", "urtc", "urtc", "hydra", "hydra", None, None, None])

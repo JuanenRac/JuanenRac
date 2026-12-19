@@ -218,7 +218,10 @@ def messages(family: str, base: Asset, tag: str | None, sha: str, suffix: str) -
     elif family == "hydra" and suffix == ".sig":
         match = _HYDRA_PACKAGE.match(name)
         if match:
-            found.append(("hydra-pc-pkg/1", f"hydra-pc-pkg/1|{match.group(1)}|{match.group(2)}|{sha}".encode()))
+            project, version = match.group(1), match.group(2)
+            found.append(("hydra-pc-pkg/1", f"hydra-pc-pkg/1|{project}|{version}|{sha}".encode()))
+            if project.startswith("hydra-"):   # a component package of the CM5: hydra-<component>-<version>.tgz
+                found.append(("hydra-pkg/1", f"hydra-pkg/1|{project[len('hydra-'):]}|{version}|{sha}".encode()))
     return found
 
 

@@ -4,6 +4,8 @@ All notable changes to this profile repository are documented here.
 
 ## [Unreleased]
 
+- **Signatures of the CM5 component packages:** the dashboard now checks `hydra-<component>-<version>.tgz` with their own
+  scheme, so their releases are no longer reported as having an invalid signature.
 - **The accessibility check of the architecture tab has time for its seven views:** with seven ecosystem groups it could pass the default limit of a test and fail without any finding.
 
 - **Status of six cards of the EH3D roadmap board:** the 2D geometry card is done, four cards are in progress and the installation with the updater from the real GitHub is blocked until there is a clean computer of each operating system.
