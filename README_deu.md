@@ -44,7 +44,7 @@ Jede Zeile ist ein Teil dieses Repositorys, und die Ampel sagt, wie weit er heut
 
 **Electro Hobby 3D** ist die Werkstatt von JuanenRac: Elektronik, Robotik und Software, die an einem Ort entworfen, gebaut, programmiert und getestet werden. Jedes Repository beschreibt sich mit einem Manifest, hat seine eigene Dokumentation und sagt, was auf echter Hardware erprobt wurde und was nicht.
 
-[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) ist **der Updater der vier Ökosysteme, die einen haben**: ein Fenster und eine Befehlszeile, die an den Updater des jeweiligen Ökosystems übergeben; diese entdecken, installieren und aktualisieren dessen Repositories. Jedes Ökosystem unten nennt seinen eigenen.
+[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) ist **der Updater der sechs Ökosysteme, die einen haben**: ein Fenster und eine Befehlszeile, die an den Updater des jeweiligen Ökosystems übergeben; diese entdecken, installieren und aktualisieren dessen Repositories. Jedes Ökosystem unten nennt seinen eigenen.
 
 | Ökosystem | Was es ist | Updater |
 |---|---|---|
@@ -52,8 +52,8 @@ Jede Zeile ist ein Teil dieses Repositorys, und die Ampel sagt, wie weit er heut
 | **URTC** | Firmware und Werkzeuge für die Endeffektoren eines Roboters | [URTC-UPDATER](https://github.com/JuanenRac/URTC-UPDATER) |
 | **A.R.M.O.R.** | Perimeterschutz und Hausautomation | [ARMOR-UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER) |
 | **EH3D Fabrication Suite** | Leiterplatten-Prototyping, CAM, CNC und Laser, Pick and Place | [EH3D-UPDATER](https://github.com/JuanenRac/EH3D-UPDATER) |
-| **SYNWAVE** | Digitaler FM- und DAB-Sender mit Exciter | Noch keiner |
-| **NEXUSWAVE** | Plattform für analogen FM-Rundfunk auf dem MPX-Basisband | Noch keiner |
+| **SYNWAVE** | Digitaler FM- und DAB-Sender mit Exciter | [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) (noch keine Releases) |
+| **NEXUSWAVE** | Plattform für analogen FM-Rundfunk auf dem MPX-Basisband | [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) (noch keine Releases) |
 
 Eine siebte Gruppe, **Werkzeuge (Tools)**, hat unten einen eigenen Abschnitt.
 
@@ -621,7 +621,7 @@ Für das gesamte Ökosystem aus realen Daten berechnet, nie von Hand; eine Ampel
 
 **SYNWAVE** ist ein Projekt für einen digitalen FM- und DAB-Sender mit Exciter: Server, Web-Studio, lokales Bedienfeld, Mobil- und Uhren-Clients, die Signalkette, FPGA, HF und die Hardware darum herum. Frequenzen und Leistungen sind Entwicklungsziele, keine Messergebnisse.
 
-**Updater:** noch keiner; dieses Ökosystem wird von [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) vorerst nicht verwaltet.
+**Updater:** [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) (Version 0.0.1, ein Grundgerüst) findet, installiert und aktualisiert die Repositorys dieses Ökosystems, und [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) übergibt an ihn. Noch hat kein Repository eine Release, daher installiert er in seinem Standardkanal nichts.
 
 <!-- progress:synwave -->
 `\[███▊░░░░░░░░░░░░░░░░] 19%` — Aus realen Daten berechnet: die Reife und der Nachweis, die jedes seiner 24 Repositories in seinem eigenen Manifest angibt, dazu seine veröffentlichten Versionen, seine Tests, sein grünes CI und seine Dokumentation in acht Sprachen. Der 100%-Meilenstein ist ein vollständig integriertes Ökosystem auf echter Hardware.
@@ -693,6 +693,7 @@ Für das gesamte Ökosystem aus realen Daten berechnet, nie von Hand; eine Ampel
 | [SYNWAVE-OS](https://github.com/JuanenRac/SYNWAVE-OS) | 0.0.1 | Das Linux-Abbild des Rechenmoduls mit Diensten, Aktualisierung und Wiederherstellung. |
 | [SYNWAVE-INFRA](https://github.com/JuanenRac/SYNWAVE-INFRA) | 0.0.1 | Auslieferung: Paketierung, Signierung, Komponentenlisten, Bereitstellung und Rücknahme. |
 | [SYNWAVE-TOOLS](https://github.com/JuanenRac/SYNWAVE-TOOLS) | 0.0.1 | Entwicklerwerkzeuge: Prüfer, Diagnose, Protokollanalyse und Laborhilfen. |
+| [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) | 0.0.1 | Findet, installiert und aktualisiert die SYNWAVE-Repositorys; ein Grundgerüst, noch ohne installierbare Releases. |
 | [SYNWAVE-TEST](https://github.com/JuanenRac/SYNWAVE-TEST) | 0.0.1 | Simulatoren, Konformitätsvektoren und Prüfstände für das gesamte Ökosystem. |
 | [SYNWAVE-SDK](https://github.com/JuanenRac/SYNWAVE-SDK) | 0.0.1 | Client-Bibliotheken für Programme, die die öffentliche API von SYNWAVE nutzen. |
 
@@ -712,7 +713,7 @@ Für das gesamte Ökosystem aus realen Daten berechnet, nie von Hand; eine Ampel
 
 **NEXUSWAVE** ist ein Projekt für eine Plattform für analogen FM-Rundfunk: IP-Audio, Verarbeitung, Stereo-MPX und RDS auf dem MPX-Basisband, Überwachung und Aufsicht über Sender durch Feldknoten, einen Server und ein Web-Studio. Es erzeugt und verstärkt keine HF.
 
-**Updater:** noch keiner; dieses Ökosystem wird von [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) vorerst nicht verwaltet.
+**Updater:** [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) (Version 0.0.1, ein Grundgerüst) findet, installiert und aktualisiert die Repositorys dieses Ökosystems, und [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) übergibt an ihn. Noch hat kein Repository eine Release, daher installiert er in seinem Standardkanal nichts.
 
 <!-- progress:nexuswave -->
 `\[████░░░░░░░░░░░░░░░░] 20%` — Aus realen Daten berechnet: die Reife und der Nachweis, die jedes seiner 22 Repositories in seinem eigenen Manifest angibt, dazu seine veröffentlichten Versionen, seine Tests, sein grünes CI und seine Dokumentation in acht Sprachen. Der 100%-Meilenstein ist ein vollständig integriertes Ökosystem auf echter Hardware.
@@ -784,6 +785,7 @@ Für das gesamte Ökosystem aus realen Daten berechnet, nie von Hand; eine Ampel
 | [NEXUSWAVE-ANDROID](https://github.com/JuanenRac/NEXUSWAVE-ANDROID) | 0.0.1 | Fernbedienung und Überwachung auf Android. |
 | [NEXUSWAVE-WATCH-ANDROID](https://github.com/JuanenRac/NEXUSWAVE-WATCH-ANDROID) | 0.0.1 | Zustand und Alarme auf einer Wear-OS-Uhr. |
 | [NEXUSWAVE-TOOLS](https://github.com/JuanenRac/NEXUSWAVE-TOOLS) | 0.0.1 | Werkzeuge für Test, Diagnose und Wartung. |
+| [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) | 0.0.1 | Findet, installiert und aktualisiert die NEXUSWAVE-Repositorys; ein Grundgerüst, noch ohne installierbare Releases. |
 
 ---
 
@@ -795,7 +797,7 @@ Für das gesamte Ökosystem aus realen Daten berechnet, nie von Hand; eine Ampel
 
 Neben den sechs Ökosystemen gibt es eine siebte Gruppe: eigenständige Werkzeuge, die für sich stehen und mit der Zeit wachsen.
 
-**Updater:** keinen eigenen; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) ist eines seiner Werkzeuge und übergibt an den Updater jedes der vier Ökosysteme, die einen haben.
+**Updater:** keinen eigenen; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) ist eines seiner Werkzeuge und übergibt an den Updater jedes der sechs Ökosysteme, die einen haben.
 
 <!-- progress:electro-hobby-3d -->
 `\[██████████░░░░░░░░░░] 50%` — Aus realen Daten berechnet: die Reife und der Nachweis, die jedes seiner 4 Repositories in seinem eigenen Manifest angibt, dazu seine veröffentlichten Versionen, seine Tests, sein grünes CI und seine Dokumentation in acht Sprachen. Der 100%-Meilenstein ist ein vollständig integriertes Ökosystem auf echter Hardware.

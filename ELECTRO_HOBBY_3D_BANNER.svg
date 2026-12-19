@@ -351,7 +351,7 @@
   <rect x="6" y="6" width="244" height="244" rx="40" fill="none" stroke="#5E656E" stroke-width="3"/>
   <g transform="translate(-124 58.32) scale(0.36)"><path d="M 480 315 C 402 292, 398 205, 515 152 C 625 102, 775 105, 825 162 C 852 192, 845 232, 818 258 C 832 222, 828 185, 795 162 C 742 126, 610 132, 515 178 C 435 216, 432 278, 492 298 Z" fill="url(#s-crimson)"/><path d="M 488 188 C 405 245, 395 335, 495 352 C 585 367, 725 332, 798 272 C 815 258, 825 242, 830 225 C 812 248, 788 268, 755 284 C 675 322, 565 335, 505 316 C 455 300, 456 242, 508 198 Z" fill="url(#s-crimson)"/><g fill="url(#s-bevel)" transform="translate(6 7)"><path d="M 518 148 L 606 148 C 656 148, 678 176, 667 228 L 656 278 C 645 328, 612 348, 560 348 L 494 348 L 526 202 L 568 202 L 547 302 L 574 302 C 598 302, 612 290, 618 262 L 626 226 C 632 198, 622 188, 598 188 L 538 188 Z"/><path d="M 656 148 L 838 148 L 828 190 L 760 190 L 726 348 L 680 348 L 714 190 L 646 190 Z"/></g><g fill="url(#s-silver)"><path d="M 518 148 L 606 148 C 656 148, 678 176, 667 228 L 656 278 C 645 328, 612 348, 560 348 L 494 348 L 526 202 L 568 202 L 547 302 L 574 302 C 598 302, 612 290, 618 262 L 626 226 C 632 198, 622 188, 598 188 L 538 188 Z"/><path d="M 656 148 L 838 148 L 828 190 L 760 190 L 726 348 L 680 348 L 714 190 L 646 190 Z"/></g><path d="M 822 106 C 864 134, 878 188, 852 242 C 866 192, 852 146, 816 116 Z" fill="url(#s-crimson)"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" begin="0s" repeatCount="indefinite"/></path><path d="M 868 72 C 924 112, 942 188, 904 264 C 924 194, 906 128, 860 84 Z" fill="url(#s-crimson)"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" begin="0.6s" repeatCount="indefinite"/></path><path d="M 914 38 C 986 90, 1008 188, 956 286 C 984 196, 962 110, 904 52 Z" fill="url(#s-crimson)"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" begin="1.2s" repeatCount="indefinite"/></path></g>
 </svg>
-        <text x="46" y="14" font-family="system-ui, sans-serif" font-weight="600" font-size="8.5" fill="#CFD8DC">24 Open Repositories</text>
+        <text x="46" y="14" font-family="system-ui, sans-serif" font-weight="600" font-size="8.5" fill="#CFD8DC">25 Open Repositories</text>
         <text x="46" y="27" font-family="system-ui, sans-serif" font-weight="600" font-size="8.5" fill="#CFD8DC">Design Targets</text>
         <text x="46" y="40" font-family="system-ui, sans-serif" font-weight="700" font-size="8" fill="#FF5464">SCAFFOLDING 0.0.1</text>
       </g>
@@ -564,7 +564,7 @@
   </g>
   </g>
 </svg>
-        <text x="46" y="14" font-family="system-ui, sans-serif" font-weight="600" font-size="8.5" fill="#CFD8DC">22 Open Repositories</text>
+        <text x="46" y="14" font-family="system-ui, sans-serif" font-weight="600" font-size="8.5" fill="#CFD8DC">23 Open Repositories</text>
         <text x="46" y="27" font-family="system-ui, sans-serif" font-weight="600" font-size="8.5" fill="#CFD8DC">MPX Baseband, No RF</text>
         <text x="46" y="40" font-family="system-ui, sans-serif" font-weight="700" font-size="8" fill="#7DD3FC">SCAFFOLDING 0.0.1</text>
       </g>

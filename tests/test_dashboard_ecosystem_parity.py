@@ -136,7 +136,7 @@ class ArchitectureTests(unittest.TestCase):
     def test_synwave_and_nexuswave_have_a_section_with_every_repository_and_every_text(self):
         import dashboard_app_texts
         self.assertEqual(dashboard_app_texts.problems(), [])
-        for code, prefix, total in (("s", "SYNWAVE-", 24), ("n", "NEXUSWAVE-", 22)):
+        for code, prefix, total in (("s", "SYNWAVE-", 25), ("n", "NEXUSWAVE-", 23)):
             listed = [name for card in app.RADIO_CARD_LISTS[code] for name in card]
             self.assertEqual(len(listed), total)
             self.assertEqual(len(set(listed)), total)

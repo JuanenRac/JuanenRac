@@ -4,6 +4,8 @@ All notable changes to this profile repository are documented here.
 
 ## [Unreleased]
 
+- **Signatures of the CM5 component packages:** the dashboard now checks `hydra-<component>-<version>.tgz` with their own
+  scheme, so their releases are no longer reported as having an invalid signature.
 - **A roadmap board for Tools, the seventh group:** both roadmap workflows accept `tools`, with its own families, hardware dependencies, evidence levels and cards for the Actions monitor, its phone and watch apps and the updater of the suite, written from what their repositories publish. The dashboard reads that board under the Tools group, and the HYDRA-UMC coverage report no longer lists the `TOOLS-` repositories as its own.
 - **The accessibility check of the architecture tab has time for its seven views:** with seven ecosystem groups it could pass the default limit of a test and fail without any finding.
 - **The core of the profile banner has seven points:** one for each ecosystem group, in its colour, where there were four.
@@ -13,6 +15,7 @@ All notable changes to this profile repository are documented here.
 - **Dashboard for seven groups:** tabs, filters, colours, markers, number keys 1 to 7, insight views, sentinel, code and test figures, architecture panels and texts in eight languages cover SYNWAVE and NEXUSWAVE, and every table by ecosystem follows the order of the tabs. Their repositories are discovered by their own manifests (`synwave.project.json`, `nexuswave.project.json`), and they have their own roadmap board definitions.
 - **Banners:** new `SYNWAVE_BANNER.svg` and `NEXUSWAVE_BANNER.svg`; the general banner is taller and shows the six ecosystems and Tools.
 - **No workflow of this repository starts by itself any more:** the timers (the dashboard twice an hour, the refresh keeper every fifteen minutes, the code counter, the CI watch, the health matrix, the link check, the release digest, the roadmap seeding and the label sync) and the notices that other repositories sent to rebuild the dashboard are removed. GitHub Actions works on this repository's own software when it changes, or when a person starts a task.
+- **SYNWAVE and NEXUSWAVE have their own updaters:** SYNWAVE-UPDATER and NEXUSWAVE-UPDATER (0.0.1, skeletons) are in the eight READMEs (table of updaters, the section of each ecosystem and its project catalogue, 25 and 23 repositories), in the ecosystem catalogue, the descriptions file, the architecture and Tools panels of the dashboard and the profile banner. ELECTRO-HOBBY-3D-UPDATER hands over to them; no repository of either family has a release, so nothing is installed by default.
 
 ## [0.0.2] - Dashboard parity across all five groups, Sentinel supply chain and delivery cards, updater pins
 

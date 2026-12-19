@@ -1136,6 +1136,16 @@
       "zh": "开发工具：校验器、诊断、日志分析和实验室辅助工具。",
       "pt": "Ferramentas de desenvolvimento: validadores, diagnóstico, análise de registos e apoios de laboratório."
     },
+    "SYNWAVE-UPDATER": {
+      "en": "Finds, installs and updates the SYNWAVE repositories; a skeleton, with no releases to install yet.",
+      "es": "Detecta, instala y actualiza los repositorios de SYNWAVE; un esqueleto, todavía sin releases que instalar.",
+      "de": "Findet, installiert und aktualisiert die SYNWAVE-Repositorys; ein Grundgerüst, noch ohne installierbare Releases.",
+      "fr": "Détecte, installe et met à jour les dépôts SYNWAVE ; un squelette, sans version publiée à installer pour l'instant.",
+      "it": "Rileva, installa e aggiorna i repository SYNWAVE; uno scheletro, ancora senza release da installare.",
+      "ja": "SYNWAVE のリポジトリを検出、インストール、更新します。まだ骨組みで、インストールできるリリースはありません。",
+      "zh": "检测、安装和更新 SYNWAVE 仓库；目前仅为框架，尚无可安装的发布版本。",
+      "pt": "Deteta, instala e atualiza os repositórios SYNWAVE; um esqueleto, ainda sem releases para instalar."
+    },
     "SYNWAVE-TEST": {
       "en": "Simulators, conformance vectors and test benches for the whole ecosystem.",
       "es": "Simuladores, vectores de conformidad y bancos de prueba para todo el ecosistema.",
@@ -1375,6 +1385,16 @@
       "ja": "試験・診断・保守のユーティリティ。",
       "zh": "测试、诊断与维护工具。",
       "pt": "Utilitários de teste, diagnóstico e manutenção."
+    },
+    "NEXUSWAVE-UPDATER": {
+      "en": "Finds, installs and updates the NEXUSWAVE repositories; a skeleton, with no releases to install yet.",
+      "es": "Detecta, instala y actualiza los repositorios de NEXUSWAVE; un esqueleto, todavía sin releases que instalar.",
+      "de": "Findet, installiert und aktualisiert die NEXUSWAVE-Repositorys; ein Grundgerüst, noch ohne installierbare Releases.",
+      "fr": "Détecte, installe et met à jour les dépôts NEXUSWAVE ; un squelette, sans version publiée à installer pour l'instant.",
+      "it": "Rileva, installa e aggiorna i repository NEXUSWAVE; uno scheletro, ancora senza release da installare.",
+      "ja": "NEXUSWAVE のリポジトリを検出、インストール、更新します。まだ骨組みで、インストールできるリリースはありません。",
+      "zh": "检测、安装和更新 NEXUSWAVE 仓库；目前仅为框架，尚无可安装的发布版本。",
+      "pt": "Deteta, instala e atualiza os repositórios NEXUSWAVE; um esqueleto, ainda sem releases para instalar."
     }
   }
 }

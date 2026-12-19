@@ -1665,20 +1665,6 @@
     "why": []
    }
   },
-  "HYDRA-UMC-OS": {
-   "fp": "75398de8bbd7bdd7",
-   "r": {
-    "bad": 2,
-    "ho": 0,
-    "ok": 0,
-    "s": "invalid",
-    "sch": [],
-    "unk": 0,
-    "why": [
-     "mismatch"
-    ]
-   }
-  },
   "HYDRA-UMC-OS-REBUILDER": {
    "fp": "7759d2cb4ca5c7f6",
    "r": {
@@ -1806,22 +1792,6 @@
     ],
     "unk": 0,
     "why": []
-   }
-  },
-  "HYDRA-UMC-TWIN": {
-   "fp": "1625c4edbcf933e7",
-   "r": {
-    "bad": 1,
-    "ho": 0,
-    "ok": 2,
-    "s": "invalid",
-    "sch": [
-     "hydra-sign"
-    ],
-    "unk": 0,
-    "why": [
-     "mismatch"
-    ]
    }
   },
   "HYDRA-UMC-UPDATER": {

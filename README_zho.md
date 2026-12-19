@@ -44,7 +44,7 @@
 
 **Electro Hobby 3D** 是 JuanenRac 的工坊：电子、机器人和软件都在同一个地方设计、制造、编程和测试。每个仓库都用清单描述自己，带有自己的文档，并说明哪些在真实硬件上试过、哪些没有。
 
-[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 是**拥有更新器的四个生态系统的更新器**：一个窗口和一个命令行，把工作交给各个生态系统自己的更新器，由后者发现、安装和更新其仓库。下面的每个生态系统都会点明自己的更新器。
+[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 是**拥有更新器的六个生态系统的更新器**：一个窗口和一个命令行，把工作交给各个生态系统自己的更新器，由后者发现、安装和更新其仓库。下面的每个生态系统都会点明自己的更新器。
 
 | 生态系统 | 是什么 | 更新器 |
 |---|---|---|
@@ -52,8 +52,8 @@
 | **URTC** | 机器人末端执行器的固件与工具 | [URTC-UPDATER](https://github.com/JuanenRac/URTC-UPDATER) |
 | **A.R.M.O.R.** | 周界安防与家庭自动化 | [ARMOR-UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER) |
 | **EH3D Fabrication Suite** | PCB 原型制作、CAM、CNC 与激光、贴片 | [EH3D-UPDATER](https://github.com/JuanenRac/EH3D-UPDATER) |
-| **SYNWAVE** | 数字 FM 与 DAB 发射机和激励器 | 暂无 |
-| **NEXUSWAVE** | 基于 MPX 基带的模拟 FM 广播平台 | 暂无 |
+| **SYNWAVE** | 数字 FM 与 DAB 发射机和激励器 | [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER)(尚无发布版本) |
+| **NEXUSWAVE** | 基于 MPX 基带的模拟 FM 广播平台 | [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER)(尚无发布版本) |
 
 第七组 **工具(Tools)** 在下方有独立的章节。
 
@@ -621,7 +621,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 
 **SYNWAVE** 是一个数字 FM 与 DAB 发射机和激励器项目：服务器、Web Studio、本地面板、手机与手表客户端、信号链、FPGA、射频及周边硬件。频率和功率是设计目标，不是实测结果。
 
-**更新器:**暂无;目前 [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 不管理该生态系统。
+**更新器:**[SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER)(0.0.1,仅为框架)负责发现、安装和更新该生态系统的仓库,[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 把工作交给它。目前还没有任何仓库发布版本,因此它在默认通道上不安装任何内容。
 
 <!-- progress:synwave -->
 `\[███▊░░░░░░░░░░░░░░░░] 19%` — 根据真实数据计算：其 24 个仓库各自在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档。100% 的里程碑是一个完全集成并在真实硬件上运行的生态系统。
@@ -693,6 +693,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 | [SYNWAVE-OS](https://github.com/JuanenRac/SYNWAVE-OS) | 0.0.1 | 计算模块的 Linux 镜像，包含服务、更新和恢复功能。 |
 | [SYNWAVE-INFRA](https://github.com/JuanenRac/SYNWAVE-INFRA) | 0.0.1 | 交付：打包、签名、组件清单、部署和回滚。 |
 | [SYNWAVE-TOOLS](https://github.com/JuanenRac/SYNWAVE-TOOLS) | 0.0.1 | 开发工具：校验器、诊断、日志分析和实验室辅助工具。 |
+| [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) | 0.0.1 | 检测、安装和更新 SYNWAVE 仓库；目前仅为框架，尚无可安装的发布版本。 |
 | [SYNWAVE-TEST](https://github.com/JuanenRac/SYNWAVE-TEST) | 0.0.1 | 面向整个生态系统的模拟器、一致性向量和测试台。 |
 | [SYNWAVE-SDK](https://github.com/JuanenRac/SYNWAVE-SDK) | 0.0.1 | 供调用 SYNWAVE 公共 API 的程序使用的客户端库。 |
 
@@ -712,7 +713,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 
 **NEXUSWAVE** 是一个模拟 FM 广播平台项目：IP 音频、处理、MPX 基带上的立体声 MPX 与 RDS，通过现场节点进行监测和发射机管理，并配有服务器和 Web Studio。它不产生也不放大射频信号。
 
-**更新器:**暂无;目前 [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 不管理该生态系统。
+**更新器:**[NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER)(0.0.1,仅为框架)负责发现、安装和更新该生态系统的仓库,[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 把工作交给它。目前还没有任何仓库发布版本,因此它在默认通道上不安装任何内容。
 
 <!-- progress:nexuswave -->
 `\[████░░░░░░░░░░░░░░░░] 20%` — 根据真实数据计算：其 22 个仓库各自在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档。100% 的里程碑是一个完全集成并在真实硬件上运行的生态系统。
@@ -784,6 +785,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 | [NEXUSWAVE-ANDROID](https://github.com/JuanenRac/NEXUSWAVE-ANDROID) | 0.0.1 | Android 远程操作与监控。 |
 | [NEXUSWAVE-WATCH-ANDROID](https://github.com/JuanenRac/NEXUSWAVE-WATCH-ANDROID) | 0.0.1 | Wear OS 手表上的状态与告警。 |
 | [NEXUSWAVE-TOOLS](https://github.com/JuanenRac/NEXUSWAVE-TOOLS) | 0.0.1 | 测试、诊断与维护工具。 |
+| [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) | 0.0.1 | 检测、安装和更新 NEXUSWAVE 仓库；目前仅为框架，尚无可安装的发布版本。 |
 
 ---
 
@@ -795,7 +797,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 
 在六个生态系统之外，还有第七组：可独立运作、并会随时间增长的独立工具。
 
-**更新器:**没有自己的更新器;[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 是其中一个工具,它把工作交给拥有更新器的四个生态系统各自的更新器。
+**更新器:**没有自己的更新器;[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 是其中一个工具,它把工作交给拥有更新器的六个生态系统各自的更新器。
 
 <!-- progress:electro-hobby-3d -->
 `\[██████████░░░░░░░░░░] 50%` — 根据真实数据计算：其 4 个仓库各自在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档。100% 的里程碑是一个完全集成并在真实硬件上运行的生态系统。
