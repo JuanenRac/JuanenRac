@@ -94,7 +94,7 @@ test.describe("analysis tab: the areas side by side", () => {
       await expect(svg.locator(".ra-mark")).toHaveCount(8);
     }
     await expect(page.locator("#ra-table tbody tr")).toHaveCount(8);
-    await expect(page.locator("#ra-table thead th")).toHaveCount(6);
+    await expect(page.locator("#ra-table thead th")).toHaveCount(8);
     await expect(page.locator("#ra-table tbody tr").first()).toContainText("95%");
   });
 
