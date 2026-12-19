@@ -1,5 +1,5 @@
 # =============================================================================
-# HYDRA-UMC / URTC / A.R.M.O.R. / EH3D / SYNWAVE / NEXUSWAVE - Roadmap definitions
+# HYDRA-UMC / URTC / A.R.M.O.R. / EH3D / SYNWAVE / NEXUSWAVE / TOOLS - Roadmap definitions
 # Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
 # GPL-3.0 - see LICENSE.md
 # =============================================================================
@@ -903,6 +903,68 @@ NEXUSWAVE_ITEMS = (
 NEXUSWAVE_STATUS_UPDATES: dict[str, dict[str, str]] = {}
 NEXUSWAVE_RENAMES: dict[str, str] = {}
 
+# ---- TOOLS ---------------------------------------------------------------------------------------------------------------------------
+
+TOOLS_FAMILIES = [("Actions monitor", "BLUE"), ("Phone and watch", "GREEN"), ("Suite updater", "ORANGE")]
+TOOLS_HARDWARE = [("None", "GREEN"), ("Android phone", "PINK"), ("Wear OS watch", "PURPLE")]
+TOOLS_EVIDENCE = [("Documentation", "GRAY"), ("Local test", "BLUE"), ("Emulator", "PURPLE"), ("Live account", "YELLOW"), ("Real device", "RED")]
+
+TOOLS_ITEMS = (
+    # ---- Actions monitor ----
+    _item("The monitor page: what is red, stuck or waiting, on one local page", "TOOLS-GITHUB-ACTIONS-MONITOR", "Actions monitor", "Functional", "Live account", "High",
+          "Watch the workflows of every repository of an account with the person's own GitHub login, with sentinels, one list of alerts, a score and reports, in eight languages.",
+          "Delivered and released: it runs every day on a real account and its tests run in the CI on Ubuntu and Windows.", status="Done"),
+    _item("Signed releases that the updater of the monitor verifies", "TOOLS-GITHUB-ACTIONS-MONITOR", "Actions monitor", "Functional", "Local test", "High",
+          "Releases carry a signature and the updater checks it before it installs.",
+          "Delivered since 2.2.0, with tests. An installed 2.1.x does not check the signature on that first jump.", status="Done"),
+    _item("Release the fixes made after 2.2.4", "TOOLS-GITHUB-ACTIONS-MONITOR", "Actions monitor", "Functional", "Local test", "Normal",
+          "Fewer false alarms (queued runs lost by GitHub, releases without files, switched-off Actions, required checks) and complete artifact figures: merged, not released yet.",
+          "A release whose notes carry these entries of the changelog.", status="In progress"),
+    _item("Run the GitHub App, the central panel and Low mode against the real service for a long time", "TOOLS-GITHUB-ACTIONS-MONITOR", "Actions monitor", "Functional", "Local test", "Normal",
+          "They are tested with simulated servers and files and have not run for a long time against GitHub.",
+          "A recorded period of daily use against a real account, with what failed written down and fixed."),
+    _item("Try the notification channels and the external CI sources against real services", "TOOLS-GITHUB-ACTIONS-MONITOR", "Actions monitor", "Functional", "Local test", "Normal",
+          "Notifications are tested against simulated servers and external CI sources against fake servers only.",
+          "A record of each channel and source tried against the real service, saying which ones were not tried."),
+    _item("Use team mode, several accounts and service mode for a long time", "TOOLS-GITHUB-ACTIONS-MONITOR", "Actions monitor", "Functional", "Local test", "Low",
+          "They are tested with real processes and simulated users; a real team and a months-old database have not been through them.",
+          "A long-lived installation with more than one person, including an upgrade of its database, written down."),
+    _item("Test the monitor on macOS in the CI", "TOOLS-GITHUB-ACTIONS-MONITOR", "Actions monitor", "Functional", "Documentation", "Low",
+          "Linux is tested in the CI only and macOS is not tested in the CI.",
+          "The test suite runs on a macOS runner and what differs is fixed or documented."),
+    # ---- Phone and watch ----
+    _item("Android client: read-only screens, pairing with a one-use code and updates", "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID", "Phone and watch", "Scaffolding", "Emulator", "Normal",
+          "Summary, alerts, repositories and proposals of a monitor, read only, with a one-use pairing code, remote servers and updates from GitHub, in eight languages.",
+          "Delivered as a preliminary release: unit tests and a check against demo monitors in the CI, screens pictured in an emulator. Never run on a phone.", status="Done"),
+    _item("Run the Android app on a real phone against a real monitor", "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID", "Phone and watch", "Scaffolding", "Real device", "High",
+          "Install the signed APK, pair it with a monitor in daily use and go through every screen.",
+          "A recorded run on a phone with the app version and the findings.",
+          status="Blocked", hardware="Android phone", blocked_by="Needs a run on a real phone against a monitor in daily use"),
+    _item("Push notifications on the phone", "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID + TOOLS-GITHUB-ACTIONS-MONITOR", "Phone and watch", "Scaffolding", "Documentation", "Low",
+          "The app has no push notifications because the monitor has no push service.",
+          "The monitor offers a push service and the app receives a critical alert on a real phone.",
+          status="Blocked", hardware="Android phone", blocked_by="The monitor has no push service yet"),
+    _item("Decide how the watch gets its data", "TOOLS-GITHUB-ACTIONS-MONITOR-WATCH", "Phone and watch", "Scaffolding", "Documentation", "Low",
+          "Through the Android app or directly from the monitor: the repository holds only its base and this is not decided.",
+          "The choice is written in the repository with what it means for the access token."),
+    _item("A first watch screen: is anything red, and the latest alerts", "TOOLS-GITHUB-ACTIONS-MONITOR-WATCH", "Phone and watch", "Scaffolding", "Documentation", "Low",
+          "The smallest useful read-only Wear OS screen, with its tests. No application code exists yet.",
+          "The app builds and its tests run in the CI; it is then tried on a watch and the run is recorded.",
+          status="Blocked", hardware="Wear OS watch", blocked_by="Follows the Android app; how the watch gets its data is not decided"),
+    # ---- Suite updater ----
+    _item("One command line and one window over the four ecosystem updaters", "ELECTRO-HOBBY-3D-UPDATER", "Suite updater", "Functional", "Local test", "Normal",
+          "Pick an ecosystem and hand over to its own updater, each pinned to a reviewed commit and run as a separate process.",
+          "Delivered and released: the dispatching is tested with a fake process runner.", status="Done"),
+    _item("Run an update for real through the dispatcher", "ELECTRO-HOBBY-3D-UPDATER", "Suite updater", "Functional", "Local test", "Normal",
+          "Status has run against real checkouts and install once; update has not been run for real.",
+          "A project is updated from a real checkout and the result is written down."),
+    _item("Try the install of the updaters from local repositories", "ELECTRO-HOBBY-3D-UPDATER", "Suite updater", "Functional", "Local test", "Low",
+          "Working without GitHub and install-updaters are covered by tests with a fake installer only.",
+          "install-updaters runs for real and each pinned updater answers a status request."),
+)
+TOOLS_STATUS_UPDATES: dict[str, dict[str, str]] = {}
+TOOLS_RENAMES: dict[str, str] = {}
+
 ROADMAPS: dict[str, dict[str, Any]] = {
     "urtc": {
         "title": "URTC Roadmap",
@@ -938,5 +1000,12 @@ ROADMAPS: dict[str, dict[str, Any]] = {
         "readme": "# NEXUSWAVE Roadmap\n\nPlanning board for NEXUSWAVE.\n\nA repository is not a task.\nA Discussion is a conversation.\nAn Issue is scoped work.\nA Pull Request is the reviewed implementation.\nThis Project shows priority, evidence, maturity and blockers.\n\nPhysical completion must always link to actual validation evidence.\n",
         "families": NEXUSWAVE_FAMILIES, "hardware": NEXUSWAVE_HARDWARE, "evidence": NEXUSWAVE_EVIDENCE, "prefixes": ("NEXUSWAVE",), "items": NEXUSWAVE_ITEMS,
         "status_updates": NEXUSWAVE_STATUS_UPDATES, "renames": NEXUSWAVE_RENAMES,
+    },
+    "tools": {
+        "title": "TOOLS Roadmap",
+        "description": "Planning board for the Tools group: the Actions monitor, its phone and watch apps and the updater of the suite.",
+        "readme": "# TOOLS Roadmap\n\nPlanning board for the Tools group.\n\nA repository is not a task.\nA Discussion is a conversation.\nAn Issue is scoped work.\nA Pull Request is the reviewed implementation.\nThis Project shows priority, evidence, maturity and blockers.\n\nPhysical completion must always link to actual validation evidence.\n",
+        "families": TOOLS_FAMILIES, "hardware": TOOLS_HARDWARE, "evidence": TOOLS_EVIDENCE, "prefixes": ("TOOLS", "ELECTRO-HOBBY-3D"), "items": TOOLS_ITEMS,
+        "status_updates": TOOLS_STATUS_UPDATES, "renames": TOOLS_RENAMES,
     },
 }
