@@ -27539,9 +27539,9 @@
   {
    "actions": {
     "fail": 82,
-    "min": 9940,
-    "ok": 2159,
-    "other": 68,
+    "min": 10054,
+    "ok": 2187,
+    "other": 40,
     "runs": 2309
    },
    "areas": {
@@ -28359,8 +28359,8 @@
    "sentinel": {
     "cand": 2,
     "gaps": 2,
-    "min": 9940,
-    "red": 4
+    "min": 10054,
+    "red": 3
    },
    "tests": {
     "ARMOR-ANDROID-CONTROL": 748,
