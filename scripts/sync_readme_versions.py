@@ -58,7 +58,7 @@ VERSION_HEADER = {
 MANIFEST_CANDIDATES = ("armor.project.json", "urtc.project.json", "hydra-umc.project.json", "eh3d.project.json", "synwave.project.json", "nexuswave.project.json", "electro-hobby-3d.project.json")
 
 # The first cell of a catalogue row: the icon of the repository (scripts/repo_icons.py), when it has one, and the link.
-REPO_LINK = re.compile(r"^(?:<img [^>]*>(?:&nbsp;)?)?\[([A-Za-z0-9.\-]+)\]\(https://github\.com/JuanenRac/([A-Za-z0-9.\-]+)\)")
+REPO_LINK = re.compile(r"^(?:<img [^>]*>(?:&nbsp;)?)?\[([A-Za-z0-9.\-‑]+)\]\(https://github\.com/JuanenRac/([A-Za-z0-9.\-]+)\)")
 CELL_SPLIT = re.compile(r"(?<!\\)\|")
 
 _version_cache: dict[str, str | None] = {}

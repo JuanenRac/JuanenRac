@@ -24,6 +24,11 @@ import sync_readme_versions as versions  # noqa: E402
 LINK = "[{0}](https://github.com/JuanenRac/{0})"
 
 
+def shown(name: str) -> str:
+    """The link as the README shows it: the name with non-breaking hyphens, the address untouched."""
+    return "[{0}](https://github.com/JuanenRac/{1})".format(name.replace("-", icons.NON_BREAKING_HYPHEN), name)
+
+
 def catalogue() -> dict:
     return progress.ecosystem_repos((ROOT / "README.md").read_text(encoding="utf-8"))
 
@@ -75,14 +80,22 @@ class ProcessTests(unittest.TestCase):
         lines = [f"| {LINK.format('URTC-X')} | 0.1.0 | text |", f"|{LINK.format('URTC-Y')}|0.1.0|text|", "| **URTC** | x | [U](u) |"]
         first, changed, names = icons.process(lines)
         self.assertEqual((changed, names), (2, ["URTC-X", "URTC-Y"]))
-        self.assertEqual(first[0], f"| {icons.image_tag('URTC-X')}{LINK.format('URTC-X')} | 0.1.0 | text |")
-        self.assertEqual(first[1], f"|{icons.image_tag('URTC-Y')}{LINK.format('URTC-Y')}|0.1.0|text|")
+        self.assertEqual(first[0], f"| {icons.image_tag('URTC-X')}{shown('URTC-X')} | 0.1.0 | text |")
+        self.assertEqual(first[1], f"|{icons.image_tag('URTC-Y')}{shown('URTC-Y')}|0.1.0|text|")
         self.assertEqual(first[2], lines[2])
         self.assertEqual(icons.process(first)[:2], (first, 0))
 
     def test_an_old_tag_is_replaced(self):
         old = f'| <img src="old.svg">&nbsp;{LINK.format("URTC-X")} | 0.1.0 | text |'
-        self.assertEqual(icons.process([old])[0][0], f"| {icons.image_tag('URTC-X')}{LINK.format('URTC-X')} | 0.1.0 | text |")
+        self.assertEqual(icons.process([old])[0][0], f"| {icons.image_tag('URTC-X')}{shown('URTC-X')} | 0.1.0 | text |")
+
+    def test_the_header_fixes_the_column_widths_once(self):
+        lines = ["| Repository | Version | Description |", "| :--- | :--- | :--- |", f"| {LINK.format('URTC-X')} | 0.1.0 | text |"]
+        first = icons.process(lines)[0]
+        self.assertTrue(first[0].startswith("| Repository&nbsp;"))
+        self.assertIn(icons.SPACER, first[0])
+        self.assertEqual(first[0].count("|"), 4)
+        self.assertEqual(icons.process(first)[:2], (first, 0))
 
     def test_the_other_scripts_read_a_row_with_an_icon(self):
         row = icons.process([f"| {LINK.format('URTC-X')} | 0.1.0 | old |"])[0][0]
@@ -102,7 +115,7 @@ class GeneratorTests(unittest.TestCase):
             (root / icons.ICON_DIR / "GONE.svg").write_text("<svg/>", encoding="utf-8")
             stale, names = icons.run(root, check=False)
             self.assertEqual(names, ["URTC-X"])
-            self.assertEqual(len(stale), len(versions.README_FILES) + 2)
+            self.assertEqual(len(stale), len(versions.README_FILES) + 3)
             self.assertFalse((root / icons.ICON_DIR / "GONE.svg").exists())
             self.assertIn(b"\r\n", (root / "README.md").read_bytes())
             self.assertEqual(icons.run(root, check=False)[0], [])
