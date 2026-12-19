@@ -95,7 +95,7 @@ class ParseTests(unittest.TestCase):
     def test_the_real_configuration_is_valid_and_names_every_ecosystem(self):
         config, problems = ts.load_config()
         self.assertEqual(problems, [])
-        self.assertEqual(set(config["sources"]), {"hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d"})
+        self.assertEqual(set(config["sources"]), {"hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"})
         self.assertEqual(config["sources"]["armor"], {"readme": True})
 
     def test_a_configuration_file_that_cannot_be_read_gives_the_defaults_and_a_problem(self):

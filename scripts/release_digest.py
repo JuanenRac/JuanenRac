@@ -15,7 +15,7 @@ from datetime import datetime, timedelta, timezone
 
 from ecosystem_inventory import Api, Repo, inventory, of_ecosystems, write_summary
 
-LABELS = {"hydra-umc": "HYDRA-UMC", "urtc": "URTC", "armor": "A.R.M.O.R.", "eh3d": "EH3D", "electro-hobby-3d": "Electro Hobby 3D"}
+LABELS = {"hydra-umc": "HYDRA-UMC", "urtc": "URTC", "armor": "A.R.M.O.R.", "eh3d": "EH3D", "synwave": "SYNWAVE", "nexuswave": "NEXUSWAVE", "electro-hobby-3d": "Electro Hobby 3D"}
 
 
 def published_since(api: Api, owner: str, repo: Repo, since: datetime) -> list[dict]:
@@ -47,7 +47,7 @@ def digest(releases: list[dict], days: int) -> str:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="List the releases published recently across the four ecosystems")
+    parser = argparse.ArgumentParser(description="List the releases published recently across the ecosystems")
     parser.add_argument("--owner", default="JuanenRac")
     parser.add_argument("--days", type=int, default=7)
     args = parser.parse_args(argv)

@@ -5,13 +5,13 @@
 # =============================================================================
 name: Seed HYDRA-UMC Roadmap
 
-# Runs by hand for one board, and every day for all four. The daily run applies the definitions that are on main
+# Runs by hand for one board, and every day for all of them. The daily run applies the definitions that are on main
 # (it creates the missing cards and touches only the cards the definitions list), so the boards keep up with them.
 on:
   workflow_dispatch:
     inputs:
       roadmap:
-        description: Which board - hydra-umc, urtc, armor or eh3d.
+        description: Which board - hydra-umc, urtc, armor, eh3d, synwave or nexuswave.
         required: true
         default: hydra-umc
         type: choice
@@ -20,6 +20,8 @@ on:
           - urtc
           - armor
           - eh3d
+          - synwave
+          - nexuswave
       apply:
         description: Add missing evidence-based planning items to the Roadmap.
         required: true
@@ -51,7 +53,7 @@ jobs:
         run: |
           set -euo pipefail
           if [[ "$EVENT" == 'schedule' ]]; then
-            echo 'boards=["hydra-umc","urtc","armor","eh3d"]' >> "$GITHUB_OUTPUT"
+            echo 'boards=["hydra-umc","urtc","armor","eh3d","synwave","nexuswave"]' >> "$GITHUB_OUTPUT"
           else
             echo "boards=[\"$ROADMAP\"]" >> "$GITHUB_OUTPUT"
           fi

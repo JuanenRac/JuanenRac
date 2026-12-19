@@ -14,19 +14,19 @@ LANGUAGES = ("en", "es", "de", "fr", "it", "ja", "zh", "pt")
 
 _ROWS: dict[str, tuple[str, str, str, str, str, str, str, str]] = {
     "eco_intro_electro-hobby-3d": (
-        "The programs that sit above the four ecosystems: the Actions monitor and the updater of the suite.",
-        "Los programas que están por encima de los cuatro ecosistemas: el monitor de Actions y el actualizador de la suite.",
-        "Die Programme oberhalb der vier Ökosysteme: der Actions-Monitor und der Updater der Suite.",
-        "Les programmes au-dessus des quatre écosystèmes : le moniteur Actions et l'outil de mise à jour de la suite.",
-        "I programmi sopra i quattro ecosistemi: il monitor di Actions e l'aggiornatore della suite.",
-        "4つのエコシステムの上位にあるプログラム: Actions モニターとスイートのアップデーター。",
-        "位于四个生态系统之上的程序:Actions 监视器和套件更新器。",
-        "Os programas acima dos quatro ecossistemas: o monitor do Actions e o atualizador da suite."),
+        "The programs that sit above the ecosystems: the Actions monitor and the updater of the suite.",
+        "Los programas que están por encima de los ecosistemas: el monitor de Actions y el actualizador de la suite.",
+        "Die Programme oberhalb der Ökosysteme: der Actions-Monitor und der Updater der Suite.",
+        "Les programmes au-dessus des écosystèmes : le moniteur Actions et l'outil de mise à jour de la suite.",
+        "I programmi sopra gli ecosistemi: il monitor di Actions e l'aggiornatore della suite.",
+        "各エコシステムの上位にあるプログラム: Actions モニターとスイートのアップデーター。",
+        "位于各生态系统之上的程序:Actions 监视器和套件更新器。",
+        "Os programas acima dos ecossistemas: o monitor do Actions e o atualizador da suite."),
     "tl_title": (
-        "Tools: the programs above the four ecosystems", "Herramientas: los programas por encima de los cuatro ecosistemas",
-        "Werkzeuge: die Programme oberhalb der vier Ökosysteme", "Outils : les programmes au-dessus des quatre écosystèmes",
-        "Strumenti: i programmi sopra i quattro ecosistemi", "ツール: 4つのエコシステムの上位にあるプログラム",
-        "工具:位于四个生态系统之上的程序", "Ferramentas: os programas acima dos quatro ecossistemas"),
+        "Tools: the programs above the ecosystems", "Herramientas: los programas por encima de los ecosistemas",
+        "Werkzeuge: die Programme oberhalb der Ökosysteme", "Outils : les programmes au-dessus des écosystèmes",
+        "Strumenti: i programmi sopra gli ecosistemi", "ツール: 各エコシステムの上位にあるプログラム",
+        "工具:位于各生态系统之上的程序", "Ferramentas: os programas acima dos ecossistemas"),
     "tl_hint": (
         "One row per tool: version, latest release, state of its CI and tests. Read when the page was generated; what could not be read is never shown as fine.",
         "Una fila por herramienta: versión, última versión publicada, estado de su CI y de sus pruebas. Se lee al generar la página; lo que no se pudo leer nunca se muestra como correcto.",

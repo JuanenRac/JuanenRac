@@ -41,8 +41,8 @@ def js_list(text: str, name: str) -> list[str]:
 
 
 class CatalogTests(unittest.TestCase):
-    def test_the_catalogue_has_the_five_groups(self):
-        self.assertEqual(KEYS, ["hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d"])
+    def test_the_catalogue_has_the_seven_groups(self):
+        self.assertEqual(KEYS, ["hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"])
 
     def test_the_python_lists_hold_the_catalogue(self):
         self.assertEqual([k for k, _ in app.ECOSYSTEMS], KEYS)
@@ -95,7 +95,27 @@ class ScriptListTests(unittest.TestCase):
     def test_the_markers_of_the_charts_are_not_the_same_for_two_groups(self):
         for name, marker in (("dashboard_evo_ui.py", "kind === 3"), ("dashboard_insight_ui.py", "kind === 3")):
             self.assertIn(marker, source(name))
-        self.assertIn('"3 3 9 3"', source("dashboard_insight_ui.py"))           # a fifth dash pattern for the radars, so a line is told apart without colour
+        self.assertIn('"3 3 9 3", "12 4", "1 4"', source("dashboard_insight_ui.py"))           # one dash pattern per group for the radars, so a line is told apart without colour
+        for name in ("dashboard_evo_ui.py", "dashboard_insight_ui.py"):
+            for kind in (5, 6):
+                self.assertIn(f"kind === {kind}", source(name))
+
+
+class RadioManifestTests(unittest.TestCase):
+    def test_a_manifest_with_free_text_fields_is_listed(self):
+        try:
+            import generate_dashboard as gen
+        except ImportError as exc:  # the updater packages are only installed in the workflows
+            self.skipTest(str(exc))
+        data = {"schema_version": "1.0", "ecosystem": "SYNWAVE", "name": "SYNWAVE-SERVER", "version": "0.0.1", "role": "API, state and orchestration",
+                "stack": "Node.js 22+, TypeScript", "technologies": ["TypeScript"], "deployment_target": "Linux on the compute module",
+                "maturity": "scaffolding", "family": "Platform", "parent": "SYNWAVE-CORE", "native_version": "0.0.1", "build": "npm test", "notes": "Skeleton."}
+        status = gen.radio_status("JuanenRac", "SYNWAVE-SERVER", data, "synwave", "u")
+        self.assertEqual(status.entry.role, "service")
+        self.assertEqual(status.entry.deploy, "Linux on the compute module")
+        self.assertEqual(str(status.version), "0.0.1")
+        self.assertEqual(gen.radio_role("NEXUSWAVE-NODE-RDS"), "firmware")
+        self.assertEqual(gen.radio_role("SYNWAVE-DOCS"), "docs")
 
 
 class ArchitectureTests(unittest.TestCase):
@@ -112,6 +132,18 @@ class ArchitectureTests(unittest.TestCase):
             self.assertIn(part, tools)
         self.assertGreaterEqual(tools.count("<article"), 3)           # one card for each of the three repositories of the group
         self.assertEqual(eh3d.count("<b>→</b>"), tools.count("<b>→</b>"))
+
+    def test_synwave_and_nexuswave_have_a_section_with_every_repository_and_every_text(self):
+        import dashboard_app_texts
+        self.assertEqual(dashboard_app_texts.problems(), [])
+        for code, prefix, total in (("s", "SYNWAVE-", 24), ("n", "NEXUSWAVE-", 22)):
+            listed = [name for card in app.RADIO_CARD_LISTS[code] for name in card]
+            self.assertEqual(len(listed), total)
+            self.assertEqual(len(set(listed)), total)
+            self.assertTrue(all(name.startswith(prefix) for name in listed))
+            section = app.radio_architecture_section(code)
+            for part in ("architecture-grid", "architecture-flow", "relationship-note", "architecture-card"):
+                self.assertIn(part, section)
 
     def test_the_texts_of_the_tools_section_exist_in_the_eight_languages(self):
         import dashboard_app_texts

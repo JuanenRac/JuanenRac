@@ -4,7 +4,7 @@
 # GPL-3.0 - see LICENSE.md
 # =============================================================================
 # Copies only the centrally maintained issue and pull-request templates to
-# repositories that publish a manifest of any of the four ecosystems (HYDRA-UMC, URTC,
+# repositories that publish a manifest of any of the ecosystems (HYDRA-UMC, URTC,
 # A.R.M.O.R., EH3D). It never deletes repository-
 # specific templates. The workflow is manual and dry-run by default because it
 # changes multiple repositories through the GitHub Contents API.
@@ -63,7 +63,7 @@ jobs:
     outputs:
       repositories: ${{ steps.repositories.outputs.value }}
     steps:
-      - name: Discover the public repositories of the four ecosystems
+      - name: Discover the public repositories of the ecosystems
         id: repositories
         env:
           GH_TOKEN: ${{ secrets.COMMUNITY_HEALTH_SYNC_TOKEN }}
@@ -87,6 +87,8 @@ jobs:
             [urtc.project.json]="URTC"
             [armor.project.json]="A.R.M.O.R."
             [eh3d.project.json]="EH3D"
+            [synwave.project.json]="SYNWAVE"
+            [nexuswave.project.json]="NEXUSWAVE"
           )
 
           selected='[]'

@@ -28,7 +28,7 @@ def panel_html() -> str:
         for view in VIEWS)
     deps_eco = "".join(
         f'<button type="button" class="chip" data-ins-deps-eco="{key}" aria-pressed="{"true" if key == "hydra-umc" else "false"}" data-testid="ins-deps-eco-{key}"><span>{esc(label)}</span></button>'
-        for key, label in (("hydra-umc", "HYDRA-UMC"), ("urtc", "URTC"), ("armor", "A.R.M.O.R."), ("eh3d", "EH3D"), ("electro-hobby-3d", "Tools")))
+        for key, label in (("hydra-umc", "HYDRA-UMC"), ("urtc", "URTC"), ("armor", "A.R.M.O.R."), ("eh3d", "EH3D"), ("synwave", "SYNWAVE"), ("nexuswave", "NEXUSWAVE"), ("electro-hobby-3d", "Tools")))
     return (
         '<section class="ins" id="ins-root" aria-labelledby="ins-title" data-testid="insight-root">'
         f'<header class="ins-head"><h2 class="card-title" id="ins-title" {_t("in_title")}</h2>'
@@ -219,8 +219,8 @@ JS = r"""
   // ---------------- Analysis tab: funnel, areas compared, weekly activity, dependencies, milestones, comparing dates, debt ----------------
   // Everything is drawn from DATA.insight and DATA.history, which the page already holds; nothing is requested from the network.
   const INS = (DATA.insight && typeof DATA.insight === "object") ? DATA.insight : null;
-  const INS_ECOS = ["hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d"];
-  const INS_LABEL = { "hydra-umc": "HYDRA-UMC", urtc: "URTC", armor: "A.R.M.O.R.", eh3d: "EH3D", "electro-hobby-3d": "Tools" };
+  const INS_ECOS = ["hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"];
+  const INS_LABEL = { "hydra-umc": "HYDRA-UMC", urtc: "URTC", armor: "A.R.M.O.R.", eh3d: "EH3D", synwave: "SYNWAVE", nexuswave: "NEXUSWAVE", "electro-hobby-3d": "Tools" };
   const INS_LEVELS = ["scaffolding", "functional", "established", "production"];
   const INS_AREAS = ["software", "tests", "ci", "releases", "docs", "simulation", "hardware", "production"];
   const insState = { view: "maturity", depsEco: "hydra-umc", query: "", from: "", to: "" };
@@ -313,6 +313,8 @@ JS = r"""
     else if (kind === 1) { el = svgEl("rect", { x: x - 3.4, y: y - 3.4, width: 6.8, height: 6.8 }); }
     else if (kind === 2) { el = svgEl("polygon", { points: (x - 4.2) + "," + (y + 3.6) + " " + (x + 4.2) + "," + (y + 3.6) + " " + x + "," + (y - 4.2) }); }
     else if (kind === 3) { el = svgEl("polygon", { points: x + "," + (y - 4.6) + " " + (x + 4.4) + "," + y + " " + x + "," + (y + 4.6) + " " + (x - 4.4) + "," + y }); }
+    else if (kind === 5) { el = svgEl("path", { d: "M" + (x - 1.5) + "," + (y - 4.5) + "h3v3h3v3h-3v3h-3v-3h-3v-3h3z" }); }
+    else if (kind === 6) { el = svgEl("polygon", { points: (x - 4.2) + "," + (y - 3.6) + " " + (x + 4.2) + "," + (y - 3.6) + " " + x + "," + (y + 4.2) }); }
     else { el = svgEl("polygon", { points: x + "," + (y - 4.6) + " " + (x + 4.4) + "," + (y - 1.4) + " " + (x + 2.7) + "," + (y + 3.8) + " " + (x - 2.7) + "," + (y + 3.8) + " " + (x - 4.4) + "," + (y - 1.4) }); }
     el.setAttribute("class", cls); el.appendChild(svgEl("title", {}, title));
     return el;
@@ -324,7 +326,7 @@ JS = r"""
     if (!R) { grid.appendChild(make("p", "no-data", dict.not_verified)); return; }
     const cx = 130, cy = 122, rad = 84;
     const point = function (i, v) { const a = -Math.PI / 2 + i * 2 * Math.PI / 8; return [cx + Math.cos(a) * rad * v / 100, cy + Math.sin(a) * rad * v / 100]; };
-    const DASH = ["", "7 3", "2 3", "10 3 2 3", "3 3 9 3"];
+    const DASH = ["", "7 3", "2 3", "10 3 2 3", "3 3 9 3", "12 4", "1 4"];
     INS_ECOS.forEach(function (eco, kind) {
       const values = R[eco] || {};
       const card = insEcoStyle(make("div", "ra-card"), eco); card.setAttribute("data-eco", eco);

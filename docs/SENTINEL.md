@@ -1,6 +1,6 @@
 # Sentinel tab
 
-The Sentinel tab of the status dashboard is a public-safe watch over the repositories of the four ecosystems. It is read once, in the job that builds the
+The Sentinel tab of the status dashboard is a public-safe watch over the repositories of the six ecosystems. It is read once, in the job that builds the
 page, with the read-only token of the workflow, and it is decided by fixed rules (no AI). Settings live in the `sentinel` block of
 `dashboard-config.json`; every section can be switched off in `sentinel.sections`.
 
@@ -46,7 +46,7 @@ The file carries a `health` block of numbers (`gap_minutes`, `age_minutes`, `bui
 ## Supply chain and delivery
 
 Two cards of the tab take the ideas of the supply chain and delivery sentinels of the local monitor (see below) and keep to what is safe to publish: counts by ecosystem
-for the five groups (HYDRA-UMC, URTC, A.R.M.O.R., EH3D and Tools), never a line, a value or a person. A group with nothing read is shown as not verified, never as in order.
+for the seven groups (HYDRA-UMC, URTC, A.R.M.O.R., EH3D, SYNWAVE, NEXUSWAVE and Tools), never a line, a value or a person. A group with nothing read is shown as not verified, never as in order.
 
 ### Supply chain
 
@@ -115,7 +115,7 @@ python scripts/sentinel_cli.py delivery --format json --strict
 
 | Command | What it prints |
 |---|---|
-| `ecosystems` | repositories, red workflows, releases ready and versions raised without a release for each of the five groups |
+| `ecosystems` | repositories, red workflows, releases ready and versions raised without a release for each of the seven groups |
 | `supply` | the Supply chain card |
 | `delivery` | the Delivery card |
 | `red` | the red workflows (repository, workflow file, failures in a row, since when) |

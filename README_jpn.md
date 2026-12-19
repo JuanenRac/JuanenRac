@@ -18,10 +18,10 @@
 <p align="center">
   <img src="https://img.shields.io/badge/License-GPL%203.0-blue.svg" alt="License GPL 3.0">
   <img src="https://img.shields.io/badge/Hardware-CERN%20OHL--S-orange.svg" alt="Hardware CERN OHL">
-  <img src="https://img.shields.io/badge/Ecosystems-4%20%2B%20Tools-00E5FF.svg" alt="4 つのエコシステムとツールのグループ">
+  <img src="https://img.shields.io/badge/Ecosystems-6%20%2B%20Tools-00E5FF.svg" alt="6 つのエコシステムとツールのグループ">
 </p>
 
-4つの独立したエンジニアリングエコシステム、1人の作者。**HYDRA-UMC**は、リアルタイムファームウェアから認知AIまで網羅する多層構造の産業用ロボティクスプラットフォームです。**URTC**は、ロボットののエンドエフェクター専用のユニバーサル・ロボットツール・サブシステムであり、リアルタイムファームウェアとデスクトップ/Webツールを提供し、独立したバージョン管理と保守ツールを持つ独自製品として開発されています。\*\*A.R.M.O.R.\*\*は、レーダーによるプレゼンス検知、ソーラーおよび電気モニタリング、Web/モバイルクライアントを備えた中央コーディネーターを含む、独立した公開型の境界セキュリティおよびホームオートメーションエコシステムです。**EH3D Fabrication Suite**は、基板（PCB）試作、CAM処理、コンピュータビジョン検査、ピック＆プレース管理、およびHYDRA-UMCハードウェアや専門の工房機械と連携するCNC/レーザー制御のための統合ソフトウェアエコシステムです。
+6つの独立したエンジニアリングエコシステム、1人の作者。**HYDRA-UMC**は、リアルタイムファームウェアから認知AIまで網羅する多層構造の産業用ロボティクスプラットフォームです。**URTC**は、ロボットののエンドエフェクター専用のユニバーサル・ロボットツール・サブシステムであり、リアルタイムファームウェアとデスクトップ/Webツールを提供し、独立したバージョン管理と保守ツールを持つ独自製品として開発されています。\*\*A.R.M.O.R.\*\*は、レーダーによるプレゼンス検知、ソーラーおよび電気モニタリング、Web/モバイルクライアントを備えた中央コーディネーターを含む、独立した公開型の境界セキュリティおよびホームオートメーションエコシステムです。**EH3D Fabrication Suite**は、基板（PCB）試作、CAM処理、コンピュータビジョン検査、ピック＆プレース管理、およびHYDRA-UMCハードウェアや専門の工房機械と連携するCNC/レーザー制御のための統合ソフトウェアエコシステムです。 **SYNWAVE** と **NEXUSWAVE** は、立ち上げ段階にある 2 つの放送エコシステムです。SYNWAVE はデジタル FM・DAB 送信機、NEXUSWAVE は MPX ベースバンド上のアナログ FM を対象とします。どちらもバージョン 0.0.1 の骨組みで、実機では何も試していません。
 
 
 ## 🚦 プロジェクトの状況
@@ -33,18 +33,18 @@
 | 領域 | 状態 | ここでの意味 |
 |---|---|---|
 | ダッシュボードと監視 | 🟢 | 状態ダッシュボード、CI 監視、ヘルスマトリクス、リンク検査、リリース要約は GitHub Actions で定期実行され、直近の実行は成功しています。 |
-| テスト | 🟢 | 938 件のテストが通ります（`python -m unittest discover -s tests`）：カタログ、監視、バナー、4 つのボード（HYDRA-UMC、URTC、A.R.M.O.R.、EH3D）のロードマップの初期投入、README の整合、ダッシュボード（各タブ、グラフ、センチネル、同じ水準の 5 つのグループ）。 |
+| テスト | 🟢 | 950 件のテストが通ります（`python -m unittest discover -s tests`）：カタログ、監視、バナー、6 つのボード（HYDRA-UMC、URTC、A.R.M.O.R.、EH3D、SYNWAVE、NEXUSWAVE）のロードマップの初期投入、README の整合、ダッシュボード（各タブ、グラフ、センチネル、同じ水準の 7 つのグループ）。 |
 | カタログとバージョン | 🟢 | 各プロジェクト表のバージョンと説明は、スクリプトが各リポジトリ自身のマニフェストと、検査される 1 つの説明ファイルから埋めます。どちらかがずれると CI が失敗します。 |
 | 進捗バー | 🟢 | 各エコシステムのパーセンテージは、各リポジトリが自分のマニフェストで宣言している成熟度と検証の根拠、公開済みのリリース、テスト、成功しているCI、8 言語のドキュメントから `scripts/ecosystem_progress.py` が算出し、ダッシュボードとともに更新されます。100% の基準は、完全に統合され実機で動作するエコシステムのままです。 |
 | 8 言語の整合 | 🟢 | 8 つの README は同じ節、同じ GitHub リンク、同じ表の行数を保ち、どれかがずれるとテストが失敗します。 |
 | 実機 | 🟢 | 該当なし：このリポジトリにはプロフィールとその自動化が入っており、ハードウェア上で動くものはありません。 |
-| ドキュメント | 🟢 | 4 つのエコシステムを紹介する 8 言語の README、GitHub での協力ガイド、コミュニティ向けファイル。 |
+| ドキュメント | 🟢 | 6 つのエコシステムを紹介する 8 言語の README、GitHub での協力ガイド、コミュニティ向けファイル。 |
 
 ## 🧭 Electro Hobby 3D とそのアップデーターについて
 
 **Electro Hobby 3D** は JuanenRac の工房です。電子工作、ロボティクス、ソフトウェアを同じ場所で設計し、作り、プログラムし、テストします。各リポジトリはマニフェストで自身を記述し、独自のドキュメントを持ち、実機で試したものと試していないものを明記しています。
 
-[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) は**4つのエコシステムのアップデーター**です。1つのウィンドウと1つのコマンドラインから、各エコシステム専用のアップデーターに処理を引き渡し、リポジトリの検出・インストール・更新は各アップデーターが行います。以下の各エコシステムは、それぞれのアップデーターを示しています。
+[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) は**アップデーターを持つ 4 つのエコシステムのアップデーター**です。1つのウィンドウと1つのコマンドラインから、各エコシステム専用のアップデーターに処理を引き渡し、リポジトリの検出・インストール・更新は各アップデーターが行います。以下の各エコシステムは、それぞれのアップデーターを示しています。
 
 | エコシステム | 概要 | アップデーター |
 |---|---|---|
@@ -52,8 +52,10 @@
 | **URTC** | ロボットのエンドエフェクター向けファームウェアとツール | [URTC-UPDATER](https://github.com/JuanenRac/URTC-UPDATER) |
 | **A.R.M.O.R.** | 境界防犯とホームオートメーション | [ARMOR-UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER) |
 | **EH3D Fabrication Suite** | 基板プロトタイピング、CAM、CNC とレーザー、ピックアンドプレース | [EH3D-UPDATER](https://github.com/JuanenRac/EH3D-UPDATER) |
+| **SYNWAVE** | デジタル FM・DAB の送信機とエキサイター | まだありません |
+| **NEXUSWAVE** | MPX ベースバンド上のアナログ FM 放送プラットフォーム | まだありません |
 
-第5のグループ **ツール(Tools)** には、下に専用のセクションがあります。
+第7のグループ **ツール(Tools)** には、下に専用のセクションがあります。
 
 \---
 
@@ -605,15 +607,195 @@ A.R.M.O.R.は、HYDRA-UMCのダッシュボードですでに適用されてい�
 
 ---
 
+# 📻 SYNWAVE
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JuanenRac/JuanenRac/main/SYNWAVE_BANNER.svg" alt="SYNWAVE Ecosystem Banner" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-FPGA%20%7C%20ESP32--P4%20%7C%20Linux-D90429.svg" alt="Platform">
+  <img src="https://img.shields.io/badge/Stack-C%2B%2B%20%7C%20Rust%20%7C%20TypeScript-8F98A3.svg" alt="Stack">
+  <img src="https://img.shields.io/badge/Status-Scaffolding%200.0.1-lightgrey.svg" alt="Status">
+</p>
+
+**SYNWAVE** は、デジタル FM・DAB の送信機とエキサイターのプロジェクトです。サーバー、Web Studio、本体パネル、モバイルと腕時計のクライアント、信号チェーン、FPGA、RF、周辺ハードウェアで構成されます。周波数と出力は設計目標であり、測定結果ではありません。
+
+**アップデーター:** まだありません。現時点では [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) はこのエコシステムを扱いません。
+
+<!-- progress:synwave -->
+`\[███▊░░░░░░░░░░░░░░░░] 19%` — 実際のデータから算出しています。24 件のリポジトリがそれぞれ自分のマニフェストで宣言している成熟度と検証の根拠に加えて、公開済みのリリース、テスト、成功しているCI、8 言語のドキュメントが元です。100% は、完全に統合され実機で動作するエコシステムを指します。
+<!-- /progress:synwave -->
+
+<!-- status:synwave -->
+### 🚦 エコシステムの状態
+
+エコシステム全体について実際のデータから算出しており、手作業では書いていません。リポジトリの 90 % 以上で緑、60 % 以上で黄、30 % 以上でオレンジになります。
+
+| 分野 | 状態 | 進捗 | 備考 |
+| --- | :---: | --- | --- |
+| ソフトウェア | 🔴 | `░░░░░░░░░░ 0%` | 24 件中 0 件のリポジトリが、各自のマニフェストで宣言した成熟度で少なくとも「機能する」段階です。 |
+| テスト | 🟡 | `███████▉░░ 79%` | 24 件中 19 件のリポジトリに自動テストがあります。 |
+| 継続的インテグレーション | 🟢 | `██████████ 100%` | 24 件中 24 件のリポジトリで、メインブランチの直近の CI 実行が成功しています。 |
+| 公開リリース | 🔴 | `░░░░░░░░░░ 0%` | 24 件中 0 件のリポジトリが、少なくとも 1 つのリリースを公開しています。 |
+| ドキュメント | 🟢 | `██████████ 100%` | 24 件中 24 件のリポジトリに、8 言語すべての README があります。 |
+| シミュレーション | 🔴 | `░░░░░░░░░░ 0%` | 24 件中 0 件のリポジトリが、少なくともシミュレーターで検証されています。 |
+| 実機 | 🔴 | `░░░░░░░░░░ 0%` | ハードウェアに依存する 6 件のうち 0 件が、ベンチまたは現場で検証されています。残りは実機で動かしたことがありません。 |
+| 本番運用 | 🔴 | `░░░░░░░░░░ 0%` | 24 件中 0 件のリポジトリが、確立済みまたは本番運用の段階です。 |
+<!-- /status:synwave -->
+
+> [!IMPORTANT]
+> **第 1 段階: バージョン 0.0.1 の骨組み。** リポジトリには構成、契約、最初のテストがあります。初期状態では何も送信せず、実機では何も動かしていません。
+
+## 🏗️ SYNWAVE の構成
+
+- **サーバーとクライアント**: SYNWAVE-SERVER（TypeScript）は Web Studio、アプリ、SDK に HTTP、WebSocket、MQTT を提供します。
+- **信号チェーン**: 素材の取り込み、符号化、多重化、編成の後、FPGA 段と送信許可を伴う RF 制御に渡ります。
+- **ハードウェア**: キャリア基板、増幅段、電源、コントローラーのファームウェアは設計中で、完成した設計ではありません。
+- **ハードウェアなし**: 機器はシミュレーションします。
+
+## 📁 SYNWAVE プロジェクト一覧
+
+### プラットフォームとクライアント
+| リポジトリ | バージョン | 説明 |
+| :--- | :--- | :--- |
+| [SYNWAVE-CORE](https://github.com/JuanenRac/SYNWAVE-CORE) | 0.0.1 | SYNWAVE の共通モデル。他のリポジトリが土台にする契約と定義です。 |
+| [SYNWAVE-DOCS](https://github.com/JuanenRac/SYNWAVE-DOCS) | 0.0.1 | SYNWAVE の公開ドキュメントと、ブランド画像と全リポジトリの README を生成するツールです。 |
+| [SYNWAVE-SERVER](https://github.com/JuanenRac/SYNWAVE-SERVER) | 0.0.1 | SYNWAVE のサーバー。API、状態、オーケストレーションについてクライアントが接続する唯一の窓口です。 |
+| [SYNWAVE-STUDIO](https://github.com/JuanenRac/SYNWAVE-STUDIO) | 0.0.1 | コンピューターから SYNWAVE を設定・操作する Web アプリケーションです。 |
+| [SYNWAVE-HMI](https://github.com/JuanenRac/SYNWAVE-HMI) | 0.0.1 | ESP32-P4 タッチディスプレイ上の、装置のローカル操作卓です。 |
+| [SYNWAVE-ANDROID](https://github.com/JuanenRac/SYNWAVE-ANDROID) | 0.0.1 | スマートフォンやタブレットから SYNWAVE を監視・操作する Android アプリです。 |
+| [SYNWAVE-WATCH-ANDROID](https://github.com/JuanenRac/SYNWAVE-WATCH-ANDROID) | 0.0.1 | 手首でアラートと簡単な状態を確認する Wear OS アプリです。 |
+
+### 信号と制御のチェーン
+| リポジトリ | バージョン | 説明 |
+| :--- | :--- | :--- |
+| [SYNWAVE-MEDIA](https://github.com/JuanenRac/SYNWAVE-MEDIA) | 0.0.1 | メディアの取り込み。符号化の前段となる入力、バッファ、リサンプリング、メタデータを担当します。 |
+| [SYNWAVE-ENCODER](https://github.com/JuanenRac/SYNWAVE-ENCODER) | 0.0.1 | プロジェクトで独自開発する SYNWAVE の符号化エンジンです。 |
+| [SYNWAVE-MUX](https://github.com/JuanenRac/SYNWAVE-MUX) | 0.0.1 | 放送方式ごとの多重化を担当します。対象は FM と DAB です。 |
+| [SYNWAVE-BROADCAST](https://github.com/JuanenRac/SYNWAVE-BROADCAST) | 0.0.1 | 放送サービスの編成と調整。プロファイル、継続性、切り替えを扱います。 |
+| [SYNWAVE-CONTROL](https://github.com/JuanenRac/SYNWAVE-CONTROL) | 0.0.1 | サービスとハードウェアの境界。抽象化、ドライバー、監視を担当します。 |
+| [SYNWAVE-FPGA](https://github.com/JuanenRac/SYNWAVE-FPGA) | 0.0.1 | FPGA 設計。信号経路のリアルタイム部分とハードウェア保護を担当します。 |
+| [SYNWAVE-RF](https://github.com/JuanenRac/SYNWAVE-RF) | 0.0.1 | RF 制御。プロファイル、送信許可、校正データ、テレメトリを扱います。 |
+| [SYNWAVE-RF-ANALYZER](https://github.com/JuanenRac/SYNWAVE-RF-ANALYZER) | 0.0.1 | 出力信号から結合して取り出したサンプルの取得と測定を担当します。 |
+
+### ハードウェアとファームウェア
+| リポジトリ | バージョン | 説明 |
+| :--- | :--- | :--- |
+| [SYNWAVE-HARDWARE](https://github.com/JuanenRac/SYNWAVE-HARDWARE) | 0.0.1 | キャリア基板の設計ファイル。変換器、クロック、小信号 RF、インターロックを含みます。 |
+| [SYNWAVE-PA](https://github.com/JuanenRac/SYNWAVE-PA) | 0.0.1 | FM と DAB を分けた電力増幅段と、そのフィルター・冷却の設計です。 |
+| [SYNWAVE-POWER](https://github.com/JuanenRac/SYNWAVE-POWER) | 0.0.1 | 電源、直流配電、保護、電源投入順序の設計です。 |
+| [SYNWAVE-FIRMWARE](https://github.com/JuanenRac/SYNWAVE-FIRMWARE) | 0.0.1 | モジュール内のコントローラー用ファームウェアです。増幅段、電源、補助監視を対象とします。 |
+
+### サポート
+| リポジトリ | バージョン | 説明 |
+| :--- | :--- | :--- |
+| [SYNWAVE-OS](https://github.com/JuanenRac/SYNWAVE-OS) | 0.0.1 | 演算モジュール用の Linux イメージ。サービス、更新、復旧を含みます。 |
+| [SYNWAVE-INFRA](https://github.com/JuanenRac/SYNWAVE-INFRA) | 0.0.1 | 配布まわり。パッケージ化、署名、構成部品一覧、展開、切り戻しを担当します。 |
+| [SYNWAVE-TOOLS](https://github.com/JuanenRac/SYNWAVE-TOOLS) | 0.0.1 | 開発ツール。検証、診断、ログ解析、実験室向けの補助を提供します。 |
+| [SYNWAVE-TEST](https://github.com/JuanenRac/SYNWAVE-TEST) | 0.0.1 | エコシステム全体向けのシミュレーター、適合性テストベクトル、試験ベンチです。 |
+| [SYNWAVE-SDK](https://github.com/JuanenRac/SYNWAVE-SDK) | 0.0.1 | SYNWAVE の公開 API を使うプログラム向けのクライアントライブラリです。 |
+
+---
+
+# 📡 NEXUSWAVE
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JuanenRac/JuanenRac/main/NEXUSWAVE_BANNER.svg" alt="NEXUSWAVE Ecosystem Banner" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-ESP32--P4%20%7C%20Linux%20%7C%20Web-0284C7.svg" alt="Platform">
+  <img src="https://img.shields.io/badge/Stack-C%2B%2B%20%7C%20Python%20%7C%20TypeScript-8F98A3.svg" alt="Stack">
+  <img src="https://img.shields.io/badge/Status-Scaffolding%200.0.1-lightgrey.svg" alt="Status">
+</p>
+
+**NEXUSWAVE** は、アナログ FM 放送プラットフォームのプロジェクトです。IP 音声、音声処理、MPX ベースバンド上のステレオ MPX と RDS、現場ノードによる監視と送信機の管理、サーバー、Web Studio で構成されます。RF の生成や増幅は行いません。
+
+**アップデーター:** まだありません。現時点では [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) はこのエコシステムを扱いません。
+
+<!-- progress:nexuswave -->
+`\[████░░░░░░░░░░░░░░░░] 20%` — 実際のデータから算出しています。22 件のリポジトリがそれぞれ自分のマニフェストで宣言している成熟度と検証の根拠に加えて、公開済みのリリース、テスト、成功しているCI、8 言語のドキュメントが元です。100% は、完全に統合され実機で動作するエコシステムを指します。
+<!-- /progress:nexuswave -->
+
+<!-- status:nexuswave -->
+### 🚦 エコシステムの状態
+
+エコシステム全体について実際のデータから算出しており、手作業では書いていません。リポジトリの 90 % 以上で緑、60 % 以上で黄、30 % 以上でオレンジになります。
+
+| 分野 | 状態 | 進捗 | 備考 |
+| --- | :---: | --- | --- |
+| ソフトウェア | 🔴 | `░░░░░░░░░░ 0%` | 22 件中 0 件のリポジトリが、各自のマニフェストで宣言した成熟度で少なくとも「機能する」段階です。 |
+| テスト | 🟢 | `█████████▌ 95%` | 22 件中 21 件のリポジトリに自動テストがあります。 |
+| 継続的インテグレーション | 🟢 | `██████████ 100%` | 22 件中 22 件のリポジトリで、メインブランチの直近の CI 実行が成功しています。 |
+| 公開リリース | 🔴 | `░░░░░░░░░░ 0%` | 22 件中 0 件のリポジトリが、少なくとも 1 つのリリースを公開しています。 |
+| ドキュメント | 🟢 | `██████████ 100%` | 22 件中 22 件のリポジトリに、8 言語すべての README があります。 |
+| シミュレーション | 🔴 | `░░░░░░░░░░ 0%` | 22 件中 0 件のリポジトリが、少なくともシミュレーターで検証されています。 |
+| 実機 | 🔴 | `░░░░░░░░░░ 0%` | ハードウェアに依存する 22 件のうち 0 件が、ベンチまたは現場で検証されています。残りは実機で動かしたことがありません。 |
+| 本番運用 | 🔴 | `░░░░░░░░░░ 0%` | 22 件中 0 件のリポジトリが、確立済みまたは本番運用の段階です。 |
+<!-- /status:nexuswave -->
+
+> [!IMPORTANT]
+> **第 1 段階: バージョン 0.0.1 の骨組み。** リポジトリには構成、契約、最初のテストがあります。基板はまだ設計されておらず、実機では何も動かしていません。
+
+## 🏗️ NEXUSWAVE の構成
+
+- **ノード**: 現場ノードは IP 音声を RDS 付きステレオ MPX にし、音声を処理し、信号を監視し、対応する送信機を管理します。
+- **サーバーとクライアント**: NEXUSWAVE-SERVER（TypeScript）はノード、Web Studio、アプリ、SDK と HTTP、WebSocket、MQTT で通信します。
+- **自律性**: サーバーは単一障害点ではなく、各ノードはサーバーなしでも動き続ける設計方針です。
+- **ハードウェアなし**: ノードシミュレーターが契約どおりのメッセージを出力します。
+
+## 📁 NEXUSWAVE プロジェクト一覧
+
+### プラットフォーム基盤と契約
+| リポジトリ | バージョン | 説明 |
+| :--- | :--- | :--- |
+| [NEXUSWAVE-CORE](https://github.com/JuanenRac/NEXUSWAVE-CORE) | 0.0.1 | NEXUSWAVEの共有コントラクト、モデル、スキーマ。 |
+| [NEXUSWAVE-API](https://github.com/JuanenRac/NEXUSWAVE-API) | 0.0.1 | NEXUSWAVEのバージョン管理されたHTTP、WebSocket、MQTTの契約。 |
+| [NEXUSWAVE-SDK](https://github.com/JuanenRac/NEXUSWAVE-SDK) | 0.0.1 | NEXUSWAVE APIのクライアントライブラリ。 |
+| [NEXUSWAVE-DOCS](https://github.com/JuanenRac/NEXUSWAVE-DOCS) | 0.0.1 | NEXUSWAVEのドキュメント、ブランド、README生成ツール。 |
+| [NEXUSWAVE-TEST](https://github.com/JuanenRac/NEXUSWAVE-TEST) | 0.0.1 | NEXUSWAVEのシミュレーター、適合ベクトル、試験ベンチ。 |
+
+### 音声、ノード、ハードウェア
+| リポジトリ | バージョン | 説明 |
+| :--- | :--- | :--- |
+| [NEXUSWAVE-AUDIO-DSP](https://github.com/JuanenRac/NEXUSWAVE-AUDIO-DSP) | 0.0.1 | 再利用可能なDSPアルゴリズムとMPX・RDSエンジン。 |
+| [NEXUSWAVE-FIRMWARE](https://github.com/JuanenRac/NEXUSWAVE-FIRMWARE) | 0.0.1 | NEXUSWAVEノード共通の組み込みソフトウェア。 |
+| [NEXUSWAVE-NODE-IP-MPX](https://github.com/JuanenRac/NEXUSWAVE-NODE-IP-MPX) | 0.0.1 | IP音声からステレオMPXとRDSへ。 |
+| [NEXUSWAVE-NODE-RDS](https://github.com/JuanenRac/NEXUSWAVE-NODE-RDS) | 0.0.1 | RDS生成ノード。 |
+| [NEXUSWAVE-NODE-AUDIO-PROCESSOR](https://github.com/JuanenRac/NEXUSWAVE-NODE-AUDIO-PROCESSOR) | 0.0.1 | 音声処理と音源冗長化のノード。 |
+| [NEXUSWAVE-NODE-MONITOR](https://github.com/JuanenRac/NEXUSWAVE-NODE-MONITOR) | 0.0.1 | 音声・MPX・RDSのモニター兼アナライザー。 |
+| [NEXUSWAVE-NODE-TRANSMITTER-CONTROL](https://github.com/JuanenRac/NEXUSWAVE-NODE-TRANSMITTER-CONTROL) | 0.0.1 | 送信機のテレメトリ、アラーム、権限付き制御。 |
+| [NEXUSWAVE-HARDWARE](https://github.com/JuanenRac/NEXUSWAVE-HARDWARE) | 0.0.1 | 電子回路、機構、アナログMPX系。 |
+| [NEXUSWAVE-HMI-LOCAL](https://github.com/JuanenRac/NEXUSWAVE-HMI-LOCAL) | 0.0.1 | 操作用のローカルタッチスクリーン。 |
+
+### サーバーとサービス
+| リポジトリ | バージョン | 説明 |
+| :--- | :--- | :--- |
+| [NEXUSWAVE-SERVER](https://github.com/JuanenRac/NEXUSWAVE-SERVER) | 0.0.1 | NEXUSWAVEのAPIサーバー。 |
+| [NEXUSWAVE-NETWORK](https://github.com/JuanenRac/NEXUSWAVE-NETWORK) | 0.0.1 | 転送、検出、安全な通信。 |
+| [NEXUSWAVE-MONITORING](https://github.com/JuanenRac/NEXUSWAVE-MONITORING) | 0.0.1 | サーバーのテレメトリ・アラームサービス。 |
+
+### クライアントとツール
+| リポジトリ | バージョン | 説明 |
+| :--- | :--- | :--- |
+| [NEXUSWAVE-UI](https://github.com/JuanenRac/NEXUSWAVE-UI) | 0.0.1 | 共有Webコンポーネントとデザイン規則。 |
+| [NEXUSWAVE-STUDIO](https://github.com/JuanenRac/NEXUSWAVE-STUDIO) | 0.0.1 | NEXUSWAVEのWebコンソール。 |
+| [NEXUSWAVE-ANDROID](https://github.com/JuanenRac/NEXUSWAVE-ANDROID) | 0.0.1 | Androidでの遠隔操作と監視。 |
+| [NEXUSWAVE-WATCH-ANDROID](https://github.com/JuanenRac/NEXUSWAVE-WATCH-ANDROID) | 0.0.1 | Wear OSウォッチでの状態とアラーム。 |
+| [NEXUSWAVE-TOOLS](https://github.com/JuanenRac/NEXUSWAVE-TOOLS) | 0.0.1 | 試験・診断・保守のユーティリティ。 |
+
+---
+
 # 🧰 TOOLS
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/JuanenRac/JuanenRac/main/TOOLS_BANNER.svg" alt="TOOLS エコシステムのバナー" width="100%">
 </p>
 
-4つのエコシステムとは別に、第5のグループがあります。単独で成り立ち、時間とともに増えていく独立したツールです。
+6つのエコシステムとは別に、第7のグループがあります。単独で成り立ち、時間とともに増えていく独立したツールです。
 
-**アップデーター:** 専用のものはありません。[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) はこのグループのツールの 1 つで、4 つのエコシステムそれぞれのアップデーターに処理を引き渡します。
+**アップデーター:** 専用のものはありません。[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) はこのグループのツールの 1 つで、アップデーターを持つ 4 つのエコシステムそれぞれのアップデーターに処理を引き渡します。
 
 <!-- progress:electro-hobby-3d -->
 `\[██████████░░░░░░░░░░] 50%` — 実際のデータから算出しています。4 件のリポジトリがそれぞれ自分のマニフェストで宣言している成熟度と検証の根拠に加えて、公開済みのリリース、テスト、成功しているCI、8 言語のドキュメントが元です。100% は、完全に統合され実機で動作するエコシステムを指します。
@@ -638,7 +820,7 @@ A.R.M.O.R.は、HYDRA-UMCのダッシュボードですでに適用されてい�
 
 ## 🧭 Tools グループの内容
 
-このグループには、4つのエコシステムの上位にあり、どれにも依存しないプログラムが入っています。**Actions モニター**は、すべてのリポジトリのワークフローをローカルの1ページで監視します。完全版(センチネル付き)と軽量版があり、どちらにも AI ツールを接続できます。次のバージョンでは、データとしてのセンチネルのパネル、低クォータモード、読み取り専用の GitHub App、このプロフィールの中央パネルをベースラインとして使う機能が加わります。**スイートのアップデーター**は各エコシステムのアップデーターに処理を引き渡します。ダッシュボードにはこのグループ専用のタブがあり、各ツールのバージョン、リリース、CI、テストを表示します。進捗と状態は4つのエコシステムと同じ方法で計算されます。
+このグループには、各エコシステムの上位にあり、どれにも依存しないプログラムが入っています。**Actions モニター**は、すべてのリポジトリのワークフローをローカルの1ページで監視します。完全版(センチネル付き)と軽量版があり、どちらにも AI ツールを接続できます。次のバージョンでは、データとしてのセンチネルのパネル、低クォータモード、読み取り専用の GitHub App、このプロフィールの中央パネルをベースラインとして使う機能が加わります。**スイートのアップデーター**は各エコシステムのアップデーターに処理を引き渡します。ダッシュボードにはこのグループ専用のタブがあり、各ツールのバージョン、リリース、CI、テストを表示します。進捗と状態は他の 6 つと同じ方法で計算されます。
 
 ## 📁 TOOLS プロジェクト一覧
 
@@ -657,13 +839,13 @@ A.R.M.O.R.は、HYDRA-UMCのダッシュボードですでに適用されてい�
 
 Issueのラベルは、このリポジトリ内にある [`.github/labels.yml`](.github/labels.yml) からすべてのHYDRA-UMCリポジトリ間で標準化され、[`.github/workflows/sync-labels.yml`](.github/workflows/sync-labels.yml) によって同期されます。リポジトリごとに手動で変更するのではなく、その1つのファイルを編集するだけで、すべての場所のラベルを一度に変更できます。以下のダッシュボードとは異なり、このリストは静的（動的検出ではなく、実際のGitHub Actionsマトリックス）です。そのため、新しく追加されたリポジトリには、実体の `hydra-umc.project.json` だけでなく、ここへのエントリも必要になります。
 
-4つのエコシステムのすべてのパブリックリポジトリをカバーするリアルタイムのステータスダッシュボードは、各リポジトリ独自のマニフェスト（`hydra-umc.project.json`、`urtc.project.json`、`armor.project.json`、`eh3d.project.json`、およびクロスエコシステムリポジトリ用の `electro-hobby-3d.project.json`）によって自律的に検出され、固定リストなしで各リポジトリのデフォルトブランチから直接読み取られます。これは、プロジェクトのプッシュ時に（各リポジトリの `dashboard-dispatch.yml` を通じて）即座に、また安全ネットとして1時間に2回 [`.github/workflows/build-dashboard.yml`](.github/workflows/build-dashboard.yml) によって再生成され、GitHub Pagesを介して `docs/` から公開されます：[**juanenrac.github.io/JuanenRac**](https://juanenrac.github.io/JuanenRac/)。これには、スタック、デプロイターゲット、現在のバージョン、プロジェクトごとの実際の成熟度分類（scaffolding / functional / established / production。各プロジェクト独自のCHANGELOGから決定されます - [`HYDRA-UMC-UPDATER/registry.py`](https://github.com/JuanenRac/HYDRA-UMC-UPDATER/blob/main/src/hydra_umc_updater/registry.py) を参照）、その役割（API / UI / CLI / ファームウェア / ライブラリ / サービス / ツール）、親子関係のツリー、および今日実装されている内容に関するプロジェクトごとのメモが表示されます。[`ecosystem-catalog.json`](ecosystem-catalog.json) はそれらのエコシステムとそのマニフェストを1か所にまとめてリストしており、両者に不一致がある場合、ダッシュボードのビルドは実行を拒否します。
+6つのエコシステムのすべてのパブリックリポジトリをカバーするリアルタイムのステータスダッシュボードは、各リポジトリ独自のマニフェスト（`hydra-umc.project.json`、`urtc.project.json`、`armor.project.json`、`eh3d.project.json`、`synwave.project.json`、`nexuswave.project.json`、およびクロスエコシステムリポジトリ用の `electro-hobby-3d.project.json`）によって自律的に検出され、固定リストなしで各リポジトリのデフォルトブランチから直接読み取られます。これは、プロジェクトのプッシュ時に（各リポジトリの `dashboard-dispatch.yml` を通じて）即座に、また安全ネットとして1時間に2回 [`.github/workflows/build-dashboard.yml`](.github/workflows/build-dashboard.yml) によって再生成され、GitHub Pagesを介して `docs/` から公開されます：[**juanenrac.github.io/JuanenRac**](https://juanenrac.github.io/JuanenRac/)。これには、スタック、デプロイターゲット、現在のバージョン、プロジェクトごとの実際の成熟度分類（scaffolding / functional / established / production。各プロジェクト独自のCHANGELOGから決定されます - [`HYDRA-UMC-UPDATER/registry.py`](https://github.com/JuanenRac/HYDRA-UMC-UPDATER/blob/main/src/hydra_umc_updater/registry.py) を参照）、その役割（API / UI / CLI / ファームウェア / ライブラリ / サービス / ツール）、親子関係のツリー、および今日実装されている内容に関するプロジェクトごとのメモが表示されます。[`ecosystem-catalog.json`](ecosystem-catalog.json) はそれらのエコシステムとそのマニフェストを1か所にまとめてリストしており、両者に不一致がある場合、ダッシュボードのビルドは実行を拒否します。
 
-ダッシュボードの **コード** タブには、各リポジトリのコード、コメント、テスト、ドキュメントの行数を、コード・テスト・ドキュメントの積み上げ棒グラフ、プログラミング言語の内訳、日次の履歴、リポジトリ・エコシステム・種類で並べ替えと絞り込みができる表とともに表示します。**変更** ビューは各リポジトリの CHANGELOG を読み取り、バージョン、エントリ、編集可能な語句で判定した各エントリの種類(修正、追加、セキュリティ、ドキュメントなど)、GitHub タグの公開ペース、ランキング、各バージョンのエントリ、表の CSV / JSON 書き出しを示します。[`.github/workflows/code-stats.yml`](.github/workflows/code-stats.yml) が、[`scripts/code_stats.py`](scripts/code_stats.py) と [`code-stats-config.json`](code-stats-config.json) の規則で 1 日 1 回、浅いクローンからすべてを集計します。詳しくは [`docs/CODE_STATS.md`](docs/CODE_STATS.md) を参照してください。 行数は 5 つのグループで集計されます。4 つのエコシステムと Tools（Actions モニターとスイートのアップデーター）で、Tools はフィルターでもあり、グラフの系列でもあります。
+ダッシュボードの **コード** タブには、各リポジトリのコード、コメント、テスト、ドキュメントの行数を、コード・テスト・ドキュメントの積み上げ棒グラフ、プログラミング言語の内訳、日次の履歴、リポジトリ・エコシステム・種類で並べ替えと絞り込みができる表とともに表示します。**変更** ビューは各リポジトリの CHANGELOG を読み取り、バージョン、エントリ、編集可能な語句で判定した各エントリの種類(修正、追加、セキュリティ、ドキュメントなど)、GitHub タグの公開ペース、ランキング、各バージョンのエントリ、表の CSV / JSON 書き出しを示します。[`.github/workflows/code-stats.yml`](.github/workflows/code-stats.yml) が、[`scripts/code_stats.py`](scripts/code_stats.py) と [`code-stats-config.json`](code-stats-config.json) の規則で 1 日 1 回、浅いクローンからすべてを集計します。詳しくは [`docs/CODE_STATS.md`](docs/CODE_STATS.md) を参照してください。 行数は 7 つのグループで集計されます。6 つのエコシステムと Tools（Actions モニターとスイートのアップデーター）で、Tools はフィルターでもあり、グラフの系列でもあります。
 
 ダッシュボードは何を対象にしているかを示し、GitHub が読み取りを拒否しても止まりません。エコシステムのカウンターの隣のカードに、所有者の公開リポジトリ数、ページに掲載している数、マニフェストのない数(**未分類**カードがその名前を示します)が表示され、前回のページ以降に新しく作られた、アーカイブされた、なくなったリポジトリは通知で一覧されます。GitHub API の読み取りは保存され、前回の読み取り以降に変更のないリポジトリは再読み込みせず、変更のない応答(ETag)はクォータを消費せず、クォータ切れや GitHub が応答しない場合は、ビルドを失敗させる代わりに、最後の正常な応答をその経過時間付きで保持します([`docs/GITHUB_READS.md`](docs/GITHUB_READS.md))。赤いビルドの定義は [`scripts/ci_rules.py`](scripts/ci_rules.py) の一つだけで、ローカルの Actions モニターと同じケースで検証されています([`docs/CI_RED_CONTRACT.md`](docs/CI_RED_CONTRACT.md))。
 
-**ビルド**タブには、ワークフローの速度(成功した実行の p50 と p95)、実行がキューで待つ時間、同じコミットで失敗してから成功したワークフローが加わり、ローカルの Actions モニターと同じ定義を使います。**スクリプト**タブには、モニターと同じ 3 段階(情報・警告・エラー)のワークフロー lint の結果が、エコシステム・種類・ルール別に集計されて加わります。5 つのルールは `code-stats-config.json` で無効化やレベル変更ができます。概要には **Tools** グループ(Actions モニターとスイートのアップデーター)が各ツールのバージョン、進捗バー、フィルター付きで表示され、プロフィールのバッジは 4 つのエコシステムに Tools を加えた数を示します。 キューの待ち時間は、ローカルのモニターのようにジョブごとではなく、実行全体（作成から開始まで）のものです。API の追加読み取りが不要になります。
+**ビルド**タブには、ワークフローの速度(成功した実行の p50 と p95)、実行がキューで待つ時間、同じコミットで失敗してから成功したワークフローが加わり、ローカルの Actions モニターと同じ定義を使います。**スクリプト**タブには、モニターと同じ 3 段階(情報・警告・エラー)のワークフロー lint の結果が、エコシステム・種類・ルール別に集計されて加わります。5 つのルールは `code-stats-config.json` で無効化やレベル変更ができます。概要には **Tools** グループ(Actions モニターとスイートのアップデーター)が各ツールのバージョン、進捗バー、フィルター付きで表示され、プロフィールのバッジは 6 つのエコシステムに Tools を加えた数を示します。 キューの待ち時間は、ローカルのモニターのようにジョブごとではなく、実行全体（作成から開始まで）のものです。API の追加読み取りが不要になります。
 
 ## 🧭 GitHub でのコラボレーション
 

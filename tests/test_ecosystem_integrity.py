@@ -25,6 +25,8 @@ CATALOG = {"ecosystems": [
     {"key": "urtc", "label": "URTC", "manifest_file": "urtc.project.json"},
     {"key": "armor", "label": "A.R.M.O.R.", "manifest_file": "armor.project.json"},
     {"key": "eh3d", "label": "EH3D", "manifest_file": "eh3d.project.json"},
+    {"key": "synwave", "label": "SYNWAVE", "manifest_file": "synwave.project.json"},
+    {"key": "nexuswave", "label": "NEXUSWAVE", "manifest_file": "nexuswave.project.json"},
     {"key": "electro-hobby-3d", "label": "Electro Hobby 3D", "manifest_file": "electro-hobby-3d.project.json"},
 ]}
 
@@ -270,6 +272,7 @@ class ReadmeAndCatalogueTests(unittest.TestCase):
         src.dashboard_cover = (9, 10)
         for file in progress.README_FILES:
             rows = {eco: {n: "0.1.0" for n in names_of(eco)} for eco in ECOS4}
+            rows.update({"synwave": {}, "nexuswave": {}})      # the progress sections are matched by position
             rows["electro-hobby-3d"] = {name: "0.1.0"}
             src.readmes[file] = readme(file, rows)
         report = it.reconcile(src)

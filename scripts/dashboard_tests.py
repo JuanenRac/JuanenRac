@@ -30,13 +30,15 @@ from pathlib import Path
 from typing import Callable, Iterable, Mapping, Sequence
 
 CONFIG_PATH = Path(__file__).resolve().parent.parent / "dashboard-config.json"
-ECOSYSTEMS: tuple[str, ...] = ("hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d")
+ECOSYSTEMS: tuple[str, ...] = ("hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d")
 DEFAULT_CONFIG: dict = {
     "sources": {
         "hydra-umc": {"glance": "HYDRA-UMC-DOCS/data/glance.json", "readme": True},
         "urtc": {"glance": "URTC-DOCS/data/glance.json", "readme": True},
         "armor": {"readme": True},
         "eh3d": {"readme": True},
+        "synwave": {"readme": True},
+        "nexuswave": {"readme": True},
         "electro-hobby-3d": {"readme": True},
     },
 }

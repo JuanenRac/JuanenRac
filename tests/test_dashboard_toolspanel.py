@@ -3,7 +3,7 @@
 # Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
 # GPL-3.0-or-later - see LICENSE.md
 # =============================================================================
-"""The own tab of the Tools group: the data of the rows, the page it draws, its texts in eight languages and that the Tools are the fifth ecosystem of the shell."""
+"""The own tab of the Tools group: the data of the rows, the page it draws, its texts in eight languages and that the Tools are the last ecosystem of the shell."""
 import re
 import sys
 import unittest
@@ -113,9 +113,9 @@ class TextsTests(unittest.TestCase):
 
 
 class ShellTests(unittest.TestCase):
-    def test_tools_are_the_fifth_ecosystem_with_a_tab_after_eh3d(self):
-        self.assertEqual([k for k, _ in app.ECOSYSTEMS], ["hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d"])
-        self.assertEqual(app.TAB_IDS[app.TAB_IDS.index("eh3d") + 1], "electro-hobby-3d")
+    def test_tools_are_the_seventh_ecosystem_with_a_tab_after_nexuswave(self):
+        self.assertEqual([k for k, _ in app.ECOSYSTEMS], ["hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"])
+        self.assertEqual(app.TAB_IDS[app.TAB_IDS.index("nexuswave") + 1], "electro-hobby-3d")
         self.assertEqual(app.ECOSYSTEM_FILTERS, app.ECOSYSTEMS)
 
 

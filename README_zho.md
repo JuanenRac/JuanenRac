@@ -18,10 +18,10 @@
 <p align="center">
   <img src="https://img.shields.io/badge/License-GPL%203.0-blue.svg" alt="License GPL 3.0">
   <img src="https://img.shields.io/badge/Hardware-CERN%20OHL--S-orange.svg" alt="Hardware CERN OHL">
-  <img src="https://img.shields.io/badge/Ecosystems-4%20%2B%20Tools-00E5FF.svg" alt="四个生态系统和工具组">
+  <img src="https://img.shields.io/badge/Ecosystems-6%20%2B%20Tools-00E5FF.svg" alt="六个生态系统和工具组">
 </p>
 
-四个独立的工程生态系统，出自同一位作者。**HYDRA-UMC** 是一个多层工业机器人平台，涵盖从实时固件到认知 AI 的全栈技术。**URTC** 是其通用的机器人工具子系统：专为机器人的末端执行器开发的实时固件和桌面/Web 工具，作为独立产品开发，拥有独立版本控制和维护工具。**A.R.M.O.R.** 是一个独立且公开的周界安全与家庭自动化生态系统——雷达存在检测、太阳能与电力监测，以及带有网页端和移动端客户端的中央协调器。**EH3D Fabrication Suite** 是一个集成的软件生态系统，用于 PCB 原型制作、CAM 处理、计算机视觉检测、贴片机（Pick \& Place）管理以及与 HYDRA-UMC 硬件和专用车间机械对接的 CNC/激光控制。
+六个独立的工程生态系统，出自同一位作者。**HYDRA-UMC** 是一个多层工业机器人平台，涵盖从实时固件到认知 AI 的全栈技术。**URTC** 是其通用的机器人工具子系统：专为机器人的末端执行器开发的实时固件和桌面/Web 工具，作为独立产品开发，拥有独立版本控制和维护工具。**A.R.M.O.R.** 是一个独立且公开的周界安全与家庭自动化生态系统——雷达存在检测、太阳能与电力监测，以及带有网页端和移动端客户端的中央协调器。**EH3D Fabrication Suite** 是一个集成的软件生态系统，用于 PCB 原型制作、CAM 处理、计算机视觉检测、贴片机（Pick \& Place）管理以及与 HYDRA-UMC 硬件和专用车间机械对接的 CNC/激光控制。 **SYNWAVE** 和 **NEXUSWAVE** 是两个处于起步阶段的广播生态系统：SYNWAVE 面向数字 FM 与 DAB 发射机，NEXUSWAVE 面向 MPX 基带上的模拟 FM。两者都是 0.0.1 版本的骨架，尚未在真实硬件上做过任何测试。
 
 
 ## 🚦 项目状态
@@ -33,18 +33,18 @@
 | 领域 | 状态 | 在这里的含义 |
 |---|---|---|
 | 仪表板与监控 | 🟢 | 状态仪表板、CI 监控、健康矩阵、链接检查和发布摘要都在 GitHub Actions 中定时运行，最近一次运行均已通过。 |
-| 测试 | 🟢 | 938 项测试通过（`python -m unittest discover -s tests`）：目录、监控、横幅、四个看板（HYDRA-UMC、URTC、A.R.M.O.R. 和 EH3D）的路线图初始化、README 一致性，以及仪表盘（各标签页、图表、哨兵和同一水平的五个分组）。 |
+| 测试 | 🟢 | 950 项测试通过（`python -m unittest discover -s tests`）：目录、监控、横幅、六个看板（HYDRA-UMC、URTC、A.R.M.O.R.、EH3D、SYNWAVE 和 NEXUSWAVE）的路线图初始化、README 一致性，以及仪表盘（各标签页、图表、哨兵和同一水平的七个分组）。 |
 | 目录与版本 | 🟢 | 每张项目表的版本和说明都由脚本分别根据各仓库自己的清单和一个经过检查的说明文件填写；任何一项出现偏差，CI 就会失败。 |
 | 进度条 | 🟢 | 每个生态系统的百分比由 `scripts/ecosystem_progress.py` 根据各仓库在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档计算，并随仪表盘一起刷新；100% 的里程碑仍然是一个完全集成并在真实硬件上运行的生态系统。 |
 | 八种语言一致性 | 🟢 | 八份 README 保持相同的章节、相同的 GitHub 链接和相同的表格行数，其中任何一份偏离时测试都会失败。 |
 | 真实硬件 | 🟢 | 不适用：本仓库保存的是个人主页及其自动化，没有任何部分在硬件上运行。 |
-| 文档 | 🟢 | 八种语言的 README，介绍四个生态系统，并附有 GitHub 协作指南和社区文件。 |
+| 文档 | 🟢 | 八种语言的 README，介绍六个生态系统，并附有 GitHub 协作指南和社区文件。 |
 
 ## 🧭 关于 Electro Hobby 3D 及其更新器
 
 **Electro Hobby 3D** 是 JuanenRac 的工坊：电子、机器人和软件都在同一个地方设计、制造、编程和测试。每个仓库都用清单描述自己，带有自己的文档，并说明哪些在真实硬件上试过、哪些没有。
 
-[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 是**四个生态系统的更新器**：一个窗口和一个命令行，把工作交给各个生态系统自己的更新器，由后者发现、安装和更新其仓库。下面的每个生态系统都会点明自己的更新器。
+[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 是**拥有更新器的四个生态系统的更新器**：一个窗口和一个命令行，把工作交给各个生态系统自己的更新器，由后者发现、安装和更新其仓库。下面的每个生态系统都会点明自己的更新器。
 
 | 生态系统 | 是什么 | 更新器 |
 |---|---|---|
@@ -52,8 +52,10 @@
 | **URTC** | 机器人末端执行器的固件与工具 | [URTC-UPDATER](https://github.com/JuanenRac/URTC-UPDATER) |
 | **A.R.M.O.R.** | 周界安防与家庭自动化 | [ARMOR-UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER) |
 | **EH3D Fabrication Suite** | PCB 原型制作、CAM、CNC 与激光、贴片 | [EH3D-UPDATER](https://github.com/JuanenRac/EH3D-UPDATER) |
+| **SYNWAVE** | 数字 FM 与 DAB 发射机和激励器 | 暂无 |
+| **NEXUSWAVE** | 基于 MPX 基带的模拟 FM 广播平台 | 暂无 |
 
-第五组 **工具(Tools)** 在下方有独立的章节。
+第七组 **工具(Tools)** 在下方有独立的章节。
 
 \---
 
@@ -605,15 +607,195 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 
 ---
 
+# 📻 SYNWAVE
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JuanenRac/JuanenRac/main/SYNWAVE_BANNER.svg" alt="SYNWAVE Ecosystem Banner" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-FPGA%20%7C%20ESP32--P4%20%7C%20Linux-D90429.svg" alt="Platform">
+  <img src="https://img.shields.io/badge/Stack-C%2B%2B%20%7C%20Rust%20%7C%20TypeScript-8F98A3.svg" alt="Stack">
+  <img src="https://img.shields.io/badge/Status-Scaffolding%200.0.1-lightgrey.svg" alt="Status">
+</p>
+
+**SYNWAVE** 是一个数字 FM 与 DAB 发射机和激励器项目：服务器、Web Studio、本地面板、手机与手表客户端、信号链、FPGA、射频及周边硬件。频率和功率是设计目标，不是实测结果。
+
+**更新器:**暂无;目前 [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 不管理该生态系统。
+
+<!-- progress:synwave -->
+`\[███▊░░░░░░░░░░░░░░░░] 19%` — 根据真实数据计算：其 24 个仓库各自在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档。100% 的里程碑是一个完全集成并在真实硬件上运行的生态系统。
+<!-- /progress:synwave -->
+
+<!-- status:synwave -->
+### 🚦 生态系统状态
+
+针对整个生态系统，根据真实数据计算，绝不手写；90 % 以上的仓库达标为绿灯，60 % 以上为黄灯，30 % 以上为橙灯。
+
+| 领域 | 状态 | 进度 | 说明 |
+| --- | :---: | --- | --- |
+| 软件 | 🔴 | `░░░░░░░░░░ 0%` | 24 个仓库中有 0 个至少达到可用阶段，依据是各自清单中声明的成熟度。 |
+| 测试 | 🟡 | `███████▉░░ 79%` | 24 个仓库中有 19 个有自动化测试。 |
+| 持续集成 | 🟢 | `██████████ 100%` | 24 个仓库中有 24 个在主分支上最近一次 CI 运行为绿色。 |
+| 已发布版本 | 🔴 | `░░░░░░░░░░ 0%` | 24 个仓库中有 0 个至少发布过一个版本。 |
+| 文档 | 🟢 | `██████████ 100%` | 24 个仓库中有 24 个提供八种语言的 README。 |
+| 仿真 | 🔴 | `░░░░░░░░░░ 0%` | 24 个仓库中有 0 个至少在仿真器中验证过。 |
+| 真实硬件 | 🔴 | `░░░░░░░░░░ 0%` | 依赖硬件的 6 个仓库中有 0 个在台架或现场验证过；其余从未在真实设备上运行。 |
+| 生产 | 🔴 | `░░░░░░░░░░ 0%` | 24 个仓库中有 0 个已成熟或已投入生产。 |
+<!-- /status:synwave -->
+
+> [!IMPORTANT]
+> **第一阶段：0.0.1 版本的骨架。** 仓库包含结构、契约和最初的测试。默认不发射任何信号，也没有在真实硬件上运行过。
+
+## 🏗️ SYNWAVE 的构成
+
+- **服务器与客户端**：SYNWAVE-SERVER（TypeScript）向 Web Studio、应用和 SDK 提供 HTTP、WebSocket 和 MQTT。
+- **信号链**：媒体接入、编码、复用和编排，之后进入 FPGA 级以及带发射许可的射频控制。
+- **硬件**：载板、功放级、电源和控制器固件仍在设计中，并非已完成的设计。
+- **无硬件时**：设备以仿真方式运行。
+
+## 📁 SYNWAVE 项目目录
+
+### 平台与客户端
+| 仓库 | 版本 | 说明 |
+| :--- | :--- | :--- |
+| [SYNWAVE-CORE](https://github.com/JuanenRac/SYNWAVE-CORE) | 0.0.1 | SYNWAVE 的共享模型：其他仓库所依赖的契约和定义。 |
+| [SYNWAVE-DOCS](https://github.com/JuanenRac/SYNWAVE-DOCS) | 0.0.1 | SYNWAVE 的公开文档，以及绘制品牌图形并生成所有仓库 README 的工具。 |
+| [SYNWAVE-SERVER](https://github.com/JuanenRac/SYNWAVE-SERVER) | 0.0.1 | SYNWAVE 的服务器：客户端获取 API、状态和编排功能的唯一入口。 |
+| [SYNWAVE-STUDIO](https://github.com/JuanenRac/SYNWAVE-STUDIO) | 0.0.1 | 用于在电脑上配置和操作 SYNWAVE 的 Web 应用。 |
+| [SYNWAVE-HMI](https://github.com/JuanenRac/SYNWAVE-HMI) | 0.0.1 | 设备的本地控制台，运行在 ESP32-P4 触摸屏上。 |
+| [SYNWAVE-ANDROID](https://github.com/JuanenRac/SYNWAVE-ANDROID) | 0.0.1 | 用手机或平板监控和控制 SYNWAVE 的 Android 应用。 |
+| [SYNWAVE-WATCH-ANDROID](https://github.com/JuanenRac/SYNWAVE-WATCH-ANDROID) | 0.0.1 | 在手腕上查看警报和简要状态的 Wear OS 应用。 |
+
+### 信号与控制链
+| 仓库 | 版本 | 说明 |
+| :--- | :--- | :--- |
+| [SYNWAVE-MEDIA](https://github.com/JuanenRac/SYNWAVE-MEDIA) | 0.0.1 | 媒体接入：编码之前的信号源、缓冲、重采样和元数据。 |
+| [SYNWAVE-ENCODER](https://github.com/JuanenRac/SYNWAVE-ENCODER) | 0.0.1 | SYNWAVE 项目自主开发的编码引擎。 |
+| [SYNWAVE-MUX](https://github.com/JuanenRac/SYNWAVE-MUX) | 0.0.1 | 按广播标准进行复用，面向 FM 和 DAB。 |
+| [SYNWAVE-BROADCAST](https://github.com/JuanenRac/SYNWAVE-BROADCAST) | 0.0.1 | 播出业务的排期与协调：配置档、连续性和故障切换。 |
+| [SYNWAVE-CONTROL](https://github.com/JuanenRac/SYNWAVE-CONTROL) | 0.0.1 | 服务与硬件之间的边界：抽象层、驱动和监督。 |
+| [SYNWAVE-FPGA](https://github.com/JuanenRac/SYNWAVE-FPGA) | 0.0.1 | FPGA 设计：信号通路的实时部分及其硬件保护。 |
+| [SYNWAVE-RF](https://github.com/JuanenRac/SYNWAVE-RF) | 0.0.1 | 射频控制：配置档、发射许可、校准数据和遥测。 |
+| [SYNWAVE-RF-ANALYZER](https://github.com/JuanenRac/SYNWAVE-RF-ANALYZER) | 0.0.1 | 对从输出信号耦合出的采样进行采集和测量。 |
+
+### 硬件与固件
+| 仓库 | 版本 | 说明 |
+| :--- | :--- | :--- |
+| [SYNWAVE-HARDWARE](https://github.com/JuanenRac/SYNWAVE-HARDWARE) | 0.0.1 | 载板设计文件：转换器、时钟、低电平射频和联锁。 |
+| [SYNWAVE-PA](https://github.com/JuanenRac/SYNWAVE-PA) | 0.0.1 | FM 与 DAB 独立功放级及其滤波和散热的设计。 |
+| [SYNWAVE-POWER](https://github.com/JuanenRac/SYNWAVE-POWER) | 0.0.1 | 电源、直流配电、保护和上电时序的设计。 |
+| [SYNWAVE-FIRMWARE](https://github.com/JuanenRac/SYNWAVE-FIRMWARE) | 0.0.1 | 模块内控制器的固件：功放模块、电源和辅助监督器。 |
+
+### 支持
+| 仓库 | 版本 | 说明 |
+| :--- | :--- | :--- |
+| [SYNWAVE-OS](https://github.com/JuanenRac/SYNWAVE-OS) | 0.0.1 | 计算模块的 Linux 镜像，包含服务、更新和恢复功能。 |
+| [SYNWAVE-INFRA](https://github.com/JuanenRac/SYNWAVE-INFRA) | 0.0.1 | 交付：打包、签名、组件清单、部署和回滚。 |
+| [SYNWAVE-TOOLS](https://github.com/JuanenRac/SYNWAVE-TOOLS) | 0.0.1 | 开发工具：校验器、诊断、日志分析和实验室辅助工具。 |
+| [SYNWAVE-TEST](https://github.com/JuanenRac/SYNWAVE-TEST) | 0.0.1 | 面向整个生态系统的模拟器、一致性向量和测试台。 |
+| [SYNWAVE-SDK](https://github.com/JuanenRac/SYNWAVE-SDK) | 0.0.1 | 供调用 SYNWAVE 公共 API 的程序使用的客户端库。 |
+
+---
+
+# 📡 NEXUSWAVE
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JuanenRac/JuanenRac/main/NEXUSWAVE_BANNER.svg" alt="NEXUSWAVE Ecosystem Banner" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-ESP32--P4%20%7C%20Linux%20%7C%20Web-0284C7.svg" alt="Platform">
+  <img src="https://img.shields.io/badge/Stack-C%2B%2B%20%7C%20Python%20%7C%20TypeScript-8F98A3.svg" alt="Stack">
+  <img src="https://img.shields.io/badge/Status-Scaffolding%200.0.1-lightgrey.svg" alt="Status">
+</p>
+
+**NEXUSWAVE** 是一个模拟 FM 广播平台项目：IP 音频、处理、MPX 基带上的立体声 MPX 与 RDS，通过现场节点进行监测和发射机管理，并配有服务器和 Web Studio。它不产生也不放大射频信号。
+
+**更新器:**暂无;目前 [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 不管理该生态系统。
+
+<!-- progress:nexuswave -->
+`\[████░░░░░░░░░░░░░░░░] 20%` — 根据真实数据计算：其 22 个仓库各自在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档。100% 的里程碑是一个完全集成并在真实硬件上运行的生态系统。
+<!-- /progress:nexuswave -->
+
+<!-- status:nexuswave -->
+### 🚦 生态系统状态
+
+针对整个生态系统，根据真实数据计算，绝不手写；90 % 以上的仓库达标为绿灯，60 % 以上为黄灯，30 % 以上为橙灯。
+
+| 领域 | 状态 | 进度 | 说明 |
+| --- | :---: | --- | --- |
+| 软件 | 🔴 | `░░░░░░░░░░ 0%` | 22 个仓库中有 0 个至少达到可用阶段，依据是各自清单中声明的成熟度。 |
+| 测试 | 🟢 | `█████████▌ 95%` | 22 个仓库中有 21 个有自动化测试。 |
+| 持续集成 | 🟢 | `██████████ 100%` | 22 个仓库中有 22 个在主分支上最近一次 CI 运行为绿色。 |
+| 已发布版本 | 🔴 | `░░░░░░░░░░ 0%` | 22 个仓库中有 0 个至少发布过一个版本。 |
+| 文档 | 🟢 | `██████████ 100%` | 22 个仓库中有 22 个提供八种语言的 README。 |
+| 仿真 | 🔴 | `░░░░░░░░░░ 0%` | 22 个仓库中有 0 个至少在仿真器中验证过。 |
+| 真实硬件 | 🔴 | `░░░░░░░░░░ 0%` | 依赖硬件的 22 个仓库中有 0 个在台架或现场验证过；其余从未在真实设备上运行。 |
+| 生产 | 🔴 | `░░░░░░░░░░ 0%` | 22 个仓库中有 0 个已成熟或已投入生产。 |
+<!-- /status:nexuswave -->
+
+> [!IMPORTANT]
+> **第一阶段：0.0.1 版本的骨架。** 仓库包含结构、契约和最初的测试。尚未设计任何电路板，也没有在真实硬件上运行过。
+
+## 🏗️ NEXUSWAVE 的构成
+
+- **节点**：现场节点把 IP 音频变为带 RDS 的立体声 MPX，处理音频、监测信号并管理兼容的发射机。
+- **服务器与客户端**：NEXUSWAVE-SERVER（TypeScript）通过 HTTP、WebSocket 和 MQTT 与节点、Web Studio、应用和 SDK 通信。
+- **自主性**：服务器不是单点故障；每个节点的设计目标是在没有服务器时继续工作。
+- **无硬件时**：节点模拟器按契约输出消息。
+
+## 📁 NEXUSWAVE 项目目录
+
+### 平台基础与契约
+| 仓库 | 版本 | 说明 |
+| :--- | :--- | :--- |
+| [NEXUSWAVE-CORE](https://github.com/JuanenRac/NEXUSWAVE-CORE) | 0.0.1 | NEXUSWAVE 的共享契约、模型与模式。 |
+| [NEXUSWAVE-API](https://github.com/JuanenRac/NEXUSWAVE-API) | 0.0.1 | NEXUSWAVE 带版本的 HTTP、WebSocket 与 MQTT 契约。 |
+| [NEXUSWAVE-SDK](https://github.com/JuanenRac/NEXUSWAVE-SDK) | 0.0.1 | NEXUSWAVE API 的客户端库。 |
+| [NEXUSWAVE-DOCS](https://github.com/JuanenRac/NEXUSWAVE-DOCS) | 0.0.1 | NEXUSWAVE 的文档、品牌与 README 生成器。 |
+| [NEXUSWAVE-TEST](https://github.com/JuanenRac/NEXUSWAVE-TEST) | 0.0.1 | NEXUSWAVE 的模拟器、一致性向量与测试台。 |
+
+### 音频、节点与硬件
+| 仓库 | 版本 | 说明 |
+| :--- | :--- | :--- |
+| [NEXUSWAVE-AUDIO-DSP](https://github.com/JuanenRac/NEXUSWAVE-AUDIO-DSP) | 0.0.1 | 可复用的 DSP 算法与 MPX、RDS 引擎。 |
+| [NEXUSWAVE-FIRMWARE](https://github.com/JuanenRac/NEXUSWAVE-FIRMWARE) | 0.0.1 | NEXUSWAVE 节点的通用嵌入式软件。 |
+| [NEXUSWAVE-NODE-IP-MPX](https://github.com/JuanenRac/NEXUSWAVE-NODE-IP-MPX) | 0.0.1 | IP 音频到立体声 MPX 与 RDS。 |
+| [NEXUSWAVE-NODE-RDS](https://github.com/JuanenRac/NEXUSWAVE-NODE-RDS) | 0.0.1 | RDS 生成节点。 |
+| [NEXUSWAVE-NODE-AUDIO-PROCESSOR](https://github.com/JuanenRac/NEXUSWAVE-NODE-AUDIO-PROCESSOR) | 0.0.1 | 音频处理与音源冗余节点。 |
+| [NEXUSWAVE-NODE-MONITOR](https://github.com/JuanenRac/NEXUSWAVE-NODE-MONITOR) | 0.0.1 | 音频、MPX 与 RDS 监测分析节点。 |
+| [NEXUSWAVE-NODE-TRANSMITTER-CONTROL](https://github.com/JuanenRac/NEXUSWAVE-NODE-TRANSMITTER-CONTROL) | 0.0.1 | 发射机遥测、告警与授权控制。 |
+| [NEXUSWAVE-HARDWARE](https://github.com/JuanenRac/NEXUSWAVE-HARDWARE) | 0.0.1 | 电子、结构与模拟 MPX 链路。 |
+| [NEXUSWAVE-HMI-LOCAL](https://github.com/JuanenRac/NEXUSWAVE-HMI-LOCAL) | 0.0.1 | 本地操作触摸屏。 |
+
+### 服务器与服务
+| 仓库 | 版本 | 说明 |
+| :--- | :--- | :--- |
+| [NEXUSWAVE-SERVER](https://github.com/JuanenRac/NEXUSWAVE-SERVER) | 0.0.1 | NEXUSWAVE 的 API 服务器。 |
+| [NEXUSWAVE-NETWORK](https://github.com/JuanenRac/NEXUSWAVE-NETWORK) | 0.0.1 | 传输、发现与安全通信。 |
+| [NEXUSWAVE-MONITORING](https://github.com/JuanenRac/NEXUSWAVE-MONITORING) | 0.0.1 | 服务器的遥测与告警服务。 |
+
+### 客户端与工具
+| 仓库 | 版本 | 说明 |
+| :--- | :--- | :--- |
+| [NEXUSWAVE-UI](https://github.com/JuanenRac/NEXUSWAVE-UI) | 0.0.1 | 共享网页组件与设计规则。 |
+| [NEXUSWAVE-STUDIO](https://github.com/JuanenRac/NEXUSWAVE-STUDIO) | 0.0.1 | NEXUSWAVE 网页控制台。 |
+| [NEXUSWAVE-ANDROID](https://github.com/JuanenRac/NEXUSWAVE-ANDROID) | 0.0.1 | Android 远程操作与监控。 |
+| [NEXUSWAVE-WATCH-ANDROID](https://github.com/JuanenRac/NEXUSWAVE-WATCH-ANDROID) | 0.0.1 | Wear OS 手表上的状态与告警。 |
+| [NEXUSWAVE-TOOLS](https://github.com/JuanenRac/NEXUSWAVE-TOOLS) | 0.0.1 | 测试、诊断与维护工具。 |
+
+---
+
 # 🧰 TOOLS
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/JuanenRac/JuanenRac/main/TOOLS_BANNER.svg" alt="TOOLS 生态系统横幅" width="100%">
 </p>
 
-在四个生态系统之外，还有第五组：可独立运作、并会随时间增长的独立工具。
+在六个生态系统之外，还有第七组：可独立运作、并会随时间增长的独立工具。
 
-**更新器:**没有自己的更新器;[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 是其中一个工具,它把工作交给四个生态系统各自的更新器。
+**更新器:**没有自己的更新器;[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 是其中一个工具,它把工作交给拥有更新器的四个生态系统各自的更新器。
 
 <!-- progress:electro-hobby-3d -->
 `\[██████████░░░░░░░░░░] 50%` — 根据真实数据计算：其 4 个仓库各自在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档。100% 的里程碑是一个完全集成并在真实硬件上运行的生态系统。
@@ -638,7 +820,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 
 ## 🧭 Tools 组涵盖的内容
 
-该组收录位于四个生态系统之上、且不依赖其中任何一个的程序。**Actions 监视器**在一个本地页面上监视所有仓库的工作流,有完整版(含哨兵)和精简版,两者都可连接 AI 工具;其下一个版本将提供作为数据的哨兵面板、低配额模式、只读 GitHub App,以及把本档案的中央面板作为基线。**套件更新器**把工作交给各生态系统的更新器。仪表盘为该组提供独立标签页,显示每个工具的版本、发布、CI 和测试,其进度和状态的计算方式与四个生态系统相同。
+该组收录位于各生态系统之上、且不依赖其中任何一个的程序。**Actions 监视器**在一个本地页面上监视所有仓库的工作流,有完整版(含哨兵)和精简版,两者都可连接 AI 工具;其下一个版本将提供作为数据的哨兵面板、低配额模式、只读 GitHub App,以及把本档案的中央面板作为基线。**套件更新器**把工作交给各生态系统的更新器。仪表盘为该组提供独立标签页,显示每个工具的版本、发布、CI 和测试,其进度和状态的计算方式与其他六个生态系统相同。
 
 ## 📁 TOOLS 项目目录
 
@@ -657,13 +839,13 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 
 Issue 标签在所有 HYDRA-UMC 仓库中都是统一标准化的，其来源是本仓库中的 [`.github/labels.yml`](.github/labels.yml)，并通过 [`.github/workflows/sync-labels.yml`](.github/workflows/sync-labels.yml) 进行同步——只需修改这单个文件即可同时更改所有地方的标签，而无需在每个仓库中手动修改。与下方的仪表板不同，此列表是静态的（真正的 GitHub Actions 矩阵，而非动态发现）——新添加的仓库不仅需要真实的 `hydra-umc.project.json`，还需要在那里添加一个条目。
 
-一个覆盖四个生态系统所有公共仓库的实时状态仪表板——每个仓库通过其自身的清单（`hydra-umc.project.json`、`urtc.project.json`、`armor.project.json`、`eh3d.project.json`，以及用于跨生态系统仓库的 `electro-hobby-3d.project.json`）被自律发现，直接从每个仓库自身的默认分支读取，没有固定列表——由 [`.github/workflows/build-dashboard.yml`](.github/workflows/build-dashboard.yml) 在项目推送时（通过每个仓库自身的 `dashboard-dispatch.yml`）立即重新生成，并且作为安全网每小时运行两次，通过 GitHub Pages 从 `docs/` 提供服务：[**juanenrac.github.io/JuanenRac**](https://juanenrac.github.io/JuanenRac/)。它展示了技术栈、部署目标和当前版本、每个项目的真实成熟度分类（scaffolding / functional / established / production，每个分类根据该项目自身的 CHANGELOG 决定——参见 [`HYDRA-UMC-UPDATER/registry.py`](https://github.com/JuanenRac/HYDRA-UMC-UPDATER/blob/main/src/hydra_umc_updater/registry.py)）、其角色（API / UI / CLI / 固件 / 库 / 服务 / 工具）、家族/父子树以及关于当前已实现功能的按项目注释。[ecosystem-catalog.json](ecosystem-catalog.json) 在一个地方列出了这些生态系统及其清单，如果两者不一致，仪表板构建将拒绝运行。
+一个覆盖六个生态系统所有公共仓库的实时状态仪表板——每个仓库通过其自身的清单（`hydra-umc.project.json`、`urtc.project.json`、`armor.project.json`、`eh3d.project.json`、`synwave.project.json`、`nexuswave.project.json`，以及用于跨生态系统仓库的 `electro-hobby-3d.project.json`）被自律发现，直接从每个仓库自身的默认分支读取，没有固定列表——由 [`.github/workflows/build-dashboard.yml`](.github/workflows/build-dashboard.yml) 在项目推送时（通过每个仓库自身的 `dashboard-dispatch.yml`）立即重新生成，并且作为安全网每小时运行两次，通过 GitHub Pages 从 `docs/` 提供服务：[**juanenrac.github.io/JuanenRac**](https://juanenrac.github.io/JuanenRac/)。它展示了技术栈、部署目标和当前版本、每个项目的真实成熟度分类（scaffolding / functional / established / production，每个分类根据该项目自身的 CHANGELOG 决定——参见 [`HYDRA-UMC-UPDATER/registry.py`](https://github.com/JuanenRac/HYDRA-UMC-UPDATER/blob/main/src/hydra_umc_updater/registry.py)）、其角色（API / UI / CLI / 固件 / 库 / 服务 / 工具）、家族/父子树以及关于当前已实现功能的按项目注释。[ecosystem-catalog.json](ecosystem-catalog.json) 在一个地方列出了这些生态系统及其清单，如果两者不一致，仪表板构建将拒绝运行。
 
-仪表板的 **代码** 标签页显示每个仓库的代码、注释、测试和文档行数,包括代码、测试与文档的堆叠条形图、编程语言构成、每日历史,以及可按仓库、生态系统和类型排序与筛选的表格。其 **变更** 视图读取每个仓库的 CHANGELOG:版本、条目、按可编辑关键词判定的每个条目的类型(修复、新增、安全、文档等)、GitHub 标签的发布节奏、排名、各版本的条目,以及将表格导出为 CSV 或 JSON。[`.github/workflows/code-stats.yml`](.github/workflows/code-stats.yml) 每天使用 [`scripts/code_stats.py`](scripts/code_stats.py) 和 [`code-stats-config.json`](code-stats-config.json) 中的规则在浅克隆上统计一次;详见 [`docs/CODE_STATS.md`](docs/CODE_STATS.md)。 代码行数按五个分组统计：四个生态系统和 Tools（Actions 监控器与套件的更新程序），Tools 同时是一个筛选项和图表中的一个系列。
+仪表板的 **代码** 标签页显示每个仓库的代码、注释、测试和文档行数,包括代码、测试与文档的堆叠条形图、编程语言构成、每日历史,以及可按仓库、生态系统和类型排序与筛选的表格。其 **变更** 视图读取每个仓库的 CHANGELOG:版本、条目、按可编辑关键词判定的每个条目的类型(修复、新增、安全、文档等)、GitHub 标签的发布节奏、排名、各版本的条目,以及将表格导出为 CSV 或 JSON。[`.github/workflows/code-stats.yml`](.github/workflows/code-stats.yml) 每天使用 [`scripts/code_stats.py`](scripts/code_stats.py) 和 [`code-stats-config.json`](code-stats-config.json) 中的规则在浅克隆上统计一次;详见 [`docs/CODE_STATS.md`](docs/CODE_STATS.md)。 代码行数按七个分组统计：六个生态系统和 Tools（Actions 监控器与套件的更新程序），Tools 同时是一个筛选项和图表中的一个系列。
 
 仪表板会说明它覆盖了什么,并且在 GitHub 拒绝读取时不会停止。在生态系统计数器旁,一张卡片给出所有者的公开仓库数、页面列出的数量以及没有清单的数量(**未分类**卡片会列出它们的名称),通知则列出自上一页以来新增、已归档或已消失的仓库。它对 GitHub API 的读取会被保存:自上次读取以来没有变化的仓库不会重新读取,未变化的响应(ETag)不消耗配额;配额用尽或 GitHub 无响应时,页面会保留最后一次正常的响应并标明其时效,而不是让构建失败([`docs/GITHUB_READS.md`](docs/GITHUB_READS.md))。什么是红色构建只有一个定义,即 [`scripts/ci_rules.py`](scripts/ci_rules.py),并与本地 Actions 监视器用同样的用例进行测试([`docs/CI_RED_CONTRACT.md`](docs/CI_RED_CONTRACT.md))。
 
-**构建**标签页新增了工作流的速度(成功运行的 p50 和 p95)、运行在队列中的等待时间,以及在同一提交上先失败后通过的工作流,定义与本地 Actions 监视器相同。**脚本**标签页新增了工作流检查器的结果,采用监视器的三个级别(信息、警告、错误),按生态系统、类型和规则统计;其五条规则可以在 `code-stats-config.json` 中关闭或调整级别。概览显示 **Tools** 组(Actions 监视器和套件的更新器),包含每个工具的版本、进度条和筛选器,个人资料徽章统计四个生态系统加上 Tools。 排队时间是整次运行的（从创建到开始），而不是像本地监控器那样按作业统计，因此无需额外读取 API。
+**构建**标签页新增了工作流的速度(成功运行的 p50 和 p95)、运行在队列中的等待时间,以及在同一提交上先失败后通过的工作流,定义与本地 Actions 监视器相同。**脚本**标签页新增了工作流检查器的结果,采用监视器的三个级别(信息、警告、错误),按生态系统、类型和规则统计;其五条规则可以在 `code-stats-config.json` 中关闭或调整级别。概览显示 **Tools** 组(Actions 监视器和套件的更新器),包含每个工具的版本、进度条和筛选器,个人资料徽章统计六个生态系统加上 Tools。 排队时间是整次运行的（从创建到开始），而不是像本地监控器那样按作业统计，因此无需额外读取 API。
 
 ## 🧭 GitHub 协作
 

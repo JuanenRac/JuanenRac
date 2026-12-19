@@ -3,7 +3,7 @@
 # Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
 # GPL-3.0-or-later - see LICENSE.md
 #
-# CI watch: the latest finished run of every workflow of every repository of the four ecosystems, on its default branch. A workflow that
+# CI watch: the latest finished run of every workflow of every repository of the ecosystems, on its default branch. A workflow that
 # is red is listed in the job summary and in ONE issue of the profile repository (created, updated, and closed when everything is green
 # again), so a failure is noticed without opening a hundred Actions pages.
 # =============================================================================
@@ -69,7 +69,7 @@ def report(runs: list[Run], watched: int) -> tuple[str, str | None]:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Report the workflows that are red across the four ecosystems")
+    parser = argparse.ArgumentParser(description="Report the workflows that are red across the ecosystems")
     parser.add_argument("--owner", default="JuanenRac")
     parser.add_argument("--issue-repo", default="JuanenRac", help="repository whose issue carries the report")
     parser.add_argument("--dry-run", action="store_true", help="print the report; do not touch issues")

@@ -3,7 +3,7 @@
 # Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
 # GPL-3.0 - see LICENSE.md
 #
-# Repository health matrix for the four ecosystems.
+# Repository health matrix for the ecosystems.
 #
 # Every Wednesday it checks that every repository that has an ecosystem manifest has the files that a
 # project of the family is expected to have: a licence, the eight READMEs, a security policy, a code of

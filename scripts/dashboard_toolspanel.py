@@ -4,9 +4,9 @@
 # Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
 # GPL-3.0-or-later - see LICENSE.md
 # =============================================================================
-"""The own tab of the Tools group (the fifth ecosystem of the catalogue, key `electro-hobby-3d`).
+"""The own tab of the Tools group (the last ecosystem of the catalogue, key `electro-hobby-3d`).
 
-The tab is the one of the other four ecosystems (progress ring, maturity and evidence, CI, latest releases) plus a block that is only drawn here: one row per tool with its
+The tab is the one of the other ecosystems (progress ring, maturity and evidence, CI, latest releases) plus a block that is only drawn here: one row per tool with its
 version, its latest release, the state of its CI, its tests and its links, and a card for the Actions monitor with its two editions, how an AI tool is connected to it,
 what comes in its next version and how it spends the quota of GitHub. Everything comes from data the page already has (manifests, the release and CI read, the tests the
 repositories declare and the Sentinel reading); nothing is read here and nothing that could not be read is shown as fine. The page is generated as plain HTML with

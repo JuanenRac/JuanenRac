@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="100%" role="img">
+  <title>NEXUSWAVE: ANALOG FM BROADCAST ECOSYSTEM</title>
+  <defs>
+    <linearGradient id="bn-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A2A5E"/><stop offset="0.55" stop-color="#030A1C"/><stop offset="1" stop-color="#030A1C"/></linearGradient>
+    <linearGradient id="bn-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#C3CCD6"/><stop offset="1" stop-color="#F5F7F9"/></linearGradient>
+    <radialGradient id="bn-glow"><stop offset="0" stop-color="#38BDF8" stop-opacity="0.32"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bn-bg)"/>
+  <ellipse cx="200" cy="150" rx="260" ry="180" fill="url(#bn-glow)"/>
+  <rect x="10" y="10" width="1180" height="280" rx="6" fill="none" stroke="#94A3B8" stroke-opacity="0.35"/>
+  <path d="M10 34V10H34 M1166 10H1190V34 M10 266V290H34 M1166 290H1190V266" fill="none" stroke="#38BDF8" stroke-width="3"/>
+  <g fill="none" stroke="#94A3B8" stroke-opacity="0.35" stroke-width="2"><path d="M 0,70 L 70,70 L 100,100"/><path d="M 0,232 L 60,232 L 95,200"/><path d="M 880,60 L 990,60 L 1030,100 L 1200,100"/><path d="M 900,250 L 1010,250 L 1050,210 L 1200,210"/></g>
+  <g fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="8 52"><path d="M 0,70 L 70,70 L 100,100"/><path d="M 0,232 L 60,232 L 95,200"/><path d="M 880,60 L 990,60 L 1030,100 L 1200,100"/><path d="M 900,250 L 1010,250 L 1050,210 L 1200,210"/><animate attributeName="stroke-dashoffset" values="60;0" dur="2.4s" repeatCount="indefinite"/></g>
+  <svg x="90" y="40" width="220" height="220" viewBox="0 0 256 256">
+<defs>
+    <clipPath id="n-canvasClip">
+      <rect x="0" y="0" width="1280" height="720" />
+    </clipPath>
+    <radialGradient id="n-bgRadial" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#0A2A5E" />
+      <stop offset="48%" stop-color="#05132E" />
+      <stop offset="100%" stop-color="#020817" />
+    </radialGradient>
+    <radialGradient id="n-centerAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.72" />
+      <stop offset="45%" stop-color="#0284C7" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#020817" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="n-worldDots" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="1.4" fill="#3B82F6" fill-opacity="0.28" />
+    </pattern>
+    <clipPath id="n-worldMapClip">
+      <path d="M 90 55 L 250 45 L 365 70 L 340 135 L 295 180 L 285 225 L 240 235 L 195 185 L 135 130 Z" />
+      <path d="M 290 250 L 365 270 L 405 325 L 365 405 L 325 425 L 300 350 Z" />
+      <path d="M 555 55 L 685 48 L 710 120 L 635 148 L 560 132 Z" />
+      <path d="M 550 160 L 665 160 L 710 235 L 665 345 L 615 352 L 585 262 L 545 215 Z" />
+      <path d="M 710 50 L 1055 65 L 1145 135 L 1095 225 L 955 245 L 855 215 L 745 180 Z" />
+      <path d="M 980 280 L 1105 280 L 1125 345 L 1030 362 L 975 332 Z" />
+    </clipPath>
+    <linearGradient id="n-silverMetal" x1="0%" y1="0%" x2="15%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="32%" stop-color="#E2E8F0" />
+      <stop offset="62%" stop-color="#94A3B8" />
+      <stop offset="86%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#64748B" />
+    </linearGradient>
+    <linearGradient id="n-silverBevel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="n-electricBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="35%" stop-color="#38BDF8" />
+      <stop offset="70%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="n-blueOrbitGloss" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="45%" stop-color="#0369A1" />
+      <stop offset="80%" stop-color="#BAE6FD" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="n-rfArcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BAE6FD" />
+      <stop offset="45%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0369A1" />
+    </linearGradient>
+    <radialGradient id="n-nodeSphere" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#E0F2FE" />
+      <stop offset="40%" stop-color="#38BDF8" />
+      <stop offset="85%" stop-color="#0369A1" />
+      <stop offset="100%" stop-color="#0C4A6E" />
+    </radialGradient>
+    <linearGradient id="n-shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="25%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.72" />
+      <stop offset="75%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="n-subLineLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="n-subLineRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.1" />
+    </linearGradient>
+    <filter id="n-blueGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .sub-ecosystem {
+        font-family: 'Montserrat', 'Segoe UI', Roboto, Arial, sans-serif;
+        font-weight: 500;
+        font-size: 21px;
+        letter-spacing: 7.5px;
+        fill: #F1F5F9;
+      }
+      .feature-label {
+        font-family: 'Montserrat', 'Segoe UI', Roboto, Arial, sans-serif;
+        font-weight: 600;
+        font-size: 21px;
+        letter-spacing: 1.5px;
+        fill: #F8FAFC;
+      }
+      .footer-motto {
+        font-family: 'Montserrat', 'Segoe UI', Roboto, Arial, sans-serif;
+        font-weight: 500;
+        font-size: 19px;
+        letter-spacing: 6.5px;
+        fill: #E2E8F0;
+      }
+      @keyframes flowOrganicLeft {
+        0% { transform: translate3d(0px, 0px, 0); }
+        50% { transform: translate3d(-640px, -4px, 0); }
+        100% { transform: translate3d(-1280px, 0px, 0); }
+      }
+      @keyframes flowOrganicRight {
+        0% { transform: translate3d(-1280px, 0px, 0); }
+        50% { transform: translate3d(-640px, 4px, 0); }
+        100% { transform: translate3d(0px, 0px, 0); }
+      }
+      .wave-org-1 { animation: flowOrganicLeft 15s linear infinite; }
+      .wave-org-2 { animation: flowOrganicRight 19s linear infinite; }
+      @keyframes rfWave {
+        0% { transform: scale(0.96) translate(-8px, 4px); opacity: 0; }
+        18% { opacity: 0.95; }
+        85% { opacity: 0.85; }
+        100% { transform: scale(1.08) translate(12px, -6px); opacity: 0; }
+      }
+      .dt-arc-1 { transform-origin: 745px 190px; animation: rfWave 2.8s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
+      .dt-arc-2 { transform-origin: 745px 190px; animation: rfWave 2.8s cubic-bezier(0.16, 1, 0.3, 1) infinite 0.9s; }
+      .dt-arc-3 { transform-origin: 745px 190px; animation: rfWave 2.8s cubic-bezier(0.16, 1, 0.3, 1) infinite 1.8s; }
+      @keyframes glowPulse {
+        0%, 100% { opacity: 0.72; transform: scale(1); }
+        50% { opacity: 0.96; transform: scale(1.05); }
+      }
+      .core-glow { transform-origin: 640px 235px; animation: glowPulse 4.5s ease-in-out infinite; }
+      @keyframes orbitGlow {
+        0%, 100% { filter: drop-shadow(0 0 4px rgba(56,189,248,0.45)); }
+        50% { filter: drop-shadow(0 0 14px rgba(56,189,248,0.9)); }
+      }
+      .orbit-active { animation: orbitGlow 3.5s infinite ease-in-out; }
+      @keyframes nodeGlow {
+        0%, 100% { filter: brightness(1); }
+        50% { filter: brightness(1.45); }
+      }
+      .net-node-a { animation: nodeGlow 2.6s infinite ease-in-out 0s; }
+      .net-node-b { animation: nodeGlow 2.6s infinite ease-in-out 0.7s; }
+      .net-node-c { animation: nodeGlow 2.6s infinite ease-in-out 1.4s; }
+      @keyframes spinSlow {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      .rds-arrows {
+        transform-origin: 0px 0px;
+        animation: spinSlow 9s linear infinite;
+      }
+      @keyframes fmStereoPulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      .fm-st-1 { animation: fmStereoPulse 1.8s infinite ease-in-out 0.0s; }
+      .fm-st-2 { animation: fmStereoPulse 1.8s infinite ease-in-out 0.25s; }
+      .fm-st-3 { animation: fmStereoPulse 1.8s infinite ease-in-out 0.5s; }
+      .fm-st-4 { animation: fmStereoPulse 1.8s infinite ease-in-out 0.75s; }
+      @keyframes shimmerNexus {
+        0% { transform: translate3d(-240px, 0, 0) skewX(-22deg); }
+        100% { transform: translate3d(1120px, 0, 0) skewX(-22deg); }
+      }
+      .shimmer-bar { animation: shimmerNexus 3.6s linear infinite; }
+    </style>
+  </defs>
+<rect width="256" height="256" rx="48" fill="url(#n-bgRadial)"/>
+<g transform="translate(-142,62) scale(0.385)"><g id="n-nx-mark">
+    <g stroke="#7DD3FC" stroke-width="1.4" opacity="0.65">
+      <line x1="768" y1="158" x2="818" y2="212" />
+      <line x1="744" y1="216" x2="818" y2="212" />
+      <line x1="744" y1="216" x2="788" y2="278" />
+      <line x1="818" y1="212" x2="788" y2="278" />
+      <line x1="744" y1="216" x2="718" y2="316" />
+      <line x1="788" y1="278" x2="718" y2="316" />
+    </g>
+    <path class="orbit-active" d="M 482 288 C 406 266, 402 184, 516 134 C 624 86, 770 90, 818 144 C 844 172, 838 210, 812 234              C 826 200, 822 165, 790 144 C 738 110, 610 116, 516 160 C 438 196, 435 254, 494 272 Z" fill="url(#n-blueOrbitGloss)" />
+    <path class="orbit-active" d="M 490 168 C 410 222, 400 306, 498 322 C 586 336, 722 304, 792 248 C 808 234, 818 220, 822 204              C 805 225, 782 244, 750 258 C 672 294, 565 306, 508 288 C 458 273, 460 220, 510 178 Z" fill="url(#n-blueOrbitGloss)" />
+    <g fill="url(#n-silverBevel)" transform="translate(5, 6)">
+      <path d="M 520 132 L 604 132 C 652 132, 672 158, 662 208 L 652 254 C 642 302, 610 320, 560 320 L 496 320 L 526 184 L 566 184 L 546 276 L 572 276 C 596 276, 610 264, 616 238 L 622 204 C 628 178, 618 168, 596 168 L 538 168 Z" />
+      <path d="M 652 132 L 826 132 L 816 172 L 752 172 L 720 320 L 676 320 L 708 172 L 642 172 Z" />
+    </g>
+    <g fill="url(#n-silverMetal)">
+      <path d="M 520 132 L 604 132 C 652 132, 672 158, 662 208 L 652 254 C 642 302, 610 320, 560 320 L 496 320 L 526 184 L 566 184 L 546 276 L 572 276 C 596 276, 610 264, 616 238 L 622 204 C 628 178, 618 168, 596 168 L 538 168 Z" />
+      <path d="M 652 132 L 826 132 L 816 172 L 752 172 L 720 320 L 676 320 L 708 172 L 642 172 Z" />
+    </g>
+    <g>
+      <circle class="net-node-a" cx="768" cy="158" r="5.5" fill="url(#n-nodeSphere)" />
+      <circle class="net-node-b" cx="818" cy="212" r="7" fill="url(#n-nodeSphere)" />
+      <circle class="net-node-c" cx="744" cy="216" r="7.5" fill="url(#n-nodeSphere)" />
+      <circle class="net-node-a" cx="788" cy="278" r="8.5" fill="url(#n-nodeSphere)" />
+      <circle class="net-node-b" cx="718" cy="316" r="5" fill="url(#n-nodeSphere)" />
+    </g>
+    <g fill="url(#n-rfArcGrad)" filter="url(#n-blueGlow)">
+      <path class="dt-arc-1" d="M 814 96 C 854 122, 868 172, 842 224 C 856 176, 842 134, 808 106 Z" />
+      <path class="dt-arc-2" d="M 858 64 C 912 102, 930 172, 892 244 C 912 178, 894 116, 850 76 Z" />
+      <path class="dt-arc-3" d="M 902 32 C 972 82, 994 172, 942 264 C 970 180, 948 98, 892 46 Z" />
+    </g>
+  </g>
+  </g>
+</svg>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect x="380" y="44" width="200" height="24" rx="4" fill="#08152E" stroke="#38BDF8" stroke-opacity="0.6"/>
+    <text x="392" y="60" font-size="11" font-weight="800" fill="#E2F1FF" letter-spacing="2">ANALOG FM BROADCAST</text>
+    <text x="378" y="138" font-size="70" font-weight="900" letter-spacing="7" textLength="560" lengthAdjust="spacingAndGlyphs"><tspan fill="url(#bn-silver)">NEXUS</tspan><tspan fill="#38BDF8">WAVE</tspan></text>
+    <text x="381" y="178" font-size="22" font-weight="800" fill="#E2F1FF" letter-spacing="3">ANALOG FM BROADCAST ECOSYSTEM</text>
+    <text x="381" y="207" font-size="13" font-weight="600" fill="#98A4B3" letter-spacing="1.5">MPX BASEBAND · NO RF OUTPUT · SERVER, STUDIO, NODES AND CLIENTS</text>
+    <rect x="380" y="232" width="134" height="23" rx="11.5" fill="#08152E" stroke="#94A3B8" stroke-opacity="0.45"/>
+    <circle cx="393" cy="243.5" r="4" fill="#38BDF8"/>
+    <text x="404" y="247.5" font-size="11" font-weight="700" fill="#E5E9EE" letter-spacing="0.6">MPX BASEBAND</text>
+    <rect x="524" y="232" width="150" height="23" rx="11.5" fill="#08152E" stroke="#94A3B8" stroke-opacity="0.45"/>
+    <circle cx="537" cy="243.5" r="4" fill="#38BDF8"/>
+    <text x="548" y="247.5" font-size="11" font-weight="700" fill="#E5E9EE" letter-spacing="0.6">SERVER &amp; STUDIO</text>
+    <rect x="684" y="232" width="90" height="23" rx="11.5" fill="#08152E" stroke="#94A3B8" stroke-opacity="0.45"/>
+    <circle cx="697" cy="243.5" r="4" fill="#38BDF8"/>
+    <text x="708" y="247.5" font-size="11" font-weight="700" fill="#E5E9EE" letter-spacing="0.6">NODES</text>
+    <rect x="784" y="232" width="92" height="23" rx="11.5" fill="#08152E" stroke="#94A3B8" stroke-opacity="0.45"/>
+    <circle cx="797" cy="243.5" r="4" fill="#38BDF8"/>
+    <text x="808" y="247.5" font-size="11" font-weight="700" fill="#E5E9EE" letter-spacing="0.6">MOBILE</text>
+    <rect x="985" y="28" width="180" height="24" rx="12" fill="#08152E" stroke="#94A3B8" stroke-opacity="0.6"/>
+    <text x="1075" y="44" font-size="11" font-weight="700" fill="#E5E9EE" text-anchor="middle" letter-spacing="0.6">v0.0.1 · SCAFFOLDING</text>
+  </g>
+</svg>

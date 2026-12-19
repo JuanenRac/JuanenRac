@@ -166,10 +166,10 @@ retain least-privilege permissions.
 
 ## One board for each ecosystem
 
-There are four boards with the same fields and views, so whoever knows one knows
-all of them: **HYDRA-UMC Roadmap**, **URTC Roadmap**, **A.R.M.O.R. Roadmap** and
-**EH3D Fabrication Suite Roadmap**. Both workflows above take a `roadmap` input
-(`hydra-umc`, `urtc`, `armor` or `eh3d`). The URTC, A.R.M.O.R. and EH3D boards have
+There are six boards with the same fields and views, so whoever knows one knows
+all of them: **HYDRA-UMC Roadmap**, **URTC Roadmap**, **A.R.M.O.R. Roadmap**,
+**EH3D Fabrication Suite Roadmap**, **SYNWAVE Roadmap** and **NEXUSWAVE Roadmap**. Both workflows above take a `roadmap` input
+(`hydra-umc`, `urtc`, `armor`, `eh3d`, `synwave` or `nexuswave`). Every board except the HYDRA-UMC one has
 their own families, hardware dependencies and evidence levels and their own curated
 list of items (`tools/roadmap_defs.py`); the coverage report of a run only lists the
 repositories that belong to the chosen board.
@@ -183,7 +183,7 @@ and fill it, run the bootstrap workflow with `roadmap=eh3d` and `apply=true`, th
 seed workflow with `roadmap=eh3d` and `apply=true`; later, run the seed workflow with
 `reconcile_status=true` on any board to apply its `STATUS_UPDATES` and `RENAMES`.
 
-The seed workflow also runs once a day on its own for the four boards (one job per board,
+The seed workflow also runs once a day on its own for the six boards (one job per board,
 named `Seed <board>`), with `apply` and `reconcile_status` on, using the definitions on
 `main`: it creates the cards that are missing and touches only the cards the definitions
 list. Two runs of the same board never overlap. If a run fails (for example because the

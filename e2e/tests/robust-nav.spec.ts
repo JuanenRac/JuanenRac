@@ -58,9 +58,9 @@ test.describe("keyboard shortcuts and their help", () => {
     await expect(page.locator("html")).not.toHaveAttribute("data-mode", "present");
   });
 
-  test("1 to 5 open the ecosystems and 0 the summary", async ({ page }) => {
+  test("1 to 7 open the ecosystems and 0 the summary", async ({ page }) => {
     await openDashboard(page);
-    for (const [key, id] of [["1", "hydra-umc"], ["2", "urtc"], ["3", "armor"], ["4", "eh3d"], ["5", "electro-hobby-3d"], ["0", "summary"]]) {
+    for (const [key, id] of [["1", "hydra-umc"], ["2", "urtc"], ["3", "armor"], ["4", "eh3d"], ["5", "synwave"], ["6", "nexuswave"], ["7", "electro-hobby-3d"], ["0", "summary"]]) {
       await page.keyboard.press(key);
       await expect(page.getByTestId(`tab-${id}`)).toHaveAttribute("aria-selected", "true");
       await expect(page).toHaveURL(new RegExp(`#${id}$`));

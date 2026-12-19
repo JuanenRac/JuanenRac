@@ -41,6 +41,8 @@ ECOSYSTEMS: tuple[tuple[str, str], ...] = (
     ("urtc", "URTC"),
     ("armor", "A.R.M.O.R."),
     ("eh3d", "EH3D"),
+    ("synwave", "SYNWAVE"),
+    ("nexuswave", "NEXUSWAVE"),
     ("electro-hobby-3d", "Tools"),
 )
 ECOSYSTEM_FILTERS: tuple[tuple[str, str], ...] = ECOSYSTEMS
@@ -52,6 +54,8 @@ TABS: tuple[tuple[str, str, str], ...] = (
     ("urtc", "", "URTC"),
     ("armor", "", "A.R.M.O.R."),
     ("eh3d", "", "EH3D"),
+    ("synwave", "", "SYNWAVE"),
+    ("nexuswave", "", "NEXUSWAVE"),
     ("electro-hobby-3d", "", "Tools"),
     ("projects", "tab_projects", ""),
     ("evidence", "tab_evidence", ""),
@@ -553,12 +557,14 @@ SCOPES: tuple[tuple[str, str, str], ...] = (
     ("urtc", "", "URTC"),
     ("armor", "", "A.R.M.O.R."),
     ("eh3d", "", "EH3D"),
+    ("synwave", "", "SYNWAVE"),
+    ("nexuswave", "", "NEXUSWAVE"),
     ("electro-hobby-3d", "scope_cross", "Tools"),
 )
 
 
 def scope_bar(eco_counts: Mapping[str, int], total: int) -> str:
-    """The bar over the project table: All / the four ecosystems / Cross-cutting, with the families (or types) of the chosen one under it.
+    """The bar over the project table: All / the six ecosystems / Cross-cutting, with the families (or types) of the chosen one under it.
     Each button is a toggle (aria-pressed) and carries the number of projects of its scope; the script fills the second row."""
     buttons = []
     for ident, key, text in SCOPES:
@@ -613,7 +619,7 @@ def panel(ident: str, inner: str) -> str:
 CSS = r"""
   /* ======================= Application shell ======================= */
   :root {
-    --c-hydra-umc: #4ea1ff; --c-urtc: #b48cff; --c-armor: #34d399; --c-eh3d: #fbbf24; --c-electro-hobby-3d: #94a3b8;
+    --c-hydra-umc: #4ea1ff; --c-urtc: #b48cff; --c-armor: #34d399; --c-eh3d: #fbbf24; --c-synwave: #ff5d6c; --c-nexuswave: #22d3ee; --c-electro-hobby-3d: #94a3b8;
     --panel: var(--surface); --panel-2: var(--surface-2); --radius: 12px;
     --m-scaffolding: #f59e0b; --m-functional: #38bdf8; --m-established: #34d399; --m-production: #a78bfa; --m-unknown: #94a3b8;
     --e-none: #64748b; --e-host-test: #38bdf8; --e-simulator: #818cf8; --e-bench: #fbbf24; --e-field: #34d399; --e-unknown: #94a3b8;
@@ -621,7 +627,7 @@ CSS = r"""
     --ink-on-fill: #0b0e14; --focus: #fbbf24;
   }
   :root[data-theme="light"] {
-    --c-hydra-umc: #1d6fd6; --c-urtc: #7c4dd6; --c-armor: #0f8f68; --c-eh3d: #b45f06; --c-electro-hobby-3d: #566176;
+    --c-hydra-umc: #1d6fd6; --c-urtc: #7c4dd6; --c-armor: #0f8f68; --c-eh3d: #b45f06; --c-synwave: #c4061f; --c-nexuswave: #0e7490; --c-electro-hobby-3d: #566176;
     --m-scaffolding: #f59e0b; --m-functional: #38bdf8; --m-established: #34d399; --m-production: #a78bfa;
     --focus: #1d4ed8;
     /* Darker accent, error and ok colours: the palette of the base page does not reach 4.5:1 for text on the light surfaces. */
@@ -656,7 +662,7 @@ CSS = r"""
   .tab:hover { color: var(--text); background: var(--panel-2); }
   .tab[aria-selected="true"] { color: var(--text); background: var(--panel-2); border-color: var(--border-strong); box-shadow: inset 0 -3px 0 var(--accent); }
   .tab-eco[aria-selected="true"] { box-shadow: inset 0 -3px 0 var(--tab-color, var(--accent)); }
-  .tab-hydra-umc { --tab-color: var(--c-hydra-umc); } .tab-urtc { --tab-color: var(--c-urtc); } .tab-armor { --tab-color: var(--c-armor); } .tab-eh3d { --tab-color: var(--c-eh3d); }
+  .tab-hydra-umc { --tab-color: var(--c-hydra-umc); } .tab-urtc { --tab-color: var(--c-urtc); } .tab-armor { --tab-color: var(--c-armor); } .tab-eh3d { --tab-color: var(--c-eh3d); } .tab-synwave { --tab-color: var(--c-synwave); } .tab-nexuswave { --tab-color: var(--c-nexuswave); }
   .tab-eco::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--tab-color); margin-right: 7px; }
   .top-actions { display: flex; align-items: center; gap: 10px; flex: 0 0 auto; }
   .top-actions .freshness-indicator { margin: 0; font-size: 11px; max-width: 260px; }
@@ -736,7 +742,7 @@ CSS = r"""
   tr.ecosystem-banner-row.hidden { display: none; }
   .eco-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
   .eco-card { border: 1px solid var(--border); border-top: 3px solid var(--eco-color, var(--accent)); border-radius: 10px; padding: 10px 12px; background: var(--bg); min-width: 0; }
-  .eco-hydra-umc { --eco-color: var(--c-hydra-umc); } .eco-urtc { --eco-color: var(--c-urtc); } .eco-armor { --eco-color: var(--c-armor); } .eco-eh3d { --eco-color: var(--c-eh3d); } .eco-electro-hobby-3d { --eco-color: var(--c-electro-hobby-3d); }
+  .eco-hydra-umc { --eco-color: var(--c-hydra-umc); } .eco-urtc { --eco-color: var(--c-urtc); } .eco-armor { --eco-color: var(--c-armor); } .eco-eh3d { --eco-color: var(--c-eh3d); } .eco-synwave { --eco-color: var(--c-synwave); } .eco-nexuswave { --eco-color: var(--c-nexuswave); } .eco-electro-hobby-3d { --eco-color: var(--c-electro-hobby-3d); }
   .eco-head { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
   .eco-title { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
   .eco-title h3 { margin: 0; font-size: 15px; }
@@ -920,7 +926,7 @@ CSS = r"""
   .scope-btn { padding: 6px 12px; font-size: 13px; font-weight: 600; }
   .scope-btn[data-scope]:not([data-scope="all"])::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--eco-color, var(--c-electro-hobby-3d)); display: inline-block; }
   .scope-btn[data-scope="hydra-umc"] { --eco-color: var(--c-hydra-umc); } .scope-btn[data-scope="urtc"] { --eco-color: var(--c-urtc); }
-  .scope-btn[data-scope="armor"] { --eco-color: var(--c-armor); } .scope-btn[data-scope="eh3d"] { --eco-color: var(--c-eh3d); }
+  .scope-btn[data-scope="armor"] { --eco-color: var(--c-armor); } .scope-btn[data-scope="eh3d"] { --eco-color: var(--c-eh3d); } .scope-btn[data-scope="synwave"] { --eco-color: var(--c-synwave); } .scope-btn[data-scope="nexuswave"] { --eco-color: var(--c-nexuswave); }
   .scope-sub-hint { font-size: 12px; color: var(--dim); }
   .scope-sub .chip { font-size: 12px; }
   .pager { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: center; font-size: 12.5px; color: var(--dim); flex: 0 0 auto; }
@@ -1901,6 +1907,46 @@ def eh3d_architecture_section() -> str:
         '<span data-i18n="architecture_e_flow_4">Machine</span></div>'
         f'<div class="relationship-note"><strong data-i18n="architecture_e_rel_title">{esc(en["architecture_e_rel_title"])}</strong> '
         f'<span data-i18n="architecture_e_rel_body">{esc(en["architecture_e_rel_body"])}</span></div></section>'
+    )
+
+
+# SYNWAVE and NEXUSWAVE: the same shape of section, four cards each (texts in dashboard_app_texts under architecture_s_* and architecture_n_*)
+RADIO_CARD_LISTS: dict[str, tuple[tuple[str, ...], ...]] = {
+    "s": (
+        ("SYNWAVE-SERVER", "SYNWAVE-STUDIO", "SYNWAVE-HMI", "SYNWAVE-ANDROID", "SYNWAVE-WATCH-ANDROID", "SYNWAVE-SDK"),
+        ("SYNWAVE-MEDIA", "SYNWAVE-ENCODER", "SYNWAVE-MUX", "SYNWAVE-BROADCAST", "SYNWAVE-CONTROL"),
+        ("SYNWAVE-FPGA", "SYNWAVE-RF", "SYNWAVE-RF-ANALYZER", "SYNWAVE-PA"),
+        ("SYNWAVE-CORE", "SYNWAVE-DOCS", "SYNWAVE-HARDWARE", "SYNWAVE-POWER", "SYNWAVE-FIRMWARE", "SYNWAVE-OS", "SYNWAVE-INFRA", "SYNWAVE-TOOLS", "SYNWAVE-TEST"),
+    ),
+    "n": (
+        ("NEXUSWAVE-CORE", "NEXUSWAVE-API", "NEXUSWAVE-SDK", "NEXUSWAVE-TEST", "NEXUSWAVE-DOCS"),
+        ("NEXUSWAVE-NODE-IP-MPX", "NEXUSWAVE-NODE-RDS", "NEXUSWAVE-NODE-AUDIO-PROCESSOR", "NEXUSWAVE-NODE-MONITOR", "NEXUSWAVE-NODE-TRANSMITTER-CONTROL", "NEXUSWAVE-FIRMWARE", "NEXUSWAVE-AUDIO-DSP"),
+        ("NEXUSWAVE-SERVER", "NEXUSWAVE-NETWORK", "NEXUSWAVE-MONITORING"),
+        ("NEXUSWAVE-STUDIO", "NEXUSWAVE-UI", "NEXUSWAVE-HMI-LOCAL", "NEXUSWAVE-ANDROID", "NEXUSWAVE-WATCH-ANDROID", "NEXUSWAVE-HARDWARE", "NEXUSWAVE-TOOLS"),
+    ),
+}
+
+
+def radio_architecture_section(code: str) -> str:
+    """The architecture of SYNWAVE ("s") or NEXUSWAVE ("n") as cards, a flow and an honest note; every text is looked up by key."""
+    import dashboard_app_texts
+    en = dashboard_app_texts.TEXTS["en"]
+
+    def text(tag: str, suffix: str) -> str:
+        key = f"architecture_{code}_{suffix}"
+        return f'<{tag} data-i18n="{key}">{esc(en[key])}</{tag}>'
+
+    cards = []
+    for index, items in enumerate(RADIO_CARD_LISTS[code], start=1):
+        lis = "".join(f"<li>{esc(item)}</li>" for item in items)
+        cards.append(f'<article class="architecture-card">{text("h3", f"card{index}_title")}{text("p", f"card{index}_body")}<ul>{lis}</ul></article>')
+    flow = '<b>→</b>'.join(text("span", f"flow_{n}") for n in range(1, 5))
+    aria = {"s": "aria_synwave_flow", "n": "aria_nexuswave_flow"}[code]
+    return (
+        f'<section class="section"><div role="heading" aria-level="2" class="section-title" data-i18n="architecture_section_{code}">{esc(en[f"architecture_section_{code}"])}</div>'
+        f'<div class="architecture-grid">{"".join(cards)}</div>'
+        f'<div class="architecture-flow" aria-label="{esc(en[aria])}" data-i18n-aria-label="{aria}">{flow}</div>'
+        f'<div class="relationship-note">{text("strong", "rel_title")} {text("span", "rel_body")}</div></section>'
     )
 
 

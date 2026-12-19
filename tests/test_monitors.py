@@ -18,6 +18,7 @@ import link_check  # noqa: E402
 import release_digest  # noqa: E402
 
 MANIFESTS = {"hydra-umc.project.json": "hydra-umc", "urtc.project.json": "urtc", "armor.project.json": "armor", "eh3d.project.json": "eh3d",
+             "synwave.project.json": "synwave", "nexuswave.project.json": "nexuswave",
              "electro-hobby-3d.project.json": "electro-hobby-3d"}
 
 

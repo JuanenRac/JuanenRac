@@ -29,7 +29,7 @@ VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "met
 # Elements the HTML parser may leave open without it being a defect (optional end tags).
 OPTIONAL_END = {"p", "li", "td", "th", "tr", "tbody", "thead", "tfoot", "option", "dt", "dd"}
 MATURITY = {"scaffolding", "functional", "established", "production"}
-ECOSYSTEMS = {"hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d"}
+ECOSYSTEMS = {"hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"}
 REF_ATTRS = ("aria-controls", "aria-labelledby", "aria-describedby", "aria-owns")
 
 

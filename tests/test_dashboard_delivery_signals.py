@@ -4,7 +4,7 @@
 # GPL-3.0-or-later - see LICENSE.md
 # =============================================================================
 """The delivery and supply chain cards of the Sentinel tab: the three delivery signals (a tag newer than the latest release, a release without notes, a CHANGELOG
-that does not name the version released), their table by ecosystem for the five groups, the whitelist that keeps only counts and names of known repositories,
+that does not name the version released), their table by ecosystem for the seven groups, the whitelist that keeps only counts and names of known repositories,
 and the guarantee that a fact that was not read never raises a signal."""
 import json
 import sys
@@ -77,7 +77,7 @@ class AssembleTests(unittest.TestCase):
         read = {"asof": "2001-12-21T12:00:00Z", "repos": repos}
         return sn.assemble(read, NAMES, CONFIG, {}, None, [], "2001-12-21", ECO)
 
-    def test_the_document_carries_the_delivery_block_for_the_five_groups(self):
+    def test_the_document_carries_the_delivery_block_for_the_seven_groups(self):
         repos = {n: record() for n in NAMES}
         repos["EH3D-D"] = record(ntag="v1.5.0")
         doc = self.doc(repos)
@@ -123,11 +123,11 @@ class SectionAndTextTests(unittest.TestCase):
             for code, values in texts.TEXTS.items():
                 self.assertTrue(values.get(key), (key, code))
 
-    def test_the_panel_lists_the_five_groups_and_reads_nothing_from_the_network(self):
+    def test_the_panel_lists_the_seven_groups_and_reads_nothing_from_the_network(self):
         html = ui.panel_html()
         self.assertIn('data-testid="sn-card-sup"', html)
         self.assertIn('data-testid="sn-card-del"', html)
-        self.assertIn('const SN_ECO_ORDER = ["hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d"];', ui.JS)
+        self.assertIn('const SN_ECO_ORDER = ["hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"];', ui.JS)
         self.assertNotIn("fetch(", ui.JS)
 
 

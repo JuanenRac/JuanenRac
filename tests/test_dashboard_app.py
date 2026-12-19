@@ -202,7 +202,7 @@ class TextTests(unittest.TestCase):
 
 class ShellTests(unittest.TestCase):
     def test_tabs(self):
-        self.assertEqual(app.TAB_IDS, ("summary", "hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d", "projects", "evidence", "tests", "code", "changelog", "scripts", "actions", "sentinel", "insight", "inventory", "rack", "architecture", "errors"))
+        self.assertEqual(app.TAB_IDS, ("summary", "hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d", "projects", "evidence", "tests", "code", "changelog", "scripts", "actions", "sentinel", "insight", "inventory", "rack", "architecture", "errors"))
         html = app.tab_list()
         self.assertEqual(html.count('role="tab"'), len(app.TAB_IDS))
         self.assertIn('role="tablist"', html)
@@ -370,7 +370,7 @@ class ScopeAndChartLabelTests(unittest.TestCase):
 
     def test_scope_bar_has_all_the_ecosystems_and_the_cross_cutting_one(self):
         html = app.scope_bar({"urtc": 3, "electro-hobby-3d": 2}, 9)
-        for ident in ("all", "hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d"):
+        for ident in ("all", "hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"):
             self.assertIn(f'data-scope="{ident}"', html)
             self.assertIn(f'data-testid="scope-{ident}"', html)
         self.assertIn("<b>9</b>", html)
@@ -495,7 +495,7 @@ class HealthPageTests(unittest.TestCase):
         ids = re.findall(r'\bid="([^"]+)"', self.html)
         self.assertEqual(len(ids), len(set(ids)))
         controls = re.findall(r'aria-controls="(contrib-[^"]+)"', self.html)
-        self.assertEqual(len(controls), 2 * (9 + 4))   # the summary and the tabs: one ecosystem with its eight areas and the four rings
+        self.assertEqual(len(controls), 2 * (9 + 6))   # the summary and the tabs: one ecosystem with its eight areas and the six rings
         for ident in controls:
             self.assertIn(f'id="{ident}"', self.html)
 

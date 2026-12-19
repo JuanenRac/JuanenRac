@@ -18,10 +18,10 @@
 <p align="center">
   <img src="https://img.shields.io/badge/License-GPL%203.0-blue.svg" alt="License GPL 3.0">
   <img src="https://img.shields.io/badge/Hardware-CERN%20OHL--S-orange.svg" alt="Hardware CERN OHL">
-  <img src="https://img.shields.io/badge/Ecosystems-4%20%2B%20Tools-00E5FF.svg" alt="Cuatro ecosistemas y el grupo de herramientas">
+  <img src="https://img.shields.io/badge/Ecosystems-6%20%2B%20Tools-00E5FF.svg" alt="Seis ecosistemas y el grupo de herramientas">
 </p>
 
-Cuatro ecosistemas de ingeniería independientes, un solo autor. **HYDRA-UMC** es una plataforma de robótica industrial multicapa, desde firmware en tiempo real hasta IA cognitiva. **URTC** es su subsistema universal de herramientas robotizadas: firmware en tiempo real y herramientas de escritorio/web para el efector final de un robot, desarrollado como un producto propio con versionado independiente y herramientas de mantenimiento. **A.R.M.O.R.** es un ecosistema público y separado de seguridad perimetral y domótica: detección de presencia por radar, monitorización solar y eléctrica, y un controlador central con clientes web y móviles. **EH3D Fabrication Suite** es un ecosistema de software integrado para la creación de prototipos de PCB, procesamiento CAM, inspección por visión artificial, gestión de Pick \& Place y control de CNC/láser que interactúa con el hardware de HYDRA-UMC y maquinaria de taller especializada.
+Seis ecosistemas de ingeniería independientes, un solo autor. **HYDRA-UMC** es una plataforma de robótica industrial multicapa, desde firmware en tiempo real hasta IA cognitiva. **URTC** es su subsistema universal de herramientas robotizadas: firmware en tiempo real y herramientas de escritorio/web para el efector final de un robot, desarrollado como un producto propio con versionado independiente y herramientas de mantenimiento. **A.R.M.O.R.** es un ecosistema público y separado de seguridad perimetral y domótica: detección de presencia por radar, monitorización solar y eléctrica, y un controlador central con clientes web y móviles. **EH3D Fabrication Suite** es un ecosistema de software integrado para la creación de prototipos de PCB, procesamiento CAM, inspección por visión artificial, gestión de Pick \& Place y control de CNC/láser que interactúa con el hardware de HYDRA-UMC y maquinaria de taller especializada. **SYNWAVE** y **NEXUSWAVE** son dos ecosistemas de radiodifusión en su primera fase: SYNWAVE para transmisores digitales de FM y DAB, NEXUSWAVE para FM analógica sobre la banda base MPX. Ambos son esqueletos en la versión 0.0.1 y nada de ellos se ha probado en hardware real.
 
 
 ## 🚦 Estado del proyecto
@@ -33,18 +33,18 @@ Cada línea es una parte de este repositorio y la luz dice hasta dónde llega ho
 | Área | Estado | Qué significa aquí |
 |---|---|---|
 | Panel y vigilancia | 🟢 | El panel de estado, la vigilancia de CI, la matriz de salud, la comprobación de enlaces y el resumen de versiones se ejecutan de forma programada en GitHub Actions, y sus últimas ejecuciones pasan. |
-| Pruebas | 🟢 | Pasan 938 pruebas (`python -m unittest discover -s tests`): el catálogo, la vigilancia, los banners, la siembra de la hoja de ruta de los cuatro tableros (HYDRA-UMC, URTC, A.R.M.O.R. y EH3D), la paridad de los README y el panel (sus pestañas, gráficos, centinela y los cinco grupos al mismo nivel). |
+| Pruebas | 🟢 | Pasan 950 pruebas (`python -m unittest discover -s tests`): el catálogo, la vigilancia, los banners, la siembra de la hoja de ruta de los seis tableros (HYDRA-UMC, URTC, A.R.M.O.R., EH3D, SYNWAVE y NEXUSWAVE), la paridad de los README y el panel (sus pestañas, gráficos, centinela y los siete grupos al mismo nivel). |
 | Catálogo y versiones | 🟢 | La Versión y la Descripción de cada tabla de proyectos se rellenan con scripts a partir del manifiesto de cada repositorio y de un único fichero de descripciones comprobado, y la CI falla si alguna se desvía. |
 | Barras de progreso | 🟢 | El porcentaje de cada ecosistema lo calcula `scripts/ecosystem_progress.py` con la madurez y la evidencia que cada repositorio declara en su propio manifiesto, más sus versiones publicadas, sus pruebas, su CI en verde y su documentación en ocho idiomas, y se renueva con el panel; el hito del 100% sigue siendo un ecosistema totalmente integrado funcionando en hardware real. |
 | Paridad en ocho idiomas | 🟢 | Los ocho README mantienen las mismas secciones, los mismos enlaces de GitHub y el mismo número de filas de tabla, y una prueba falla si uno se desvía. |
 | Hardware real | 🟢 | No aplica: este repositorio contiene el perfil y su automatización, nada aquí se ejecuta en hardware. |
-| Documentación | 🟢 | README en ocho idiomas con los cuatro ecosistemas, la guía de colaboración en GitHub y los ficheros de comunidad. |
+| Documentación | 🟢 | README en ocho idiomas con los seis ecosistemas, la guía de colaboración en GitHub y los ficheros de comunidad. |
 
 ## 🧭 Sobre Electro Hobby 3D y su actualizador
 
 **Electro Hobby 3D** es el taller de JuanenRac: electrónica, robótica y software que se diseñan, construyen, programan y prueban en un mismo sitio. Cada repositorio se describe con un manifiesto, lleva su propia documentación y dice qué se ha probado y qué no en hardware real.
 
-[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) es **el actualizador de los cuatro ecosistemas**: una ventana y una línea de órdenes que ceden el trabajo al actualizador de cada ecosistema, que son los que descubren, instalan y actualizan sus repositorios. Cada ecosistema de abajo nombra el suyo.
+[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) es **el actualizador de los cuatro ecosistemas que tienen el suyo**: una ventana y una línea de órdenes que ceden el trabajo al actualizador de cada ecosistema, que son los que descubren, instalan y actualizan sus repositorios. Cada ecosistema de abajo nombra el suyo.
 
 | Ecosistema | Qué es | Actualizador |
 |---|---|---|
@@ -52,8 +52,10 @@ Cada línea es una parte de este repositorio y la luz dice hasta dónde llega ho
 | **URTC** | Firmware y herramientas para los efectores de un robot | [URTC-UPDATER](https://github.com/JuanenRac/URTC-UPDATER) |
 | **A.R.M.O.R.** | Seguridad perimetral y domótica | [ARMOR-UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER) |
 | **EH3D Fabrication Suite** | Prototipado de PCB, CAM, CNC y láser, pick and place | [EH3D-UPDATER](https://github.com/JuanenRac/EH3D-UPDATER) |
+| **SYNWAVE** | Transmisor y excitador digital de FM y DAB | Ninguno todavía |
+| **NEXUSWAVE** | Plataforma de radiodifusión FM analógica sobre banda base MPX | Ninguno todavía |
 
-Un quinto grupo, **Herramientas (Tools)**, tiene su propia sección más abajo.
+Un séptimo grupo, **Herramientas (Tools)**, tiene su propia sección más abajo.
 
 \---
 
@@ -605,15 +607,195 @@ Calculado para todo el ecosistema con datos reales, nunca a mano; una bombilla p
 
 ---
 
+# 📻 SYNWAVE
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JuanenRac/JuanenRac/main/SYNWAVE_BANNER.svg" alt="SYNWAVE Ecosystem Banner" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-FPGA%20%7C%20ESP32--P4%20%7C%20Linux-D90429.svg" alt="Platform">
+  <img src="https://img.shields.io/badge/Stack-C%2B%2B%20%7C%20Rust%20%7C%20TypeScript-8F98A3.svg" alt="Stack">
+  <img src="https://img.shields.io/badge/Status-Scaffolding%200.0.1-lightgrey.svg" alt="Status">
+</p>
+
+**SYNWAVE** es un proyecto de transmisor y excitador digital de FM y DAB: servidor, studio web, panel local, clientes móviles y de reloj, la cadena de señal, FPGA, RF y el hardware que los rodea. Las frecuencias y potencias son objetivos de diseño, no resultados medidos.
+
+**Actualizador:** ninguno todavía; por ahora [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) no gestiona este ecosistema.
+
+<!-- progress:synwave -->
+`\[███▊░░░░░░░░░░░░░░░░] 19%` — Calculado con datos reales: la madurez y la evidencia que cada uno de sus 24 repositorios declara en su propio manifiesto, más sus versiones publicadas, sus pruebas, su CI en verde y su documentación en ocho idiomas. El hito del 100% es un ecosistema totalmente integrado operando sobre hardware real.
+<!-- /progress:synwave -->
+
+<!-- status:synwave -->
+### 🚦 Estado del ecosistema
+
+Calculado para todo el ecosistema con datos reales, nunca a mano; una bombilla pasa a verde desde el 90 % de los repositorios, a amarillo desde el 60 % y a naranja desde el 30 %.
+
+| Área | Estado | Avance | Nota |
+| --- | :---: | --- | --- |
+| Software | 🔴 | `░░░░░░░░░░ 0%` | 0 de 24 repositorios son al menos funcionales, según la madurez que cada uno declara en su propio manifiesto. |
+| Pruebas | 🟡 | `███████▉░░ 79%` | 19 de 24 repositorios tienen pruebas automáticas. |
+| Integración continua | 🟢 | `██████████ 100%` | 24 de 24 repositorios tienen en verde la última ejecución de la CI en la rama principal. |
+| Versiones publicadas | 🔴 | `░░░░░░░░░░ 0%` | 0 de 24 repositorios han publicado al menos una versión. |
+| Documentación | 🟢 | `██████████ 100%` | 24 de 24 repositorios tienen el README en los ocho idiomas. |
+| Simulación | 🔴 | `░░░░░░░░░░ 0%` | 0 de 24 repositorios se han comprobado al menos en un simulador. |
+| Hardware real | 🔴 | `░░░░░░░░░░ 0%` | 0 de los 6 repositorios que dependen de hardware se han comprobado en banco o en campo; el resto nunca ha funcionado con el equipo real. |
+| Producción | 🔴 | `░░░░░░░░░░ 0%` | 0 de 24 repositorios están consolidados o en producción. |
+<!-- /status:synwave -->
+
+> [!IMPORTANT]
+> **Primera fase: esqueleto en la versión 0.0.1.** Los repositorios contienen estructura, contratos y primeras pruebas. Nada transmite por defecto y nada ha funcionado en hardware real.
+
+## 🏗️ Cómo está construido SYNWAVE
+
+- **Servidor y clientes**: SYNWAVE-SERVER (TypeScript) ofrece HTTP, WebSocket y MQTT al Studio web, las apps y el SDK.
+- **Cadena de señal**: entrada de medios, codificación, multiplexado y planificación, después la etapa FPGA y el control de RF con permiso de emisión.
+- **Hardware**: la placa portadora, las etapas de amplificación, las fuentes y el firmware de los controladores son trabajo de diseño, no diseños terminados.
+- **Sin hardware**: los dispositivos se simulan.
+
+## 📁 Catálogo de proyectos de SYNWAVE
+
+### Plataforma y clientes
+| Repositorio | Versión | Descripción |
+| :--- | :--- | :--- |
+| [SYNWAVE-CORE](https://github.com/JuanenRac/SYNWAVE-CORE) | 0.0.1 | El modelo común de SYNWAVE: los contratos y definiciones sobre los que se construyen los demás repositorios. |
+| [SYNWAVE-DOCS](https://github.com/JuanenRac/SYNWAVE-DOCS) | 0.0.1 | La documentación pública de SYNWAVE y las herramientas que dibujan la marca y escriben los README de todos los repositorios. |
+| [SYNWAVE-SERVER](https://github.com/JuanenRac/SYNWAVE-SERVER) | 0.0.1 | El servidor de SYNWAVE: el punto único con el que hablan los clientes para la API, el estado y la orquestación. |
+| [SYNWAVE-STUDIO](https://github.com/JuanenRac/SYNWAVE-STUDIO) | 0.0.1 | La aplicación web para configurar y operar SYNWAVE desde un ordenador. |
+| [SYNWAVE-HMI](https://github.com/JuanenRac/SYNWAVE-HMI) | 0.0.1 | La consola local del equipo, en una pantalla táctil ESP32-P4. |
+| [SYNWAVE-ANDROID](https://github.com/JuanenRac/SYNWAVE-ANDROID) | 0.0.1 | La aplicación Android para supervisar y controlar SYNWAVE desde un móvil o una tableta. |
+| [SYNWAVE-WATCH-ANDROID](https://github.com/JuanenRac/SYNWAVE-WATCH-ANDROID) | 0.0.1 | La aplicación Wear OS para alertas y un resumen breve del estado en la muñeca. |
+
+### Cadena de señal y control
+| Repositorio | Versión | Descripción |
+| :--- | :--- | :--- |
+| [SYNWAVE-MEDIA](https://github.com/JuanenRac/SYNWAVE-MEDIA) | 0.0.1 | Ingesta de medios: fuentes, búferes, remuestreo y metadatos antes de codificar. |
+| [SYNWAVE-ENCODER](https://github.com/JuanenRac/SYNWAVE-ENCODER) | 0.0.1 | Los motores de codificación de SYNWAVE, desarrollados por el proyecto. |
+| [SYNWAVE-MUX](https://github.com/JuanenRac/SYNWAVE-MUX) | 0.0.1 | Multiplexación según cada estándar de difusión, para FM y DAB. |
+| [SYNWAVE-BROADCAST](https://github.com/JuanenRac/SYNWAVE-BROADCAST) | 0.0.1 | Planificación y coordinación de los servicios en emisión: perfiles, continuidad y conmutación por fallo. |
+| [SYNWAVE-CONTROL](https://github.com/JuanenRac/SYNWAVE-CONTROL) | 0.0.1 | La frontera entre los servicios y el hardware: abstracción, controladores y supervisión. |
+| [SYNWAVE-FPGA](https://github.com/JuanenRac/SYNWAVE-FPGA) | 0.0.1 | El diseño de la FPGA: la parte de tiempo real del camino de la señal y sus protecciones en hardware. |
+| [SYNWAVE-RF](https://github.com/JuanenRac/SYNWAVE-RF) | 0.0.1 | Control de RF: perfiles, permiso para transmitir, datos de calibración y telemetría. |
+| [SYNWAVE-RF-ANALYZER](https://github.com/JuanenRac/SYNWAVE-RF-ANALYZER) | 0.0.1 | Adquisición y medida sobre una muestra acoplada de la señal de salida. |
+
+### Hardware y firmware
+| Repositorio | Versión | Descripción |
+| :--- | :--- | :--- |
+| [SYNWAVE-HARDWARE](https://github.com/JuanenRac/SYNWAVE-HARDWARE) | 0.0.1 | Los ficheros de diseño de la placa portadora: conversores, relojes, RF de bajo nivel y enclavamiento. |
+| [SYNWAVE-PA](https://github.com/JuanenRac/SYNWAVE-PA) | 0.0.1 | El diseño de las etapas de potencia FM y DAB por separado, con sus filtros y refrigeración. |
+| [SYNWAVE-POWER](https://github.com/JuanenRac/SYNWAVE-POWER) | 0.0.1 | El diseño de las fuentes, la distribución en continua, las protecciones y el orden de encendido. |
+| [SYNWAVE-FIRMWARE](https://github.com/JuanenRac/SYNWAVE-FIRMWARE) | 0.0.1 | El firmware de los controladores de los módulos: etapas de potencia, fuentes y supervisor auxiliar. |
+
+### Soporte
+| Repositorio | Versión | Descripción |
+| :--- | :--- | :--- |
+| [SYNWAVE-OS](https://github.com/JuanenRac/SYNWAVE-OS) | 0.0.1 | La imagen Linux del módulo de cómputo, con sus servicios, actualización y recuperación. |
+| [SYNWAVE-INFRA](https://github.com/JuanenRac/SYNWAVE-INFRA) | 0.0.1 | Entrega: empaquetado, firma, listas de componentes, despliegue y vuelta atrás. |
+| [SYNWAVE-TOOLS](https://github.com/JuanenRac/SYNWAVE-TOOLS) | 0.0.1 | Herramientas de desarrollo: validadores, diagnóstico, análisis de registros y ayudas de laboratorio. |
+| [SYNWAVE-TEST](https://github.com/JuanenRac/SYNWAVE-TEST) | 0.0.1 | Simuladores, vectores de conformidad y bancos de prueba para todo el ecosistema. |
+| [SYNWAVE-SDK](https://github.com/JuanenRac/SYNWAVE-SDK) | 0.0.1 | Librerías cliente para programas que usan la API pública de SYNWAVE. |
+
+---
+
+# 📡 NEXUSWAVE
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JuanenRac/JuanenRac/main/NEXUSWAVE_BANNER.svg" alt="NEXUSWAVE Ecosystem Banner" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-ESP32--P4%20%7C%20Linux%20%7C%20Web-0284C7.svg" alt="Platform">
+  <img src="https://img.shields.io/badge/Stack-C%2B%2B%20%7C%20Python%20%7C%20TypeScript-8F98A3.svg" alt="Stack">
+  <img src="https://img.shields.io/badge/Status-Scaffolding%200.0.1-lightgrey.svg" alt="Status">
+</p>
+
+**NEXUSWAVE** es un proyecto de plataforma de radiodifusión FM analógica: audio IP, procesado, MPX estéreo y RDS sobre la banda base MPX, monitorización y supervisión de transmisores mediante nodos de campo, un servidor y un studio web. No genera ni amplifica RF.
+
+**Actualizador:** ninguno todavía; por ahora [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) no gestiona este ecosistema.
+
+<!-- progress:nexuswave -->
+`\[████░░░░░░░░░░░░░░░░] 20%` — Calculado con datos reales: la madurez y la evidencia que cada uno de sus 22 repositorios declara en su propio manifiesto, más sus versiones publicadas, sus pruebas, su CI en verde y su documentación en ocho idiomas. El hito del 100% es un ecosistema totalmente integrado operando sobre hardware real.
+<!-- /progress:nexuswave -->
+
+<!-- status:nexuswave -->
+### 🚦 Estado del ecosistema
+
+Calculado para todo el ecosistema con datos reales, nunca a mano; una bombilla pasa a verde desde el 90 % de los repositorios, a amarillo desde el 60 % y a naranja desde el 30 %.
+
+| Área | Estado | Avance | Nota |
+| --- | :---: | --- | --- |
+| Software | 🔴 | `░░░░░░░░░░ 0%` | 0 de 22 repositorios son al menos funcionales, según la madurez que cada uno declara en su propio manifiesto. |
+| Pruebas | 🟢 | `█████████▌ 95%` | 21 de 22 repositorios tienen pruebas automáticas. |
+| Integración continua | 🟢 | `██████████ 100%` | 22 de 22 repositorios tienen en verde la última ejecución de la CI en la rama principal. |
+| Versiones publicadas | 🔴 | `░░░░░░░░░░ 0%` | 0 de 22 repositorios han publicado al menos una versión. |
+| Documentación | 🟢 | `██████████ 100%` | 22 de 22 repositorios tienen el README en los ocho idiomas. |
+| Simulación | 🔴 | `░░░░░░░░░░ 0%` | 0 de 22 repositorios se han comprobado al menos en un simulador. |
+| Hardware real | 🔴 | `░░░░░░░░░░ 0%` | 0 de los 22 repositorios que dependen de hardware se han comprobado en banco o en campo; el resto nunca ha funcionado con el equipo real. |
+| Producción | 🔴 | `░░░░░░░░░░ 0%` | 0 de 22 repositorios están consolidados o en producción. |
+<!-- /status:nexuswave -->
+
+> [!IMPORTANT]
+> **Primera fase: esqueleto en la versión 0.0.1.** Los repositorios contienen estructura, contratos y primeras pruebas. No se ha diseñado ninguna placa y nada ha funcionado en hardware real.
+
+## 🏗️ Cómo está construido NEXUSWAVE
+
+- **Nodos**: los nodos de campo convierten audio IP en MPX estéreo con RDS, procesan audio, monitorizan la señal y supervisan transmisores compatibles.
+- **Servidor y clientes**: NEXUSWAVE-SERVER (TypeScript) habla HTTP, WebSocket y MQTT con los nodos, el Studio web, las apps y el SDK.
+- **Autonomía**: el servidor no es un punto único de fallo; cada nodo está pensado para seguir funcionando sin él.
+- **Sin hardware**: un simulador de nodo escribe los mensajes del contrato.
+
+## 📁 Catálogo de proyectos de NEXUSWAVE
+
+### Base de la plataforma y contratos
+| Repositorio | Versión | Descripción |
+| :--- | :--- | :--- |
+| [NEXUSWAVE-CORE](https://github.com/JuanenRac/NEXUSWAVE-CORE) | 0.0.1 | Contratos, modelos y esquemas compartidos de NEXUSWAVE. |
+| [NEXUSWAVE-API](https://github.com/JuanenRac/NEXUSWAVE-API) | 0.0.1 | Contrato HTTP, WebSocket y MQTT versionado de NEXUSWAVE. |
+| [NEXUSWAVE-SDK](https://github.com/JuanenRac/NEXUSWAVE-SDK) | 0.0.1 | Librerías cliente del API de NEXUSWAVE. |
+| [NEXUSWAVE-DOCS](https://github.com/JuanenRac/NEXUSWAVE-DOCS) | 0.0.1 | Documentación, marca y generador de README de NEXUSWAVE. |
+| [NEXUSWAVE-TEST](https://github.com/JuanenRac/NEXUSWAVE-TEST) | 0.0.1 | Simuladores, vectores de conformidad y bancos de NEXUSWAVE. |
+
+### Audio, nodos y hardware
+| Repositorio | Versión | Descripción |
+| :--- | :--- | :--- |
+| [NEXUSWAVE-AUDIO-DSP](https://github.com/JuanenRac/NEXUSWAVE-AUDIO-DSP) | 0.0.1 | Algoritmos DSP reutilizables y motores MPX y RDS. |
+| [NEXUSWAVE-FIRMWARE](https://github.com/JuanenRac/NEXUSWAVE-FIRMWARE) | 0.0.1 | Software embebido común de los nodos NEXUSWAVE. |
+| [NEXUSWAVE-NODE-IP-MPX](https://github.com/JuanenRac/NEXUSWAVE-NODE-IP-MPX) | 0.0.1 | Audio IP a MPX estéreo y RDS. |
+| [NEXUSWAVE-NODE-RDS](https://github.com/JuanenRac/NEXUSWAVE-NODE-RDS) | 0.0.1 | Nodo de generación RDS. |
+| [NEXUSWAVE-NODE-AUDIO-PROCESSOR](https://github.com/JuanenRac/NEXUSWAVE-NODE-AUDIO-PROCESSOR) | 0.0.1 | Nodo de procesado de audio y redundancia de fuentes. |
+| [NEXUSWAVE-NODE-MONITOR](https://github.com/JuanenRac/NEXUSWAVE-NODE-MONITOR) | 0.0.1 | Monitor y analizador de audio, MPX y RDS. |
+| [NEXUSWAVE-NODE-TRANSMITTER-CONTROL](https://github.com/JuanenRac/NEXUSWAVE-NODE-TRANSMITTER-CONTROL) | 0.0.1 | Telemetría, alarmas y control autorizado de transmisores. |
+| [NEXUSWAVE-HARDWARE](https://github.com/JuanenRac/NEXUSWAVE-HARDWARE) | 0.0.1 | Electrónica, mecánica y cadena MPX analógica. |
+| [NEXUSWAVE-HMI-LOCAL](https://github.com/JuanenRac/NEXUSWAVE-HMI-LOCAL) | 0.0.1 | Pantalla táctil local de operación. |
+
+### Servidor y servicios
+| Repositorio | Versión | Descripción |
+| :--- | :--- | :--- |
+| [NEXUSWAVE-SERVER](https://github.com/JuanenRac/NEXUSWAVE-SERVER) | 0.0.1 | Servidor del API de NEXUSWAVE. |
+| [NEXUSWAVE-NETWORK](https://github.com/JuanenRac/NEXUSWAVE-NETWORK) | 0.0.1 | Transporte, descubrimiento y comunicación segura. |
+| [NEXUSWAVE-MONITORING](https://github.com/JuanenRac/NEXUSWAVE-MONITORING) | 0.0.1 | Servicio de telemetría y alarmas del servidor. |
+
+### Clientes y herramientas
+| Repositorio | Versión | Descripción |
+| :--- | :--- | :--- |
+| [NEXUSWAVE-UI](https://github.com/JuanenRac/NEXUSWAVE-UI) | 0.0.1 | Componentes web compartidos y reglas de diseño. |
+| [NEXUSWAVE-STUDIO](https://github.com/JuanenRac/NEXUSWAVE-STUDIO) | 0.0.1 | Consola web de NEXUSWAVE. |
+| [NEXUSWAVE-ANDROID](https://github.com/JuanenRac/NEXUSWAVE-ANDROID) | 0.0.1 | Operación remota y supervisión en Android. |
+| [NEXUSWAVE-WATCH-ANDROID](https://github.com/JuanenRac/NEXUSWAVE-WATCH-ANDROID) | 0.0.1 | Estado y alarmas en un reloj Wear OS. |
+| [NEXUSWAVE-TOOLS](https://github.com/JuanenRac/NEXUSWAVE-TOOLS) | 0.0.1 | Utilidades de prueba, diagnóstico y mantenimiento. |
+
+---
+
 # 🧰 TOOLS
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/JuanenRac/JuanenRac/main/TOOLS_BANNER.svg" alt="Banner del ecosistema TOOLS" width="100%">
 </p>
 
-Fuera de los cuatro ecosistemas hay un quinto grupo: herramientas independientes que se sostienen solas y crecen con el tiempo.
+Fuera de los seis ecosistemas hay un séptimo grupo: herramientas independientes que se sostienen solas y crecen con el tiempo.
 
-**Actualizador:** ninguno propio; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) es una de sus herramientas y cede el trabajo al actualizador de cada uno de los cuatro ecosistemas.
+**Actualizador:** ninguno propio; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) es una de sus herramientas y cede el trabajo al actualizador de cada uno de los cuatro ecosistemas que tienen el suyo.
 
 <!-- progress:electro-hobby-3d -->
 `\[██████████░░░░░░░░░░] 50%` — Calculado con datos reales: la madurez y la evidencia que cada uno de sus 4 repositorios declara en su propio manifiesto, más sus versiones publicadas, sus pruebas, su CI en verde y su documentación en ocho idiomas. El hito del 100% es un ecosistema totalmente integrado operando sobre hardware real.
@@ -638,7 +820,7 @@ Calculado para todo el ecosistema con datos reales, nunca a mano; una bombilla p
 
 ## 🧭 Qué cubre el grupo Tools
 
-El grupo reúne los programas que están por encima de los cuatro ecosistemas y no necesitan ninguno. El **monitor de Actions** vigila los workflows de todos los repositorios en una página local, en una edición completa (con centinela) y otra lite, y se puede conectar una herramienta de IA a cualquiera de las dos; su próxima versión trae los paneles del centinela como datos, un modo de poca cuota, una GitHub App de solo lectura y el panel central de este perfil como base. El **actualizador de la suite** cede el trabajo al actualizador de cada ecosistema. El panel da al grupo su propia pestaña con la versión, la publicación, el CI y las pruebas de cada herramienta, y su progreso y su estado se calculan como los de los cuatro ecosistemas.
+El grupo reúne los programas que están por encima de los ecosistemas y no necesitan ninguno. El **monitor de Actions** vigila los workflows de todos los repositorios en una página local, en una edición completa (con centinela) y otra lite, y se puede conectar una herramienta de IA a cualquiera de las dos; su próxima versión trae los paneles del centinela como datos, un modo de poca cuota, una GitHub App de solo lectura y el panel central de este perfil como base. El **actualizador de la suite** cede el trabajo al actualizador de cada ecosistema. El panel da al grupo su propia pestaña con la versión, la publicación, el CI y las pruebas de cada herramienta, y su progreso y su estado se calculan como los de los otros seis.
 
 ## 📁 Catálogo de proyectos de TOOLS
 
@@ -657,13 +839,13 @@ Cada ecosistema es una iniciativa independiente con sus propios proyectos. Cada 
 
 Las etiquetas de incidencias (issue labels) están estandarizadas en todos los repositorios de HYDRA-UMC a partir de [`.github/labels.yml`](.github/labels.yml) en este mismo repositorio, sincronizadas mediante [`.github/workflows/sync-labels.yml`](.github/workflows/sync-labels.yml): edita ese único archivo para cambiar una etiqueta en todas partes a la vez, en lugar de hacerlo manualmente por repositorio. A diferencia del panel de control que se muestra a continuación, esta lista es estática (una matriz real de GitHub Actions, no un descubrimiento dinámico); un repositorio recién añadido también necesita una entrada allí, no solo un archivo real `hydra-umc.project.json`.
 
-Un panel de control de estado en vivo que cubre todos los repositorios públicos de los cuatro ecosistemas —cada uno descubierto por su propio manifiesto (`hydra-umc.project.json`, `urtc.project.json`, `armor.project.json`, `eh3d.project.json`, además de `electro-hobby-3d.project.json` para los repositorios multi-ecosistema), leído directamente de la rama predeterminada de cada repositorio sin una lista fija— es regenerado por [`.github/workflows/build-dashboard.yml`](.github/workflows/build-dashboard.yml) inmediatamente cuando un proyecto realiza un `push` (el `dashboard-dispatch.yml` propio de cada repositorio) y, como red de seguridad, dos veces por hora, sirviéndose desde `docs/` a través de GitHub Pages: [**juanenrac.github.io/JuanenRac**](https://juanenrac.github.io/JuanenRac/). Muestra la pila tecnológica, el objetivo de despliegue y la versión actual, una clasificación de madurez real por proyecto (scaffolding / functional / established / production, decidida cada una a partir del CHANGELOG de ese proyecto —ver [`HYDRA-UMC-UPDATER/registry.py`](https://github.com/JuanenRac/HYDRA-UMC-UPDATER/blob/main/src/hydra_umc_updater/registry.py))--, su rol (API / UI / CLI / firmware / librería / servicio / herramienta), un árbol de familia/padre-hijo y notas por proyecto sobre lo que está implementado hoy en día. [`ecosystem-catalog.json`](ecosystem-catalog.json) enumera dichos ecosistemas y sus manifiestos en un solo lugar, y la compilación del panel rechaza ejecutarse si ambos alguna vez difieren.
+Un panel de control de estado en vivo que cubre todos los repositorios públicos de los seis ecosistemas —cada uno descubierto por su propio manifiesto (`hydra-umc.project.json`, `urtc.project.json`, `armor.project.json`, `eh3d.project.json`, `synwave.project.json`, `nexuswave.project.json`, además de `electro-hobby-3d.project.json` para los repositorios multi-ecosistema), leído directamente de la rama predeterminada de cada repositorio sin una lista fija— es regenerado por [`.github/workflows/build-dashboard.yml`](.github/workflows/build-dashboard.yml) inmediatamente cuando un proyecto realiza un `push` (el `dashboard-dispatch.yml` propio de cada repositorio) y, como red de seguridad, dos veces por hora, sirviéndose desde `docs/` a través de GitHub Pages: [**juanenrac.github.io/JuanenRac**](https://juanenrac.github.io/JuanenRac/). Muestra la pila tecnológica, el objetivo de despliegue y la versión actual, una clasificación de madurez real por proyecto (scaffolding / functional / established / production, decidida cada una a partir del CHANGELOG de ese proyecto —ver [`HYDRA-UMC-UPDATER/registry.py`](https://github.com/JuanenRac/HYDRA-UMC-UPDATER/blob/main/src/hydra_umc_updater/registry.py))--, su rol (API / UI / CLI / firmware / librería / servicio / herramienta), un árbol de familia/padre-hijo y notas por proyecto sobre lo que está implementado hoy en día. [`ecosystem-catalog.json`](ecosystem-catalog.json) enumera dichos ecosistemas y sus manifiestos en un solo lugar, y la compilación del panel rechaza ejecutarse si ambos alguna vez difieren.
 
-La pestaña **Código** del dashboard muestra las líneas de código, comentarios, pruebas y documentación de cada repositorio, con barras apiladas de código, pruebas y documentación, la mezcla de lenguajes de programación, un historial diario y una tabla que se puede ordenar y filtrar por repositorio, ecosistema y tipo. Su vista **Cambios** lee el CHANGELOG de cada repositorio: versiones, entradas, el tipo de cada entrada (corrección, añadido, seguridad, documentación...) decidido por palabras editables, el ritmo de las etiquetas de GitHub, una clasificación, las entradas de cada versión y la exportación de la tabla en CSV o JSON. [`.github/workflows/code-stats.yml`](.github/workflows/code-stats.yml) lo cuenta todo una vez al día sobre clones superficiales con [`scripts/code_stats.py`](scripts/code_stats.py) y las reglas de [`code-stats-config.json`](code-stats-config.json); véase [`docs/CODE_STATS.md`](docs/CODE_STATS.md). Las líneas se cuentan para cinco grupos: los cuatro ecosistemas y Tools (el monitor de Actions y el actualizador de la suite), que también es un filtro y una serie de las gráficas.
+La pestaña **Código** del dashboard muestra las líneas de código, comentarios, pruebas y documentación de cada repositorio, con barras apiladas de código, pruebas y documentación, la mezcla de lenguajes de programación, un historial diario y una tabla que se puede ordenar y filtrar por repositorio, ecosistema y tipo. Su vista **Cambios** lee el CHANGELOG de cada repositorio: versiones, entradas, el tipo de cada entrada (corrección, añadido, seguridad, documentación...) decidido por palabras editables, el ritmo de las etiquetas de GitHub, una clasificación, las entradas de cada versión y la exportación de la tabla en CSV o JSON. [`.github/workflows/code-stats.yml`](.github/workflows/code-stats.yml) lo cuenta todo una vez al día sobre clones superficiales con [`scripts/code_stats.py`](scripts/code_stats.py) y las reglas de [`code-stats-config.json`](code-stats-config.json); véase [`docs/CODE_STATS.md`](docs/CODE_STATS.md). Las líneas se cuentan para siete grupos: los seis ecosistemas y Tools (el monitor de Actions y el actualizador de la suite), que también es un filtro y una serie de las gráficas.
 
 El dashboard dice qué cubre y no se detiene cuando GitHub rechaza una lectura. Junto a los contadores de ecosistemas, una tarjeta da los repositorios públicos del propietario, cuántos lista la página y cuántos no tienen manifiesto (la tarjeta **Sin clasificar** los nombra), y un aviso lista los repositorios nuevos, archivados o desaparecidos desde la última página. Sus lecturas de la API de GitHub se guardan: un repositorio que no ha recibido cambios desde su última lectura no se vuelve a leer, una respuesta que no ha cambiado (ETag) no gasta cuota y, si la cuota se agota o GitHub no responde, la página conserva la última respuesta buena, marcada con su antigüedad, en lugar de hacer fallar la compilación ([`docs/GITHUB_READS.md`](docs/GITHUB_READS.md)). Qué es una compilación en rojo tiene una sola definición, [`scripts/ci_rules.py`](scripts/ci_rules.py), probada con los mismos casos que el monitor local de Actions ([`docs/CI_RED_CONTRACT.md`](docs/CI_RED_CONTRACT.md)).
 
-La pestaña **Compilaciones** añade la velocidad de los workflows (p50 y p95 de las ejecuciones correctas), el tiempo que una ejecución espera en la cola y los workflows que fallan y luego pasan en el mismo commit, con las mismas definiciones que el monitor local de Actions. La pestaña **Scripts** añade los hallazgos de un linter de workflows con los tres niveles del monitor (información, aviso, error), contados por ecosistema, tipo y regla; sus cinco reglas se pueden desactivar o cambiar de nivel en `code-stats-config.json`; el resumen muestra el grupo **Tools** (el monitor de Actions y el actualizador de la suite) con la versión de cada herramienta, una barra de progreso y un filtro, y la insignia del perfil cuenta los cuatro ecosistemas más Tools. El tiempo en cola es el de la ejecución completa (desde su creación hasta su inicio), no el de cada trabajo como en el monitor local, para no hacer lecturas extra de la API.
+La pestaña **Compilaciones** añade la velocidad de los workflows (p50 y p95 de las ejecuciones correctas), el tiempo que una ejecución espera en la cola y los workflows que fallan y luego pasan en el mismo commit, con las mismas definiciones que el monitor local de Actions. La pestaña **Scripts** añade los hallazgos de un linter de workflows con los tres niveles del monitor (información, aviso, error), contados por ecosistema, tipo y regla; sus cinco reglas se pueden desactivar o cambiar de nivel en `code-stats-config.json`; el resumen muestra el grupo **Tools** (el monitor de Actions y el actualizador de la suite) con la versión de cada herramienta, una barra de progreso y un filtro, y la insignia del perfil cuenta los seis ecosistemas más Tools. El tiempo en cola es el de la ejecución completa (desde su creación hasta su inicio), no el de cada trabajo como en el monitor local, para no hacer lecturas extra de la API.
 
 ## 🧭 Colaboración en GitHub
 

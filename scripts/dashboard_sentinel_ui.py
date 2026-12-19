@@ -270,11 +270,11 @@ JS = dashboard_presence_ui.JS + dashboard_pins_ui.JS + r"""
         return [r.repo, r.entries, r.published ? ((r.tag ? r.tag + " · " : "") + snAgoIso(r.published, dict)) : dict.sn_rel_never]; }), dict);
     }
   }
-  const SN_ECO_NAMES = { "hydra-umc": "HYDRA-UMC", "urtc": "URTC", "armor": "A.R.M.O.R.", "eh3d": "EH3D", "electro-hobby-3d": "Tools" };
+  const SN_ECO_NAMES = { "hydra-umc": "HYDRA-UMC", "urtc": "URTC", "armor": "A.R.M.O.R.", "eh3d": "EH3D", "synwave": "SYNWAVE", "nexuswave": "NEXUSWAVE", "electro-hobby-3d": "Tools" };
   function snEco(doc, dict) {
     const table = document.getElementById("sn-eco-table"), none = document.getElementById("sn-eco-none"), wrap = document.getElementById("sn-eco-wrap");
     table.textContent = "";
-    const keys = doc && doc.ecosystems ? Object.keys(doc.ecosystems) : [];
+    const keys = doc && doc.ecosystems ? Object.keys(doc.ecosystems).sort(function (a, b) { return SN_ECO_ORDER.indexOf(a) - SN_ECO_ORDER.indexOf(b); }) : [];
     if (!snOn("ecosystems") || !doc || !keys.length) { none.hidden = false; none.textContent = !snOn("ecosystems") ? dict.sn_off_section : (doc ? dict.sn_eco_none : dict.not_verified); wrap.hidden = true; return; }
     none.hidden = true; wrap.hidden = false;
     const heads = [dict.sn_col_eco, dict.sn_col_repos, dict.sn_col_red, dict.sn_col_ready, dict.sn_col_unpub];
@@ -290,7 +290,7 @@ JS = dashboard_presence_ui.JS + dashboard_pins_ui.JS + r"""
     });
     table.appendChild(body);
   }
-  const SN_ECO_ORDER = ["hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d"];
+  const SN_ECO_ORDER = ["hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"];
   function snEcoTable(table, none, wrap, heads, rows, dict) {
     none.hidden = true; wrap.hidden = false;
     const hr = make("tr"); heads.forEach(function (h) { hr.appendChild(make("th", "", h)).setAttribute("scope", "col"); });

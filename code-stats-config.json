@@ -5,6 +5,8 @@
     {"key": "urtc", "label": "URTC", "prefixes": ["URTC"]},
     {"key": "armor", "label": "A.R.M.O.R.", "prefixes": ["ARMOR-"]},
     {"key": "eh3d", "label": "EH3D", "prefixes": ["EH3D-"]},
+    {"key": "synwave", "label": "SYNWAVE", "prefixes": ["SYNWAVE-"]},
+    {"key": "nexuswave", "label": "NEXUSWAVE", "prefixes": ["NEXUSWAVE-"]},
     {"key": "electro-hobby-3d", "label": "Tools", "prefixes": ["TOOLS-", "ELECTRO-HOBBY-3D-UPDATER"]}
   ],
   "exclude_repos": [".github", "JuanenRac"],
@@ -26,13 +28,13 @@
     "order": ["firmware", "apps", "services", "tools", "docs"],
     "rules": [
       {"type": "docs", "match": ["*-DOCS", "*-DOCS-QA"]},
-      {"type": "firmware", "match": ["ARMOR-NODE-*", "EH3D-NODE-*", "HYDRA-UMC", "URTC", "URTC-SMART-RACK"]},
+      {"type": "firmware", "match": ["ARMOR-NODE-*", "EH3D-NODE-*", "HYDRA-UMC", "URTC", "URTC-SMART-RACK", "SYNWAVE-FIRMWARE", "SYNWAVE-HMI", "NEXUSWAVE-FIRMWARE", "NEXUSWAVE-HMI-LOCAL", "NEXUSWAVE-NODE-*"]},
       {
         "type": "apps",
         "match": [
           "*-ANDROID-CONTROL", "*-IOS-CONTROL", "*-WATCH", "*-DSI", "*-STUDIO", "*-STUDIO-KIT", "*-SUITE", "*-WEB-STUDIO", "*-FLASHER", "*-TESTER", "*-GUI",
           "*-EDITOR-*", "*-GERBERVIEWER", "*-DRILLPRO", "*-ROUTEPRO", "*-PHOENIX-*", "*-ISOCAM", "*-STENCILCAM", "*-AUTOLEVEL", "*-CAM-DEBUGGER",
-          "*-VISION-STUDIO", "*-DESIGN-EXPLORER", "*-DASHBOARD-AI", "*-SUITE-LAUNCHER", "*-THERMAL-LAB", "*-VALIDATION-LAB", "*-VISION-TOOL"
+          "SYNWAVE-ANDROID", "NEXUSWAVE-ANDROID", "*-VISION-STUDIO", "*-DESIGN-EXPLORER", "*-DASHBOARD-AI", "*-SUITE-LAUNCHER", "*-THERMAL-LAB", "*-VALIDATION-LAB", "*-VISION-TOOL"
         ]
       },
       {

@@ -55,7 +55,7 @@ VERSION_HEADER = {
 
 # Each repository may use a different manifest filename depending on which
 # ecosystem it belongs to - tried in this order, first one found wins.
-MANIFEST_CANDIDATES = ("armor.project.json", "urtc.project.json", "hydra-umc.project.json", "eh3d.project.json", "electro-hobby-3d.project.json")
+MANIFEST_CANDIDATES = ("armor.project.json", "urtc.project.json", "hydra-umc.project.json", "eh3d.project.json", "synwave.project.json", "nexuswave.project.json", "electro-hobby-3d.project.json")
 
 REPO_LINK = re.compile(r"^\[([A-Za-z0-9.\-]+)\]\(https://github\.com/JuanenRac/([A-Za-z0-9.\-]+)\)")
 CELL_SPLIT = re.compile(r"(?<!\\)\|")
