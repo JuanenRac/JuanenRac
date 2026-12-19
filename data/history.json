@@ -27538,11 +27538,11 @@
   },
   {
    "actions": {
-    "fail": 85,
-    "min": 10779,
-    "ok": 2574,
-    "other": 42,
-    "runs": 2701
+    "fail": 78,
+    "min": 11937,
+    "ok": 2752,
+    "other": 45,
+    "runs": 2875
    },
    "areas": {
     "armor": {
@@ -27633,7 +27633,7 @@
     ],
     "ARMOR-COMMON": [
      2,
-     "0.8.2.9"
+     "0.8.3.0"
     ],
     "ARMOR-DEVOPS": [
      2,
@@ -27649,7 +27649,7 @@
     ],
     "ARMOR-IOS-CONTROL": [
      0,
-     "0.1.5"
+     "0.1.6"
     ],
     "ARMOR-NETWORK": [
      2,
@@ -27665,7 +27665,7 @@
     ],
     "ARMOR-NODE-HMI": [
      1,
-     "0.6.1"
+     "0.6.2"
     ],
     "ARMOR-NODE-RADAR": [
      2,
@@ -27681,7 +27681,7 @@
     ],
     "ARMOR-SERVER": [
      2,
-     "0.8.4.5"
+     "0.8.4.6"
     ],
     "ARMOR-SERVER-AI": [
      2,
@@ -27693,7 +27693,7 @@
     ],
     "ARMOR-STUDIO": [
      2,
-     "0.8.4.6"
+     "0.8.4.7"
     ],
     "ARMOR-UPDATER": [
      2,
@@ -27809,7 +27809,7 @@
     ],
     "EH3D-PHOENIX-3DP": [
      1,
-     "0.1.8"
+     "0.1.9"
     ],
     "EH3D-PHOENIX-CAD": [
      0,
@@ -27825,11 +27825,11 @@
     ],
     "EH3D-PHOENIX-PCB": [
      0,
-     "0.2.9"
+     "0.3.0"
     ],
     "EH3D-PHOENIX-PNP": [
      1,
-     "0.2.2"
+     "0.2.3"
     ],
     "EH3D-PROJECT-PASSPORT": [
      0,
@@ -28065,7 +28065,7 @@
     ],
     "HYDRA-UMC-SUITE": [
      1,
-     "0.8.1.4"
+     "0.8.1.5"
     ],
     "HYDRA-UMC-SWARM-SYNC": [
      1,
@@ -28321,11 +28321,11 @@
     ],
     "URTC": [
      1,
-     "0.5.6"
+     "0.5.7"
     ],
     "URTC-COMMON": [
      1,
-     "0.3.7"
+     "0.3.8"
     ],
     "URTC-DEVTOOLS": [
      0,
@@ -28345,7 +28345,7 @@
     ],
     "URTC-SMART-RACK": [
      1,
-     "0.3.1"
+     "0.3.2"
     ],
     "URTC-TESTER": [
      1,
@@ -28357,7 +28357,7 @@
     ],
     "URTC-VISION-TOOL": [
      1,
-     "0.2.5"
+     "0.2.6"
     ],
     "URTC-WEB-STUDIO": [
      1,
@@ -28365,9 +28365,9 @@
     ]
    },
    "sentinel": {
-    "cand": 2,
+    "cand": 1,
     "gaps": 2,
-    "min": 10779,
+    "min": 11937,
     "red": 2
    },
    "tests": {

@@ -601,8 +601,8 @@
    }
   },
   "EH3D-PHOENIX-3DP": {
-   "fp": "635a265eb8835213",
-   "on": "2026-12-17",
+   "fp": "c50a02ac098805c7",
+   "on": "2026-12-19",
    "r": {
     "ak": 3,
     "an": 3,
@@ -646,8 +646,8 @@
    }
   },
   "EH3D-PHOENIX-PNP": {
-   "fp": "bb54f85f5e86103b",
-   "on": "2026-12-14",
+   "fp": "b11cd6490e5270a6",
+   "on": "2026-12-19",
    "r": {
     "ak": 3,
     "an": 3,
@@ -1370,7 +1370,7 @@
    }
   },
   "EH3D-PHOENIX-3DP": {
-   "fp": "635a265eb8835213",
+   "fp": "c50a02ac098805c7",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1440,7 +1440,7 @@
    }
   },
   "EH3D-PHOENIX-PNP": {
-   "fp": "bb54f85f5e86103b",
+   "fp": "b11cd6490e5270a6",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1665,6 +1665,20 @@
     "why": []
    }
   },
+  "HYDRA-UMC-OS": {
+   "fp": "75398de8bbd7bdd7",
+   "r": {
+    "bad": 0,
+    "ho": 0,
+    "ok": 2,
+    "s": "verified",
+    "sch": [
+     "hydra-pkg/1"
+    ],
+    "unk": 0,
+    "why": []
+   }
+  },
   "HYDRA-UMC-OS-REBUILDER": {
    "fp": "7759d2cb4ca5c7f6",
    "r": {
@@ -1788,6 +1802,21 @@
     "ok": 5,
     "s": "verified",
     "sch": [
+     "hydra-sign"
+    ],
+    "unk": 0,
+    "why": []
+   }
+  },
+  "HYDRA-UMC-TWIN": {
+   "fp": "1625c4edbcf933e7",
+   "r": {
+    "bad": 0,
+    "ho": 0,
+    "ok": 3,
+    "s": "verified",
+    "sch": [
+     "hydra-pkg/1",
      "hydra-sign"
     ],
     "unk": 0,
