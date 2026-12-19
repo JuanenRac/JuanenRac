@@ -166,10 +166,12 @@ retain least-privilege permissions.
 
 ## One board for each ecosystem
 
-There are six boards with the same fields and views, so whoever knows one knows
+There are seven boards with the same fields and views, so whoever knows one knows
 all of them: **HYDRA-UMC Roadmap**, **URTC Roadmap**, **A.R.M.O.R. Roadmap**,
-**EH3D Fabrication Suite Roadmap**, **SYNWAVE Roadmap** and **NEXUSWAVE Roadmap**. Both workflows above take a `roadmap` input
-(`hydra-umc`, `urtc`, `armor`, `eh3d`, `synwave` or `nexuswave`). Every board except the HYDRA-UMC one has
+**EH3D Fabrication Suite Roadmap**, **SYNWAVE Roadmap**, **NEXUSWAVE Roadmap** and
+**TOOLS Roadmap** (the Actions monitor, its phone and watch apps and the updater of
+the suite). Both workflows above take a `roadmap` input
+(`hydra-umc`, `urtc`, `armor`, `eh3d`, `synwave`, `nexuswave` or `tools`). Every board except the HYDRA-UMC one has
 their own families, hardware dependencies and evidence levels and their own curated
 list of items (`tools/roadmap_defs.py`); the coverage report of a run only lists the
 repositories that belong to the chosen board.
@@ -183,11 +185,10 @@ and fill it, run the bootstrap workflow with `roadmap=eh3d` and `apply=true`, th
 seed workflow with `roadmap=eh3d` and `apply=true`; later, run the seed workflow with
 `reconcile_status=true` on any board to apply its `STATUS_UPDATES` and `RENAMES`.
 
-The seed workflow also runs once a day on its own for the six boards (one job per board,
-named `Seed <board>`), with `apply` and `reconcile_status` on, using the definitions on
-`main`: it creates the cards that are missing and touches only the cards the definitions
-list. Two runs of the same board never overlap. If a run fails (for example because the
-`HYDRA_UMC_PROJECTS_TOKEN` secret is missing or expired), it opens one issue named
-`Roadmap sync failed: <board>` with the reason, updates it on later failures instead of
-opening more, and closes it after the next good run. To change a card, edit the
-definitions and push; the next run applies it.
+The seed workflow is started by a person, for one board at a time: with `apply` it
+creates the cards that are missing, and with `reconcile_status` it touches only the cards
+the definitions list. Two runs of the same board never overlap. If a run fails (for example
+because the `HYDRA_UMC_PROJECTS_TOKEN` secret is missing or expired), it opens one issue
+named `Roadmap sync failed: <board>` with the reason, updates it on later failures instead
+of opening more, and closes it after the next good run. To change a card, edit the
+definitions, push and run the seed workflow.
