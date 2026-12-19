@@ -27538,11 +27538,11 @@
   },
   {
    "actions": {
-    "fail": 73,
-    "min": 11525,
-    "ok": 2716,
-    "other": 41,
-    "runs": 2830
+    "fail": 77,
+    "min": 11548,
+    "ok": 2759,
+    "other": 44,
+    "runs": 2880
    },
    "areas": {
     "armor": {
@@ -27591,7 +27591,7 @@
      "hardware": 0,
      "production": 0,
      "releases": 0,
-     "simulation": 0,
+     "simulation": 4,
      "software": 0,
      "tests": 96
     },
@@ -28365,9 +28365,9 @@
     ]
    },
    "sentinel": {
-    "cand": 4,
+    "cand": 7,
     "gaps": 2,
-    "min": 11525,
+    "min": 11548,
     "red": 1
    },
    "tests": {
@@ -28414,7 +28414,7 @@
     "EH3D-PHOENIX-3DP": 1682,
     "EH3D-PHOENIX-CAD": 2128,
     "EH3D-PHOENIX-CNC": 1503,
-    "EH3D-PHOENIX-LASER": 1400,
+    "EH3D-PHOENIX-LASER": 1408,
     "EH3D-PHOENIX-PCB": 6306,
     "EH3D-PHOENIX-PNP": 2266,
     "EH3D-PROJECT-PASSPORT": 68,

@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-19T17:51:08Z",
+ "asof": "2026-12-19T18:18:07Z",
  "ci": {
   "checked": 645,
   "red": [
@@ -45,8 +45,8 @@
     "repo": "URTC-FLASHER"
    }
   ],
-  "total24": 11525,
-  "total7": 21839,
+  "total24": 11548,
+  "total7": 21861,
   "warn": false
  },
  "delivery": {
@@ -142,7 +142,7 @@
    "unpub": 0
   },
   "synwave": {
-   "cand": 1,
+   "cand": 4,
    "read": 25,
    "red": 0,
    "repos": 25,
@@ -341,7 +341,7 @@
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 240
+  "gap_minutes": 30
  },
  "hygiene": {
   "allowed_missing": [],
@@ -360,7 +360,7 @@
    "level": "warn",
    "p": {
     "bad": 0,
-    "cand": 4,
+    "cand": 7,
     "hyg": 2,
     "red": 1
    }
@@ -383,9 +383,12 @@
      "NEXUSWAVE-AUDIO-DSP",
      "NEXUSWAVE-DOCS",
      "NEXUSWAVE-UPDATER",
-     "SYNWAVE-CORE"
+     "SYNWAVE-CORE",
+     "SYNWAVE-DOCS",
+     "SYNWAVE-SERVER",
+     "SYNWAVE-STUDIO"
     ],
-    "n": 4
+    "n": 7
    }
   },
   {
@@ -418,15 +421,33 @@
     "tag": ""
    },
    {
-    "entries": 8,
+    "entries": 11,
     "published": null,
     "repo": "NEXUSWAVE-AUDIO-DSP",
     "tag": ""
    },
    {
-    "entries": 5,
+    "entries": 10,
+    "published": null,
+    "repo": "SYNWAVE-STUDIO",
+    "tag": ""
+   },
+   {
+    "entries": 9,
+    "published": null,
+    "repo": "SYNWAVE-SERVER",
+    "tag": ""
+   },
+   {
+    "entries": 6,
     "published": null,
     "repo": "NEXUSWAVE-DOCS",
+    "tag": ""
+   },
+   {
+    "entries": 6,
+    "published": null,
+    "repo": "SYNWAVE-DOCS",
     "tag": ""
    },
    {
@@ -438,7 +459,7 @@
   ],
   "days": 2.0,
   "min_entries": 5,
-  "total": 4
+  "total": 7
  },
  "repos": 184,
  "schema": 1,
@@ -619,7 +640,7 @@
    4,
    23,
    5,
-   4
+   7
   ],
   "dates": [
    "2026-11-11",
@@ -715,7 +736,7 @@
    0,
    7446,
    4460,
-   11525
+   11548
   ],
   "red": [
    0,
