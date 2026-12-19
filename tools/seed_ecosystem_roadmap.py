@@ -1241,7 +1241,7 @@ _PREFIXES: tuple[str, ...] | None = None   # None: the HYDRA-UMC board, which co
 
 def _belongs(name: str) -> bool:
     if _PREFIXES is None:
-        return not name.startswith(("URTC", "ARMOR", "EH3D", "ELECTRO-HOBBY-3D"))
+        return not name.startswith(("URTC", "ARMOR", "EH3D", "SYNWAVE", "NEXUSWAVE", "ELECTRO-HOBBY-3D"))
     return name.startswith(_PREFIXES)
 
 

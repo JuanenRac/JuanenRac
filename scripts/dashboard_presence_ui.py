@@ -89,7 +89,7 @@ JS = r"""
     const hr = make("tr"); heads.forEach(function (h) { hr.appendChild(make("th", "", h)).setAttribute("scope", "col"); });
     const thead = make("thead"); thead.appendChild(hr); ecoTable.appendChild(thead);
     const body = make("tbody");
-    Object.keys(eco).sort().forEach(function (k) {
+    Object.keys(eco).sort(function (a, b) { return SN_ECO_ORDER.indexOf(a) - SN_ECO_ORDER.indexOf(b); }).forEach(function (k) {
       const r = eco[k], tr = make("tr"); tr.setAttribute("data-eco", k);
       const th = make("th", "", SN_ECO_NAMES[k] || k); th.setAttribute("scope", "row"); tr.appendChild(th);
       tr.appendChild(make("td", "num", String(r.repos)));

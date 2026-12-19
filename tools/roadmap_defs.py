@@ -1,12 +1,12 @@
 # =============================================================================
-# HYDRA-UMC / URTC / A.R.M.O.R. / EH3D Ecosystem - Roadmap definitions
+# HYDRA-UMC / URTC / A.R.M.O.R. / EH3D / SYNWAVE / NEXUSWAVE - Roadmap definitions
 # Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
 # GPL-3.0 - see LICENSE.md
 # =============================================================================
-"""What differs between the four Roadmap Projects: the title, the text, the families and the work items.
+"""What differs between the Roadmap Projects: the title, the text, the families and the work items.
 
 HYDRA-UMC keeps its definitions where they always were (bootstrap_ecosystem_project.py and seed_ecosystem_roadmap.py). URTC, A.R.M.O.R. and EH3D each have their own board, with the
-same fields and views as that one (so a person who knows one knows all four) but their own families, hardware dependencies and a human-curated list of planning items. As in
+same fields and views as that one (so a person who knows one knows all of them) but their own families, hardware dependencies and a human-curated list of planning items. As in
 the HYDRA-UMC board, an item is a record of a scoped, evidence-based next step; it is never a claim that something physical was validated.
 
 Each board also has STATUS_UPDATES (title -> status, and what blocks it) and RENAMES (old title -> new title). Both are explicit and reviewable, and the seeder applies them only
@@ -737,6 +737,166 @@ EH3D_STATUS_UPDATES: dict[str, dict[str, str]] = {
 }
 EH3D_RENAMES: dict[str, str] = {}
 
+# ---- SYNWAVE ------------------------------------------------------------------------------------------------------------------------
+
+SYNWAVE_FAMILIES = [("Platform", "BLUE"), ("Clients", "GREEN"), ("Signal chain", "ORANGE"), ("Hardware", "PURPLE"), ("Firmware", "YELLOW"), ("Support", "PINK")]
+SYNWAVE_HARDWARE = [("None", "GREEN"), ("HMI panel ESP32-P4", "ORANGE"), ("CM5 server", "PURPLE"), ("FPGA board", "YELLOW"), ("RF bench", "PINK"), ("Carrier PCB", "GRAY"), ("Module microcontroller", "RED")]
+SYNWAVE_EVIDENCE = [("Documentation", "GRAY"), ("Local test", "BLUE"), ("Host harness", "PURPLE"), ("Simulator", "YELLOW"), ("Bench", "ORANGE"), ("Field", "RED")]
+
+SYNWAVE_ITEMS = (
+    _item("Domain model and contracts", "SYNWAVE-CORE", "Platform", "Scaffolding", "Documentation", "High",
+          "Define the domain model, the schemas and the public API contract that every other repository uses.",
+          "The schemas and the OpenAPI file are versioned and the consumers validate against them in their tests.", hardware="None"),
+    _item("Documentation and architecture", "SYNWAVE-DOCS", "Platform", "Scaffolding", "Documentation", "Normal",
+          "Grow the public documentation with the design and keep one source for the eight languages.",
+          "Architecture, interfaces and safety rules are written and the generated files match their sources.", hardware="None"),
+    _item("API, state and orchestration", "SYNWAVE-SERVER", "Platform", "Scaffolding", "Documentation", "High",
+          "Turn the health and status endpoints into the state and orchestration service of the equipment.",
+          "Clients read and command the equipment through the documented API against a simulated chain.", hardware="None"),
+    _item("Web configuration and operation", "SYNWAVE-STUDIO", "Clients", "Scaffolding", "Documentation", "Normal",
+          "Configure and operate the equipment from a browser.",
+          "The views work against the server with a simulated chain, in eight languages.", hardware="None"),
+    _item("Local touch panel", "SYNWAVE-HMI", "Clients", "Scaffolding", "Documentation", "Normal",
+          "A console on the equipment over a dedicated USB link.",
+          "The core passes its host tests and the panel is built and checked on the display.", hardware="HMI panel ESP32-P4"),
+    _item("Android client", "SYNWAVE-ANDROID", "Clients", "Scaffolding", "Documentation", "Low",
+          "Supervise and control the equipment from a phone or a tablet.",
+          "The app works against the server with a simulated chain and is checked on a real phone.", hardware="None"),
+    _item("Wear OS client", "SYNWAVE-WATCH-ANDROID", "Clients", "Scaffolding", "Documentation", "Low",
+          "Alerts and a summary on the wrist.",
+          "The link is decided and the alerts are checked on a real watch.", hardware="None"),
+    _item("Client libraries of the API", "SYNWAVE-SDK", "Clients", "Scaffolding", "Documentation", "Low",
+          "Python and TypeScript clients of the public API.",
+          "Both clients pass the same conformance cases against the server.", hardware="None"),
+    _item("Source ingest and buffers", "SYNWAVE-MEDIA", "Signal chain", "Scaffolding", "Documentation", "High",
+          "Ingest audio sources with bounded buffers, resampling and metadata.",
+          "Sources and failures are reproduced in tests and the buffers stay inside their limits.", hardware="CM5 server"),
+    _item("Encoding engines", "SYNWAVE-ENCODER", "Signal chain", "Scaffolding", "Documentation", "High",
+          "A codec registry and the own encoding engines.",
+          "The output is checked against reference vectors of the standard.", hardware="CM5 server"),
+    _item("DAB and FM multiplex", "SYNWAVE-MUX", "Signal chain", "Scaffolding", "Documentation", "High",
+          "Build the multiplex plans of DAB and FM.",
+          "The frames are accepted by an independent analyser from recorded output.", hardware="None"),
+    _item("Scheduling and continuity", "SYNWAVE-BROADCAST", "Signal chain", "Scaffolding", "Documentation", "Normal",
+          "Schedule the services and apply the continuity rules.",
+          "Schedules and failover rules run in simulation with their tests.", hardware="None"),
+    _item("Hardware abstraction and supervision", "SYNWAVE-CONTROL", "Signal chain", "Scaffolding", "Documentation", "High",
+          "Drive the modules through one abstraction with a simulated backend.",
+          "A stale or missing value is reported as unknown and the protections trip in simulation.", hardware="CM5 server"),
+    _item("Real-time logic and hardware guards", "SYNWAVE-FPGA", "Signal chain", "Scaffolding", "Documentation", "Critical",
+          "Signal processing and safe-by-default guards in the FPGA.",
+          "The simulations pass and, on a board, the output stays off until it is armed and the inhibit is released.", hardware="FPGA board"),
+    _item("RF profiles and transmit permission", "SYNWAVE-RF", "Signal chain", "Scaffolding", "Documentation", "Critical",
+          "Profiles, arming and telemetry, with the hardware inhibit having the last word.",
+          "The permission rules pass their tests and are checked on a bench into a dummy load.", hardware="RF bench"),
+    _item("Measurements on a coupled sample", "SYNWAVE-RF-ANALYZER", "Signal chain", "Scaffolding", "Documentation", "Normal",
+          "Level and quality metrics from a coupled sample of the output.",
+          "The metrics are compared with a calibrated instrument.", hardware="RF bench"),
+    _item("Carrier board design", "SYNWAVE-HARDWARE", "Hardware", "Scaffolding", "Documentation", "High",
+          "Carrier board, converters, clocks and the interlock.",
+          "The design passes its review gates before anything is fabricated.", hardware="Carrier PCB"),
+    _item("Amplifier and filter design", "SYNWAVE-PA", "Hardware", "Scaffolding", "Documentation", "Normal",
+          "FM and DAB amplifier stages, filters and thermal design.",
+          "A prototype is measured on a bench into a dummy load, harmonics included.", hardware="RF bench"),
+    _item("Power distribution and protection", "SYNWAVE-POWER", "Hardware", "Scaffolding", "Documentation", "Normal",
+          "Rails, protection and sequencing.",
+          "A prototype is measured under load and the protections are tripped on purpose.", hardware="Carrier PCB"),
+    _item("Firmware of the module controllers", "SYNWAVE-FIRMWARE", "Firmware", "Scaffolding", "Documentation", "High",
+          "Sensor freshness, protection and communication of each module.",
+          "The host tests pass and the firmware is run on a real module controller.", hardware="Module microcontroller"),
+    _item("System image and recovery", "SYNWAVE-OS", "Support", "Scaffolding", "Documentation", "Normal",
+          "Image, services, update and recovery of the compute module.",
+          "An image boots on the module, updates and recovers from a failed update.", hardware="CM5 server"),
+    _item("Packaging and signing", "SYNWAVE-INFRA", "Support", "Scaffolding", "Documentation", "Low",
+          "Packages, hashes, component lists and rollback.",
+          "A release is built in Actions, verified and rolled back.", hardware="None"),
+    _item("Developer tools", "SYNWAVE-TOOLS", "Support", "Scaffolding", "Documentation", "Low",
+          "Validators and diagnostics for the checkouts.",
+          "The validators report every manifest problem with a test for each.", hardware="None"),
+    _item("Simulators and benches", "SYNWAVE-TEST", "Support", "Scaffolding", "Documentation", "High",
+          "Seeded simulators, test vectors and bench procedures.",
+          "Every component under test can run without hardware.", hardware="None"),
+)
+SYNWAVE_STATUS_UPDATES: dict[str, dict[str, str]] = {}
+SYNWAVE_RENAMES: dict[str, str] = {}
+
+# ---- NEXUSWAVE ----------------------------------------------------------------------------------------------------------------------
+
+NEXUSWAVE_FAMILIES = [("Foundation", "BLUE"), ("Documentation", "GREEN"), ("Verification", "ORANGE"), ("Nodes", "PURPLE"), ("Core Services", "YELLOW"), ("Clients", "PINK"), ("Hardware", "GRAY"), ("Tools", "RED")]
+NEXUSWAVE_HARDWARE = [("None", "GREEN"), ("ESP32 board", "ORANGE"), ("Audio and MPX hardware", "PURPLE"), ("Transmitter", "YELLOW"), ("HMI display", "PINK")]
+NEXUSWAVE_EVIDENCE = [("Documentation", "GRAY"), ("Local test", "BLUE"), ("Host harness", "PURPLE"), ("Simulator", "YELLOW"), ("Bench", "ORANGE"), ("Field", "RED")]
+
+NEXUSWAVE_ITEMS = (
+    _item("Shared models and schemas", "NEXUSWAVE-CORE", "Foundation", "Scaffolding", "Documentation", "High",
+          "The message envelope, the schemas, the MQTT topics and the conformance cases.",
+          "The consumers validate the same cases in their tests.", hardware="None"),
+    _item("Versioned HTTP, WebSocket and MQTT contract", "NEXUSWAVE-API", "Foundation", "Scaffolding", "Documentation", "High",
+          "The formal contract of the server, the nodes and the events.",
+          "The contract is versioned and checked against the server and the nodes.", hardware="None"),
+    _item("Client libraries of the API", "NEXUSWAVE-SDK", "Foundation", "Scaffolding", "Documentation", "Low",
+          "TypeScript and Python clients of the public API.",
+          "Both clients pass the same conformance cases against the server.", hardware="None"),
+    _item("MPX and RDS engines", "NEXUSWAVE-AUDIO-DSP", "Foundation", "Scaffolding", "Documentation", "High",
+          "DSP algorithms with a reference model and a portable implementation.",
+          "Both give the same signals on the test vectors and the MPX is measured.", hardware="None"),
+    _item("Common firmware of the nodes", "NEXUSWAVE-FIRMWARE", "Foundation", "Scaffolding", "Documentation", "High",
+          "Configuration, MQTT, updates and supervision shared by the nodes.",
+          "The host tests pass and the firmware runs on the chosen board.", hardware="ESP32 board"),
+    _item("Documentation and brand", "NEXUSWAVE-DOCS", "Documentation", "Scaffolding", "Documentation", "Normal",
+          "Grow the public documentation and keep one source for the eight languages.",
+          "The generated files match their sources and the architecture is written.", hardware="None"),
+    _item("Node simulators and test signals", "NEXUSWAVE-TEST", "Verification", "Scaffolding", "Documentation", "High",
+          "Simulated nodes, signal vectors and bench procedures.",
+          "The server and the clients can be tested without hardware.", hardware="None"),
+    _item("IP audio to stereo MPX node", "NEXUSWAVE-NODE-IP-MPX", "Nodes", "Scaffolding", "Documentation", "Critical",
+          "Receive audio over the network and produce stereo MPX with RDS, on its own.",
+          "The MPX output of a real node is measured.", hardware="Audio and MPX hardware"),
+    _item("RDS generation node", "NEXUSWAVE-NODE-RDS", "Nodes", "Scaffolding", "Documentation", "Normal",
+          "Generate RDS standalone or embedded.",
+          "A receiver decodes the data from the output of a real node.", hardware="Audio and MPX hardware"),
+    _item("Audio processing and source redundancy", "NEXUSWAVE-NODE-AUDIO-PROCESSOR", "Nodes", "Scaffolding", "Documentation", "Normal",
+          "Process audio and change to a reserve source when one fails.",
+          "The change of source is measured on a real node.", hardware="Audio and MPX hardware"),
+    _item("Audio, MPX and RDS monitor", "NEXUSWAVE-NODE-MONITOR", "Nodes", "Scaffolding", "Documentation", "Normal",
+          "Measure what goes to air and raise alarms.",
+          "The readings are compared with a calibrated instrument.", hardware="Audio and MPX hardware"),
+    _item("Transmitter telemetry and authorised control", "NEXUSWAVE-NODE-TRANSMITTER-CONTROL", "Nodes", "Scaffolding", "Documentation", "High",
+          "Read the transmitter, raise alarms and command it only when authorised.",
+          "Telemetry is read from a real transmitter and no command passes without authorisation.", hardware="Transmitter"),
+    _item("API server and node registry", "NEXUSWAVE-SERVER", "Core Services", "Scaffolding", "Documentation", "High",
+          "Keep the state of the nodes and coordinate the clients.",
+          "Simulated nodes register, report and are commanded through the documented API.", hardware="None"),
+    _item("Transport, discovery and security", "NEXUSWAVE-NETWORK", "Core Services", "Scaffolding", "Documentation", "High",
+          "Discovery, transport and secure communication over MQTT and TLS.",
+          "Nodes are discovered and an unauthenticated connection is refused.", hardware="None"),
+    _item("Telemetry and alarms", "NEXUSWAVE-MONITORING", "Core Services", "Scaffolding", "Documentation", "Normal",
+          "Telemetry, health and alarm service used by the server.",
+          "Alarms are raised and cleared from simulated telemetry.", hardware="None"),
+    _item("Web console", "NEXUSWAVE-STUDIO", "Clients", "Scaffolding", "Documentation", "Normal",
+          "Manage one or several nodes from a browser.",
+          "The console works against the server with simulated nodes, in eight languages.", hardware="None"),
+    _item("Shared web components", "NEXUSWAVE-UI", "Clients", "Scaffolding", "Documentation", "Low",
+          "Components and design rules shared by the web clients.",
+          "The console uses the components and they pass their tests.", hardware="None"),
+    _item("Local touch screen", "NEXUSWAVE-HMI-LOCAL", "Clients", "Scaffolding", "Documentation", "Low",
+          "Operate the equipment from a screen on it.",
+          "The candidate display is verified and the screen is built and checked on it.", hardware="HMI display"),
+    _item("Android client", "NEXUSWAVE-ANDROID", "Clients", "Scaffolding", "Documentation", "Low",
+          "Operate and monitor from a phone or a tablet.",
+          "The app works against the server and is checked on a real phone.", hardware="None"),
+    _item("Wear OS client", "NEXUSWAVE-WATCH-ANDROID", "Clients", "Scaffolding", "Documentation", "Low",
+          "State and alarms on a watch.",
+          "The alarms are checked on a real watch.", hardware="None"),
+    _item("Electronics and analog MPX chain", "NEXUSWAVE-HARDWARE", "Hardware", "Scaffolding", "Documentation", "High",
+          "Schematics, boards and the analog chain.",
+          "A design is reviewed and a prototype is measured.", hardware="Audio and MPX hardware"),
+    _item("Test and maintenance utilities", "NEXUSWAVE-TOOLS", "Tools", "Scaffolding", "Documentation", "Low",
+          "Diagnosis, configuration and maintenance.",
+          "The utilities work against simulated nodes with their tests.", hardware="None"),
+)
+NEXUSWAVE_STATUS_UPDATES: dict[str, dict[str, str]] = {}
+NEXUSWAVE_RENAMES: dict[str, str] = {}
+
 ROADMAPS: dict[str, dict[str, Any]] = {
     "urtc": {
         "title": "URTC Roadmap",
@@ -758,5 +918,19 @@ ROADMAPS: dict[str, dict[str, Any]] = {
         "readme": "# EH3D Fabrication Suite Roadmap\n\nPlanning board for the EH3D Fabrication Suite.\n\nA repository is not a task.\nA Discussion is a conversation.\nAn Issue is scoped work.\nA Pull Request is the reviewed implementation.\nThis Project shows priority, evidence, maturity and blockers.\n\nA card marked as run on a machine says so only when a real machine moved.\nPhysical completion must always link to actual validation evidence.\n",
         "families": EH3D_FAMILIES, "hardware": EH3D_HARDWARE, "evidence": EH3D_EVIDENCE, "prefixes": ("EH3D", "ELECTRO-HOBBY-3D"), "items": EH3D_ITEMS,
         "status_updates": EH3D_STATUS_UPDATES, "renames": EH3D_RENAMES,
+    },
+    "synwave": {
+        "title": "SYNWAVE Roadmap",
+        "description": "Planning board for SYNWAVE: the server and clients, the signal chain, the hardware and the support repositories.",
+        "readme": "# SYNWAVE Roadmap\n\nPlanning board for SYNWAVE.\n\nA repository is not a task.\nA Discussion is a conversation.\nAn Issue is scoped work.\nA Pull Request is the reviewed implementation.\nThis Project shows priority, evidence, maturity and blockers.\n\nPhysical completion must always link to actual validation evidence.\n",
+        "families": SYNWAVE_FAMILIES, "hardware": SYNWAVE_HARDWARE, "evidence": SYNWAVE_EVIDENCE, "prefixes": ("SYNWAVE",), "items": SYNWAVE_ITEMS,
+        "status_updates": SYNWAVE_STATUS_UPDATES, "renames": SYNWAVE_RENAMES,
+    },
+    "nexuswave": {
+        "title": "NEXUSWAVE Roadmap",
+        "description": "Planning board for NEXUSWAVE: the contracts, the nodes, the server, the clients and the hardware.",
+        "readme": "# NEXUSWAVE Roadmap\n\nPlanning board for NEXUSWAVE.\n\nA repository is not a task.\nA Discussion is a conversation.\nAn Issue is scoped work.\nA Pull Request is the reviewed implementation.\nThis Project shows priority, evidence, maturity and blockers.\n\nPhysical completion must always link to actual validation evidence.\n",
+        "families": NEXUSWAVE_FAMILIES, "hardware": NEXUSWAVE_HARDWARE, "evidence": NEXUSWAVE_EVIDENCE, "prefixes": ("NEXUSWAVE",), "items": NEXUSWAVE_ITEMS,
+        "status_updates": NEXUSWAVE_STATUS_UPDATES, "renames": NEXUSWAVE_RENAMES,
     },
 }

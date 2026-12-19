@@ -4,10 +4,10 @@
 # Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
 # GPL-3.0-or-later - see LICENSE.md
 # =============================================================================
-"""The Tools group of the status dashboard: the programs that sit above the four ecosystems (the local Actions monitor and the updater of the suite).
+"""The Tools group of the status dashboard: the programs that sit above the ecosystems (the local Actions monitor and the updater of the suite).
 
-The group is the fifth of the catalogue (`electro-hobby-3d`). Its card in the summary shows how many tools there are, the version of each one (the one their own manifest
-declares, which is the version of the tool itself), a progress bar worked out like the ones of the four ecosystems (maturity and evidence of the manifests, plus releases,
+The group is the last of the catalogue (`electro-hobby-3d`). Its card in the summary shows how many tools there are, the version of each one (the one their own manifest
+declares, which is the version of the tool itself), a progress bar worked out like the ones of the other ecosystems (maturity and evidence of the manifests, plus releases,
 tests, green CI and documentation in eight languages) and a button that filters the table of projects by the group. The badge "4 ecosystems" becomes "4 ecosystems + Tools".
 Nothing here reads the network. Stdlib only.
 """
@@ -60,8 +60,8 @@ def card_html(group: Mapping, label: str = "Tools") -> str:
             f'<button type="button" class="btn btn-ghost tools-filter" data-scope="{KEY}" data-goto-tab="projects" data-testid="tools-filter" data-i18n="tools_filter">{esc(en["tools_filter"])}</button></div>')
 
 
-def badge_alt(base: str = "Four ecosystems") -> str:
-    """The text of the badge of the profile: the four ecosystems plus the Tools group."""
+def badge_alt(base: str = "Six ecosystems") -> str:
+    """The text of the badge of the profile: the six ecosystems plus the Tools group."""
     return f"{base} + Tools"
 
 

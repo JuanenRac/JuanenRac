@@ -3,7 +3,7 @@
 # Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
 # GPL-3.0 - see LICENSE.md
 #
-# CI watch for the four ecosystems (HYDRA-UMC, URTC, A.R.M.O.R., EH3D) and the tools above them.
+# CI watch for the ecosystems (HYDRA-UMC, URTC, A.R.M.O.R., EH3D, SYNWAVE, NEXUSWAVE) and the tools above them.
 #
 # Every six hours it looks at the newest finished run of every workflow of every repository that
 # has an ecosystem manifest, on its default branch. Red workflows go to the job summary and to ONE

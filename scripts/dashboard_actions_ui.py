@@ -186,8 +186,8 @@ JS = r"""
   const AC = (DATA.actions && typeof DATA.actions === "object" && DATA.actions.repos) ? DATA.actions : { read: false, repos: {}, daily: [], asof: null, stale: null, problems: 0 };
   const AC_CODES = ["s", "f", "c", "k", "p"];
   const AC_GLYPH = { s: "✓", f: "✕", c: "⊘", k: "–", p: "●" };
-  const AC_ECOS = ["hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d"];
-  const AC_LABEL = { "hydra-umc": "HYDRA-UMC", urtc: "URTC", armor: "A.R.M.O.R.", eh3d: "EH3D", "electro-hobby-3d": "Tools" };
+  const AC_ECOS = ["hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"];
+  const AC_LABEL = { "hydra-umc": "HYDRA-UMC", urtc: "URTC", armor: "A.R.M.O.R.", eh3d: "EH3D", synwave: "SYNWAVE", nexuswave: "NEXUSWAVE", "electro-hobby-3d": "Tools" };
   const acState = { eco: "all", q: "" };
   const acAsofMs = AC.asof ? Date.parse(AC.asof) : NaN;
   function acEco(name) { return (DATA.repos[name] && DATA.repos[name].eco) || ""; }

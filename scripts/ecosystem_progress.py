@@ -52,10 +52,10 @@ README_FILES = [
 ]
 
 # The order of the ecosystem sections (one H1 each) after the title of the profile.
-ECOSYSTEMS = ("hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d")
+ECOSYSTEMS = ("hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d")
 MANIFEST_CANDIDATES = (
     "hydra-umc.project.json", "urtc.project.json", "armor.project.json",
-    "eh3d.project.json", "electro-hobby-3d.project.json",
+    "eh3d.project.json", "synwave.project.json", "nexuswave.project.json", "electro-hobby-3d.project.json",
 )
 MATURITY_POINTS = {"scaffolding": 5, "functional": 20, "established": 35, "production": 45}
 EVIDENCE_POINTS = {"none": 0, "host-test": 3, "simulator": 8, "bench": 15, "field": 25}

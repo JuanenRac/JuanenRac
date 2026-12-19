@@ -3,7 +3,7 @@
 # Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
 # GPL-3.0 - see LICENSE.md
 #
-# Link check of the READMEs of the four ecosystems.
+# Link check of the READMEs of the ecosystems.
 #
 # Every Monday it reads the eight READMEs of every repository that has an ecosystem manifest and
 # checks the links that stay inside the account: a link to another repository must point to one that

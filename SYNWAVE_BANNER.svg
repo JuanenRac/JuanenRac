@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="100%" role="img">
+  <title>SYNWAVE: DIGITAL BROADCAST ECOSYSTEM</title>
+  <defs>
+    <linearGradient id="bn-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17181C"/><stop offset="0.55" stop-color="#0B0B0D"/><stop offset="1" stop-color="#0B0B0D"/></linearGradient>
+    <linearGradient id="bn-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#C3CCD6"/><stop offset="1" stop-color="#F5F7F9"/></linearGradient>
+    <radialGradient id="bn-glow"><stop offset="0" stop-color="#FF2A3C" stop-opacity="0.32"/><stop offset="1" stop-color="#FF2A3C" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bn-bg)"/>
+  <ellipse cx="200" cy="150" rx="260" ry="180" fill="url(#bn-glow)"/>
+  <rect x="10" y="10" width="1180" height="280" rx="6" fill="none" stroke="#B2BAC2" stroke-opacity="0.35"/>
+  <path d="M10 34V10H34 M1166 10H1190V34 M10 266V290H34 M1166 290H1190V266" fill="none" stroke="#FF2A3C" stroke-width="3"/>
+  <g fill="none" stroke="#B2BAC2" stroke-opacity="0.35" stroke-width="2"><path d="M 0,70 L 70,70 L 100,100"/><path d="M 0,232 L 60,232 L 95,200"/><path d="M 880,60 L 990,60 L 1030,100 L 1200,100"/><path d="M 900,250 L 1010,250 L 1050,210 L 1200,210"/></g>
+  <g fill="none" stroke="#FF2A3C" stroke-width="2" stroke-dasharray="8 52"><path d="M 0,70 L 70,70 L 100,100"/><path d="M 0,232 L 60,232 L 95,200"/><path d="M 880,60 L 990,60 L 1030,100 L 1200,100"/><path d="M 900,250 L 1010,250 L 1050,210 L 1200,210"/><animate attributeName="stroke-dashoffset" values="60;0" dur="2.4s" repeatCount="indefinite"/></g>
+  <svg x="90" y="40" width="220" height="220" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="s-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16171A"/><stop offset="0.55" stop-color="#0B0B0D"/><stop offset="1" stop-color="#0B0B0D"/></linearGradient>
+    <radialGradient id="s-glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#D90429" stop-opacity="0.45"/><stop offset="1" stop-color="#D90429" stop-opacity="0"/></radialGradient>
+    <linearGradient id="s-silver" x1="0" y1="0" x2="0.2" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.35" stop-color="#EBEFF3"/><stop offset="0.65" stop-color="#B2BAC2"/><stop offset="0.85" stop-color="#F5F7F9"/><stop offset="1" stop-color="#8F98A3"/></linearGradient>
+    <linearGradient id="s-bevel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#646B73"/><stop offset="1" stop-color="#191B20"/></linearGradient>
+    <linearGradient id="s-crimson" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5464"/><stop offset="0.35" stop-color="#E60017"/><stop offset="0.7" stop-color="#94000C"/><stop offset="1" stop-color="#FF2A3C"/></linearGradient>
+    <linearGradient id="s-redline" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B0000" stop-opacity="0.15"/><stop offset="0.5" stop-color="#FF2A3C"/><stop offset="1" stop-color="#8B0000" stop-opacity="0.15"/></linearGradient>
+    <pattern id="s-dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1" fill="#D90429" fill-opacity="0.16"/></pattern>
+  </defs>
+  <rect width="256" height="256" fill="url(#s-bg)"/>
+  <rect width="256" height="256" fill="url(#s-dots)"/>
+  <circle cx="128" cy="128" r="124" fill="url(#s-glow)"/>
+  <rect x="6" y="6" width="244" height="244" rx="40" fill="none" stroke="#5E656E" stroke-width="3"/>
+  <g transform="translate(-124 58.32) scale(0.36)"><path d="M 480 315 C 402 292, 398 205, 515 152 C 625 102, 775 105, 825 162 C 852 192, 845 232, 818 258 C 832 222, 828 185, 795 162 C 742 126, 610 132, 515 178 C 435 216, 432 278, 492 298 Z" fill="url(#s-crimson)"/><path d="M 488 188 C 405 245, 395 335, 495 352 C 585 367, 725 332, 798 272 C 815 258, 825 242, 830 225 C 812 248, 788 268, 755 284 C 675 322, 565 335, 505 316 C 455 300, 456 242, 508 198 Z" fill="url(#s-crimson)"/><g fill="url(#s-bevel)" transform="translate(6 7)"><path d="M 518 148 L 606 148 C 656 148, 678 176, 667 228 L 656 278 C 645 328, 612 348, 560 348 L 494 348 L 526 202 L 568 202 L 547 302 L 574 302 C 598 302, 612 290, 618 262 L 626 226 C 632 198, 622 188, 598 188 L 538 188 Z"/><path d="M 656 148 L 838 148 L 828 190 L 760 190 L 726 348 L 680 348 L 714 190 L 646 190 Z"/></g><g fill="url(#s-silver)"><path d="M 518 148 L 606 148 C 656 148, 678 176, 667 228 L 656 278 C 645 328, 612 348, 560 348 L 494 348 L 526 202 L 568 202 L 547 302 L 574 302 C 598 302, 612 290, 618 262 L 626 226 C 632 198, 622 188, 598 188 L 538 188 Z"/><path d="M 656 148 L 838 148 L 828 190 L 760 190 L 726 348 L 680 348 L 714 190 L 646 190 Z"/></g><path d="M 822 106 C 864 134, 878 188, 852 242 C 866 192, 852 146, 816 116 Z" fill="url(#s-crimson)"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" begin="0s" repeatCount="indefinite"/></path><path d="M 868 72 C 924 112, 942 188, 904 264 C 924 194, 906 128, 860 84 Z" fill="url(#s-crimson)"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" begin="0.6s" repeatCount="indefinite"/></path><path d="M 914 38 C 986 90, 1008 188, 956 286 C 984 196, 962 110, 904 52 Z" fill="url(#s-crimson)"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" begin="1.2s" repeatCount="indefinite"/></path></g>
+</svg>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect x="380" y="44" width="212" height="24" rx="4" fill="#15161A" stroke="#FF2A3C" stroke-opacity="0.6"/>
+    <text x="392" y="60" font-size="11" font-weight="800" fill="#F1F3F6" letter-spacing="2">FM · DAB TRANSMITTERS</text>
+    <text x="378" y="138" font-size="70" font-weight="900" letter-spacing="7" textLength="460" lengthAdjust="spacingAndGlyphs"><tspan fill="url(#bn-silver)">SYN</tspan><tspan fill="#FF2A3C">WAVE</tspan></text>
+    <text x="381" y="178" font-size="22" font-weight="800" fill="#F1F3F6" letter-spacing="3">DIGITAL BROADCAST ECOSYSTEM</text>
+    <text x="381" y="207" font-size="13" font-weight="600" fill="#98A4B3" letter-spacing="1.5">EXCITER · CONTROL · MEASUREMENT · DESIGN TARGETS, NOTHING TRANSMITS BY DEFAULT</text>
+    <rect x="380" y="232" width="100" height="23" rx="11.5" fill="#15161A" stroke="#B2BAC2" stroke-opacity="0.45"/>
+    <circle cx="393" cy="243.5" r="4" fill="#FF2A3C"/>
+    <text x="404" y="247.5" font-size="11" font-weight="700" fill="#E5E9EE" letter-spacing="0.6">EXCITER</text>
+    <rect x="490" y="232" width="150" height="23" rx="11.5" fill="#15161A" stroke="#B2BAC2" stroke-opacity="0.45"/>
+    <circle cx="503" cy="243.5" r="4" fill="#FF2A3C"/>
+    <text x="514" y="247.5" font-size="11" font-weight="700" fill="#E5E9EE" letter-spacing="0.6">SERVER &amp; STUDIO</text>
+    <rect x="650" y="232" width="90" height="23" rx="11.5" fill="#15161A" stroke="#B2BAC2" stroke-opacity="0.45"/>
+    <circle cx="663" cy="243.5" r="4" fill="#FF2A3C"/>
+    <text x="674" y="247.5" font-size="11" font-weight="700" fill="#E5E9EE" letter-spacing="0.6">NODES</text>
+    <rect x="750" y="232" width="92" height="23" rx="11.5" fill="#15161A" stroke="#B2BAC2" stroke-opacity="0.45"/>
+    <circle cx="763" cy="243.5" r="4" fill="#FF2A3C"/>
+    <text x="774" y="247.5" font-size="11" font-weight="700" fill="#E5E9EE" letter-spacing="0.6">MOBILE</text>
+    <rect x="985" y="28" width="180" height="24" rx="12" fill="#15161A" stroke="#B2BAC2" stroke-opacity="0.6"/>
+    <text x="1075" y="44" font-size="11" font-weight="700" fill="#E5E9EE" text-anchor="middle" letter-spacing="0.6">v0.0.1 · SCAFFOLDING</text>
+  </g>
+</svg>

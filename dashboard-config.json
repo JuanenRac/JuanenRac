@@ -21,6 +21,8 @@
       "urtc": { "glance": "URTC-DOCS/data/glance.json", "readme": true },
       "armor": { "readme": true },
       "eh3d": { "readme": true },
+      "synwave": { "readme": true },
+      "nexuswave": { "readme": true },
       "electro-hobby-3d": { "readme": true }
     }
   },

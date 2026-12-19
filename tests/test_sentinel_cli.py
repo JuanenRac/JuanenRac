@@ -3,7 +3,7 @@
 # Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
 # GPL-3.0-or-later - see LICENSE.md
 # =============================================================================
-"""The command line that reads the Sentinel figures from the data files: the five groups of the catalogue in order, a group with nothing read as not verified, the six
+"""The command line that reads the Sentinel figures from the data files: the seven groups of the catalogue in order, a group with nothing read as not verified, the six
 formats, the exit codes and the guarantee that it never makes a request."""
 import io
 import json
@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import sentinel_cli as cli  # noqa: E402
 
-ORDER = [("hydra-umc", "HYDRA-UMC"), ("urtc", "URTC"), ("armor", "A.R.M.O.R."), ("eh3d", "EH3D"), ("electro-hobby-3d", "Tools")]
+ORDER = [("hydra-umc", "HYDRA-UMC"), ("urtc", "URTC"), ("armor", "A.R.M.O.R."), ("eh3d", "EH3D"), ("synwave", "SYNWAVE"), ("nexuswave", "NEXUSWAVE"), ("electro-hobby-3d", "Tools")]
 SENTINEL = {
     "ecosystems": {"hydra-umc": {"repos": 3, "read": 3, "red": 1, "cand": 2, "unpub": 0}, "urtc": {"repos": 2, "read": 2, "red": 0, "cand": 0, "unpub": 0},
                    "armor": {"repos": 1, "read": 0, "red": 0, "cand": 0, "unpub": 0}},
@@ -43,7 +43,7 @@ class RowTests(unittest.TestCase):
     def test_the_groups_come_from_the_catalogue_in_order(self):
         self.assertEqual(cli.groups(), ORDER)
 
-    def test_ecosystem_rows_list_all_five_and_never_show_zero_for_what_was_not_read(self):
+    def test_ecosystem_rows_list_all_seven_and_never_show_zero_for_what_was_not_read(self):
         rows = cli.ecosystem_rows(SENTINEL, ORDER)
         self.assertEqual([r["group"] for r in rows], [g[1] for g in ORDER])
         self.assertEqual(rows[0]["state"], "to review")

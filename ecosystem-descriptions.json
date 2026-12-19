@@ -1,5 +1,5 @@
 {
-  "_about": "Single source of the Description column of the HYDRA-UMC, URTC and A.R.M.O.R. project tables in the eight README files. scripts/sync_readme_descriptions.py writes it and checks it. Repositories whose name starts with an exempt prefix keep their own hand-kept descriptions until their owner adopts the same file.",
+  "_about": "Single source of the Description column of the HYDRA-UMC, URTC, A.R.M.O.R., SYNWAVE and NEXUSWAVE project tables in the eight README files. scripts/sync_readme_descriptions.py writes it and checks it. Repositories whose name starts with an exempt prefix keep their own hand-kept descriptions until their owner adopts the same file.",
   "exempt_prefixes": [
     "EH3D-",
     "ELECTRO-HOBBY-3D-",
@@ -915,6 +915,466 @@
       "ja": "開発ノード：インシデントの証拠を検証し、承認された再現ケースを実行し、リビジョンごとのチェックアウトをキャッシュします。",
       "zh": "开发节点：核查事件证据，运行已批准的复现用例，并按修订版本缓存检出。",
       "pt": "Nó de desenvolvimento: verifica a evidência de incidentes, executa casos de reprodução aprovados e mantém uma cache de checkouts por revisão."
+    },
+    "SYNWAVE-CORE": {
+      "en": "The shared model of SYNWAVE: the contracts and definitions the other repositories build on.",
+      "es": "El modelo común de SYNWAVE: los contratos y definiciones sobre los que se construyen los demás repositorios.",
+      "de": "Das gemeinsame Modell von SYNWAVE: die Verträge und Definitionen, auf denen die anderen Repositorys aufbauen.",
+      "fr": "Le modèle commun de SYNWAVE : les contrats et définitions sur lesquels reposent les autres dépôts.",
+      "it": "Il modello comune di SYNWAVE: i contratti e le definizioni su cui si basano gli altri repository.",
+      "ja": "SYNWAVE の共通モデル。他のリポジトリが土台にする契約と定義です。",
+      "zh": "SYNWAVE 的共享模型：其他仓库所依赖的契约和定义。",
+      "pt": "O modelo comum do SYNWAVE: os contratos e definições em que os outros repositórios assentam."
+    },
+    "SYNWAVE-DOCS": {
+      "en": "The public documentation of SYNWAVE and the tools that draw the brand and write the README files of every repository.",
+      "es": "La documentación pública de SYNWAVE y las herramientas que dibujan la marca y escriben los README de todos los repositorios.",
+      "de": "Die öffentliche Dokumentation von SYNWAVE und die Werkzeuge, die die Marke zeichnen und die README-Dateien aller Repositorys schreiben.",
+      "fr": "La documentation publique de SYNWAVE et les outils qui dessinent la marque et écrivent les README de tous les dépôts.",
+      "it": "La documentazione pubblica di SYNWAVE e gli strumenti che disegnano il marchio e scrivono i README di tutti i repository.",
+      "ja": "SYNWAVE の公開ドキュメントと、ブランド画像と全リポジトリの README を生成するツールです。",
+      "zh": "SYNWAVE 的公开文档，以及绘制品牌图形并生成所有仓库 README 的工具。",
+      "pt": "A documentação pública do SYNWAVE e as ferramentas que desenham a marca e escrevem os README de todos os repositórios."
+    },
+    "SYNWAVE-SERVER": {
+      "en": "The server of SYNWAVE: the single point that clients talk to for API, state and orchestration.",
+      "es": "El servidor de SYNWAVE: el punto único con el que hablan los clientes para la API, el estado y la orquestación.",
+      "de": "Der Server von SYNWAVE: der einzige Ansprechpunkt der Clients für API, Zustand und Orchestrierung.",
+      "fr": "Le serveur de SYNWAVE : le point unique auquel les clients s'adressent pour l'API, l'état et l'orchestration.",
+      "it": "Il server di SYNWAVE: il punto unico con cui parlano i client per API, stato e orchestrazione.",
+      "ja": "SYNWAVE のサーバー。API、状態、オーケストレーションについてクライアントが接続する唯一の窓口です。",
+      "zh": "SYNWAVE 的服务器：客户端获取 API、状态和编排功能的唯一入口。",
+      "pt": "O servidor do SYNWAVE: o ponto único com que os clientes falam para a API, o estado e a orquestração."
+    },
+    "SYNWAVE-STUDIO": {
+      "en": "The web application to configure and operate SYNWAVE from a computer.",
+      "es": "La aplicación web para configurar y operar SYNWAVE desde un ordenador.",
+      "de": "Die Webanwendung, um SYNWAVE von einem Computer aus zu konfigurieren und zu bedienen.",
+      "fr": "L'application web pour configurer et exploiter SYNWAVE depuis un ordinateur.",
+      "it": "L'applicazione web per configurare e usare SYNWAVE da un computer.",
+      "ja": "コンピューターから SYNWAVE を設定・操作する Web アプリケーションです。",
+      "zh": "用于在电脑上配置和操作 SYNWAVE 的 Web 应用。",
+      "pt": "A aplicação web para configurar e operar o SYNWAVE a partir de um computador."
+    },
+    "SYNWAVE-HMI": {
+      "en": "The local console of the equipment, on an ESP32-P4 touch display.",
+      "es": "La consola local del equipo, en una pantalla táctil ESP32-P4.",
+      "de": "Die lokale Bedienkonsole des Geräts auf einem ESP32-P4-Touchdisplay.",
+      "fr": "La console locale de l'équipement, sur un écran tactile ESP32-P4.",
+      "it": "La console locale dell'apparato, su un display touch ESP32-P4.",
+      "ja": "ESP32-P4 タッチディスプレイ上の、装置のローカル操作卓です。",
+      "zh": "设备的本地控制台，运行在 ESP32-P4 触摸屏上。",
+      "pt": "A consola local do equipamento, num ecrã tátil ESP32-P4."
+    },
+    "SYNWAVE-ANDROID": {
+      "en": "The Android application to supervise and control SYNWAVE from a phone or tablet.",
+      "es": "La aplicación Android para supervisar y controlar SYNWAVE desde un móvil o una tableta.",
+      "de": "Die Android-App, um SYNWAVE vom Telefon oder Tablet aus zu überwachen und zu steuern.",
+      "fr": "L'application Android pour superviser et piloter SYNWAVE depuis un téléphone ou une tablette.",
+      "it": "L'app Android per supervisionare e controllare SYNWAVE da telefono o tablet.",
+      "ja": "スマートフォンやタブレットから SYNWAVE を監視・操作する Android アプリです。",
+      "zh": "用手机或平板监控和控制 SYNWAVE 的 Android 应用。",
+      "pt": "A aplicação Android para supervisionar e controlar o SYNWAVE a partir de um telemóvel ou tablet."
+    },
+    "SYNWAVE-WATCH-ANDROID": {
+      "en": "The Wear OS application for alerts and a short status summary on the wrist.",
+      "es": "La aplicación Wear OS para alertas y un resumen breve del estado en la muñeca.",
+      "de": "Die Wear-OS-App für Warnungen und eine kurze Statusübersicht am Handgelenk.",
+      "fr": "L'application Wear OS pour les alertes et un bref résumé de l'état au poignet.",
+      "it": "L'app Wear OS per avvisi e un breve riepilogo dello stato al polso.",
+      "ja": "手首でアラートと簡単な状態を確認する Wear OS アプリです。",
+      "zh": "在手腕上查看警报和简要状态的 Wear OS 应用。",
+      "pt": "A aplicação Wear OS para alertas e um resumo breve do estado no pulso."
+    },
+    "SYNWAVE-MEDIA": {
+      "en": "Media ingest: sources, buffers, resampling and metadata before encoding.",
+      "es": "Ingesta de medios: fuentes, búferes, remuestreo y metadatos antes de codificar.",
+      "de": "Medieneingang: Quellen, Puffer, Resampling und Metadaten vor der Codierung.",
+      "fr": "Acquisition des médias : sources, tampons, rééchantillonnage et métadonnées avant l'encodage.",
+      "it": "Acquisizione dei contenuti: sorgenti, buffer, ricampionamento e metadati prima della codifica.",
+      "ja": "メディアの取り込み。符号化の前段となる入力、バッファ、リサンプリング、メタデータを担当します。",
+      "zh": "媒体接入：编码之前的信号源、缓冲、重采样和元数据。",
+      "pt": "Ingestão de média: fontes, buffers, reamostragem e metadados antes da codificação."
+    },
+    "SYNWAVE-ENCODER": {
+      "en": "The encoding engines of SYNWAVE, developed by the project.",
+      "es": "Los motores de codificación de SYNWAVE, desarrollados por el proyecto.",
+      "de": "Die projekteigenen Codierungs-Engines von SYNWAVE.",
+      "fr": "Les moteurs d'encodage de SYNWAVE, développés par le projet.",
+      "it": "I motori di codifica di SYNWAVE, sviluppati dal progetto.",
+      "ja": "プロジェクトで独自開発する SYNWAVE の符号化エンジンです。",
+      "zh": "SYNWAVE 项目自主开发的编码引擎。",
+      "pt": "Os motores de codificação do SYNWAVE, desenvolvidos pelo projeto."
+    },
+    "SYNWAVE-MUX": {
+      "en": "Multiplexing per broadcast standard, for FM and DAB.",
+      "es": "Multiplexación según cada estándar de difusión, para FM y DAB.",
+      "de": "Multiplexing je nach Rundfunkstandard, für FM und DAB.",
+      "fr": "Multiplexage selon la norme de diffusion, pour la FM et le DAB.",
+      "it": "Multiplazione secondo lo standard di diffusione, per FM e DAB.",
+      "ja": "放送方式ごとの多重化を担当します。対象は FM と DAB です。",
+      "zh": "按广播标准进行复用，面向 FM 和 DAB。",
+      "pt": "Multiplexagem conforme a norma de difusão, para FM e DAB."
+    },
+    "SYNWAVE-BROADCAST": {
+      "en": "Scheduling and coordination of the services on air: profiles, continuity and failover.",
+      "es": "Planificación y coordinación de los servicios en emisión: perfiles, continuidad y conmutación por fallo.",
+      "de": "Planung und Koordination der ausgestrahlten Dienste: Profile, Kontinuität und Ausfallumschaltung.",
+      "fr": "Planification et coordination des services diffusés : profils, continuité et bascule.",
+      "it": "Pianificazione e coordinamento dei servizi in onda: profili, continuità e failover.",
+      "ja": "放送サービスの編成と調整。プロファイル、継続性、切り替えを扱います。",
+      "zh": "播出业务的排期与协调：配置档、连续性和故障切换。",
+      "pt": "Planeamento e coordenação dos serviços no ar: perfis, continuidade e comutação em falha."
+    },
+    "SYNWAVE-CONTROL": {
+      "en": "The boundary between the services and the hardware: abstraction, drivers and supervision.",
+      "es": "La frontera entre los servicios y el hardware: abstracción, controladores y supervisión.",
+      "de": "Die Grenze zwischen Diensten und Hardware: Abstraktion, Treiber und Überwachung.",
+      "fr": "La frontière entre les services et le matériel : abstraction, pilotes et supervision.",
+      "it": "Il confine tra i servizi e l'hardware: astrazione, driver e supervisione.",
+      "ja": "サービスとハードウェアの境界。抽象化、ドライバー、監視を担当します。",
+      "zh": "服务与硬件之间的边界：抽象层、驱动和监督。",
+      "pt": "A fronteira entre os serviços e o hardware: abstração, controladores e supervisão."
+    },
+    "SYNWAVE-FPGA": {
+      "en": "The FPGA design: the real-time part of the signal path and its hardware guards.",
+      "es": "El diseño de la FPGA: la parte de tiempo real del camino de la señal y sus protecciones en hardware.",
+      "de": "Das FPGA-Design: der Echtzeitteil des Signalwegs und seine Schutzlogik.",
+      "fr": "La conception FPGA : la partie temps réel du trajet du signal et ses protections matérielles.",
+      "it": "Il progetto FPGA: la parte in tempo reale del percorso del segnale e le sue protezioni hardware.",
+      "ja": "FPGA 設計。信号経路のリアルタイム部分とハードウェア保護を担当します。",
+      "zh": "FPGA 设计：信号通路的实时部分及其硬件保护。",
+      "pt": "O desenho da FPGA: a parte de tempo real do caminho do sinal e as suas proteções em hardware."
+    },
+    "SYNWAVE-RF": {
+      "en": "RF control: profiles, permission to transmit, calibration data and telemetry.",
+      "es": "Control de RF: perfiles, permiso para transmitir, datos de calibración y telemetría.",
+      "de": "HF-Steuerung: Profile, Sendefreigabe, Kalibrierdaten und Telemetrie.",
+      "fr": "Contrôle RF : profils, autorisation d'émettre, données d'étalonnage et télémétrie.",
+      "it": "Controllo RF: profili, permesso di trasmissione, dati di calibrazione e telemetria.",
+      "ja": "RF 制御。プロファイル、送信許可、校正データ、テレメトリを扱います。",
+      "zh": "射频控制：配置档、发射许可、校准数据和遥测。",
+      "pt": "Controlo de RF: perfis, permissão para emitir, dados de calibração e telemetria."
+    },
+    "SYNWAVE-RF-ANALYZER": {
+      "en": "Acquisition and measurement on a coupled sample of the output signal.",
+      "es": "Adquisición y medida sobre una muestra acoplada de la señal de salida.",
+      "de": "Erfassung und Messung an einer ausgekoppelten Probe des Ausgangssignals.",
+      "fr": "Acquisition et mesure sur un échantillon couplé du signal de sortie.",
+      "it": "Acquisizione e misura su un campione accoppiato del segnale in uscita.",
+      "ja": "出力信号から結合して取り出したサンプルの取得と測定を担当します。",
+      "zh": "对从输出信号耦合出的采样进行采集和测量。",
+      "pt": "Aquisição e medição sobre uma amostra acoplada do sinal de saída."
+    },
+    "SYNWAVE-HARDWARE": {
+      "en": "The design files of the carrier board: converters, clocks, low-level RF and interlock.",
+      "es": "Los ficheros de diseño de la placa portadora: conversores, relojes, RF de bajo nivel y enclavamiento.",
+      "de": "Die Entwurfsdateien der Trägerplatine: Wandler, Takte, HF-Kleinsignal und Verriegelung.",
+      "fr": "Les fichiers de conception de la carte porteuse : convertisseurs, horloges, RF bas niveau et verrouillage.",
+      "it": "I file di progetto della scheda carrier: convertitori, clock, RF a basso livello e interblocco.",
+      "ja": "キャリア基板の設計ファイル。変換器、クロック、小信号 RF、インターロックを含みます。",
+      "zh": "载板设计文件：转换器、时钟、低电平射频和联锁。",
+      "pt": "Os ficheiros de desenho da placa de suporte: conversores, relógios, RF de baixo nível e encravamento."
+    },
+    "SYNWAVE-PA": {
+      "en": "The design of separate FM and DAB power amplifier stages with their filters and cooling.",
+      "es": "El diseño de las etapas de potencia FM y DAB por separado, con sus filtros y refrigeración.",
+      "de": "Der Entwurf getrennter FM- und DAB-Endstufen mit Filtern und Kühlung.",
+      "fr": "La conception d'étages de puissance FM et DAB séparés, avec filtres et refroidissement.",
+      "it": "Il progetto di stadi di potenza FM e DAB separati, con filtri e raffreddamento.",
+      "ja": "FM と DAB を分けた電力増幅段と、そのフィルター・冷却の設計です。",
+      "zh": "FM 与 DAB 独立功放级及其滤波和散热的设计。",
+      "pt": "O desenho de andares de potência FM e DAB separados, com filtros e arrefecimento."
+    },
+    "SYNWAVE-POWER": {
+      "en": "The design of the power supplies, DC distribution, protections and power-up order.",
+      "es": "El diseño de las fuentes, la distribución en continua, las protecciones y el orden de encendido.",
+      "de": "Der Entwurf von Stromversorgung, Gleichstromverteilung, Schutz und Einschaltreihenfolge.",
+      "fr": "La conception des alimentations, de la distribution continue, des protections et de l'ordre de mise sous tension.",
+      "it": "Il progetto di alimentatori, distribuzione in continua, protezioni e sequenza di accensione.",
+      "ja": "電源、直流配電、保護、電源投入順序の設計です。",
+      "zh": "电源、直流配电、保护和上电时序的设计。",
+      "pt": "O desenho das fontes, da distribuição em corrente contínua, das proteções e da ordem de arranque."
+    },
+    "SYNWAVE-FIRMWARE": {
+      "en": "The firmware of the controllers inside the modules: amplifier pallets, supplies and auxiliary supervisor.",
+      "es": "El firmware de los controladores de los módulos: etapas de potencia, fuentes y supervisor auxiliar.",
+      "de": "Die Firmware der Controller in den Modulen: Endstufenpaletten, Netzteile und Hilfsüberwachung.",
+      "fr": "Le micrologiciel des contrôleurs des modules : étages de puissance, alimentations et superviseur auxiliaire.",
+      "it": "Il firmware dei controllori nei moduli: stadi di potenza, alimentatori e supervisore ausiliario.",
+      "ja": "モジュール内のコントローラー用ファームウェアです。増幅段、電源、補助監視を対象とします。",
+      "zh": "模块内控制器的固件：功放模块、电源和辅助监督器。",
+      "pt": "O firmware dos controladores dos módulos: andares de potência, fontes e supervisor auxiliar."
+    },
+    "SYNWAVE-OS": {
+      "en": "The Linux image of the compute module, with its services, updates and recovery.",
+      "es": "La imagen Linux del módulo de cómputo, con sus servicios, actualización y recuperación.",
+      "de": "Das Linux-Abbild des Rechenmoduls mit Diensten, Aktualisierung und Wiederherstellung.",
+      "fr": "L'image Linux du module de calcul, avec ses services, ses mises à jour et sa récupération.",
+      "it": "L'immagine Linux del modulo di calcolo, con servizi, aggiornamenti e ripristino.",
+      "ja": "演算モジュール用の Linux イメージ。サービス、更新、復旧を含みます。",
+      "zh": "计算模块的 Linux 镜像，包含服务、更新和恢复功能。",
+      "pt": "A imagem Linux do módulo de computação, com serviços, atualização e recuperação."
+    },
+    "SYNWAVE-INFRA": {
+      "en": "Delivery: packaging, signing, component lists, deployment and rollback.",
+      "es": "Entrega: empaquetado, firma, listas de componentes, despliegue y vuelta atrás.",
+      "de": "Auslieferung: Paketierung, Signierung, Komponentenlisten, Bereitstellung und Rücknahme.",
+      "fr": "Livraison : empaquetage, signature, listes de composants, déploiement et retour arrière.",
+      "it": "Distribuzione: pacchetti, firma, elenchi dei componenti, installazione e ripristino.",
+      "ja": "配布まわり。パッケージ化、署名、構成部品一覧、展開、切り戻しを担当します。",
+      "zh": "交付：打包、签名、组件清单、部署和回滚。",
+      "pt": "Entrega: empacotamento, assinatura, listas de componentes, instalação e reversão."
+    },
+    "SYNWAVE-TOOLS": {
+      "en": "Developer tools: validators, diagnostics, log analysis and laboratory helpers.",
+      "es": "Herramientas de desarrollo: validadores, diagnóstico, análisis de registros y ayudas de laboratorio.",
+      "de": "Entwicklerwerkzeuge: Prüfer, Diagnose, Protokollanalyse und Laborhilfen.",
+      "fr": "Outils de développement : validateurs, diagnostic, analyse de journaux et aides de laboratoire.",
+      "it": "Strumenti di sviluppo: validatori, diagnostica, analisi dei log e ausili da laboratorio.",
+      "ja": "開発ツール。検証、診断、ログ解析、実験室向けの補助を提供します。",
+      "zh": "开发工具：校验器、诊断、日志分析和实验室辅助工具。",
+      "pt": "Ferramentas de desenvolvimento: validadores, diagnóstico, análise de registos e apoios de laboratório."
+    },
+    "SYNWAVE-TEST": {
+      "en": "Simulators, conformance vectors and test benches for the whole ecosystem.",
+      "es": "Simuladores, vectores de conformidad y bancos de prueba para todo el ecosistema.",
+      "de": "Simulatoren, Konformitätsvektoren und Prüfstände für das gesamte Ökosystem.",
+      "fr": "Simulateurs, vecteurs de conformité et bancs d'essai pour tout l'écosystème.",
+      "it": "Simulatori, vettori di conformità e banchi di prova per tutto l'ecosistema.",
+      "ja": "エコシステム全体向けのシミュレーター、適合性テストベクトル、試験ベンチです。",
+      "zh": "面向整个生态系统的模拟器、一致性向量和测试台。",
+      "pt": "Simuladores, vetores de conformidade e bancadas de ensaio para todo o ecossistema."
+    },
+    "SYNWAVE-SDK": {
+      "en": "Client libraries for programs that use the public API of SYNWAVE.",
+      "es": "Librerías cliente para programas que usan la API pública de SYNWAVE.",
+      "de": "Client-Bibliotheken für Programme, die die öffentliche API von SYNWAVE nutzen.",
+      "fr": "Bibliothèques clientes pour les programmes qui utilisent l'API publique de SYNWAVE.",
+      "it": "Librerie client per i programmi che usano l'API pubblica di SYNWAVE.",
+      "ja": "SYNWAVE の公開 API を使うプログラム向けのクライアントライブラリです。",
+      "zh": "供调用 SYNWAVE 公共 API 的程序使用的客户端库。",
+      "pt": "Bibliotecas cliente para programas que usam a API pública do SYNWAVE."
+    },
+    "NEXUSWAVE-CORE": {
+      "en": "Shared contracts, models and schemas of NEXUSWAVE.",
+      "es": "Contratos, modelos y esquemas compartidos de NEXUSWAVE.",
+      "de": "Gemeinsame Verträge, Modelle und Schemata von NEXUSWAVE.",
+      "fr": "Contrats, modèles et schémas partagés de NEXUSWAVE.",
+      "it": "Contratti, modelli e schemi condivisi di NEXUSWAVE.",
+      "ja": "NEXUSWAVEの共有コントラクト、モデル、スキーマ。",
+      "zh": "NEXUSWAVE 的共享契约、模型与模式。",
+      "pt": "Contratos, modelos e esquemas partilhados do NEXUSWAVE."
+    },
+    "NEXUSWAVE-API": {
+      "en": "Versioned HTTP, WebSocket and MQTT contract of NEXUSWAVE.",
+      "es": "Contrato HTTP, WebSocket y MQTT versionado de NEXUSWAVE.",
+      "de": "Versionierter HTTP-, WebSocket- und MQTT-Vertrag von NEXUSWAVE.",
+      "fr": "Contrat HTTP, WebSocket et MQTT versionné de NEXUSWAVE.",
+      "it": "Contratto HTTP, WebSocket e MQTT versionato di NEXUSWAVE.",
+      "ja": "NEXUSWAVEのバージョン管理されたHTTP、WebSocket、MQTTの契約。",
+      "zh": "NEXUSWAVE 带版本的 HTTP、WebSocket 与 MQTT 契约。",
+      "pt": "Contrato HTTP, WebSocket e MQTT com versão do NEXUSWAVE."
+    },
+    "NEXUSWAVE-SDK": {
+      "en": "Client libraries of the NEXUSWAVE API.",
+      "es": "Librerías cliente del API de NEXUSWAVE.",
+      "de": "Client-Bibliotheken der NEXUSWAVE-API.",
+      "fr": "Bibliothèques clientes de l'API NEXUSWAVE.",
+      "it": "Librerie client dell'API di NEXUSWAVE.",
+      "ja": "NEXUSWAVE APIのクライアントライブラリ。",
+      "zh": "NEXUSWAVE API 的客户端库。",
+      "pt": "Bibliotecas cliente da API do NEXUSWAVE."
+    },
+    "NEXUSWAVE-DOCS": {
+      "en": "Documentation, brand and README generator of NEXUSWAVE.",
+      "es": "Documentación, marca y generador de README de NEXUSWAVE.",
+      "de": "Dokumentation, Marke und README-Generator von NEXUSWAVE.",
+      "fr": "Documentation, marque et générateur de README de NEXUSWAVE.",
+      "it": "Documentazione, marchio e generatore di README di NEXUSWAVE.",
+      "ja": "NEXUSWAVEのドキュメント、ブランド、README生成ツール。",
+      "zh": "NEXUSWAVE 的文档、品牌与 README 生成器。",
+      "pt": "Documentação, marca e gerador de README do NEXUSWAVE."
+    },
+    "NEXUSWAVE-TEST": {
+      "en": "Simulators, conformance vectors and benches of NEXUSWAVE.",
+      "es": "Simuladores, vectores de conformidad y bancos de NEXUSWAVE.",
+      "de": "Simulatoren, Konformitätsvektoren und Prüfstände von NEXUSWAVE.",
+      "fr": "Simulateurs, vecteurs de conformité et bancs de NEXUSWAVE.",
+      "it": "Simulatori, vettori di conformità e banchi di NEXUSWAVE.",
+      "ja": "NEXUSWAVEのシミュレーター、適合ベクトル、試験ベンチ。",
+      "zh": "NEXUSWAVE 的模拟器、一致性向量与测试台。",
+      "pt": "Simuladores, vetores de conformidade e bancadas do NEXUSWAVE."
+    },
+    "NEXUSWAVE-AUDIO-DSP": {
+      "en": "Reusable DSP algorithms and the MPX and RDS engines.",
+      "es": "Algoritmos DSP reutilizables y motores MPX y RDS.",
+      "de": "Wiederverwendbare DSP-Algorithmen sowie MPX- und RDS-Engine.",
+      "fr": "Algorithmes DSP réutilisables et moteurs MPX et RDS.",
+      "it": "Algoritmi DSP riutilizzabili e motori MPX e RDS.",
+      "ja": "再利用可能なDSPアルゴリズムとMPX・RDSエンジン。",
+      "zh": "可复用的 DSP 算法与 MPX、RDS 引擎。",
+      "pt": "Algoritmos DSP reutilizáveis e motores MPX e RDS."
+    },
+    "NEXUSWAVE-FIRMWARE": {
+      "en": "Common embedded software of the NEXUSWAVE nodes.",
+      "es": "Software embebido común de los nodos NEXUSWAVE.",
+      "de": "Gemeinsame Embedded-Software der NEXUSWAVE-Knoten.",
+      "fr": "Logiciel embarqué commun des nœuds NEXUSWAVE.",
+      "it": "Software embedded comune dei nodi NEXUSWAVE.",
+      "ja": "NEXUSWAVEノード共通の組み込みソフトウェア。",
+      "zh": "NEXUSWAVE 节点的通用嵌入式软件。",
+      "pt": "Software embebido comum dos nós NEXUSWAVE."
+    },
+    "NEXUSWAVE-NODE-IP-MPX": {
+      "en": "IP audio to stereo MPX and RDS.",
+      "es": "Audio IP a MPX estéreo y RDS.",
+      "de": "IP-Audio zu Stereo-MPX und RDS.",
+      "fr": "Audio IP vers MPX stéréo et RDS.",
+      "it": "Audio IP in MPX stereo e RDS.",
+      "ja": "IP音声からステレオMPXとRDSへ。",
+      "zh": "IP 音频到立体声 MPX 与 RDS。",
+      "pt": "Áudio IP para MPX estéreo e RDS."
+    },
+    "NEXUSWAVE-NODE-RDS": {
+      "en": "RDS generation node.",
+      "es": "Nodo de generación RDS.",
+      "de": "Knoten für die RDS-Erzeugung.",
+      "fr": "Nœud de génération RDS.",
+      "it": "Nodo di generazione RDS.",
+      "ja": "RDS生成ノード。",
+      "zh": "RDS 生成节点。",
+      "pt": "Nó de geração RDS."
+    },
+    "NEXUSWAVE-NODE-AUDIO-PROCESSOR": {
+      "en": "Audio processing and source redundancy node.",
+      "es": "Nodo de procesado de audio y redundancia de fuentes.",
+      "de": "Knoten für Audioverarbeitung und Quellenredundanz.",
+      "fr": "Nœud de traitement audio et de redondance des sources.",
+      "it": "Nodo di elaborazione audio e ridondanza delle sorgenti.",
+      "ja": "音声処理と音源冗長化のノード。",
+      "zh": "音频处理与音源冗余节点。",
+      "pt": "Nó de processamento de áudio e redundância de fontes."
+    },
+    "NEXUSWAVE-NODE-MONITOR": {
+      "en": "Audio, MPX and RDS monitor and analyser.",
+      "es": "Monitor y analizador de audio, MPX y RDS.",
+      "de": "Monitor und Analysator für Audio, MPX und RDS.",
+      "fr": "Moniteur et analyseur audio, MPX et RDS.",
+      "it": "Monitor e analizzatore di audio, MPX e RDS.",
+      "ja": "音声・MPX・RDSのモニター兼アナライザー。",
+      "zh": "音频、MPX 与 RDS 监测分析节点。",
+      "pt": "Monitor e analisador de áudio, MPX e RDS."
+    },
+    "NEXUSWAVE-NODE-TRANSMITTER-CONTROL": {
+      "en": "Transmitter telemetry, alarms and authorised control.",
+      "es": "Telemetría, alarmas y control autorizado de transmisores.",
+      "de": "Telemetrie, Alarme und autorisierte Steuerung von Sendern.",
+      "fr": "Télémétrie, alarmes et contrôle autorisé d'émetteurs.",
+      "it": "Telemetria, allarmi e controllo autorizzato dei trasmettitori.",
+      "ja": "送信機のテレメトリ、アラーム、権限付き制御。",
+      "zh": "发射机遥测、告警与授权控制。",
+      "pt": "Telemetria, alarmes e controlo autorizado de transmissores."
+    },
+    "NEXUSWAVE-HARDWARE": {
+      "en": "Electronics, mechanics and analog MPX chain.",
+      "es": "Electrónica, mecánica y cadena MPX analógica.",
+      "de": "Elektronik, Mechanik und analoge MPX-Kette.",
+      "fr": "Électronique, mécanique et chaîne MPX analogique.",
+      "it": "Elettronica, meccanica e catena MPX analogica.",
+      "ja": "電子回路、機構、アナログMPX系。",
+      "zh": "电子、结构与模拟 MPX 链路。",
+      "pt": "Eletrónica, mecânica e cadeia MPX analógica."
+    },
+    "NEXUSWAVE-HMI-LOCAL": {
+      "en": "Local touch screen of operation.",
+      "es": "Pantalla táctil local de operación.",
+      "de": "Lokaler Touchscreen zur Bedienung.",
+      "fr": "Écran tactile local d'exploitation.",
+      "it": "Schermo tattile locale di esercizio.",
+      "ja": "操作用のローカルタッチスクリーン。",
+      "zh": "本地操作触摸屏。",
+      "pt": "Ecrã tátil local de operação."
+    },
+    "NEXUSWAVE-SERVER": {
+      "en": "API server of NEXUSWAVE.",
+      "es": "Servidor del API de NEXUSWAVE.",
+      "de": "API-Server von NEXUSWAVE.",
+      "fr": "Serveur d'API de NEXUSWAVE.",
+      "it": "Server API di NEXUSWAVE.",
+      "ja": "NEXUSWAVEのAPIサーバー。",
+      "zh": "NEXUSWAVE 的 API 服务器。",
+      "pt": "Servidor de API do NEXUSWAVE."
+    },
+    "NEXUSWAVE-NETWORK": {
+      "en": "Transport, discovery and secure communication.",
+      "es": "Transporte, descubrimiento y comunicación segura.",
+      "de": "Transport, Erkennung und sichere Kommunikation.",
+      "fr": "Transport, découverte et communication sécurisée.",
+      "it": "Trasporto, rilevamento e comunicazione sicura.",
+      "ja": "転送、検出、安全な通信。",
+      "zh": "传输、发现与安全通信。",
+      "pt": "Transporte, descoberta e comunicação segura."
+    },
+    "NEXUSWAVE-MONITORING": {
+      "en": "Telemetry and alarm service of the server.",
+      "es": "Servicio de telemetría y alarmas del servidor.",
+      "de": "Telemetrie- und Alarmdienst des Servers.",
+      "fr": "Service de télémétrie et d'alarmes du serveur.",
+      "it": "Servizio di telemetria e allarmi del server.",
+      "ja": "サーバーのテレメトリ・アラームサービス。",
+      "zh": "服务器的遥测与告警服务。",
+      "pt": "Serviço de telemetria e alarmes do servidor."
+    },
+    "NEXUSWAVE-UI": {
+      "en": "Shared web components and design rules.",
+      "es": "Componentes web compartidos y reglas de diseño.",
+      "de": "Gemeinsame Web-Komponenten und Designregeln.",
+      "fr": "Composants web partagés et règles de design.",
+      "it": "Componenti web condivisi e regole di design.",
+      "ja": "共有Webコンポーネントとデザイン規則。",
+      "zh": "共享网页组件与设计规则。",
+      "pt": "Componentes web partilhados e regras de design."
+    },
+    "NEXUSWAVE-STUDIO": {
+      "en": "Web console of NEXUSWAVE.",
+      "es": "Consola web de NEXUSWAVE.",
+      "de": "Webkonsole von NEXUSWAVE.",
+      "fr": "Console web de NEXUSWAVE.",
+      "it": "Console web di NEXUSWAVE.",
+      "ja": "NEXUSWAVEのWebコンソール。",
+      "zh": "NEXUSWAVE 网页控制台。",
+      "pt": "Consola web do NEXUSWAVE."
+    },
+    "NEXUSWAVE-ANDROID": {
+      "en": "Remote operation and monitoring on Android.",
+      "es": "Operación remota y supervisión en Android.",
+      "de": "Fernbedienung und Überwachung auf Android.",
+      "fr": "Exploitation et supervision à distance sur Android.",
+      "it": "Controllo remoto e supervisione su Android.",
+      "ja": "Androidでの遠隔操作と監視。",
+      "zh": "Android 远程操作与监控。",
+      "pt": "Operação remota e supervisão em Android."
+    },
+    "NEXUSWAVE-WATCH-ANDROID": {
+      "en": "State and alarms on a Wear OS watch.",
+      "es": "Estado y alarmas en un reloj Wear OS.",
+      "de": "Zustand und Alarme auf einer Wear-OS-Uhr.",
+      "fr": "État et alarmes sur une montre Wear OS.",
+      "it": "Stato e allarmi su un orologio Wear OS.",
+      "ja": "Wear OSウォッチでの状態とアラーム。",
+      "zh": "Wear OS 手表上的状态与告警。",
+      "pt": "Estado e alarmes num relógio Wear OS."
+    },
+    "NEXUSWAVE-TOOLS": {
+      "en": "Test, diagnosis and maintenance utilities.",
+      "es": "Utilidades de prueba, diagnóstico y mantenimiento.",
+      "de": "Werkzeuge für Test, Diagnose und Wartung.",
+      "fr": "Utilitaires de test, de diagnostic et de maintenance.",
+      "it": "Utilità di prova, diagnostica e manutenzione.",
+      "ja": "試験・診断・保守のユーティリティ。",
+      "zh": "测试、诊断与维护工具。",
+      "pt": "Utilitários de teste, diagnóstico e manutenção."
     }
   }
 }

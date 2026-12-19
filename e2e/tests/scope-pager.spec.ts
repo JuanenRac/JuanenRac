@@ -2,7 +2,7 @@ import { test, expect, openDashboard, gotoTab, panel, shown, visibleRows, painte
 
 const TOTAL = 40;
 const PAGE = 25;
-const SCOPES = ["all", "hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d"] as const;
+const SCOPES = ["all", "hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"] as const;
 
 const scope = (page: any, id: string) => page.getByTestId(`scope-${id}`);
 
@@ -12,7 +12,7 @@ test.describe("scope bar of the projects tab", () => {
     await gotoTab(page, "projects");
   });
 
-  test("the bar has All, the four ecosystems and the cross-cutting scope, and starts on All", async ({ page }) => {
+  test("the bar has All, the six ecosystems and the cross-cutting scope, and starts on All", async ({ page }) => {
     for (const id of SCOPES) await expect(scope(page, id)).toBeVisible();
     await expect(scope(page, "all")).toHaveAttribute("aria-pressed", "true");
     await expect(scope(page, "urtc")).toHaveAttribute("aria-pressed", "false");

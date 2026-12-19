@@ -85,7 +85,7 @@ CSS = r"""
   .ts-bar-g { outline-offset: 3px; cursor: default; }
   .ts-bar-g:hover .ts-bar, .ts-bar-g:focus-visible .ts-bar { filter: brightness(1.2); }
   .ts-e-hydra-umc { fill: var(--c-hydra-umc); background: var(--c-hydra-umc); } .ts-e-urtc { fill: var(--c-urtc); background: var(--c-urtc); }
-  .ts-e-armor { fill: var(--c-armor); background: var(--c-armor); } .ts-e-eh3d { fill: var(--c-eh3d); background: var(--c-eh3d); }
+  .ts-e-armor { fill: var(--c-armor); background: var(--c-armor); } .ts-e-eh3d { fill: var(--c-eh3d); background: var(--c-eh3d); } .ts-e-synwave { fill: var(--c-synwave); background: var(--c-synwave); } .ts-e-nexuswave { fill: var(--c-nexuswave); background: var(--c-nexuswave); }
   .ts-e-electro-hobby-3d { fill: var(--c-electro-hobby-3d); background: var(--c-electro-hobby-3d); }
   .ts-field { display: inline-flex; flex-direction: column; gap: 3px; }
   .ts-field label { margin: 0; }
@@ -116,9 +116,9 @@ JS = r"""
   // ---------------- Tests: the automated tests each repository DECLARES (README or glance file); the dashboard does not run them ----------------
   // Drawn from the JSON embedded in the page. Nothing read = "not verified", never a zero.
   const TS = (DATA.tests && typeof DATA.tests === "object" && DATA.tests.repos) ? DATA.tests : { read: false, repos: {}, series: [], sources: {}, staleDate: null };
-  const TS_ECOS = ["hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d"];
+  const TS_ECOS = ["hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"];
   const TS_ALL = TS_ECOS;
-  const TS_LABEL = { "hydra-umc": "HYDRA-UMC", urtc: "URTC", armor: "A.R.M.O.R.", eh3d: "EH3D", "electro-hobby-3d": "Tools" };
+  const TS_LABEL = { "hydra-umc": "HYDRA-UMC", urtc: "URTC", armor: "A.R.M.O.R.", eh3d: "EH3D", synwave: "SYNWAVE", nexuswave: "NEXUSWAVE", "electro-hobby-3d": "Tools" };
   const tsState = { eco: "all", family: "all", q: "" };
   function tsCounts(rec) { return rec && (rec.state === "declared" || rec.state === "lastknown") && rec.unit === "tests" && typeof rec.n === "number"; }
   function tsEcoOf(name) { return (DATA.repos[name] && DATA.repos[name].eco) || ""; }

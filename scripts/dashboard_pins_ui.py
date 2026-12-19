@@ -44,7 +44,7 @@ JS = r"""
     if (!body) { return; }
     body.textContent = "";
     const eco = DATA.pins && DATA.pins.eco && typeof DATA.pins.eco === "object" ? DATA.pins.eco : {};
-    const keys = Object.keys(eco);
+    const keys = Object.keys(eco).sort(function (a, b) { return SN_ECO_ORDER.indexOf(a) - SN_ECO_ORDER.indexOf(b); });
     if (!keys.length) { body.appendChild(make("p", "no-data", dict.not_verified)); return; }
     keys.forEach(function (k) {
       const e = eco[k], box = make("div", "pn-block"); box.setAttribute("data-eco", k);

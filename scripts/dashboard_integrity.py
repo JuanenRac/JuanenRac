@@ -43,6 +43,8 @@ MANIFEST_FILES: dict[str, str] = {
     "urtc": "urtc.project.json",
     "armor": "armor.project.json",
     "eh3d": "eh3d.project.json",
+    "synwave": "synwave.project.json",
+    "nexuswave": "nexuswave.project.json",
     "electro-hobby-3d": "electro-hobby-3d.project.json",
 }
 

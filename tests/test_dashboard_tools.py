@@ -68,7 +68,7 @@ class GroupTests(unittest.TestCase):
         entries = [SimpleNamespace(name=n) for n in BY_NAME]
         html = gen.render_ecosystem_cards(entries, BY_NAME, None, tools=tools.block(BY_NAME, RESULTS, (67, 2)))
         self.assertEqual(html.count('data-testid="eco-tools"'), 1)
-        self.assertEqual(html.count('class="health-card'), 5)      # the four ecosystems and the group
+        self.assertEqual(html.count('class="health-card'), 7)      # the six ecosystems and the group
         plain = gen.render_ecosystem_cards(entries, BY_NAME, None)
         self.assertNotIn("eco-tools", plain)
 
@@ -122,9 +122,9 @@ class TextsAndBadgeTests(unittest.TestCase):
     def test_the_badge_of_the_profile_counts_the_four_ecosystems_and_the_tools(self):
         for name in README_FILES:
             text = (ROOT / name).read_text(encoding="utf-8")
-            self.assertRegex(text, r"badge/Ecosystems-4%20%2B%20Tools-00E5FF\.svg", name)
+            self.assertRegex(text, r"badge/Ecosystems-6%20%2B%20Tools-00E5FF\.svg", name)
             self.assertIsNone(re.search(r"badge/Ecosystems-4-00E5FF", text), name)
-        self.assertEqual(tools.badge_alt(), "Four ecosystems + Tools")
+        self.assertEqual(tools.badge_alt(), "Six ecosystems + Tools")
 
 
 if __name__ == "__main__":

@@ -228,7 +228,7 @@ class MilestoneTests(unittest.TestCase):
     def test_the_plans_of_this_repository_are_read(self):
         got = ins.planned_items(HERE.parent / "tools")
         self.assertIsNotNone(got)
-        self.assertEqual(set(got), {"hydra-umc", "urtc", "armor", "eh3d"})
+        self.assertEqual(set(got), {"hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave"})
         self.assertTrue(all(item["title"] for items in got.values() for item in items))
 
 

@@ -290,14 +290,14 @@ test.describe("sentinel tab: sizes", () => {
 // Fixture (full): no repository of the Tools group, so its row is the proof that a group with nothing read is shown as not verified and not as in order.
 // Scripts: HYDRA-UMC 10 repositories read / 33 uses not fixed to a commit / 8 following a branch, URTC 9 / 34 / 9, A.R.M.O.R. 10 / 25 / 5, EH3D 10 / 36 / 9.
 // Delivery: read, tag without release, release without notes, CHANGELOG differs, version raised: HYDRA-UMC 10/1/2/0/0, URTC 9/1/1/1/0, A.R.M.O.R. 9/1/2/1/0, EH3D 9/0/0/1/0.
-const GROUPS = ["hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d"] as const;
+const GROUPS = ["hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"] as const;
 
 async function rowCells(page: Page, table: string, eco: string) {
   return page.locator(`#${table} tbody tr[data-eco="${eco}"] > *`).allTextContents();
 }
 
 test.describe("sentinel tab: supply chain and delivery", () => {
-  test("a row for each of the five groups, in the order of the tabs, in both cards", async ({ page }) => {
+  test("a row for each of the seven groups, in the order of the tabs, in both cards", async ({ page }) => {
     await open(page);
     for (const table of ["sn-sup-table", "sn-del-table"]) {
       const ecos = await page.locator(`#${table} tbody tr`).evaluateAll((rows) => rows.map((r) => r.getAttribute("data-eco")));

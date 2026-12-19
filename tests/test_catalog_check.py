@@ -17,6 +17,8 @@ DASHBOARD = [
     ("urtc", "URTC", "urtc.project.json"),
     ("armor", "A.R.M.O.R.", "armor.project.json"),
     ("eh3d", "EH3D", "eh3d.project.json"),
+    ("synwave", "SYNWAVE", "synwave.project.json"),
+    ("nexuswave", "NEXUSWAVE", "nexuswave.project.json"),
     ("electro-hobby-3d", "Tools", "electro-hobby-3d.project.json"),
 ]
 

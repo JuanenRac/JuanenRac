@@ -3,7 +3,7 @@
 # Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
 # GPL-3.0-or-later - see LICENSE.md
 #
-# Link check of the READMEs of the four ecosystems: every link to another repository of the account must point to a repository that
+# Link check of the READMEs of the ecosystems: every link to another repository of the account must point to a repository that
 # exists, and every relative link (a document, an image) must point to a file that is in that repository. The eight languages are
 # checked. Only the links that live inside the account are followed: nothing outside is fetched, so the check is quick and does not
 # depend on other people's servers.
@@ -98,7 +98,7 @@ def report(result: dict[str, list[str]], checked: int) -> tuple[str, str | None]
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Check the links that stay inside the account in the READMEs of the four ecosystems")
+    parser = argparse.ArgumentParser(description="Check the links that stay inside the account in the READMEs of the ecosystems")
     parser.add_argument("--owner", default="JuanenRac")
     parser.add_argument("--issue-repo", default="JuanenRac")
     parser.add_argument("--dry-run", action="store_true")

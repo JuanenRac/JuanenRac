@@ -4,6 +4,9 @@ All notable changes to this profile repository are documented here.
 
 ## [Unreleased]
 
+- **Two new ecosystems, SYNWAVE (fifth) and NEXUSWAVE (sixth); Tools is now the seventh:** the eight READMEs carry their sections (banner, honest first-stage note, progress and status blocks and the catalogue of 24 and 22 repositories with their descriptions in the eight languages), the updater table lists them without an updater and the badge says six ecosystems plus Tools.
+- **Dashboard for seven groups:** tabs, filters, colours, markers, number keys 1 to 7, insight views, sentinel, code and test figures, architecture panels and texts in eight languages cover SYNWAVE and NEXUSWAVE, and every table by ecosystem follows the order of the tabs. Their repositories are discovered by their own manifests (`synwave.project.json`, `nexuswave.project.json`), and they have their own roadmap board definitions.
+- **Banners:** new `SYNWAVE_BANNER.svg` and `NEXUSWAVE_BANNER.svg`; the general banner is taller and shows the six ecosystems and Tools.
 - **No workflow of this repository starts by itself any more:** the timers (the dashboard twice an hour, the refresh keeper every fifteen minutes, the code counter, the CI watch, the health matrix, the link check, the release digest, the roadmap seeding and the label sync) and the notices that other repositories sent to rebuild the dashboard are removed. GitHub Actions works on this repository's own software when it changes, or when a person starts a task.
 
 ## [0.0.2] - Dashboard parity across all five groups, Sentinel supply chain and delivery cards, updater pins

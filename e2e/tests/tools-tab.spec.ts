@@ -1,7 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { test, expect, openDashboard, gotoTab, LANGS, LEFTOVER, visibleText, Page } from "./helpers";
 
-// The own tab of the Tools group (the fifth ecosystem) and the health of the central panel in the Sentinel tab. The fixture lists no tool, so the table says so and the
+// The own tab of the Tools group (the seventh ecosystem) and the health of the central panel in the Sentinel tab. The fixture lists no tool, so the table says so and the
 // cards of the Actions monitor and of the updater (static facts) are always there. The fixture reading of the Sentinel is 2001-12-21 12:00 UTC.
 
 async function serious(page: Page) {
@@ -13,7 +13,7 @@ test.describe("tools tab", () => {
   test("it sits after EH3D, is named Tools and has the cards of the monitor and the updater", async ({ page }) => {
     await openDashboard(page, "full");
     const ids = await page.locator("[role=tab]").evaluateAll((tabs) => tabs.map((t) => t.getAttribute("data-testid")));
-    expect(ids.indexOf("tab-electro-hobby-3d")).toBe(ids.indexOf("tab-eh3d") + 1);
+    expect(ids.indexOf("tab-electro-hobby-3d")).toBe(ids.indexOf("tab-eh3d") + 3);
     await gotoTab(page, "electro-hobby-3d");
     await expect(page.getByTestId("tab-electro-hobby-3d")).toHaveText("Tools");
     await expect(page.getByTestId("tools-table-card")).toBeVisible();

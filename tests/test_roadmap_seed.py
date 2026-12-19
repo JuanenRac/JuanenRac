@@ -16,7 +16,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import bootstrap_ecosystem_project as bootstrap  # noqa: E402
 import seed_ecosystem_roadmap as seed  # noqa: E402
 
-BOARDS = ("hydra-umc", "urtc", "armor", "eh3d")
+BOARDS = ("hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave")
 
 
 def load(board: str):
@@ -62,7 +62,7 @@ class DefinitionTests(unittest.TestCase):
             _, boot = load(board)
             self.assertIn("None", {name for name, _ in boot.SELECT_FIELDS["Hardware dependency"]})
             seen.add(tuple(name for name, _ in boot.SELECT_FIELDS["Family"]))
-        self.assertEqual(len(seen), 4)
+        self.assertEqual(len(seen), len(BOARDS))
 
     def test_every_status_decision_names_an_item_and_matches_its_definition(self):
         for board in BOARDS:
@@ -297,7 +297,7 @@ class WorkflowTests(unittest.TestCase):
         text = (ROOT / ".github" / "workflows" / "seed-ecosystem-roadmap.yml").read_text(encoding="utf-8")
         self.assertNotRegex(text, r"(?m)^  schedule:")
         self.assertIn("workflow_dispatch:", text)
-        self.assertIn('boards=["hydra-umc","urtc","armor","eh3d"]', text)
+        self.assertIn('boards=["hydra-umc","urtc","armor","eh3d","synwave","nexuswave"]', text)
         self.assertIn("name: Seed ${{ matrix.board }}", text)
         self.assertIn("group: roadmap-seed-${{ matrix.board }}", text)
         self.assertIn("cancel-in-progress: false", text)

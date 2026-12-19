@@ -58,8 +58,8 @@ OK, FAILED, PENDING, UNVERIFIED = "ok", "failed", "pending", "unverified"
 STATES = (FAILED, UNVERIFIED, PENDING, OK)
 
 # The ecosystem section of the README a manifest key belongs to: the updater of the suite lives in the EH3D section.
-SECTION_OF = {"hydra-umc": "hydra-umc", "urtc": "urtc", "armor": "armor", "eh3d": "eh3d", "electro-hobby-3d": "electro-hobby-3d"}
-LABEL_OF = {"hydra-umc": "HYDRA-UMC", "urtc": "URTC", "armor": "A.R.M.O.R.", "eh3d": "EH3D", "electro-hobby-3d": "Tools"}
+SECTION_OF = {"hydra-umc": "hydra-umc", "urtc": "urtc", "armor": "armor", "eh3d": "eh3d", "synwave": "synwave", "nexuswave": "nexuswave", "electro-hobby-3d": "electro-hobby-3d"}
+LABEL_OF = {"hydra-umc": "HYDRA-UMC", "urtc": "URTC", "armor": "A.R.M.O.R.", "eh3d": "EH3D", "synwave": "SYNWAVE", "nexuswave": "NEXUSWAVE", "electro-hobby-3d": "Tools"}
 VERSION_RE = re.compile(r"^\d+(\.\d+){1,3}$")
 TAG_RE = re.compile(r"^v?(\d+(?:\.\d+){1,3})")
 _DATA_RE = re.compile(r'<script type="application/json" id="dashboard-data">(.*?)</script>', re.S)
@@ -253,7 +253,7 @@ def reconcile(src: Sources) -> Report:
     for name in stray:
         add("manifest-read", FAILED, name, "a manifest was read for a repository that is not among the public repositories")
 
-    # ---- 2. The fields every manifest must carry (the same rules in the four ecosystems)
+    # ---- 2. The fields every manifest must carry (the same rules in every ecosystem)
     cat_labels = {}
     if src.catalog_json:
         try:
@@ -371,7 +371,7 @@ def reconcile(src: Sources) -> Report:
                 if file == "README.md":
                     continue
                 diff = [f"{eco}: {sorted(set(base[eco]) ^ set(rows.get(eco, {})))}" for eco in present if set(base[eco]) != set(rows.get(eco, {}))]
-                add("readme-parity", FAILED if diff else OK, file, ("the catalogue differs from README.md in " + "; ".join(diff)) if diff else "lists the same repositories as README.md in the four ecosystems")
+                add("readme-parity", FAILED if diff else OK, file, ("the catalogue differs from README.md in " + "; ".join(diff)) if diff else "lists the same repositories as README.md in every ecosystem")
             for file in sorted(src.readmes):
                 counts = progress_counts(file, src.readmes[file]) if file in progress.TEXT else {}
                 wrong = [f"{eco}: {counts.get(eco)} instead of {len(base[eco])}" for eco in present if counts.get(eco) != len(base[eco])]
@@ -493,7 +493,7 @@ def explain(src: Sources, names: dict, ecosystem_repos: dict, manifest_repos: se
                           + (f"; valid by the rules above but not listed: {detail}" if not_listed else "")))
     else:
         out.append(Figure("Listed by the dashboard", "not verified", "the dashboard data could not be read"))
-    for key in ("hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d"):
+    for key in ("hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"):
         members = sorted(n for n, e in ecosystem_repos.items() if e == key)
         if not members and key == "electro-hobby-3d":
             continue

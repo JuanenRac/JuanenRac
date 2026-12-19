@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       roadmap:
-        description: Which board - hydra-umc, urtc, armor or eh3d.
+        description: Which board - hydra-umc, urtc, armor, eh3d, synwave or nexuswave.
         required: true
         default: hydra-umc
         type: choice
@@ -18,6 +18,8 @@ on:
           - urtc
           - armor
           - eh3d
+          - synwave
+          - nexuswave
       apply:
         description: Create or reconcile the public Project and its structure.
         required: true

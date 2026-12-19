@@ -7,7 +7,7 @@
 """The analysis tab of the status dashboard: what is computed when the page is generated.
 
   * `funnel`: how many repositories sit at each maturity level of each ecosystem and how many moved up since the oldest useful snapshot,
-  * `radar`: the eight areas of the four ecosystems side by side,
+  * `radar`: the eight areas of every ecosystem side by side,
   * `heatmap`: commits and releases per ecosystem and per week (`fetch_commit_weeks` reads the weekly commits with the REST API),
   * `dependencies`: who uses whom, from the `depends_on` of the manifests, with cycles and dependencies on repositories that do not exist,
   * `milestones`: the next steps of the roadmaps (`fetch_projects` reads the GitHub Projects; the plans kept in this repository are the fallback),
@@ -415,7 +415,7 @@ def dependencies(manifests: Mapping[str, Mapping | None], eco_by_name: Mapping[s
 # 4. Milestones
 # ---------------------------------------------------------------------------
 
-_ECO_OF_TITLE = (("hydra", "hydra-umc"), ("urtc", "urtc"), ("a.r.m.o.r", "armor"), ("armor", "armor"), ("eh3d", "eh3d"))
+_ECO_OF_TITLE = (("hydra", "hydra-umc"), ("urtc", "urtc"), ("a.r.m.o.r", "armor"), ("armor", "armor"), ("eh3d", "eh3d"), ("synwave", "synwave"), ("nexuswave", "nexuswave"))
 
 
 def parse_projects(payload: object) -> dict[str, list[dict]] | None:

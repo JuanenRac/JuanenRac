@@ -226,9 +226,9 @@ class ScanTreeTests(unittest.TestCase):
 
 
 class ClassificationOfRepositoriesTests(unittest.TestCase):
-    def test_tools_is_the_fifth_group(self):
+    def test_tools_is_the_seventh_group(self):
         keys = [e["key"] for e in CONFIG["ecosystems"]]
-        self.assertEqual(keys, ["hydra-umc", "urtc", "armor", "eh3d", "electro-hobby-3d"])
+        self.assertEqual(keys, ["hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"])
         self.assertEqual(CONFIG["ecosystems"][-1]["label"], "Tools")
         self.assertEqual(cs.check_config(CONFIG), [])
         # the updater of the suite is counted once, in Tools and not in EH3D

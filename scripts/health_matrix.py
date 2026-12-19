@@ -3,7 +3,7 @@
 # Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
 # GPL-3.0-or-later - see LICENSE.md
 #
-# Repository health matrix: which of the files that every project of the four ecosystems is expected to have are missing (licence,
+# Repository health matrix: which of the files that every project of the ecosystems is expected to have are missing (licence,
 # the eight READMEs, security policy, code of conduct, contributing guide, support file, changelog, a workflow, templates, a banner).
 # One line per repository with a gap goes to the job summary and to ONE issue of the profile repository, which closes by itself when
 # nothing is missing.
@@ -53,7 +53,7 @@ def report(repos: list[Repo]) -> tuple[str, str | None]:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Report the expected files that the repositories of the four ecosystems lack")
+    parser = argparse.ArgumentParser(description="Report the expected files that the repositories of the ecosystems lack")
     parser.add_argument("--owner", default="JuanenRac")
     parser.add_argument("--issue-repo", default="JuanenRac")
     parser.add_argument("--dry-run", action="store_true")
