@@ -4,6 +4,8 @@ All notable changes to this profile repository are documented here.
 
 ## [Unreleased]
 
+- **An icon in front of every repository of the project catalogues:** the eight READMEs show a small raised tile before each name, whose colour says the ecosystem and whose drawing says what the repository does. `scripts/repo_icons.py` draws them into `icons/repos` and the dashboard build runs it, so a repository new in a table gets its icon from its name; the scripts that read the catalogue accept a row with its icon.
+
 ## [0.0.3] - Seven ecosystem groups with SYNWAVE and NEXUSWAVE, the Tools roadmap board, no timed workflows
 
 - **Signatures of the CM5 component packages:** the dashboard now checks `hydra-<component>-<version>.tgz` with their own

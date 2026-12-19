@@ -39,6 +39,7 @@ from pathlib import Path
 from typing import Callable
 
 import gh_http
+from sync_readme_versions import REPO_LINK  # the first cell of a catalogue row, with or without its icon
 
 ROOT = Path(__file__).resolve().parent.parent
 SIBLINGS = ROOT.parent
@@ -65,7 +66,6 @@ ONLINE_MINIMUM = 0.9
 BAR_WIDTH = 20
 EIGHTHS = " ▏▎▍▌▋▊▉"
 
-REPO_LINK = re.compile(r"^\[([A-Za-z0-9.\-]+)\]\(https://github\.com/JuanenRac/([A-Za-z0-9.\-]+)\)")
 H1 = re.compile(r"^# ", re.M)
 OLD_BAR = re.compile(r"^`\\?\[[█▉▊▋▌▍▎▏░]+\] \d+%`.*$", re.M)
 

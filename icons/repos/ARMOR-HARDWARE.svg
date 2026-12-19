@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 5 114 129" width="114" height="129">
+<defs><linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3DFFA5"/><stop offset="1" stop-color="#009955"/></linearGradient></defs>
+<rect x="12" y="20" width="108" height="112" rx="24" fill="#000000" fill-opacity=".25"/>
+<rect x="10" y="18" width="108" height="112" rx="24" fill="#004A2A"/>
+<rect x="10" y="12" width="108" height="112" rx="24" fill="#00703F"/>
+<rect x="10" y="7" width="108" height="108" rx="24" fill="url(#f)" stroke="#C4FFE2" stroke-width="3"/>
+<path d="M13 48V31Q13 10 34 10H94Q115 10 115 31V40Q70 36 13 48Z" fill="#FFFFFF" fill-opacity=".13"/>
+<g transform="translate(66,64) scale(1.38)" stroke="#000000" stroke-opacity=".28" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M-21-8H11V19H-21ZM-21-8-11-19H21L11-8M21-19V8L11 19M-13 5h.1M3 5h.1"/></g>
+<g transform="translate(64,61) scale(1.38)" stroke="#FFFFFF" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M-21-8H11V19H-21ZM-21-8-11-19H21L11-8M21-19V8L11 19M-13 5h.1M3 5h.1"/></g>
+</svg>
