@@ -44,7 +44,7 @@
 
 **Electro Hobby 3D** は JuanenRac の工房です。電子工作、ロボティクス、ソフトウェアを同じ場所で設計し、作り、プログラムし、テストします。各リポジトリはマニフェストで自身を記述し、独自のドキュメントを持ち、実機で試したものと試していないものを明記しています。
 
-[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) は**アップデーターを持つ 4 つのエコシステムのアップデーター**です。1つのウィンドウと1つのコマンドラインから、各エコシステム専用のアップデーターに処理を引き渡し、リポジトリの検出・インストール・更新は各アップデーターが行います。以下の各エコシステムは、それぞれのアップデーターを示しています。
+[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) は**アップデーターを持つ 6 つのエコシステムのアップデーター**です。1つのウィンドウと1つのコマンドラインから、各エコシステム専用のアップデーターに処理を引き渡し、リポジトリの検出・インストール・更新は各アップデーターが行います。以下の各エコシステムは、それぞれのアップデーターを示しています。
 
 | エコシステム | 概要 | アップデーター |
 |---|---|---|
@@ -52,8 +52,8 @@
 | **URTC** | ロボットのエンドエフェクター向けファームウェアとツール | [URTC-UPDATER](https://github.com/JuanenRac/URTC-UPDATER) |
 | **A.R.M.O.R.** | 境界防犯とホームオートメーション | [ARMOR-UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER) |
 | **EH3D Fabrication Suite** | 基板プロトタイピング、CAM、CNC とレーザー、ピックアンドプレース | [EH3D-UPDATER](https://github.com/JuanenRac/EH3D-UPDATER) |
-| **SYNWAVE** | デジタル FM・DAB の送信機とエキサイター | まだありません |
-| **NEXUSWAVE** | MPX ベースバンド上のアナログ FM 放送プラットフォーム | まだありません |
+| **SYNWAVE** | デジタル FM・DAB の送信機とエキサイター | [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER)（まだリリースなし） |
+| **NEXUSWAVE** | MPX ベースバンド上のアナログ FM 放送プラットフォーム | [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER)（まだリリースなし） |
 
 第7のグループ **ツール(Tools)** には、下に専用のセクションがあります。
 
@@ -621,7 +621,7 @@ A.R.M.O.R.は、HYDRA-UMCのダッシュボードですでに適用されてい�
 
 **SYNWAVE** は、デジタル FM・DAB の送信機とエキサイターのプロジェクトです。サーバー、Web Studio、本体パネル、モバイルと腕時計のクライアント、信号チェーン、FPGA、RF、周辺ハードウェアで構成されます。周波数と出力は設計目標であり、測定結果ではありません。
 
-**アップデーター:** まだありません。現時点では [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) はこのエコシステムを扱いません。
+**アップデーター:** [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER)（バージョン 0.0.1、骨組み）がこのエコシステムのリポジトリを検出、インストール、更新し、[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) が処理を引き渡します。まだリリースのあるリポジトリはないため、既定のチャンネルでは何もインストールしません。
 
 <!-- progress:synwave -->
 `\[███▊░░░░░░░░░░░░░░░░] 19%` — 実際のデータから算出しています。24 件のリポジトリがそれぞれ自分のマニフェストで宣言している成熟度と検証の根拠に加えて、公開済みのリリース、テスト、成功しているCI、8 言語のドキュメントが元です。100% は、完全に統合され実機で動作するエコシステムを指します。
@@ -693,6 +693,7 @@ A.R.M.O.R.は、HYDRA-UMCのダッシュボードですでに適用されてい�
 | [SYNWAVE-OS](https://github.com/JuanenRac/SYNWAVE-OS) | 0.0.1 | 演算モジュール用の Linux イメージ。サービス、更新、復旧を含みます。 |
 | [SYNWAVE-INFRA](https://github.com/JuanenRac/SYNWAVE-INFRA) | 0.0.1 | 配布まわり。パッケージ化、署名、構成部品一覧、展開、切り戻しを担当します。 |
 | [SYNWAVE-TOOLS](https://github.com/JuanenRac/SYNWAVE-TOOLS) | 0.0.1 | 開発ツール。検証、診断、ログ解析、実験室向けの補助を提供します。 |
+| [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) | 0.0.1 | SYNWAVE のリポジトリを検出、インストール、更新します。まだ骨組みで、インストールできるリリースはありません。 |
 | [SYNWAVE-TEST](https://github.com/JuanenRac/SYNWAVE-TEST) | 0.0.1 | エコシステム全体向けのシミュレーター、適合性テストベクトル、試験ベンチです。 |
 | [SYNWAVE-SDK](https://github.com/JuanenRac/SYNWAVE-SDK) | 0.0.1 | SYNWAVE の公開 API を使うプログラム向けのクライアントライブラリです。 |
 
@@ -712,7 +713,7 @@ A.R.M.O.R.は、HYDRA-UMCのダッシュボードですでに適用されてい�
 
 **NEXUSWAVE** は、アナログ FM 放送プラットフォームのプロジェクトです。IP 音声、音声処理、MPX ベースバンド上のステレオ MPX と RDS、現場ノードによる監視と送信機の管理、サーバー、Web Studio で構成されます。RF の生成や増幅は行いません。
 
-**アップデーター:** まだありません。現時点では [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) はこのエコシステムを扱いません。
+**アップデーター:** [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER)（バージョン 0.0.1、骨組み）がこのエコシステムのリポジトリを検出、インストール、更新し、[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) が処理を引き渡します。まだリリースのあるリポジトリはないため、既定のチャンネルでは何もインストールしません。
 
 <!-- progress:nexuswave -->
 `\[████░░░░░░░░░░░░░░░░] 20%` — 実際のデータから算出しています。22 件のリポジトリがそれぞれ自分のマニフェストで宣言している成熟度と検証の根拠に加えて、公開済みのリリース、テスト、成功しているCI、8 言語のドキュメントが元です。100% は、完全に統合され実機で動作するエコシステムを指します。
@@ -784,6 +785,7 @@ A.R.M.O.R.は、HYDRA-UMCのダッシュボードですでに適用されてい�
 | [NEXUSWAVE-ANDROID](https://github.com/JuanenRac/NEXUSWAVE-ANDROID) | 0.0.1 | Androidでの遠隔操作と監視。 |
 | [NEXUSWAVE-WATCH-ANDROID](https://github.com/JuanenRac/NEXUSWAVE-WATCH-ANDROID) | 0.0.1 | Wear OSウォッチでの状態とアラーム。 |
 | [NEXUSWAVE-TOOLS](https://github.com/JuanenRac/NEXUSWAVE-TOOLS) | 0.0.1 | 試験・診断・保守のユーティリティ。 |
+| [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) | 0.0.1 | NEXUSWAVE のリポジトリを検出、インストール、更新します。まだ骨組みで、インストールできるリリースはありません。 |
 
 ---
 
@@ -795,7 +797,7 @@ A.R.M.O.R.は、HYDRA-UMCのダッシュボードですでに適用されてい�
 
 6つのエコシステムとは別に、第7のグループがあります。単独で成り立ち、時間とともに増えていく独立したツールです。
 
-**アップデーター:** 専用のものはありません。[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) はこのグループのツールの 1 つで、アップデーターを持つ 4 つのエコシステムそれぞれのアップデーターに処理を引き渡します。
+**アップデーター:** 専用のものはありません。[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) はこのグループのツールの 1 つで、アップデーターを持つ 6 つのエコシステムそれぞれのアップデーターに処理を引き渡します。
 
 <!-- progress:electro-hobby-3d -->
 `\[██████████░░░░░░░░░░] 50%` — 実際のデータから算出しています。4 件のリポジトリがそれぞれ自分のマニフェストで宣言している成熟度と検証の根拠に加えて、公開済みのリリース、テスト、成功しているCI、8 言語のドキュメントが元です。100% は、完全に統合され実機で動作するエコシステムを指します。
