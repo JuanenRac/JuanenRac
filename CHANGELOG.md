@@ -4,6 +4,8 @@ All notable changes to this profile repository are documented here.
 
 ## [Unreleased]
 
+## [0.0.3] - Seven ecosystem groups with SYNWAVE and NEXUSWAVE, the Tools roadmap board, no timed workflows
+
 - **Signatures of the CM5 component packages:** the dashboard now checks `hydra-<component>-<version>.tgz` with their own
   scheme, so their releases are no longer reported as having an invalid signature.
 - **A roadmap board for Tools, the seventh group:** both roadmap workflows accept `tools`, with its own families, hardware dependencies, evidence levels and cards for the Actions monitor, its phone and watch apps and the updater of the suite, written from what their repositories publish. The dashboard reads that board under the Tools group, and the HYDRA-UMC coverage report no longer lists the `TOOLS-` repositories as its own.
