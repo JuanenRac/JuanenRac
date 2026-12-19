@@ -15,6 +15,7 @@
 # =============================================================================
 from __future__ import annotations
 
+import re
 import sys
 from pathlib import Path
 
@@ -25,6 +26,16 @@ import sync_readme_versions as versions  # noqa: E402  (same table reading as th
 ROOT = versions.ROOT
 ICON_DIR = "icons/repos"
 GENERIC_ROLE = "repo"
+# A README cannot set column widths, so every catalogue table carries the same
+# invisible padding in its header: the Repository and Version columns get the same
+# width in every table (and fit the longest name), Description takes the rest.
+NON_BREAKING_HYPHEN = "\u2011"  # a repository name never wraps onto two lines
+HEADER_WIDTHS = (392, 66, 299)  # pixels of text of each of the three header cells, label included
+NBSP_WIDTH = 4.35
+WORD_JOINER = "\u2060"  # keeps Japanese and Chinese header text from breaking between two characters
+# An invisible image as wide as a screen ends the Description header: it can shrink to nothing, but it makes every table
+# fill the whole page width, also the ones with short descriptions.
+SPACER = '<img src="icons/spacer.svg" width="1400" height="1" alt="">'
 
 
 def ecosystem_of(name: str) -> tuple[str, str]:
@@ -66,7 +77,34 @@ def icon_svg(name: str) -> str:
 
 
 def image_tag(name: str) -> str:
-    return f'<img src="{ICON_DIR}/{name}.svg" width="40" height="45" alt="">&nbsp;'
+    return f'<img src="{ICON_DIR}/{name}.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;'
+
+
+def text_width(text: str) -> float:
+    """Rough width in pixels of bold 16 px text, good enough to make the headers of one file equally wide."""
+    narrow = {"i": 4.5, "j": 4.5, "l": 4.5, "I": 4.5, " ": 4.5, "f": 6, "t": 6, "r": 6, "s": 7, "m": 14, "w": 12.5, "M": 15, "W": 15}
+    return sum(16 if ord(c) > 0x2E7F else narrow.get(c, 10.5 if c.isupper() else 9.5) for c in text)
+
+
+def unbreakable(label: str) -> str:
+    out = ""
+    for char in label:
+        out += (WORD_JOINER if out and ord(char) > 0x2E7F else "") + char
+    return out + (WORD_JOINER if out and ord(out[-1]) > 0x2E7F else "")
+
+
+def padded_header(cells: list[str], compact: bool) -> str:
+    """The header row of a catalogue table with the padding that fixes its column widths."""
+    labels = [re.sub(r"(\s*&nbsp;)+$", "", cell.replace(SPACER, "").replace(WORD_JOINER, "")) for cell in cells]
+    name_width, version_width, rest_width = HEADER_WIDTHS
+    # a long "Version" label (Japanese) takes its room from Description, so the table still fits the page
+    rest_width -= round(1.5 * max(0.0, text_width(labels[1]) - version_width))
+    padded = []
+    for label, target in zip(labels, (name_width, version_width, rest_width)):
+        # no plain space before the padding: a header that cannot wrap keeps its column at exactly this width
+        padded.append(unbreakable(label) + "&nbsp;" * max(1, round((target - text_width(label)) / NBSP_WIDTH)))
+    padded[-1] += SPACER
+    return "|" + "|".join(padded) + "|" if compact else "| " + " | ".join(padded) + " |"
 
 
 def process(lines: list[str]) -> tuple[list[str], int, list[str]]:
@@ -83,6 +121,14 @@ def process(lines: list[str]) -> tuple[list[str], int, list[str]]:
         name = match.group(2)
         names.append(name)
         link = cells[0][match.start(1) - 1:]  # from the "[" of the link, without any earlier icon
+        label = match.group(1).replace("-", NON_BREAKING_HYPHEN)
+        link = "[" + label + link[1 + len(match.group(1)):]
+        if len(out) >= 2 and (above := versions.split_row(out[-1])) and versions.is_separator_row(above):
+            header = versions.split_row(out[-2])
+            if header and len(header) == len(HEADER_WIDTHS):
+                new_header = padded_header(header, not out[-2].startswith("| "))
+                changed += new_header != out[-2]
+                out[-2] = new_header
         new_line = line.replace(cells[0], image_tag(name) + link, 1)
         changed += new_line != line
         out.append(new_line)
@@ -115,6 +161,12 @@ def run(root: Path, check: bool) -> tuple[list[str], list[str]]:
             stale.append(f"{ICON_DIR}/{name}.svg")
             if not check:
                 path.write_bytes(svg.encode("utf-8"))
+    spacer = root / "icons" / "spacer.svg"
+    blank = '<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1"/>\n'
+    if not spacer.is_file() or spacer.read_bytes().replace(b"\r\n", b"\n") != blank.encode("utf-8"):
+        stale.append("icons/spacer.svg")
+        if not check:
+            spacer.write_bytes(blank.encode("utf-8"))
     for path in sorted(folder.glob("*.svg")):
         if path.stem not in names:
             stale.append(f"{ICON_DIR}/{path.name}")
