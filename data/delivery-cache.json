@@ -263,7 +263,6 @@
   "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID": {
    "art": true,
    "at": "2026-12-03T22:23:15Z",
-   "checked": true,
    "exp": "2027-01-02T22:22:36Z",
    "url": "https://github.com/JuanenRac/TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID/actions/runs/47215958868",
    "wf": "apk-build.yml"
@@ -446,7 +445,7 @@
   },
   "ARMOR-WATCH": {
    "fp": "6cbf15548230b81a",
-   "on": "2026-12-17",
+   "on": "2026-12-20",
    "r": {
     "ak": 0,
     "an": 1,
@@ -842,7 +841,7 @@
   },
   "HYDRA-UMC-TWIN": {
    "fp": "1625c4edbcf933e7",
-   "on": "2026-12-17",
+   "on": "2026-12-20",
    "r": {
     "ak": 0,
     "an": 1,
@@ -860,7 +859,7 @@
   },
   "HYDRA-UMC-WATCH": {
    "fp": "c39b76c489d55df8",
-   "on": "2026-12-17",
+   "on": "2026-12-20",
    "r": {
     "ak": 0,
     "an": 1,

@@ -434,7 +434,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 |-|-|-|
 |<img src="icons/repos/ARMOR-COMMON.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[ARMOR‑COMMON](https://github.com/JuanenRac/ARMOR-COMMON)|0.8.3.0|消息契约、验证器、一致性向量、生成的类型、OpenAPI、共享启动器。|
 |<img src="icons/repos/ARMOR-DOCS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[ARMOR‑DOCS](https://github.com/JuanenRac/ARMOR-DOCS)|0.8.3.2|规范文档和能力矩阵。|
-|<img src="icons/repos/ARMOR-UPDATER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[ARMOR‑UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER)|0.2.8|检测、安装和更新生态系统自身的仓库（通过验证实现原子化，无需 GITHUB\_TOKEN）。|
+|<img src="icons/repos/ARMOR-UPDATER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[ARMOR‑UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER)|0.2.9|检测、安装和更新生态系统自身的仓库（通过验证实现原子化，无需 GITHUB\_TOKEN）。|
 |<img src="icons/repos/ARMOR-DEVOPS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[ARMOR‑DEVOPS](https://github.com/JuanenRac/ARMOR-DEVOPS)|0.8.0.5|Compose 拓扑、测试台安装程序、备份与恢复、TLS 配置、自有 MQTT 代理、观测和语音服务以及管理代理。|
 |<img src="icons/repos/ARMOR-SIMULATOR.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[ARMOR‑SIMULATOR](https://github.com/JuanenRac/ARMOR-SIMULATOR)|0.4.2|场景和可重复故障。|
 
@@ -731,7 +731,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 | 持续集成 | 🟢 | `██████████ 100%` | 23 个仓库中有 23 个在主分支上最近一次 CI 运行为绿色。 |
 | 已发布版本 | 🔴 | `░░░░░░░░░░ 0%` | 23 个仓库中有 0 个至少发布过一个版本。 |
 | 文档 | 🟢 | `██████████ 100%` | 23 个仓库中有 23 个提供八种语言的 README。 |
-| 仿真 | 🔴 | `▍░░░░░░░░░ 4%` | 23 个仓库中有 1 个至少在仿真器中验证过。 |
+| 仿真 | 🔴 | `▉░░░░░░░░░ 9%` | 23 个仓库中有 2 个至少在仿真器中验证过。 |
 | 真实硬件 | 🔴 | `░░░░░░░░░░ 0%` | 依赖硬件的 8 个仓库中有 0 个在台架或现场验证过；其余从未在真实设备上运行。 |
 | 生产 | 🔴 | `░░░░░░░░░░ 0%` | 23 个仓库中有 0 个已成熟或已投入生产。 |
 <!-- /status:nexuswave -->
