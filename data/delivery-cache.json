@@ -17,7 +17,8 @@
   "ARMOR-NETWORK": {
    "art": true,
    "at": "2026-12-14T03:54:09Z",
-   "exp": "2026-12-21T03:53:17Z",
+   "checked": true,
+   "exp": "2027-01-13T03:53:39Z",
    "url": "https://github.com/JuanenRac/ARMOR-NETWORK/actions/runs/49208379638",
    "wf": "package-build.yml"
   },
@@ -31,7 +32,8 @@
   "ARMOR-NODE-ELECTRICAL": {
    "art": true,
    "at": "2026-12-14T04:42:06Z",
-   "exp": "2026-12-21T04:25:12Z",
+   "checked": true,
+   "exp": "2027-01-13T04:41:29Z",
    "url": "https://github.com/JuanenRac/ARMOR-NODE-ELECTRICAL/actions/runs/49211782523",
    "wf": "firmware-build.yml"
   },
@@ -45,7 +47,8 @@
   "ARMOR-NODE-RADAR": {
    "art": true,
    "at": "2026-12-14T04:55:09Z",
-   "exp": "2026-12-21T04:54:03Z",
+   "checked": true,
+   "exp": "2027-01-13T04:54:28Z",
    "url": "https://github.com/JuanenRac/ARMOR-NODE-RADAR/actions/runs/49215071831",
    "wf": "firmware-build.yml"
   },
@@ -87,7 +90,8 @@
   "ARMOR-WATCH": {
    "art": true,
    "at": "2026-12-14T10:37:57Z",
-   "exp": "2026-12-21T10:36:43Z",
+   "checked": true,
+   "exp": "2027-01-13T10:37:32Z",
    "url": "https://github.com/JuanenRac/ARMOR-WATCH/actions/runs/49266345112",
    "wf": "apk-build.yml"
   },
@@ -108,21 +112,24 @@
   "EH3D-NODE-BUNGARD-AUX": {
    "art": true,
    "at": "2026-12-13T22:25:55Z",
-   "exp": "2026-12-20T22:24:55Z",
+   "checked": true,
+   "exp": "2027-01-12T22:25:21Z",
    "url": "https://github.com/JuanenRac/EH3D-NODE-BUNGARD-AUX/actions/runs/49171942342",
    "wf": "firmware-build.yml"
   },
   "EH3D-NODE-BUNGARD-HMI": {
    "art": true,
    "at": "2026-12-14T13:38:55Z",
-   "exp": "2026-12-21T13:38:03Z",
+   "checked": true,
+   "exp": "2027-01-13T13:38:25Z",
    "url": "https://github.com/JuanenRac/EH3D-NODE-BUNGARD-HMI/actions/runs/49298464538",
    "wf": "firmware-build.yml"
   },
   "EH3D-NODE-HMI-GUI": {
    "art": true,
    "at": "2026-12-14T13:32:34Z",
-   "exp": "2026-12-21T13:31:45Z",
+   "checked": true,
+   "exp": "2027-01-13T13:31:59Z",
    "url": "https://github.com/JuanenRac/EH3D-NODE-HMI-GUI/actions/runs/49297223778",
    "wf": "firmware-build.yml"
   },
@@ -143,28 +150,32 @@
   "HYDRA-UMC-HIL-BRIDGE": {
    "art": true,
    "at": "2026-12-14T16:55:44Z",
-   "exp": "2026-12-21T16:54:56Z",
+   "checked": true,
+   "exp": "2027-01-13T16:55:14Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-HIL-BRIDGE/actions/runs/49340835969",
    "wf": "binaries-build.yml"
   },
   "HYDRA-UMC-JOB-DISPATCHER": {
    "art": true,
    "at": "2026-12-14T17:00:24Z",
-   "exp": "2026-12-21T16:59:35Z",
+   "checked": true,
+   "exp": "2027-01-13T16:59:50Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-JOB-DISPATCHER/actions/runs/49341741886",
    "wf": "binaries-build.yml"
   },
   "HYDRA-UMC-NODE-HEALING": {
    "art": true,
    "at": "2026-12-14T17:05:40Z",
-   "exp": "2026-12-21T17:04:55Z",
+   "checked": true,
+   "exp": "2027-01-13T17:05:11Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-NODE-HEALING/actions/runs/49342924448",
    "wf": "binaries-build.yml"
   },
   "HYDRA-UMC-ORCHESTRATOR": {
    "art": true,
    "at": "2026-12-14T17:10:35Z",
-   "exp": "2026-12-21T17:09:47Z",
+   "checked": true,
+   "exp": "2027-01-13T17:10:02Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-ORCHESTRATOR/actions/runs/49343882107",
    "wf": "binaries-build.yml"
   },
@@ -179,21 +190,24 @@
   "HYDRA-UMC-OS-REBUILDER": {
    "art": true,
    "at": "2026-12-14T16:52:15Z",
-   "exp": "2026-12-21T16:51:35Z",
+   "checked": true,
+   "exp": "2027-01-13T16:51:48Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-OS-REBUILDER/actions/runs/49340184818",
    "wf": "package-build.yml"
   },
   "HYDRA-UMC-PATH-PLANNER-3D": {
    "art": true,
    "at": "2026-12-14T17:14:12Z",
-   "exp": "2026-12-21T17:13:31Z",
+   "checked": true,
+   "exp": "2027-01-13T17:13:44Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-PATH-PLANNER-3D/actions/runs/49344814061",
    "wf": "binaries-build.yml"
   },
   "HYDRA-UMC-PHYSICS-REPLICA": {
    "art": true,
    "at": "2026-12-14T17:18:34Z",
-   "exp": "2026-12-21T17:17:52Z",
+   "checked": true,
+   "exp": "2027-01-13T17:18:05Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-PHYSICS-REPLICA/actions/runs/49345762643",
    "wf": "binaries-build.yml"
   },
@@ -228,7 +242,8 @@
   "HYDRA-UMC-SWARM-SYNC": {
    "art": true,
    "at": "2026-12-14T17:24:20Z",
-   "exp": "2026-12-21T17:23:20Z",
+   "checked": true,
+   "exp": "2027-01-13T17:23:40Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-SWARM-SYNC/actions/runs/49346673231",
    "wf": "binaries-build.yml"
   },
@@ -242,7 +257,8 @@
   "HYDRA-UMC-TWIN": {
    "art": true,
    "at": "2026-12-14T17:30:01Z",
-   "exp": "2026-12-21T17:29:14Z",
+   "checked": true,
+   "exp": "2027-01-13T17:29:30Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-TWIN/actions/runs/49348027866",
    "wf": "binaries-build.yml"
   },
@@ -256,7 +272,8 @@
   "HYDRA-UMC-WATCH": {
    "art": true,
    "at": "2026-12-14T15:49:32Z",
-   "exp": "2026-12-21T15:48:53Z",
+   "checked": true,
+   "exp": "2027-01-13T15:49:09Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-WATCH/actions/runs/49325878946",
    "wf": "binaries-build.yml"
   },
@@ -490,7 +507,7 @@
   },
   "EH3D-COMMON": {
    "fp": "70d68e8b6cec6273",
-   "on": "2026-12-18",
+   "on": "2026-12-21",
    "r": {
     "ak": 0,
     "an": 2,
@@ -499,7 +516,7 @@
   },
   "EH3D-DOCS": {
    "fp": "e55e9c86a5d3548c",
-   "on": "2026-12-18",
+   "on": "2026-12-21",
    "r": {
     "ak": 0,
     "an": 2,
@@ -526,7 +543,7 @@
   },
   "EH3D-HYDRA-BRIDGE": {
    "fp": "45fcf315a8d19b9c",
-   "on": "2026-12-18",
+   "on": "2026-12-21",
    "r": {
     "ak": 0,
     "an": 2,
@@ -679,7 +696,7 @@
   },
   "EH3D-PROJECT-PASSPORT": {
    "fp": "e190ff878c4ece5b",
-   "on": "2026-12-18",
+   "on": "2026-12-21",
    "r": {
     "ak": 0,
     "an": 2,
