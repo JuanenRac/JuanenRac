@@ -172,7 +172,7 @@ URTC_ITEMS = (
           "Delivered: the measured coverage of the web studio is above ninety percent of its branches and the thresholds hold it there. Nothing here talks to a real adapter or board.", status="Done"),
     _item("A tool head follows the emergency stop of the stack, with a configurable silence, behind a switch", "URTC + URTC-COMMON + URTC-FLASHER + URTC-TESTER + URTC-WEB-STUDIO", "Firmware", "Functional", "Host harness", "High",
           "The head goes to its safe state when the stop frame arrives or the master goes silent; the time of silence is set per head and can be read and written over CAN. The switch is off by default.",
-          "Measured on populated boards on one CAN bus: the stop, the silence and the way back. Today it is tested on the host only. The released Flasher and Tester read and write the silence; the firmware and web studio side of the newest options is merged and not released yet.",
+          "Measured on populated boards on one CAN bus: the stop, the silence and the way back. Today it is tested on the host only. The released firmware, Flasher, Tester and web studio read and write the silence; the switches are off by default.",
           status="Blocked", hardware="CAN bus", blocked_by="Needs populated boards on a CAN bus with a master"),
     _item("Bootloader metadata in two pages and anti-rollback that counts the patch number", "URTC", "Firmware", "Functional", "Host harness", "High",
           "The official main bootloader keeps its metadata in two alternating pages, moves a board with the earlier layout over, and refuses an older image including its patch number.",
@@ -460,7 +460,7 @@ ARMOR_ITEMS = (
           status="Done"),
     _item("Alarm notices on a watch: Wear OS and Apple Watch", "ARMOR-WATCH + ARMOR-ANDROID-CONTROL + ARMOR-IOS-CONTROL", "Apps & Panels", "Functional", "Local test", "Normal",
           "The watch shows the alarm notices the phone sends and confirms an alarm with one tap; no session or keys are kept on the watch.",
-          "A real watch receives a notice and its confirmation reaches the server. Today the Wear OS app is a pre-release tested only against stand-ins.",
+          "A real watch receives a notice and its confirmation reaches the server. Today the released Wear OS app is tested only against stand-ins and a simulator.",
           status="Blocked", hardware="Phone / panel", blocked_by="Needs a real watch with its paired phone; never run on a watch or an emulator"),
     _item("A solar touch screen for the house: ARMOR-NODE-SOLAR-HMI", "ARMOR-NODE-SOLAR-HMI + ARMOR-SERVER + ARMOR-COMMON", "Apps & Panels", "Scaffolding", "Local test", "Normal",
           "A 7-inch touch screen on an ESP32-P4 board that shows the battery stacks, their cells and the inverters as the server knows them, with writes guarded by a PIN.",
@@ -477,6 +477,7 @@ ARMOR_ITEMS = (
 )
 
 ARMOR_STATUS_UPDATES = {
+    "Alarm notices on a watch: Wear OS and Apple Watch": _status("Blocked", "Needs a real watch with its paired phone; never run on a watch or an emulator"),
     "Large battery banks: the solar node runs short of internal memory": _status("In progress"),
     "Read an inverter that speaks PI30 over RS232": _status("In progress"),
     "Every cell of every battery in the phone app and in Studio, with faults that stand out": _status("In progress"),

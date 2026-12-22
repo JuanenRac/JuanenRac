@@ -54,7 +54,7 @@ The two share the same ideas, so that neither starves the other:
   its bar how old its figures can be. It starts by itself when the allowance is low and ends when it renews.
 * **A read-only GitHub App** has its own allowance, separate from the one of the user and larger with more repositories; writes keep the token of the user.
 * **The central panel as a base line.** The monitor can read `data/sentinel.json` of this repository (a plain fetch or the raw file) and only ask the API live about what the panel
-  marks as red or running. For that to be useful the file is refreshed at least every half hour (see [DASHBOARD_UPDATES.md](DASHBOARD_UPDATES.md)) and ignored when it is more than two
+  marks as red or running. For that to be useful the dashboard has to be built recently (see [DASHBOARD_UPDATES.md](DASHBOARD_UPDATES.md)); the file is ignored when it is more than two
   hours old.
 * **A used-up allowance is one notice.** The reads stop until the renewal and the list says "allowance used up until the renewal" once, grouped, instead of one error per
   repository; nothing turns red for it.

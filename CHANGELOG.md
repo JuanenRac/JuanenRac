@@ -4,6 +4,8 @@ All notable changes to this profile repository are documented here.
 
 ## [Unreleased]
 
+- **Version index and two roadmap cards brought up to date:** `VERSION.md` shows the versions that the sources and manifests declare today, and the cards of the tool-head emergency stop and of the watch notices say what is released.
+- **The profile says how it is refreshed today:** the status row of the eight READMEs, the notices of the Sentinel and Tools tabs and the dashboard documents no longer speak of timers; the dashboard is rebuilt when its code changes or by hand. The updater sentences of every ecosystem say six ecosystems instead of four, and the test count is current.
 - **The project tables of the profile have the same width in every ecosystem:** the icon is smaller and centred on the line of the repository name, a name no longer wraps onto two lines, and the Repository, Version and Description columns are equal in every table of the eight README files.
 - **An icon in front of every repository of the project catalogues:** the eight READMEs show a small raised tile before each name, whose colour says the ecosystem and whose drawing says what the repository does. `scripts/repo_icons.py` draws them into `icons/repos` and the dashboard build runs it, so a repository new in a table gets its icon from its name; the scripts that read the catalogue accept a row with its icon.
 

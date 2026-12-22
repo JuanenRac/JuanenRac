@@ -32,8 +32,8 @@ Cada línea es una parte de este repositorio y la luz dice hasta dónde llega ho
 
 | Área | Estado | Qué significa aquí |
 |---|---|---|
-| Panel y vigilancia | 🟢 | El panel de estado, la vigilancia de CI, la matriz de salud, la comprobación de enlaces y el resumen de versiones se ejecutan de forma programada en GitHub Actions, y sus últimas ejecuciones pasan. |
-| Pruebas | 🟢 | Pasan 950 pruebas (`python -m unittest discover -s tests`): el catálogo, la vigilancia, los banners, la siembra de la hoja de ruta de los siete tableros (HYDRA-UMC, URTC, A.R.M.O.R., EH3D, SYNWAVE, NEXUSWAVE y Tools), la paridad de los README y el panel (sus pestañas, gráficos, centinela y los siete grupos al mismo nivel). |
+| Panel y vigilancia | 🟡 | GitHub Actions reconstruye el panel de estado cuando cambia su propio código o cuando alguien lanza la construcción. Ningún flujo se ejecuta por temporizador: la vigilancia de CI, la matriz de salud, la comprobación de enlaces y el resumen de versiones solo se ejecutan a mano. |
+| Pruebas | 🟢 | Pasan 965 pruebas (`python -m unittest discover -s tests`): el catálogo, la vigilancia, los banners, la siembra de la hoja de ruta de los siete tableros (HYDRA-UMC, URTC, A.R.M.O.R., EH3D, SYNWAVE, NEXUSWAVE y Tools), la paridad de los README y el panel (sus pestañas, gráficos, centinela y los siete grupos al mismo nivel). |
 | Catálogo y versiones | 🟢 | La Versión y la Descripción de cada tabla de proyectos se rellenan con scripts a partir del manifiesto de cada repositorio y de un único fichero de descripciones comprobado, y la CI falla si alguna se desvía. |
 | Barras de progreso | 🟢 | El porcentaje de cada ecosistema lo calcula `scripts/ecosystem_progress.py` con la madurez y la evidencia que cada repositorio declara en su propio manifiesto, más sus versiones publicadas, sus pruebas, su CI en verde y su documentación en ocho idiomas, y se renueva con el panel; el hito del 100% sigue siendo un ecosistema totalmente integrado funcionando en hardware real. |
 | Paridad en ocho idiomas | 🟢 | Los ocho README mantienen las mismas secciones, los mismos enlaces de GitHub y el mismo número de filas de tabla, y una prueba falla si uno se desvía. |
@@ -73,7 +73,7 @@ Un séptimo grupo, **Herramientas (Tools)**, tiene su propia sección más abajo
 
 Bienvenido al **Ecosistema HYDRA-UMC**, una plataforma de robótica industrial multicapa que abarca desde el firmware de bajo nivel en tiempo real hasta la IA cognitiva de alto nivel. Esta organización alberga muchos proyectos especializados diseñados para trabajar en perfecta sintonía para la automatización de microfábricas y la robótica de enjambres.
 
-**Actualizador:** [HYDRA-UMC-UPDATER](https://github.com/JuanenRac/HYDRA-UMC-UPDATER) detecta, instala y actualiza los repositorios de este ecosistema; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) lo hace para los cuatro.
+**Actualizador:** [HYDRA-UMC-UPDATER](https://github.com/JuanenRac/HYDRA-UMC-UPDATER) detecta, instala y actualiza los repositorios de este ecosistema; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) lo hace para los seis.
 
 ## 📈 Progreso del Ecosistema
 
@@ -316,7 +316,7 @@ Esto no es un tutorial guiado (no existe una única placa portadora "correcta" p
 
 **URTC (Universal Robot Tool Controller - Controlador Universal de Herramientas de Robot)** es un producto propio, no una carpeta de subsistema de HYDRA-UMC: firmware en tiempo real y una familia de herramientas de escritorio/web para el efector final de un robot, desarrollado, versionado y mantenido de forma independiente. Un cambiador de herramientas equipado con URTC se coordina con el controlador de celda de HYDRA-UMC a través de FDCAN, pero el comportamiento en tiempo real, el watchdog y el estado seguro de la propia herramienta son competencia exclusiva de URTC; el controlador de celda no puede omitirlos, y URTC no depende de HYDRA-UMC para ser desarrollado, flasheado o diagnosticado.
 
-**Actualizador:** [URTC-UPDATER](https://github.com/JuanenRac/URTC-UPDATER) detecta, instala y actualiza los repositorios de este ecosistema; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) lo hace para los cuatro.
+**Actualizador:** [URTC-UPDATER](https://github.com/JuanenRac/URTC-UPDATER) detecta, instala y actualiza los repositorios de este ecosistema; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) lo hace para los seis.
 
 <!-- progress:urtc -->
 `\[███████████▍░░░░░░░░] 57%` — Calculado con datos reales: la madurez y la evidencia que cada uno de sus 11 repositorios declara en su propio manifiesto, más sus versiones publicadas, sus pruebas, su CI en verde y su documentación en ocho idiomas. El hito del 100% es un ecosistema totalmente integrado operando sobre hardware real.
@@ -391,7 +391,7 @@ Cada perfil de herramienta cuenta con su propio watchdog y comportamiento ante f
 
 **A.R.M.O.R. (Autonomous Radar \& Multimodal Observation Range - Rango de Observación Multimodal y Radar Autónomo)** es un ecosistema público y separado de seguridad perimetral y domótica, sin relación con HYDRA-UMC o URTC más allá de tener el mismo autor y las mismas convenciones de ingeniería (manifiestos versionados, un contrato de mensajes compartido, interfaces en ocho idiomas). Sus nodos de campo vigilan el perímetro de una propiedad y su instalación solar y eléctrica; su servidor central y clientes permiten a un operador ver y actuar sobre lo que informan. Las notas de versión y madurez que se muestran a continuación provienen directamente del manifiesto propio de cada repositorio y de su matriz de capacidades, siguiendo la misma convención de honestidad que ya utiliza el panel de control de HYDRA-UMC.
 
-**Actualizador:** [ARMOR-UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER) detecta, instala y actualiza los repositorios de este ecosistema; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) lo hace para los cuatro.
+**Actualizador:** [ARMOR-UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER) detecta, instala y actualiza los repositorios de este ecosistema; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) lo hace para los seis.
 
 <!-- progress:armor -->
 `\[█████████████▊░░░░░░] 69%` — Calculado con datos reales: la madurez y la evidencia que cada uno de sus 21 repositorios declara en su propio manifiesto, más sus versiones publicadas, sus pruebas, su CI en verde y su documentación en ocho idiomas. El hito del 100% es un ecosistema totalmente integrado operando sobre hardware real.
@@ -482,7 +482,7 @@ A.R.M.O.R. sigue la misma regla que ya aplica el panel de control propio de HYDR
 
 **EH3D Fabrication Suite** es un ecosistema de software dedicado y multi-repositorio diseñado específicamente para la creación rápida de prototipos de placas de circuito impreso (PCB), preparación de trayectorias CAM, inspección por visión artificial, gestión de Pick \& Place (PnP) y control multi-máquina de CNC/láser. Proporciona interoperabilidad nativa con los nodos de hardware de **HYDRA-UMC** (STM32H7 + Jetson Orin NX + Hailo NPU) junto con una flota de maquinaria de taller que comprende sistemas de fresado industrial (Bungard CCD a través de pasarelas ESP32-S3 RS-232), routers CNC (JuanenCNC) y grabadoras láser de diodo (JuanenLaser).
 
-**Actualizador:** [EH3D-UPDATER](https://github.com/JuanenRac/EH3D-UPDATER) detecta, instala y actualiza los repositorios de este ecosistema; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) lo hace para los cuatro.
+**Actualizador:** [EH3D-UPDATER](https://github.com/JuanenRac/EH3D-UPDATER) detecta, instala y actualiza los repositorios de este ecosistema; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) lo hace para los seis.
 
 <!-- progress:eh3d -->
 `\[██████████░░░░░░░░░░] 50%` — Calculado con datos reales: la madurez y la evidencia que cada uno de sus 41 repositorios declara en su propio manifiesto, más sus versiones publicadas, sus pruebas, su CI en verde y su documentación en ocho idiomas. El hito del 100% es un ecosistema totalmente integrado operando sobre hardware real.

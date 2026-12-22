@@ -95,7 +95,7 @@ workflow and publishes only what is safe.
 | Delivery | unreleased entries, tags without a release, releases without notes, versions that disagree, pins behind a shared contract | Delivery card, version raised and not published, shared contract pins |
 
 The monitor also reads this panel (`data/sentinel.json` of the profile repository) as a base line that spends no allowance: it ignores the file when it is more than two hours old and
-says so. That is why the file is refreshed every half hour and why this tab warns when it is behind. A used-up allowance is reported as one notice, not one error per repository.
+says so. The file is refreshed only when the dashboard is built, and this tab says when its reading is old. A used-up allowance is reported as one notice, not one error per repository.
 
 ### Connecting an AI tool to the monitor
 

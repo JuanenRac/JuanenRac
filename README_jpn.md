@@ -32,8 +32,8 @@
 
 | 領域 | 状態 | ここでの意味 |
 |---|---|---|
-| ダッシュボードと監視 | 🟢 | 状態ダッシュボード、CI 監視、ヘルスマトリクス、リンク検査、リリース要約は GitHub Actions で定期実行され、直近の実行は成功しています。 |
-| テスト | 🟢 | 950 件のテストが通ります（`python -m unittest discover -s tests`）：カタログ、監視、バナー、7 つのボード（HYDRA-UMC、URTC、A.R.M.O.R.、EH3D、SYNWAVE、NEXUSWAVE、Tools）のロードマップの初期投入、README の整合、ダッシュボード（各タブ、グラフ、センチネル、同じ水準の 7 つのグループ）。 |
+| ダッシュボードと監視 | 🟡 | 状態ダッシュボードは、自身のコードが変わったときか、誰かがビルドを開始したときに GitHub Actions が再生成します。定期実行するワークフローはありません。CI 監視、ヘルスマトリクス、リンク検査、リリース要約は手動でのみ実行します。 |
+| テスト | 🟢 | 965 件のテストが通ります（`python -m unittest discover -s tests`）：カタログ、監視、バナー、7 つのボード（HYDRA-UMC、URTC、A.R.M.O.R.、EH3D、SYNWAVE、NEXUSWAVE、Tools）のロードマップの初期投入、README の整合、ダッシュボード（各タブ、グラフ、センチネル、同じ水準の 7 つのグループ）。 |
 | カタログとバージョン | 🟢 | 各プロジェクト表のバージョンと説明は、スクリプトが各リポジトリ自身のマニフェストと、検査される 1 つの説明ファイルから埋めます。どちらかがずれると CI が失敗します。 |
 | 進捗バー | 🟢 | 各エコシステムのパーセンテージは、各リポジトリが自分のマニフェストで宣言している成熟度と検証の根拠、公開済みのリリース、テスト、成功しているCI、8 言語のドキュメントから `scripts/ecosystem_progress.py` が算出し、ダッシュボードとともに更新されます。100% の基準は、完全に統合され実機で動作するエコシステムのままです。 |
 | 8 言語の整合 | 🟢 | 8 つの README は同じ節、同じ GitHub リンク、同じ表の行数を保ち、どれかがずれるとテストが失敗します。 |
@@ -73,7 +73,7 @@
 
 **HYDRA-UMCエコシステム**へようこそ。これは、低レベルのリアルタイムファームウェアから高レベルの認知AIに及ぶ、多層構造の産業用ロボティクスプラットフォームです。この組織には、マイクロファクトリーの自動化や群ロボット工学において完璧に連携して動作するように設計された、多くの専門プロジェクトが集まっています。
 
-**アップデーター：** [HYDRA-UMC-UPDATER](https://github.com/JuanenRac/HYDRA-UMC-UPDATER) がこのエコシステムのリポジトリを検出・インストール・更新します。[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) は4つすべてに対して同じことを行います。
+**アップデーター：** [HYDRA-UMC-UPDATER](https://github.com/JuanenRac/HYDRA-UMC-UPDATER) がこのエコシステムのリポジトリを検出・インストール・更新します。[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) は6つすべてに対して同じことを行います。
 
 ## 📈 エコシステムの進捗状況
 
@@ -189,7 +189,7 @@ v1.1エコシステムは、新しいオペレーティングシステムの作�
 
 ## 📁 HYDRA-UMC プロジェクトカタログ
 
-エコシステムが初めてですか？ `./starter-kit.sh`（Windowsの場合は `starter-kit.bat`）を実行すると、厳選された13個のコアリポジトリが1つのディレクトリ内にシリーブディレクトリとしてクローンされます。これは、ここにあるすべてのクロスリポジトリスクリプトが前提とする標準レイアウトです。第2引数にマニフェストによって動的に検出されるエコシステムを指定すると、そのエコシステム全体をクローンできます（`hydra-umc`、`urtc`、`armor`、`eh3d`、または `all`。例: `./starter-kit.sh \~/work armor`）。再実行しても安全です。すでにクローンされているものは変更されません。そこから、各エコシステムのアップグレーダー（または4つすべてを対象とする [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER)）を使用して、バージョンを確認し、他のプロジェクトをビルド/更新できます。
+エコシステムが初めてですか？ `./starter-kit.sh`（Windowsの場合は `starter-kit.bat`）を実行すると、厳選された13個のコアリポジトリが1つのディレクトリ内にシリーブディレクトリとしてクローンされます。これは、ここにあるすべてのクロスリポジトリスクリプトが前提とする標準レイアウトです。第2引数にマニフェストによって動的に検出されるエコシステムを指定すると、そのエコシステム全体をクローンできます（`hydra-umc`、`urtc`、`armor`、`eh3d`、または `all`。例: `./starter-kit.sh \~/work armor`）。再実行しても安全です。すでにクローンされているものは変更されません。そこから、各エコシステムのアップグレーダー（または6つすべてを対象とする [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER)）を使用して、バージョンを確認し、他のプロジェクトをビルド/更新できます。
 
 ### 🧱 プラットフォーム基盤と契約
 
@@ -316,7 +316,7 @@ v1.1エコシステムは、新しいオペレーティングシステムの作�
 
 \*\*URTC（Universal Robot Tool Controller）\*\*は、HYDRA-UMCのサブシステムフォルダではなく、独自の製品です。ロボットのエンドエフェクター用のリアルタイムファームウェアおよびデスクトップ/Webツールのファミリーであり、独自に開発、バージョン管理、保守が行われます。URTCを搭載したツールチェンジャーはFDCANを介してHYDRA-UMCのセルコントローラーと協調しますが、ツールのリアルタイム動作、ウォッチドッグ、安全状態はURTC独自の権限です。セルコントローラーがこれらをバイパスすることはできず、URTCは開発、フラッシュ、診断のためにHYDRA-UMCに依存しません。
 
-**アップデーター：** [URTC-UPDATER](https://github.com/JuanenRac/URTC-UPDATER) がこのエコシステムのリポジトリを検出・インストール・更新します。[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) は4つすべてに対して同じことを行います。
+**アップデーター：** [URTC-UPDATER](https://github.com/JuanenRac/URTC-UPDATER) がこのエコシステムのリポジトリを検出・インストール・更新します。[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) は6つすべてに対して同じことを行います。
 
 <!-- progress:urtc -->
 `\[███████████▍░░░░░░░░] 57%` — 実際のデータから算出しています。11 件のリポジトリがそれぞれ自分のマニフェストで宣言している成熟度と検証の根拠に加えて、公開済みのリリース、テスト、成功しているCI、8 言語のドキュメントが元です。100% は、完全に統合され実機で動作するエコシステムを指します。
@@ -391,7 +391,7 @@ v1.1エコシステムは、新しいオペレーティングシステムの作�
 
 **A.R.M.O.R. (Autonomous Radar \& Multimodal Observation Range)** は、HYDRA-UMCやURTCとは、作者が同じであることとエンジニアリングの規約（バージョン管理されたマニフェスト、共有メッセージ契約、8言語対応インターフェース）が共通している点を除き、関係のない独立した公開型の境界セキュリティおよびホームオートメーションエコシステムです。そのフィールドノードは敷地の境界とソーラー/電気設備を監視し、中央サーバーとクライアントにより、オペレーターはそれらの報告を確認して対応することができます。以下のバージョンおよび成熟度の注記は、HYDRA-UMCのダッシュボードですでに使用されているのと同じ誠実さの規約に従い、各リポジトリ独自のマニフェストと能力マトリックスから直接取得されています。
 
-**アップデーター：** [ARMOR-UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER) がこのエコシステムのリポジトリを検出・インストール・更新します。[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) は4つすべてに対して同じことを行います。
+**アップデーター：** [ARMOR-UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER) がこのエコシステムのリポジトリを検出・インストール・更新します。[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) は6つすべてに対して同じことを行います。
 
 <!-- progress:armor -->
 `\[█████████████▊░░░░░░] 69%` — 実際のデータから算出しています。21 件のリポジトリがそれぞれ自分のマニフェストで宣言している成熟度と検証の根拠に加えて、公開済みのリリース、テスト、成功しているCI、8 言語のドキュメントが元です。100% は、完全に統合され実機で動作するエコシステムを指します。
@@ -482,7 +482,7 @@ A.R.M.O.R.は、HYDRA-UMCのダッシュボードですでに適用されてい�
 
 **EH3D Fabrication Suite** は、プリント基板（PCB）の迅速な試作、CAMツールパスの準備、コンピュータビジョン検査、ピック＆プレース（PnP）管理、およびマルチマシーンCNC/レーザー制御に特化した、専用のマルチリポジトリソフトウェアエコシステムです。**HYDRA-UMC**ハードウェアノード（STM32H7 + Jetson Orin NX + Hailo NPU）とのネイティブな相互運用性を提供し、産業用フライスシステム（ESP32-S3 RS-232ゲートウェイ経由のBungard CCD）、CNCルーター（JuanenCNC）、ダイオードレーザー彫刻機（JuanenLaser）を含む工房の機械群と連携します。
 
-**アップデーター：** [EH3D-UPDATER](https://github.com/JuanenRac/EH3D-UPDATER) がこのエコシステムのリポジトリを検出・インストール・更新します。[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) は4つすべてに対して同じことを行います。
+**アップデーター：** [EH3D-UPDATER](https://github.com/JuanenRac/EH3D-UPDATER) がこのエコシステムのリポジトリを検出・インストール・更新します。[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) は6つすべてに対して同じことを行います。
 
 <!-- progress:eh3d -->
 `\[██████████░░░░░░░░░░] 50%` — 実際のデータから算出しています。41 件のリポジトリがそれぞれ自分のマニフェストで宣言している成熟度と検証の根拠に加えて、公開済みのリリース、テスト、成功しているCI、8 言語のドキュメントが元です。100% は、完全に統合され実機で動作するエコシステムを指します。

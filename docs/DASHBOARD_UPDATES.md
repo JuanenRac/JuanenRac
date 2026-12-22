@@ -6,39 +6,18 @@ repository publishes.
 
 ## Update paths
 
-1. **Immediate, event-driven refresh.** Each product repository contains
-   `.github/workflows/dashboard-dispatch.yml`. A successful push to `main`
-   sends a `repository_dispatch` event to this repository, which regenerates
-   the dashboard without waiting for a polling interval.
-2. **Scheduled recovery.** `build-dashboard.yml` also runs on a schedule. It
-   is a recovery mechanism for a missed remote event and for a repository
-   added before its notifier workflow is enabled.
-3. **Manual recovery.** `Build ecosystem status dashboard` remains available
-   from the Actions page when an operator needs an explicit refresh.
+No workflow of this repository runs on a timer, and no other repository
+starts the build any more.
 
-4. **Build finished (Builds tab).** A project may also send the event type
-   `ecosystem_build_finished` when one of its workflows ends, so the Builds tab
-   (state, results, durations and open `build-failed` / `build-stuck` issues of every
-   repository) is almost live. The event is optional: without it the tab is refreshed
-   by the schedule and the keeper described below, at least every half hour. A small gate job in `build-dashboard.yml`
-   lets the event through only when the repository named in the payload belongs to
-   this owner and is not this repository, and not when the dashboard was built less
-   than 15 minutes earlier (the schedule catches up); the run then uses the same
-   concurrency group as every other trigger, so runs never pile up. The gate is
-   read-only, uses no secret and no third-party action. The notifier of a project
-   only needs a `workflow_run` trigger next to its existing push trigger:
+1. **A change of the dashboard itself.** A push to `main` that touches the
+   generator, its settings or the workflow rebuilds and publishes the page.
+2. **By hand.** Run `Build ecosystem status dashboard` from the Actions page, or
+   `gh workflow run build-dashboard.yml -R JuanenRac/JuanenRac --ref main`.
+   The figures of the Code and Scripts tabs come from `code-stats.yml`, which is
+   also started by hand and must finish first.
+3. **A pull request** generates and checks the page without publishing it.
 
-   ```yaml
-   on:
-     workflow_run:
-       workflows: ["CI"]            # the name of the project's build workflow
-       types: [completed]
-   ```
-
-   and the same dispatch step it already has, with `event_type` set to
-   `ecosystem_build_finished` and `client_payload` holding `{"repository": "<owner>/<name>"}`.
-
-5. **Sentinel tab.** The same build also reads, with the read-only token of the
+4. **Sentinel tab.** The same build also reads, with the read-only token of the
    workflow, a small public-safe picture of the repositories: red workflows
    (the last finished run of each workflow on the default branch), releases
    ready (entries under `[Unreleased]` and the age of the last release), the
@@ -98,15 +77,12 @@ The generator never replaces what is published with a gap:
   (the format written by URTC-COMMON). Without that file, or with an unusable
   one, it says there is no data and shows no state.
 
-## How current the central panel stays
+## How current the central panel is
 
-The central panel (the Sentinel reading, which other tools can use as a base line) should never be more than half an hour old. Three things keep it so:
+The central panel (the Sentinel reading, which other tools can use as a base line) is as old as the last build of the page. Start the build (see above) to refresh it;
+`dashboard-keeper.yml` can also be started by hand and starts a build when the last one is old.
 
-* **The schedule** of `build-dashboard.yml` (two slots an hour) and the notices of the repositories are the usual triggers. GitHub drops scheduled runs when it is busy, and
-  every run waits behind the one before it (one concurrency group), so these two alone left the panel an hour or two behind more than once.
-* **The keeper**, `dashboard-keeper.yml`, looks every fifteen minutes (off the busy minutes). It writes nothing and holds no secret: when no build is running or waiting
-  and the last one ended more than twenty-five minutes ago, it starts one by dispatch. If a build is already on its way it does nothing, so builds never pile up.
-* **Time limits**: the gate has five minutes, the build thirty and the publishing job ten. A build that hangs no longer holds the group back; the next trigger starts a new one.
+* **Time limits**: the gate has five minutes, the build thirty and the publishing job ten.
 
 The page keeps the rule of no timestamp per run: an unchanged situation keeps the file as it is for up to an hour (`sentinel.stale_hours`), so a quiet panel is rewritten at
 most once an hour. The `health` block of the Sentinel file holds numbers only, rounded in steps, never a moment:
