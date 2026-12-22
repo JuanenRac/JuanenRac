@@ -15,19 +15,20 @@ want an up-to-date snapshot, or check the source directly. The live
 dashboard (https://juanenrac.github.io/JuanenRac/) always shows the
 current version of every project.
 
-Snapshot taken 2026-10-11 from each repository's own manifest and
-`firmware/firmware_manifest.json`.
+Snapshot of each repository's own manifest and, for the firmware, of the version
+headers of its sources. A version here says what the sources declare, not that
+the firmware has run on a board.
 
 ## HYDRA-UMC (firmware — Robot Controller Board G474 + Kinematic Brain H745)
 
 | Component | Version | Source |
 |---|---|---|
-| Robot Controller Board (G474) — firmware | 0.1.5 | `HYDRA-UMC/src/.../firmware_common.h` |
-| Robot Controller Board (G474) — bootloader | 0.1.4 | `HYDRA-UMC/src/.../bootloader_common.h` |
-| Kinematic Brain (H745, CM7) — firmware | 0.1.3 | `HYDRA-UMC/firmware/firmware_manifest.json` |
-| Kinematic Brain (H745, CM7) — bootloader | 0.1.3 | `HYDRA-UMC/firmware/firmware_manifest.json` |
-| Kinematic Brain (H745, CM4) — firmware | 0.1.3 | `HYDRA-UMC/firmware/firmware_manifest.json` |
-| Kinematic Brain (H745, CM4) — bootloader | 0.1.3 | `HYDRA-UMC/firmware/firmware_manifest.json` |
+| Robot Controller Board (G474) — firmware | 0.3.6 | `HYDRA-UMC/src/mcu_stm32g474/boot/bootloader_common.h` |
+| Robot Controller Board (G474) — bootloader | 0.2.1 | `HYDRA-UMC/src/mcu_stm32g474/boot/bootloader_common.h` |
+| Kinematic Brain (H745, CM7) — firmware | 0.1.8 | `HYDRA-UMC/src/mcu_stm32h757/CM7/boot/bootloader_common.h` |
+| Kinematic Brain (H745, CM7) — bootloader | 0.2.1 | `HYDRA-UMC/src/mcu_stm32h757/CM7/boot/bootloader_common.h` |
+| Kinematic Brain (H745, CM4) — firmware | 0.2.0 | `HYDRA-UMC/src/mcu_stm32h757/CM4/boot/bootloader_common.h` |
+| Kinematic Brain (H745, CM4) — bootloader | 0.2.1 | `HYDRA-UMC/src/mcu_stm32h757/CM4/boot/bootloader_common.h` |
 
 All 6 components are incremental (application and bootloader alike),
 `bump_version.py` + `build_firmware.sh`/`.bat` mechanism.
@@ -36,10 +37,10 @@ All 6 components are incremental (application and bootloader alike),
 
 | Component | Version | Source |
 |---|---|---|
-| Main board — application firmware | 0.3.3 | `URTC/src/F303-master/firmware_common.h` |
-| Main board — bootloader | 0.3.8 | `URTC/src/F303-master/boot/bootloader_common.h` |
-| Expansion slave — application firmware | 0.1.9 | `URTC/src/F303-slave/slave_common.h` |
-| Expansion slave — bootloader | 0.2.2 | `URTC/src/F303-slave/boot/slaveboot_common.h` |
+| Main board — application firmware | 0.5.7 | `URTC/src/F303-master/firmware_common.h` |
+| Main board — bootloader | 0.5.9 | `URTC/src/F303-master/boot/bootloader_common.h` |
+| Expansion slave — application firmware | 0.3.3 | `URTC/src/F303-slave/slave_common.h` |
+| Expansion slave — bootloader | 0.3.8 | `URTC/src/F303-slave/boot/slaveboot_common.h` |
 
 All 4 components are incremental. Each bootloader also keeps its own
 synced copy of the matching application's `FIRMWARE_VERSION_*`
@@ -49,65 +50,59 @@ synced copy of the matching application's `FIRMWARE_VERSION_*`
 
 | Project | Version | Source |
 |---|---|---|
-| HYDRA-UMC-STUDIO (web client, React/Vite) | 0.7.6 | `HYDRA-UMC-STUDIO/package.json` |
-| HYDRA-UMC-SERVER (backend, Node/Express) | 0.8.0.6 | `HYDRA-UMC-SERVER/package.json` |
-| URTC-WEB-STUDIO (Web Serial CAN Tester) | 0.2.4 | `URTC-WEB-STUDIO/package.json` |
-| HYDRA-UMC-ANDROID-CONTROL | 0.6.3 | `HYDRA-UMC-ANDROID-CONTROL/app/version.properties` |
-| HYDRA-UMC-IOS-CONTROL (Flutter) | 0.2.0 | `HYDRA-UMC-IOS-CONTROL/pubspec.yaml` |
-| HYDRA-UMC-DSI (Flutter) | 0.2.0 | `HYDRA-UMC-DSI/pubspec.yaml` |
-| HYDRA-UMC-SUITE (Python/PySide6) | 0.6.4 | `HYDRA-UMC-SUITE/hydra_suite/__init__.py` |
-| HYDRA-UMC-EDITOR-URDF (Python/PySide6) | 0.1.0 | `HYDRA-UMC-EDITOR-URDF/hydra_editor_urdf/__init__.py` |
-| URTC-FLASHER (Python, Qt Quick + Tk) | 0.2.4 | `URTC-FLASHER/flasher_config.py` |
-| URTC-TESTER (Python, Qt Quick + Tk) | 0.2.4 | `URTC-TESTER/tester_config.py` |
-| HYDRA-UMC-UPDATER (Python) | 0.4.6 | `HYDRA-UMC-UPDATER/src/hydra_umc_updater/__init__.py` |
-| URTC-UPDATER (Python) | 0.0.7 | `URTC-UPDATER/src/urtc_updater/__init__.py` |
+| HYDRA-UMC-STUDIO (web client, React/Vite) | 0.8.3.0 | `HYDRA-UMC-STUDIO/package.json` |
+| HYDRA-UMC-SERVER (backend, Node/Express) | 0.8.3.9 | `HYDRA-UMC-SERVER/package.json` |
+| URTC-WEB-STUDIO (Web Serial CAN Tester) | 0.5.9 | `URTC-WEB-STUDIO/package.json` |
+| HYDRA-UMC-ANDROID-CONTROL | 0.8.1.3 | `HYDRA-UMC-ANDROID-CONTROL/app/version.properties` |
+| HYDRA-UMC-IOS-CONTROL (Flutter) | 0.4.2 | `HYDRA-UMC-IOS-CONTROL/pubspec.yaml` |
+| HYDRA-UMC-DSI (Flutter) | 0.4.3 | `HYDRA-UMC-DSI/pubspec.yaml` |
+| HYDRA-UMC-SUITE (Python/PySide6) | 0.8.1.5 | `HYDRA-UMC-SUITE/hydra_suite/__init__.py` |
+| HYDRA-UMC-EDITOR-URDF (Python/PySide6) | 0.2.5 | `HYDRA-UMC-EDITOR-URDF/hydra_editor_urdf/__init__.py` |
+| URTC-FLASHER (Python, Qt Quick + Tk) | 0.6.7 | `URTC-FLASHER/flasher_config.py` |
+| URTC-TESTER (Python, Qt Quick + Tk) | 0.6.6 | `URTC-TESTER/tester_config.py` |
+| HYDRA-UMC-UPDATER (Python) | 0.6.2 | `HYDRA-UMC-UPDATER/src/hydra_umc_updater/__init__.py` |
+| URTC-UPDATER (Python) | 0.3.9 | `URTC-UPDATER/src/urtc_updater/__init__.py` |
 
-## New projects (scaffolding stage)
+## Other projects
 
-These new projects are cataloged in this same repo (`README.md`, "Project
-Catalog" section). All of them start at **1.0.0**, same incremental policy
-as the rest. As things stand, they're scaffolding only (the owner's own
-template: `.git`, README + 4 translations, community-health files, empty
-folders) — the real version "Source" (`package.json`/`Cargo.toml`/
-`go.mod`/`version.h` depending on the stack) doesn't exist yet for most of
-them; it gets created once each project reaches its turn in the internal
-work plan. This table will be updated with the real source as that
-happens.
+These projects are cataloged in this same repo (`README.md`, "Project
+Catalog" section), with the same incremental policy as the rest. Their
+maturity and evidence are declared by each repository's own manifest.
 
 | Project | Version | Decided stack | Source |
 |---|---|---|---|
-| HYDRA-UMC-TOOL-CLI | 1.0.0 | Go | *(in development)* |
-| HYDRA-UMC-DASHBOARD-AI | 1.0.0 | TypeScript/React | *(in development)* |
-| HYDRA-UMC-MQTT-BROKER | 1.0.0 | Node/TypeScript | *(in development)* |
-| HYDRA-UMC-PRODUCTION-REPORTS | 1.0.0 | Python | *(in development)* |
-| HYDRA-UMC-MTCONNECT-ADAPTER | 1.0.0 | Node/TypeScript | *(in development)* |
-| HYDRA-UMC-OPCUA-SERVER | 1.0.0 | Node/TypeScript | *(in development)* |
-| HYDRA-UMC-GATEWAY-INDUSTRIAL (parent) | 1.0.0 | Node/TypeScript | *(in development)* |
-| HYDRA-UMC-TELEMETRY-COLLECTOR | 1.0.0 | Go | *(in development)* |
-| HYDRA-UMC-NODE-HEALING | 1.0.0 | Go | *(in development)* |
-| HYDRA-UMC-JOB-DISPATCHER | 1.0.0 | Go | *(in development)* |
-| HYDRA-UMC-DATALAKE (parent) | 1.0.0 | Python | *(in development)* |
-| HYDRA-UMC-DOCS-QA | 1.0.0 | Python | *(in development)* |
-| HYDRA-UMC-VOICE-UI | 0.1.3 | Python | *(in development)* |
-| HYDRA-UMC-WATCH | 0.2.2 | Kotlin (WearOS) | *(in development)* |
-| HYDRA-UMC-SWARM-SYNC | 0.1.1 | Rust | *(in development)* |
-| HYDRA-UMC-ANOMALY-DETECTOR | 0.1.3 | Python | *(in development)* |
-| HYDRA-UMC-SEMANTIC-PLANNER | 0.1.0 | Python | *(in development)* |
-| HYDRA-UMC-PATH-PLANNER-3D | 0.0.7 | Rust | *(in development)* |
-| HYDRA-UMC-ORCHESTRATOR (parent) | 0.1.3 | Rust | *(in development)* |
-| HYDRA-UMC-COGNITIVE-NODE (parent) | 0.1.1 | Python | *(in development)* |
-| HYDRA-UMC-SYNTHETIC-DATA-GEN | 0.0.8 | Python | *(in development)* |
-| HYDRA-UMC-VISUAL-SERVOING-API | 0.1.4 | Python | *(in development)* |
-| HYDRA-UMC-SAFETY-ZONES | 0.1.1 | Python | *(in development)* |
-| HYDRA-UMC-DETECTION-HEF | 0.0.9 | Python | *(in development)* |
-| HYDRA-UMC-VISION-STREAMER | 0.1.6 | Python | *(in development)* |
-| HYDRA-UMC-VISION-NODE (parent) | 0.1.0 | Python | *(in development)* |
-| HYDRA-UMC-VLA-ENGINE | 0.1.4 | Python | *(in development)* |
-| URTC-SMART-RACK | 0.1.1 | C (STM32G4) | *(in development)* |
-| URTC-VISION-TOOL | 0.0.5 | C (STM32) + Python | *(in development)* |
-| HYDRA-UMC-PHYSICS-REPLICA | 0.0.6 | Rust | *(in development)* |
-| HYDRA-UMC-HIL-BRIDGE | 0.0.6 | Rust | *(in development)* |
-| HYDRA-UMC-TWIN (parent) | 0.0.7 | Rust (Bevy) | *(in development)* |
+| HYDRA-UMC-TOOL-CLI | 0.2.4 | Go | project manifest |
+| HYDRA-UMC-DASHBOARD-AI | 0.2.8 | TypeScript/React | project manifest |
+| HYDRA-UMC-MQTT-BROKER | 0.2.5 | Node/TypeScript | project manifest |
+| HYDRA-UMC-PRODUCTION-REPORTS | 0.2.6 | Python | project manifest |
+| HYDRA-UMC-MTCONNECT-ADAPTER | 0.2.7 | Node/TypeScript | project manifest |
+| HYDRA-UMC-OPCUA-SERVER | 0.3.2 | Node/TypeScript | project manifest |
+| HYDRA-UMC-GATEWAY-INDUSTRIAL (parent) | 0.2.4 | Node/TypeScript | project manifest |
+| HYDRA-UMC-TELEMETRY-COLLECTOR | 0.2.6 | Go | project manifest |
+| HYDRA-UMC-NODE-HEALING | 0.2.8 | Go | project manifest |
+| HYDRA-UMC-JOB-DISPATCHER | 0.3.3 | Go | project manifest |
+| HYDRA-UMC-DATALAKE (parent) | 0.3.0 | Python | project manifest |
+| HYDRA-UMC-DOCS-QA | 0.2.4 | Python | project manifest |
+| HYDRA-UMC-VOICE-UI | 0.2.9 | Python | project manifest |
+| HYDRA-UMC-WATCH | 0.3.8 | Kotlin (WearOS) | project manifest |
+| HYDRA-UMC-SWARM-SYNC | 0.2.3 | Rust | project manifest |
+| HYDRA-UMC-ANOMALY-DETECTOR | 0.2.9 | Python | project manifest |
+| HYDRA-UMC-SEMANTIC-PLANNER | 0.2.4 | Python | project manifest |
+| HYDRA-UMC-PATH-PLANNER-3D | 0.1.7 | Rust | project manifest |
+| HYDRA-UMC-ORCHESTRATOR (parent) | 0.3.0 | Rust | project manifest |
+| HYDRA-UMC-COGNITIVE-NODE (parent) | 0.2.5 | Python | project manifest |
+| HYDRA-UMC-SYNTHETIC-DATA-GEN | 0.1.9 | Python | project manifest |
+| HYDRA-UMC-VISUAL-SERVOING-API | 0.2.9 | Python | project manifest |
+| HYDRA-UMC-SAFETY-ZONES | 0.3.0 | Python | project manifest |
+| HYDRA-UMC-DETECTION-HEF | 0.2.4 | Python | project manifest |
+| HYDRA-UMC-VISION-STREAMER | 0.2.9 | Python | project manifest |
+| HYDRA-UMC-VISION-NODE (parent) | 0.2.7 | Python | project manifest |
+| HYDRA-UMC-VLA-ENGINE | 0.2.8 | Python | project manifest |
+| URTC-SMART-RACK | 0.3.2 | C (STM32G4) | project manifest |
+| URTC-VISION-TOOL | 0.2.6 | C (STM32) + Python | project manifest |
+| HYDRA-UMC-PHYSICS-REPLICA | 0.1.7 | Rust | project manifest |
+| HYDRA-UMC-HIL-BRIDGE | 0.2.0 | Rust | project manifest |
+| HYDRA-UMC-TWIN (parent) | 0.2.2 | Rust (Bevy) | project manifest |
 
 These projects are being built one at a time, following an internal work
 order (easiest/most fun → hardest).
