@@ -30439,11 +30439,11 @@
   },
   {
    "actions": {
-    "fail": 128,
-    "min": 8704,
-    "ok": 4233,
-    "other": 45,
-    "runs": 4406
+    "fail": 135,
+    "min": 9376,
+    "ok": 4730,
+    "other": 54,
+    "runs": 4919
    },
    "areas": {
     "armor": {
@@ -30491,7 +30491,7 @@
      "docs": 100,
      "hardware": 0,
      "production": 0,
-     "releases": 0,
+     "releases": 83,
      "simulation": 9,
      "software": 0,
      "tests": 96
@@ -30501,7 +30501,7 @@
      "docs": 100,
      "hardware": 0,
      "production": 0,
-     "releases": 0,
+     "releases": 16,
      "simulation": 24,
      "software": 0,
      "tests": 80
@@ -30523,8 +30523,8 @@
     "eh3d": 50,
     "electro-hobby-3d": 50,
     "hydra-umc": 60,
-    "nexuswave": 20,
-    "synwave": 21,
+    "nexuswave": 24,
+    "synwave": 22,
     "urtc": 57
    },
    "repos": {
@@ -30542,7 +30542,7 @@
     ],
     "ARMOR-DOCS": [
      2,
-     "0.8.3.2"
+     "0.8.3.3"
     ],
     "ARMOR-HARDWARE": [
      1,
@@ -30634,7 +30634,7 @@
     ],
     "EH3D-COMPONENT-INTELLIGENCE": [
      0,
-     "0.0.8"
+     "0.0.9"
     ],
     "EH3D-CORE-LIBS": [
      1,
@@ -30642,15 +30642,15 @@
     ],
     "EH3D-DESIGN-EXPLORER": [
      0,
-     "0.0.8"
+     "0.0.9"
     ],
     "EH3D-DESIGN-HISTORY": [
      0,
-     "0.0.8"
+     "0.0.9"
     ],
     "EH3D-DESIGN-VERIFIER": [
      0,
-     "0.0.8"
+     "0.0.9"
     ],
     "EH3D-DOCS": [
      1,
@@ -30690,7 +30690,7 @@
     ],
     "EH3D-NODE-BUNGARD-AUX": [
      0,
-     "0.1.4"
+     "0.1.5"
     ],
     "EH3D-NODE-BUNGARD-HMI": [
      0,
@@ -30734,7 +30734,7 @@
     ],
     "EH3D-PROJECT-PASSPORT": [
      0,
-     "0.0.9"
+     "0.1.0"
     ],
     "EH3D-ROUTEPRO": [
      1,
@@ -30758,7 +30758,7 @@
     ],
     "EH3D-THERMAL-LAB": [
      0,
-     "0.0.7"
+     "0.0.8"
     ],
     "EH3D-TOOL-MANAGER": [
      1,
@@ -30770,7 +30770,7 @@
     ],
     "EH3D-VALIDATION-LAB": [
      0,
-     "0.0.8"
+     "0.0.9"
     ],
     "EH3D-VISION-STUDIO": [
      1,
@@ -30854,7 +30854,7 @@
     ],
     "HYDRA-UMC-DOCS": [
      1,
-     "0.1.9"
+     "0.2.0"
     ],
     "HYDRA-UMC-DOCS-QA": [
      1,
@@ -31118,7 +31118,7 @@
     ],
     "SYNWAVE-CONTROL": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-CORE": [
      0,
@@ -31126,11 +31126,11 @@
     ],
     "SYNWAVE-DOCS": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-ENCODER": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-FIRMWARE": [
      0,
@@ -31146,7 +31146,7 @@
     ],
     "SYNWAVE-HMI": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-INFRA": [
      0,
@@ -31154,11 +31154,11 @@
     ],
     "SYNWAVE-MEDIA": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-MUX": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-OS": [
      0,
@@ -31178,11 +31178,11 @@
     ],
     "SYNWAVE-RF-ANALYZER": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-SDK": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-SERVER": [
      0,
@@ -31190,11 +31190,11 @@
     ],
     "SYNWAVE-STUDIO": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-TEST": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-TOOLS": [
      0,
@@ -31202,7 +31202,7 @@
     ],
     "SYNWAVE-UPDATER": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-WATCH-ANDROID": [
      0,
@@ -31266,31 +31266,31 @@
     ]
    },
    "sentinel": {
-    "cand": 32,
+    "cand": 22,
     "gaps": 2,
-    "min": 8704,
-    "red": 2
+    "min": 9376,
+    "red": 1
    },
    "tests": {
     "ARMOR-ANDROID-CONTROL": 748,
     "ARMOR-COMMON": 819,
-    "ARMOR-DEVOPS": 786,
+    "ARMOR-DEVOPS": 798,
     "ARMOR-DOCS": 627,
-    "ARMOR-HARDWARE": 129,
+    "ARMOR-HARDWARE": 200,
     "ARMOR-IOS-CONTROL": 632,
-    "ARMOR-NETWORK": 381,
+    "ARMOR-NETWORK": 399,
     "ARMOR-NODE-ALARM": 44,
     "ARMOR-NODE-ELECTRICAL": 44,
     "ARMOR-NODE-HMI": 72,
     "ARMOR-NODE-RADAR": 39,
     "ARMOR-NODE-SOLAR": 94,
     "ARMOR-SERVER": 1685,
-    "ARMOR-SERVER-AI": 248,
-    "ARMOR-SIMULATOR": 457,
+    "ARMOR-SERVER-AI": 310,
+    "ARMOR-SIMULATOR": 525,
     "ARMOR-STUDIO": 2386,
     "ARMOR-UPDATER": 1020,
-    "ARMOR-VISION": 404,
-    "ARMOR-VOICE-AI": 338,
+    "ARMOR-VISION": 409,
+    "ARMOR-VOICE-AI": 351,
     "ARMOR-WATCH": 225,
     "EH3D-ANDROID-CONTROL": 632,
     "EH3D-AUTOLEVEL": 338,
@@ -31374,7 +31374,7 @@
     "HYDRA-UMC-SDK": 1361,
     "HYDRA-UMC-SEMANTIC-PLANNER": 581,
     "HYDRA-UMC-SERVER": 1474,
-    "HYDRA-UMC-STUDIO": 2139,
+    "HYDRA-UMC-STUDIO": 2159,
     "HYDRA-UMC-STUDIO-KIT": 153,
     "HYDRA-UMC-SUITE": 83,
     "HYDRA-UMC-SWARM-SYNC": 229,
