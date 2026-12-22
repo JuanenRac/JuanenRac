@@ -1,34 +1,28 @@
 {
- "asof": "2026-12-22T11:24:17Z",
+ "asof": "2026-12-22T15:35:50Z",
  "ci": {
-  "checked": 708,
+  "checked": 722,
   "red": [
    {
     "repo": "ARMOR-DOCS",
-    "since": "2026-12-22T09:42:11Z",
-    "streak": 2,
+    "since": "2026-12-22T15:25:44Z",
+    "streak": 3,
     "wf": "count-tests.yml"
    },
    {
-    "repo": "EH3D-DRILLPRO",
-    "since": "2026-12-22T11:06:21Z",
-    "streak": 1,
-    "wf": "release-binaries.yml"
-   },
-   {
-    "repo": "EH3D-ISOCAM",
-    "since": "2026-12-22T11:09:20Z",
+    "repo": "EH3D-AUTOLEVEL",
+    "since": "2026-12-22T13:56:06Z",
     "streak": 1,
     "wf": "release-binaries.yml"
    }
   ],
-  "red_total": 3
+  "red_total": 2
  },
  "compute": {
   "top": [
    {
-    "min24": 388,
-    "min7": 615,
+    "min24": 405,
+    "min7": 616,
     "repo": "URTC-FLASHER"
    },
    {
@@ -57,35 +51,26 @@
     "repo": "URTC-DOCS"
    }
   ],
-  "total24": 7854,
-  "total7": 27267,
+  "total24": 8704,
+  "total7": 27675,
   "warn": false
  },
  "delivery": {
   "clmis": [
-   "ARMOR-NODE-ALARM",
-   "ARMOR-NODE-RADAR",
-   "ARMOR-SERVER-AI",
-   "EH3D-DRILLPRO",
-   "EH3D-GERBERVIEWER",
-   "EH3D-ISOCAM",
-   "EH3D-ROUTEPRO",
-   "EH3D-STUDIO",
-   "EH3D-VISION-STUDIO",
-   "HYDRA-UMC-ORCHESTRATOR",
-   "HYDRA-UMC-SWARM-SYNC",
-   "HYDRA-UMC-WATCH"
+   "EH3D-AUTOLEVEL",
+   "EH3D-NODE-HMI-GUI",
+   "HYDRA-UMC-SERVER"
   ],
   "eco": {
    "armor": {
-    "clmis": 3,
+    "clmis": 0,
     "nonotes": 0,
     "read": 21,
     "repos": 21,
     "tagahead": 0
    },
    "eh3d": {
-    "clmis": 6,
+    "clmis": 2,
     "nonotes": 0,
     "read": 41,
     "repos": 41,
@@ -99,7 +84,7 @@
     "tagahead": 0
    },
    "hydra-umc": {
-    "clmis": 3,
+    "clmis": 1,
     "nonotes": 0,
     "read": 59,
     "repos": 59,
@@ -132,16 +117,16 @@
  },
  "ecosystems": {
   "armor": {
-   "cand": 4,
+   "cand": 2,
    "read": 21,
    "red": 1,
    "repos": 21,
-   "unpub": 3
+   "unpub": 0
   },
   "eh3d": {
    "cand": 0,
    "read": 41,
-   "red": 2,
+   "red": 1,
    "repos": 41,
    "unpub": 0
   },
@@ -153,21 +138,21 @@
    "unpub": 0
   },
   "hydra-umc": {
-   "cand": 9,
+   "cand": 1,
    "read": 59,
    "red": 0,
    "repos": 59,
-   "unpub": 3
+   "unpub": 1
   },
   "nexuswave": {
-   "cand": 23,
+   "cand": 4,
    "read": 23,
    "red": 0,
    "repos": 23,
    "unpub": 0
   },
   "synwave": {
-   "cand": 19,
+   "cand": 18,
    "read": 25,
    "red": 0,
    "repos": 25,
@@ -183,190 +168,190 @@
  },
  "events": [
   {
-   "at": "2026-12-22T11:24:17Z",
+   "at": "2026-12-22T15:35:50Z",
    "kind": "red_new",
+   "repo": "EH3D-AUTOLEVEL",
+   "wf": "release-binaries.yml"
+  },
+  {
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "red_ok",
    "repo": "EH3D-DRILLPRO",
    "wf": "release-binaries.yml"
   },
   {
-   "at": "2026-12-22T11:24:17Z",
-   "kind": "red_new",
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "red_ok",
    "repo": "EH3D-ISOCAM",
    "wf": "release-binaries.yml"
   },
   {
-   "at": "2026-12-22T11:24:17Z",
-   "kind": "red_ok",
-   "repo": "EH3D-COMMON",
-   "wf": "rust.yml"
-  },
-  {
-   "at": "2026-12-22T11:24:17Z",
+   "at": "2026-12-22T15:35:50Z",
    "kind": "released",
-   "repo": "ARMOR-HARDWARE",
-   "tag": "v0.3.3"
+   "repo": "ARMOR-NETWORK",
+   "tag": "v0.2.2"
   },
   {
-   "at": "2026-12-22T11:24:17Z",
+   "at": "2026-12-22T15:35:50Z",
    "kind": "released",
-   "repo": "ARMOR-NODE-ELECTRICAL",
-   "tag": "v0.6.9"
+   "repo": "ARMOR-NODE-ALARM",
+   "tag": "v0.6.8"
   },
   {
-   "at": "2026-12-22T11:24:17Z",
+   "at": "2026-12-22T15:35:50Z",
    "kind": "released",
-   "repo": "ARMOR-NODE-SOLAR",
-   "tag": "v0.8.1.7"
+   "repo": "ARMOR-NODE-HMI",
+   "tag": "v0.6.3"
   },
   {
-   "at": "2026-12-22T11:24:17Z",
+   "at": "2026-12-22T15:35:50Z",
    "kind": "released",
-   "repo": "ARMOR-NODE-SOLAR-HMI",
-   "tag": "v0.3.5"
+   "repo": "ARMOR-NODE-RADAR",
+   "tag": "v0.8.2.3"
   },
   {
-   "at": "2026-12-22T11:24:17Z",
+   "at": "2026-12-22T15:35:50Z",
    "kind": "released",
-   "repo": "ARMOR-SIMULATOR",
-   "tag": "v0.4.3"
+   "repo": "ARMOR-SERVER",
+   "tag": "v0.8.4.7"
   },
   {
-   "at": "2026-12-22T11:24:17Z",
+   "at": "2026-12-22T15:35:50Z",
    "kind": "released",
-   "repo": "ARMOR-STUDIO",
-   "tag": "v0.8.4.8"
+   "repo": "ARMOR-SERVER-AI",
+   "tag": "v0.3.9"
   },
   {
-   "at": "2026-12-22T11:24:17Z",
+   "at": "2026-12-22T15:35:50Z",
    "kind": "released",
-   "repo": "EH3D-SERVER",
-   "tag": "v0.3.6"
+   "repo": "ARMOR-VISION",
+   "tag": "v0.2.2"
   },
   {
-   "at": "2026-12-22T11:24:17Z",
+   "at": "2026-12-22T15:35:50Z",
    "kind": "released",
-   "repo": "EH3D-TOOL-MANAGER",
-   "tag": "v0.1.8"
+   "repo": "EH3D-BUNGARD-GUI",
+   "tag": "v0.4.1"
   },
   {
-   "at": "2026-12-22T11:24:17Z",
+   "at": "2026-12-22T15:35:50Z",
    "kind": "released",
-   "repo": "HYDRA-UMC-DETECTION-HEF",
-   "tag": "v0.2.5"
+   "repo": "EH3D-CAM-DEBUGGER",
+   "tag": "v0.1.5"
   },
   {
-   "at": "2026-12-22T11:24:17Z",
+   "at": "2026-12-22T15:35:50Z",
    "kind": "released",
-   "repo": "HYDRA-UMC-GATEWAY-INDUSTRIAL",
-   "tag": "v0.2.5"
+   "repo": "EH3D-DRILLPRO",
+   "tag": "v0.3.1"
   },
   {
-   "at": "2026-12-22T11:24:17Z",
+   "at": "2026-12-22T15:35:50Z",
    "kind": "released",
-   "repo": "HYDRA-UMC-MQTT-BROKER",
-   "tag": "v0.2.6"
-  },
-  {
-   "at": "2026-12-22T11:24:17Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-SDK",
-   "tag": "v0.8.0.2"
-  },
-  {
-   "at": "2026-12-22T10:18:34Z",
-   "kind": "red_new",
-   "repo": "ARMOR-DOCS",
-   "wf": "count-tests.yml"
-  },
-  {
-   "at": "2026-12-22T10:18:34Z",
-   "kind": "red_new",
-   "repo": "EH3D-COMMON",
-   "wf": "rust.yml"
-  },
-  {
-   "at": "2026-12-22T10:18:34Z",
-   "kind": "red_ok",
-   "repo": "ARMOR-NODE-SOLAR-HMI",
-   "wf": "screens.yml"
-  },
-  {
-   "at": "2026-12-22T10:18:34Z",
-   "kind": "released",
-   "repo": "ARMOR-COMMON",
-   "tag": "v0.8.3.1"
-  },
-  {
-   "at": "2026-12-22T10:18:34Z",
-   "kind": "released",
-   "repo": "ARMOR-DEVOPS",
-   "tag": "v0.8.0.6"
-  },
-  {
-   "at": "2026-12-22T10:18:34Z",
-   "kind": "released",
-   "repo": "ARMOR-UPDATER",
-   "tag": "v0.3.0"
-  },
-  {
-   "at": "2026-12-22T10:18:34Z",
-   "kind": "released",
-   "repo": "ARMOR-VOICE-AI",
-   "tag": "v0.4.3"
-  },
-  {
-   "at": "2026-12-22T10:18:34Z",
-   "kind": "released",
-   "repo": "ARMOR-WATCH",
-   "tag": "v0.0.7"
-  },
-  {
-   "at": "2026-12-22T10:18:34Z",
-   "kind": "released",
-   "repo": "EH3D-COMMON",
-   "tag": "v0.5.0"
-  },
-  {
-   "at": "2026-12-22T10:18:34Z",
-   "kind": "released",
-   "repo": "EH3D-CORE-LIBS",
-   "tag": "v0.2.0"
-  },
-  {
-   "at": "2026-12-22T10:18:34Z",
-   "kind": "released",
-   "repo": "URTC-DEVTOOLS",
-   "tag": "v0.1.2"
-  },
-  {
-   "at": "2026-12-22T10:18:34Z",
-   "kind": "released",
-   "repo": "URTC-DOCS",
-   "tag": "v0.2.4"
-  },
-  {
-   "at": "2026-12-22T10:18:34Z",
-   "kind": "released",
-   "repo": "URTC-FLASHER",
-   "tag": "v0.6.7"
-  },
-  {
-   "at": "2026-12-22T10:18:34Z",
-   "kind": "released",
-   "repo": "URTC-GATEWAY",
+   "repo": "EH3D-GERBERVIEWER",
    "tag": "v0.1.6"
   },
   {
-   "at": "2026-12-22T10:18:34Z",
+   "at": "2026-12-22T15:35:50Z",
    "kind": "released",
-   "repo": "URTC-TESTER",
-   "tag": "v0.6.6"
+   "repo": "EH3D-ISOCAM",
+   "tag": "v0.2.7"
+  },
+  {
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "released",
+   "repo": "EH3D-NODE-BUNGARD",
+   "tag": "v0.1.6"
+  },
+  {
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "released",
+   "repo": "EH3D-NODE-BUNGARD-HMI",
+   "tag": "v0.2.2"
+  },
+  {
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "released",
+   "repo": "EH3D-ROUTEPRO",
+   "tag": "v0.2.8"
+  },
+  {
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "released",
+   "repo": "EH3D-STENCILCAM",
+   "tag": "v0.2.1"
+  },
+  {
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "released",
+   "repo": "EH3D-STUDIO",
+   "tag": "v0.3.3"
+  },
+  {
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "released",
+   "repo": "EH3D-SUITE-LAUNCHER",
+   "tag": "v0.1.2"
+  },
+  {
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "released",
+   "repo": "EH3D-VISION-STUDIO",
+   "tag": "v0.2.0"
+  },
+  {
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "released",
+   "repo": "HYDRA-UMC",
+   "tag": "v0.3.7"
+  },
+  {
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "released",
+   "repo": "HYDRA-UMC-ANDROID-CONTROL",
+   "tag": "v0.8.1.4"
+  },
+  {
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "released",
+   "repo": "HYDRA-UMC-DSI",
+   "tag": "v0.4.4"
+  },
+  {
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "released",
+   "repo": "HYDRA-UMC-HIL-BRIDGE",
+   "tag": "v0.2.1"
+  },
+  {
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "released",
+   "repo": "HYDRA-UMC-JOB-DISPATCHER",
+   "tag": "v0.3.4"
+  },
+  {
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "released",
+   "repo": "HYDRA-UMC-NODE-HEALING",
+   "tag": "v0.2.9"
+  },
+  {
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "released",
+   "repo": "HYDRA-UMC-ORCHESTRATOR",
+   "tag": "v0.3.1"
+  },
+  {
+   "at": "2026-12-22T15:35:50Z",
+   "kind": "released",
+   "repo": "HYDRA-UMC-OS-REBUILDER",
+   "tag": "v0.4.2"
   }
  ],
  "health": {
-  "age_minutes": 5,
+  "age_minutes": 10,
   "build_queue_seconds": 0,
-  "gap_minutes": 70
+  "gap_minutes": 255
  },
  "hygiene": {
   "allowed_missing": [],
@@ -385,9 +370,9 @@
    "level": "bad",
    "p": {
     "bad": 0,
-    "cand": 62,
+    "cand": 32,
     "hyg": 2,
-    "red": 3
+    "red": 2
    }
   },
   {
@@ -396,10 +381,9 @@
    "p": {
     "list": [
      "ARMOR-DOCS",
-     "EH3D-DRILLPRO",
-     "EH3D-ISOCAM"
+     "EH3D-AUTOLEVEL"
     ],
-    "n": 3
+    "n": 2
    }
   },
   {
@@ -409,46 +393,38 @@
     "list": [
      "ARMOR-ANDROID-CONTROL",
      "ARMOR-DOCS",
-     "ARMOR-NETWORK",
-     "ARMOR-SERVER",
-     "HYDRA-UMC",
-     "HYDRA-UMC-ANDROID-CONTROL",
      "HYDRA-UMC-DOCS",
-     "HYDRA-UMC-DSI",
-     "HYDRA-UMC-HIL-BRIDGE",
-     "HYDRA-UMC-JOB-DISPATCHER",
-     "HYDRA-UMC-PATH-PLANNER-3D",
-     "HYDRA-UMC-SERVER",
-     "HYDRA-UMC-TWIN",
      "NEXUSWAVE-ANDROID",
-     "NEXUSWAVE-API",
-     "NEXUSWAVE-AUDIO-DSP",
-     "NEXUSWAVE-CORE",
-     "NEXUSWAVE-DOCS",
-     "NEXUSWAVE-FIRMWARE",
      "NEXUSWAVE-HARDWARE",
-     "NEXUSWAVE-HMI-LOCAL",
-     "NEXUSWAVE-MONITORING",
      "NEXUSWAVE-NETWORK",
-     "NEXUSWAVE-NODE-AUDIO-PROCESSOR",
-     "NEXUSWAVE-NODE-IP-MPX",
-     "NEXUSWAVE-NODE-MONITOR",
-     "NEXUSWAVE-NODE-RDS",
-     "NEXUSWAVE-NODE-TRANSMITTER-CONTROL",
-     "NEXUSWAVE-SDK",
-     "NEXUSWAVE-SERVER",
-     "NEXUSWAVE-STUDIO",
-     "NEXUSWAVE-TEST",
-     "NEXUSWAVE-TOOLS",
-     "NEXUSWAVE-UI",
-     "NEXUSWAVE-UPDATER",
      "NEXUSWAVE-WATCH-ANDROID",
+     "SYNWAVE-ANDROID",
      "SYNWAVE-CONTROL",
-     "SYNWAVE-CORE",
      "SYNWAVE-DOCS",
-     "SYNWAVE-ENCODER"
+     "SYNWAVE-ENCODER",
+     "SYNWAVE-FPGA",
+     "SYNWAVE-HMI",
+     "SYNWAVE-INFRA",
+     "SYNWAVE-MEDIA",
+     "SYNWAVE-MUX",
+     "SYNWAVE-OS",
+     "SYNWAVE-PA",
+     "SYNWAVE-POWER",
+     "SYNWAVE-RF",
+     "SYNWAVE-RF-ANALYZER",
+     "SYNWAVE-STUDIO",
+     "SYNWAVE-TEST",
+     "SYNWAVE-TOOLS",
+     "SYNWAVE-UPDATER",
+     "TOOLS-GITHUB-ACTIONS-MONITOR",
+     "URTC",
+     "URTC-COMMON",
+     "URTC-SMART-RACK",
+     "URTC-UPDATER",
+     "URTC-VISION-TOOL",
+     "URTC-WEB-STUDIO"
     ],
-    "n": 62
+    "n": 32
    }
   },
   {
@@ -456,14 +432,9 @@
    "level": "warn",
    "p": {
     "list": [
-     "ARMOR-NODE-ALARM",
-     "ARMOR-NODE-RADAR",
-     "ARMOR-SERVER-AI",
-     "HYDRA-UMC-ORCHESTRATOR",
-     "HYDRA-UMC-SWARM-SYNC",
-     "HYDRA-UMC-WATCH"
+     "HYDRA-UMC-SERVER"
     ],
-    "n": 6
+    "n": 1
    }
   },
   {
@@ -492,47 +463,17 @@
    {
     "entries": 27,
     "published": null,
-    "repo": "NEXUSWAVE-AUDIO-DSP",
-    "tag": ""
-   },
-   {
-    "entries": 27,
-    "published": null,
     "repo": "SYNWAVE-STUDIO",
     "tag": ""
    },
    {
-    "entries": 26,
-    "published": null,
-    "repo": "SYNWAVE-CORE",
-    "tag": ""
-   },
-   {
-    "entries": 26,
-    "published": null,
-    "repo": "SYNWAVE-SERVER",
-    "tag": ""
-   },
-   {
-    "entries": 24,
-    "published": null,
-    "repo": "SYNWAVE-SDK",
-    "tag": ""
-   },
-   {
-    "entries": 22,
-    "published": null,
-    "repo": "NEXUSWAVE-UPDATER",
-    "tag": ""
-   },
-   {
-    "entries": 22,
+    "entries": 25,
     "published": null,
     "repo": "SYNWAVE-DOCS",
     "tag": ""
    },
    {
-    "entries": 20,
+    "entries": 21,
     "published": null,
     "repo": "SYNWAVE-TEST",
     "tag": ""
@@ -540,25 +481,7 @@
    {
     "entries": 19,
     "published": null,
-    "repo": "NEXUSWAVE-TOOLS",
-    "tag": ""
-   },
-   {
-    "entries": 19,
-    "published": null,
     "repo": "SYNWAVE-MUX",
-    "tag": ""
-   },
-   {
-    "entries": 18,
-    "published": null,
-    "repo": "NEXUSWAVE-NODE-IP-MPX",
-    "tag": ""
-   },
-   {
-    "entries": 17,
-    "published": null,
-    "repo": "NEXUSWAVE-SERVER",
     "tag": ""
    },
    {
@@ -570,49 +493,13 @@
    {
     "entries": 16,
     "published": null,
-    "repo": "NEXUSWAVE-CORE",
-    "tag": ""
-   },
-   {
-    "entries": 16,
-    "published": null,
-    "repo": "NEXUSWAVE-DOCS",
-    "tag": ""
-   },
-   {
-    "entries": 16,
-    "published": null,
-    "repo": "NEXUSWAVE-MONITORING",
-    "tag": ""
-   },
-   {
-    "entries": 15,
-    "published": null,
-    "repo": "NEXUSWAVE-STUDIO",
+    "repo": "SYNWAVE-UPDATER",
     "tag": ""
    },
    {
     "entries": 15,
     "published": null,
     "repo": "SYNWAVE-RF-ANALYZER",
-    "tag": ""
-   },
-   {
-    "entries": 15,
-    "published": null,
-    "repo": "SYNWAVE-UPDATER",
-    "tag": ""
-   },
-   {
-    "entries": 14,
-    "published": null,
-    "repo": "NEXUSWAVE-SDK",
-    "tag": ""
-   },
-   {
-    "entries": 14,
-    "published": null,
-    "repo": "NEXUSWAVE-TEST",
     "tag": ""
    },
    {
@@ -624,44 +511,20 @@
    {
     "entries": 13,
     "published": null,
-    "repo": "NEXUSWAVE-HMI-LOCAL",
+    "repo": "SYNWAVE-HMI",
     "tag": ""
    },
    {
     "entries": 12,
-    "published": null,
-    "repo": "NEXUSWAVE-NODE-RDS",
-    "tag": ""
-   },
-   {
-    "entries": 12,
-    "published": null,
-    "repo": "NEXUSWAVE-NODE-TRANSMITTER-CONTROL",
-    "tag": ""
-   },
-   {
-    "entries": 11,
-    "published": null,
-    "repo": "NEXUSWAVE-API",
-    "tag": ""
-   },
-   {
-    "entries": 11,
-    "published": null,
-    "repo": "NEXUSWAVE-UI",
-    "tag": ""
-   },
-   {
-    "entries": 11,
     "published": null,
     "repo": "SYNWAVE-CONTROL",
     "tag": ""
    },
    {
     "entries": 11,
-    "published": null,
-    "repo": "SYNWAVE-HMI",
-    "tag": ""
+    "published": "2026-12-18T23:25:40Z",
+    "repo": "ARMOR-DOCS",
+    "tag": "v0.8.3.2"
    },
    {
     "entries": 11,
@@ -674,30 +537,6 @@
     "published": "2026-12-17T21:29:25Z",
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR",
     "tag": "v2.2.4"
-   },
-   {
-    "entries": 10,
-    "published": "2026-12-18T23:25:40Z",
-    "repo": "ARMOR-DOCS",
-    "tag": "v0.8.3.2"
-   },
-   {
-    "entries": 10,
-    "published": null,
-    "repo": "NEXUSWAVE-FIRMWARE",
-    "tag": ""
-   },
-   {
-    "entries": 10,
-    "published": null,
-    "repo": "NEXUSWAVE-NODE-AUDIO-PROCESSOR",
-    "tag": ""
-   },
-   {
-    "entries": 10,
-    "published": null,
-    "repo": "NEXUSWAVE-NODE-MONITOR",
-    "tag": ""
    },
    {
     "entries": 9,
@@ -719,6 +558,12 @@
    },
    {
     "entries": 8,
+    "published": null,
+    "repo": "SYNWAVE-PA",
+    "tag": ""
+   },
+   {
+    "entries": 8,
     "published": "2026-12-19T16:01:47Z",
     "repo": "URTC",
     "tag": "v0.5.7"
@@ -728,19 +573,97 @@
     "published": "2026-12-19T14:12:45Z",
     "repo": "URTC-VISION-TOOL",
     "tag": "v0.2.6"
+   },
+   {
+    "entries": 7,
+    "published": null,
+    "repo": "NEXUSWAVE-ANDROID",
+    "tag": ""
+   },
+   {
+    "entries": 7,
+    "published": null,
+    "repo": "NEXUSWAVE-WATCH-ANDROID",
+    "tag": ""
+   },
+   {
+    "entries": 7,
+    "published": null,
+    "repo": "SYNWAVE-ANDROID",
+    "tag": ""
+   },
+   {
+    "entries": 7,
+    "published": null,
+    "repo": "SYNWAVE-POWER",
+    "tag": ""
+   },
+   {
+    "entries": 7,
+    "published": null,
+    "repo": "SYNWAVE-RF",
+    "tag": ""
+   },
+   {
+    "entries": 7,
+    "published": "2026-12-19T08:53:56Z",
+    "repo": "URTC-WEB-STUDIO",
+    "tag": "v0.5.9"
+   },
+   {
+    "entries": 6,
+    "published": null,
+    "repo": "SYNWAVE-INFRA",
+    "tag": ""
+   },
+   {
+    "entries": 6,
+    "published": null,
+    "repo": "SYNWAVE-TOOLS",
+    "tag": ""
+   },
+   {
+    "entries": 5,
+    "published": "2026-12-19T14:57:56Z",
+    "repo": "ARMOR-ANDROID-CONTROL",
+    "tag": "v0.8.1.9"
+   },
+   {
+    "entries": 5,
+    "published": null,
+    "repo": "NEXUSWAVE-HARDWARE",
+    "tag": ""
+   },
+   {
+    "entries": 5,
+    "published": null,
+    "repo": "SYNWAVE-FPGA",
+    "tag": ""
+   },
+   {
+    "entries": 5,
+    "published": null,
+    "repo": "SYNWAVE-OS",
+    "tag": ""
+   },
+   {
+    "entries": 5,
+    "published": "2026-12-19T14:13:47Z",
+    "repo": "URTC-SMART-RACK",
+    "tag": "v0.3.2"
    }
   ],
   "days": 2.0,
   "min_entries": 5,
-  "total": 62
+  "total": 32
  },
  "repos": 184,
  "schema": 1,
  "signatures": {
   "invalid": 0,
   "invalid_repos": [],
-  "none": 61,
-  "norelease": 49,
+  "none": 82,
+  "norelease": 28,
   "unverifiable": 36,
   "unverified": 0,
   "verified": 38
@@ -752,25 +675,25 @@
   "ARMOR-DOCS": "v0.8.3.2",
   "ARMOR-HARDWARE": "v0.3.3",
   "ARMOR-IOS-CONTROL": "v0.1.6",
-  "ARMOR-NETWORK": "v0.2.1",
-  "ARMOR-NODE-ALARM": "v0.6.7",
+  "ARMOR-NETWORK": "v0.2.2",
+  "ARMOR-NODE-ALARM": "v0.6.8",
   "ARMOR-NODE-ELECTRICAL": "v0.6.9",
-  "ARMOR-NODE-HMI": "v0.6.2",
-  "ARMOR-NODE-RADAR": "v0.8.2.2",
+  "ARMOR-NODE-HMI": "v0.6.3",
+  "ARMOR-NODE-RADAR": "v0.8.2.3",
   "ARMOR-NODE-SOLAR": "v0.8.1.7",
   "ARMOR-NODE-SOLAR-HMI": "v0.3.5",
-  "ARMOR-SERVER": "v0.8.4.6",
-  "ARMOR-SERVER-AI": "v0.3.8",
+  "ARMOR-SERVER": "v0.8.4.7",
+  "ARMOR-SERVER-AI": "v0.3.9",
   "ARMOR-SIMULATOR": "v0.4.3",
   "ARMOR-STUDIO": "v0.8.4.8",
   "ARMOR-UPDATER": "v0.3.0",
-  "ARMOR-VISION": "v0.2.1",
+  "ARMOR-VISION": "v0.2.2",
   "ARMOR-VOICE-AI": "v0.4.3",
   "ARMOR-WATCH": "v0.0.7",
   "EH3D-ANDROID-CONTROL": "v0.2.8",
   "EH3D-AUTOLEVEL": "v0.1.9",
-  "EH3D-BUNGARD-GUI": "v0.4.0",
-  "EH3D-CAM-DEBUGGER": "v0.1.4",
+  "EH3D-BUNGARD-GUI": "v0.4.1",
+  "EH3D-CAM-DEBUGGER": "v0.1.5",
   "EH3D-COMMON": "v0.5.0",
   "EH3D-COMPONENT-INTELLIGENCE": "v0.0.8",
   "EH3D-CORE-LIBS": "v0.2.0",
@@ -778,16 +701,16 @@
   "EH3D-DESIGN-HISTORY": "v0.0.8",
   "EH3D-DESIGN-VERIFIER": "v0.0.8",
   "EH3D-DOCS": "v0.1.9",
-  "EH3D-DRILLPRO": "v0.3.0",
-  "EH3D-GERBERVIEWER": "v0.1.5",
+  "EH3D-DRILLPRO": "v0.3.1",
+  "EH3D-GERBERVIEWER": "v0.1.6",
   "EH3D-HYDRA-BRIDGE": "v0.0.5",
   "EH3D-IOS-CONTROL": "v0.2.7",
-  "EH3D-ISOCAM": "v0.2.6",
+  "EH3D-ISOCAM": "v0.2.7",
   "EH3D-LAB-BRIDGE": "v0.0.9",
   "EH3D-MANUFACTURING-PROFILE": "v0.0.9",
-  "EH3D-NODE-BUNGARD": "v0.1.5",
+  "EH3D-NODE-BUNGARD": "v0.1.6",
   "EH3D-NODE-BUNGARD-AUX": "v0.1.4",
-  "EH3D-NODE-BUNGARD-HMI": "v0.2.1",
+  "EH3D-NODE-BUNGARD-HMI": "v0.2.2",
   "EH3D-NODE-HMI-GUI": "v0.2.0",
   "EH3D-NODE-PNP-FEEDER": "v0.0.6",
   "EH3D-NODE-PNP-HEAD": "v0.0.6",
@@ -798,19 +721,19 @@
   "EH3D-PHOENIX-PCB": "v0.3.0",
   "EH3D-PHOENIX-PNP": "v0.2.3",
   "EH3D-PROJECT-PASSPORT": "v0.0.9",
-  "EH3D-ROUTEPRO": "v0.2.7",
+  "EH3D-ROUTEPRO": "v0.2.8",
   "EH3D-SERVER": "v0.3.6",
-  "EH3D-STENCILCAM": "v0.2.0",
-  "EH3D-STUDIO": "v0.3.2",
-  "EH3D-SUITE-LAUNCHER": "v0.1.1",
+  "EH3D-STENCILCAM": "v0.2.1",
+  "EH3D-STUDIO": "v0.3.3",
+  "EH3D-SUITE-LAUNCHER": "v0.1.2",
   "EH3D-THERMAL-LAB": "v0.0.7",
   "EH3D-TOOL-MANAGER": "v0.1.8",
   "EH3D-UPDATER": "v0.1.3",
   "EH3D-VALIDATION-LAB": "v0.0.8",
-  "EH3D-VISION-STUDIO": "v0.1.9",
+  "EH3D-VISION-STUDIO": "v0.2.0",
   "ELECTRO-HOBBY-3D-UPDATER": "v0.2.0",
-  "HYDRA-UMC": "v0.3.6",
-  "HYDRA-UMC-ANDROID-CONTROL": "v0.8.1.3",
+  "HYDRA-UMC": "v0.3.7",
+  "HYDRA-UMC-ANDROID-CONTROL": "v0.8.1.4",
   "HYDRA-UMC-ANOMALY-DETECTOR": "v0.2.9",
   "HYDRA-UMC-BRIDGE-AMR": "v0.2.5",
   "HYDRA-UMC-BRIDGE-CNC": "v0.3.2",
@@ -829,25 +752,25 @@
   "HYDRA-UMC-DEVELOPER-NODE": "v0.0.8",
   "HYDRA-UMC-DOCS": "v0.1.9",
   "HYDRA-UMC-DOCS-QA": "v0.2.4",
-  "HYDRA-UMC-DSI": "v0.4.3",
+  "HYDRA-UMC-DSI": "v0.4.4",
   "HYDRA-UMC-EDITOR-STL": "v0.2.5",
   "HYDRA-UMC-EDITOR-URDF": "v0.2.5",
   "HYDRA-UMC-GATEWAY-INDUSTRIAL": "v0.2.5",
-  "HYDRA-UMC-HIL-BRIDGE": "v0.2.0",
+  "HYDRA-UMC-HIL-BRIDGE": "v0.2.1",
   "HYDRA-UMC-IOS-CONTROL": "v0.4.2",
-  "HYDRA-UMC-JOB-DISPATCHER": "v0.3.3",
+  "HYDRA-UMC-JOB-DISPATCHER": "v0.3.4",
   "HYDRA-UMC-LOCAL-TECHNICIAN": "v0.2.6",
   "HYDRA-UMC-MESHES": "v0.1.4",
   "HYDRA-UMC-MQTT-BROKER": "v0.2.6",
   "HYDRA-UMC-MTCONNECT-ADAPTER": "v0.2.7",
-  "HYDRA-UMC-NODE-HEALING": "v0.2.8",
+  "HYDRA-UMC-NODE-HEALING": "v0.2.9",
   "HYDRA-UMC-OPCUA-SERVER": "v0.3.2",
   "HYDRA-UMC-OPS-AGENT": "v0.2.7",
-  "HYDRA-UMC-ORCHESTRATOR": "v0.3.0",
+  "HYDRA-UMC-ORCHESTRATOR": "v0.3.1",
   "HYDRA-UMC-OS": "v0.7.1",
-  "HYDRA-UMC-OS-REBUILDER": "v0.4.1",
-  "HYDRA-UMC-PATH-PLANNER-3D": "v0.1.7",
-  "HYDRA-UMC-PHYSICS-REPLICA": "v0.1.7",
+  "HYDRA-UMC-OS-REBUILDER": "v0.4.2",
+  "HYDRA-UMC-PATH-PLANNER-3D": "v0.1.8",
+  "HYDRA-UMC-PHYSICS-REPLICA": "v0.1.8",
   "HYDRA-UMC-PRODUCTION-REPORTS": "v0.2.6",
   "HYDRA-UMC-SAFETY-ZONES": "v0.3.0",
   "HYDRA-UMC-SDK": "v0.8.0.2",
@@ -856,18 +779,39 @@
   "HYDRA-UMC-STUDIO": "v0.8.3.0",
   "HYDRA-UMC-STUDIO-KIT": "v0.0.7",
   "HYDRA-UMC-SUITE": "v0.8.1.5",
-  "HYDRA-UMC-SWARM-SYNC": "v0.2.3",
+  "HYDRA-UMC-SWARM-SYNC": "v0.2.4",
   "HYDRA-UMC-SYNTHETIC-DATA-GEN": "v0.1.9",
   "HYDRA-UMC-TELEMETRY-COLLECTOR": "v0.2.6",
   "HYDRA-UMC-TOOL-CLI": "v0.2.4",
-  "HYDRA-UMC-TWIN": "v0.2.2",
+  "HYDRA-UMC-TWIN": "v0.2.3",
   "HYDRA-UMC-UPDATER": "v0.6.2",
   "HYDRA-UMC-VISION-NODE": "v0.2.7",
   "HYDRA-UMC-VISION-STREAMER": "v0.2.9",
   "HYDRA-UMC-VISUAL-SERVOING-API": "v0.2.9",
   "HYDRA-UMC-VLA-ENGINE": "v0.2.8",
   "HYDRA-UMC-VOICE-UI": "v0.2.9",
-  "HYDRA-UMC-WATCH": "v0.3.8",
+  "HYDRA-UMC-WATCH": "v0.3.9",
+  "NEXUSWAVE-API": "v0.0.2",
+  "NEXUSWAVE-AUDIO-DSP": "v0.0.2",
+  "NEXUSWAVE-CORE": "v0.0.2",
+  "NEXUSWAVE-DOCS": "v0.0.2",
+  "NEXUSWAVE-FIRMWARE": "v0.0.2",
+  "NEXUSWAVE-HMI-LOCAL": "v0.0.2",
+  "NEXUSWAVE-MONITORING": "v0.0.2",
+  "NEXUSWAVE-NODE-AUDIO-PROCESSOR": "v0.0.2",
+  "NEXUSWAVE-NODE-IP-MPX": "v0.0.2",
+  "NEXUSWAVE-NODE-MONITOR": "v0.0.2",
+  "NEXUSWAVE-NODE-RDS": "v0.0.2",
+  "NEXUSWAVE-NODE-TRANSMITTER-CONTROL": "v0.0.2",
+  "NEXUSWAVE-SDK": "v0.0.2",
+  "NEXUSWAVE-SERVER": "v0.0.2",
+  "NEXUSWAVE-STUDIO": "v0.0.2",
+  "NEXUSWAVE-TEST": "v0.0.2",
+  "NEXUSWAVE-TOOLS": "v0.0.2",
+  "NEXUSWAVE-UI": "v0.0.2",
+  "NEXUSWAVE-UPDATER": "v0.0.2",
+  "SYNWAVE-CORE": "v0.0.2",
+  "SYNWAVE-SERVER": "v0.0.2",
   "TOOLS-GITHUB-ACTIONS-MONITOR": "v2.2.4",
   "TOOLS-GITHUB-ACTIONS-MONITOR-WATCH": "v0.0.2",
   "URTC": "v0.5.7",
@@ -913,7 +857,7 @@
    7,
    39,
    46,
-   62
+   32
   ],
   "dates": [
    "2026-11-14",
@@ -1009,7 +953,7 @@
    11706,
    2540,
    125,
-   7854
+   8704
   ],
   "red": [
    0,
@@ -1041,42 +985,17 @@
    1,
    1,
    1,
-   3
+   2
   ]
  },
  "unpublished": {
   "rows": [
    {
-    "repo": "ARMOR-NODE-ALARM",
-    "tag": "v0.6.7",
-    "version": "0.6.8"
-   },
-   {
-    "repo": "ARMOR-NODE-RADAR",
-    "tag": "v0.8.2.2",
-    "version": "0.8.2.3"
-   },
-   {
-    "repo": "ARMOR-SERVER-AI",
-    "tag": "v0.3.8",
-    "version": "0.3.9"
-   },
-   {
-    "repo": "HYDRA-UMC-ORCHESTRATOR",
-    "tag": "v0.3.0",
-    "version": "0.3.1"
-   },
-   {
-    "repo": "HYDRA-UMC-SWARM-SYNC",
-    "tag": "v0.2.3",
-    "version": "0.2.4"
-   },
-   {
-    "repo": "HYDRA-UMC-WATCH",
-    "tag": "v0.3.8",
-    "version": "0.3.9"
+    "repo": "HYDRA-UMC-SERVER",
+    "tag": "v0.8.3.9",
+    "version": "0.8.4.0"
    }
   ],
-  "total": 6
+  "total": 1
  }
 }

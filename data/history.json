@@ -30439,11 +30439,11 @@
   },
   {
    "actions": {
-    "fail": 121,
-    "min": 7854,
-    "ok": 3691,
-    "other": 53,
-    "runs": 3865
+    "fail": 128,
+    "min": 8704,
+    "ok": 4233,
+    "other": 45,
+    "runs": 4406
    },
    "areas": {
     "armor": {
@@ -30457,7 +30457,7 @@
      "tests": 100
     },
     "eh3d": {
-     "ci": 100,
+     "ci": 98,
      "docs": 100,
      "hardware": 0,
      "production": 0,
@@ -30554,7 +30554,7 @@
     ],
     "ARMOR-NETWORK": [
      2,
-     "0.2.1"
+     "0.2.2"
     ],
     "ARMOR-NODE-ALARM": [
      1,
@@ -30566,7 +30566,7 @@
     ],
     "ARMOR-NODE-HMI": [
      1,
-     "0.6.2"
+     "0.6.3"
     ],
     "ARMOR-NODE-RADAR": [
      2,
@@ -30582,7 +30582,7 @@
     ],
     "ARMOR-SERVER": [
      2,
-     "0.8.4.6"
+     "0.8.4.7"
     ],
     "ARMOR-SERVER-AI": [
      2,
@@ -30602,7 +30602,7 @@
     ],
     "ARMOR-VISION": [
      1,
-     "0.2.1"
+     "0.2.2"
     ],
     "ARMOR-VOICE-AI": [
      2,
@@ -30618,15 +30618,15 @@
     ],
     "EH3D-AUTOLEVEL": [
      1,
-     "0.1.9"
+     "0.2.0"
     ],
     "EH3D-BUNGARD-GUI": [
      1,
-     "0.4.0"
+     "0.4.1"
     ],
     "EH3D-CAM-DEBUGGER": [
      1,
-     "0.1.4"
+     "0.1.5"
     ],
     "EH3D-COMMON": [
      1,
@@ -30686,7 +30686,7 @@
     ],
     "EH3D-NODE-BUNGARD": [
      1,
-     "0.1.5"
+     "0.1.6"
     ],
     "EH3D-NODE-BUNGARD-AUX": [
      0,
@@ -30694,11 +30694,11 @@
     ],
     "EH3D-NODE-BUNGARD-HMI": [
      0,
-     "0.2.1"
+     "0.2.2"
     ],
     "EH3D-NODE-HMI-GUI": [
      0,
-     "0.2.0"
+     "0.2.1"
     ],
     "EH3D-NODE-PNP-FEEDER": [
      0,
@@ -30746,7 +30746,7 @@
     ],
     "EH3D-STENCILCAM": [
      1,
-     "0.2.0"
+     "0.2.1"
     ],
     "EH3D-STUDIO": [
      1,
@@ -30754,7 +30754,7 @@
     ],
     "EH3D-SUITE-LAUNCHER": [
      1,
-     "0.1.1"
+     "0.1.2"
     ],
     "EH3D-THERMAL-LAB": [
      0,
@@ -30782,11 +30782,11 @@
     ],
     "HYDRA-UMC": [
      0,
-     "0.3.6"
+     "0.3.7"
     ],
     "HYDRA-UMC-ANDROID-CONTROL": [
      1,
-     "0.8.1.3"
+     "0.8.1.4"
     ],
     "HYDRA-UMC-ANOMALY-DETECTOR": [
      1,
@@ -30862,7 +30862,7 @@
     ],
     "HYDRA-UMC-DSI": [
      1,
-     "0.4.3"
+     "0.4.4"
     ],
     "HYDRA-UMC-EDITOR-STL": [
      1,
@@ -30878,7 +30878,7 @@
     ],
     "HYDRA-UMC-HIL-BRIDGE": [
      1,
-     "0.2.0"
+     "0.2.1"
     ],
     "HYDRA-UMC-IOS-CONTROL": [
      1,
@@ -30886,7 +30886,7 @@
     ],
     "HYDRA-UMC-JOB-DISPATCHER": [
      1,
-     "0.3.3"
+     "0.3.4"
     ],
     "HYDRA-UMC-LOCAL-TECHNICIAN": [
      1,
@@ -30906,7 +30906,7 @@
     ],
     "HYDRA-UMC-NODE-HEALING": [
      1,
-     "0.2.8"
+     "0.2.9"
     ],
     "HYDRA-UMC-OPCUA-SERVER": [
      1,
@@ -30926,15 +30926,15 @@
     ],
     "HYDRA-UMC-OS-REBUILDER": [
      1,
-     "0.4.1"
+     "0.4.2"
     ],
     "HYDRA-UMC-PATH-PLANNER-3D": [
      1,
-     "0.1.7"
+     "0.1.8"
     ],
     "HYDRA-UMC-PHYSICS-REPLICA": [
      1,
-     "0.1.7"
+     "0.1.8"
     ],
     "HYDRA-UMC-PRODUCTION-REPORTS": [
      1,
@@ -30954,7 +30954,7 @@
     ],
     "HYDRA-UMC-SERVER": [
      1,
-     "0.8.3.9"
+     "0.8.4.0"
     ],
     "HYDRA-UMC-STUDIO": [
      1,
@@ -30986,7 +30986,7 @@
     ],
     "HYDRA-UMC-TWIN": [
      1,
-     "0.2.2"
+     "0.2.3"
     ],
     "HYDRA-UMC-UPDATER": [
      2,
@@ -31022,23 +31022,23 @@
     ],
     "NEXUSWAVE-API": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-AUDIO-DSP": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-CORE": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-DOCS": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-FIRMWARE": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-HARDWARE": [
      0,
@@ -31046,11 +31046,11 @@
     ],
     "NEXUSWAVE-HMI-LOCAL": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-MONITORING": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-NETWORK": [
      0,
@@ -31058,51 +31058,51 @@
     ],
     "NEXUSWAVE-NODE-AUDIO-PROCESSOR": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-NODE-IP-MPX": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-NODE-MONITOR": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-NODE-RDS": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-NODE-TRANSMITTER-CONTROL": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-SDK": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-SERVER": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-STUDIO": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-TEST": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-TOOLS": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-UI": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-UPDATER": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-WATCH-ANDROID": [
      0,
@@ -31122,7 +31122,7 @@
     ],
     "SYNWAVE-CORE": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-DOCS": [
      0,
@@ -31186,7 +31186,7 @@
     ],
     "SYNWAVE-SERVER": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-STUDIO": [
      0,
@@ -31266,16 +31266,16 @@
     ]
    },
    "sentinel": {
-    "cand": 62,
+    "cand": 32,
     "gaps": 2,
-    "min": 7854,
-    "red": 3
+    "min": 8704,
+    "red": 2
    },
    "tests": {
     "ARMOR-ANDROID-CONTROL": 748,
     "ARMOR-COMMON": 819,
     "ARMOR-DEVOPS": 786,
-    "ARMOR-DOCS": 576,
+    "ARMOR-DOCS": 627,
     "ARMOR-HARDWARE": 129,
     "ARMOR-IOS-CONTROL": 632,
     "ARMOR-NETWORK": 381,
