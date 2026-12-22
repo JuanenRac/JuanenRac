@@ -30439,15 +30439,15 @@
   },
   {
    "actions": {
-    "fail": 112,
-    "min": 6672,
-    "ok": 3291,
-    "other": 45,
-    "runs": 3448
+    "fail": 121,
+    "min": 7854,
+    "ok": 3691,
+    "other": 53,
+    "runs": 3865
    },
    "areas": {
     "armor": {
-     "ci": 100,
+     "ci": 95,
      "docs": 100,
      "hardware": 35,
      "production": 57,
@@ -30502,7 +30502,7 @@
      "hardware": 0,
      "production": 0,
      "releases": 0,
-     "simulation": 0,
+     "simulation": 24,
      "software": 0,
      "tests": 80
     },
@@ -30524,7 +30524,7 @@
     "electro-hobby-3d": 50,
     "hydra-umc": 60,
     "nexuswave": 20,
-    "synwave": 19,
+    "synwave": 21,
     "urtc": 57
    },
    "repos": {
@@ -30546,7 +30546,7 @@
     ],
     "ARMOR-HARDWARE": [
      1,
-     "0.3.2"
+     "0.3.3"
     ],
     "ARMOR-IOS-CONTROL": [
      0,
@@ -30558,7 +30558,7 @@
     ],
     "ARMOR-NODE-ALARM": [
      1,
-     "0.6.7"
+     "0.6.8"
     ],
     "ARMOR-NODE-ELECTRICAL": [
      1,
@@ -30570,7 +30570,7 @@
     ],
     "ARMOR-NODE-RADAR": [
      2,
-     "0.8.2.2"
+     "0.8.2.3"
     ],
     "ARMOR-NODE-SOLAR": [
      1,
@@ -30586,11 +30586,11 @@
     ],
     "ARMOR-SERVER-AI": [
      2,
-     "0.3.8"
+     "0.3.9"
     ],
     "ARMOR-SIMULATOR": [
      2,
-     "0.4.2"
+     "0.4.3"
     ],
     "ARMOR-STUDIO": [
      2,
@@ -30662,7 +30662,7 @@
     ],
     "EH3D-GERBERVIEWER": [
      1,
-     "0.1.5"
+     "0.1.6"
     ],
     "EH3D-HYDRA-BRIDGE": [
      0,
@@ -30738,11 +30738,11 @@
     ],
     "EH3D-ROUTEPRO": [
      1,
-     "0.2.7"
+     "0.2.8"
     ],
     "EH3D-SERVER": [
      1,
-     "0.3.5"
+     "0.3.6"
     ],
     "EH3D-STENCILCAM": [
      1,
@@ -30750,7 +30750,7 @@
     ],
     "EH3D-STUDIO": [
      1,
-     "0.3.2"
+     "0.3.3"
     ],
     "EH3D-SUITE-LAUNCHER": [
      1,
@@ -30774,7 +30774,7 @@
     ],
     "EH3D-VISION-STUDIO": [
      1,
-     "0.1.9"
+     "0.2.0"
     ],
     "ELECTRO-HOBBY-3D-UPDATER": [
      1,
@@ -30842,7 +30842,7 @@
     ],
     "HYDRA-UMC-DETECTION-HEF": [
      1,
-     "0.2.4"
+     "0.2.5"
     ],
     "HYDRA-UMC-DEV-SERVER": [
      1,
@@ -30874,7 +30874,7 @@
     ],
     "HYDRA-UMC-GATEWAY-INDUSTRIAL": [
      1,
-     "0.2.4"
+     "0.2.5"
     ],
     "HYDRA-UMC-HIL-BRIDGE": [
      1,
@@ -30898,7 +30898,7 @@
     ],
     "HYDRA-UMC-MQTT-BROKER": [
      1,
-     "0.2.5"
+     "0.2.6"
     ],
     "HYDRA-UMC-MTCONNECT-ADAPTER": [
      1,
@@ -30918,7 +30918,7 @@
     ],
     "HYDRA-UMC-ORCHESTRATOR": [
      1,
-     "0.3.0"
+     "0.3.1"
     ],
     "HYDRA-UMC-OS": [
      1,
@@ -30946,7 +30946,7 @@
     ],
     "HYDRA-UMC-SDK": [
      2,
-     "0.8.0.1"
+     "0.8.0.2"
     ],
     "HYDRA-UMC-SEMANTIC-PLANNER": [
      1,
@@ -30970,7 +30970,7 @@
     ],
     "HYDRA-UMC-SWARM-SYNC": [
      1,
-     "0.2.3"
+     "0.2.4"
     ],
     "HYDRA-UMC-SYNTHETIC-DATA-GEN": [
      2,
@@ -31014,7 +31014,7 @@
     ],
     "HYDRA-UMC-WATCH": [
      1,
-     "0.3.8"
+     "0.3.9"
     ],
     "NEXUSWAVE-ANDROID": [
      0,
@@ -31266,10 +31266,10 @@
     ]
    },
    "sentinel": {
-    "cand": 71,
+    "cand": 62,
     "gaps": 2,
-    "min": 6672,
-    "red": 2
+    "min": 7854,
+    "red": 3
    },
    "tests": {
     "ARMOR-ANDROID-CONTROL": 748,
@@ -31322,7 +31322,7 @@
     "EH3D-ROUTEPRO": 214,
     "EH3D-SERVER": 1525,
     "EH3D-STENCILCAM": 371,
-    "EH3D-STUDIO": 908,
+    "EH3D-STUDIO": 925,
     "EH3D-SUITE-LAUNCHER": 242,
     "EH3D-THERMAL-LAB": 170,
     "EH3D-TOOL-MANAGER": 316,

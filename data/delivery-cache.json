@@ -10,7 +10,6 @@
   "ARMOR-DEVOPS": {
    "art": true,
    "at": "2026-12-22T09:48:25Z",
-   "checked": true,
    "exp": "2026-12-29T09:47:20Z",
    "url": "https://github.com/JuanenRac/ARMOR-DEVOPS/actions/runs/51025806711",
    "wf": "package-build.yml"
@@ -24,16 +23,18 @@
   },
   "ARMOR-NODE-ALARM": {
    "art": true,
-   "at": "2026-12-19T15:42:41Z",
-   "exp": "2026-12-26T15:41:18Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-ALARM/actions/runs/50505937889",
+   "at": "2026-12-22T11:25:29Z",
+   "checked": true,
+   "exp": "2026-12-29T11:20:37Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-ALARM/actions/runs/51042952606",
    "wf": "firmware-build.yml"
   },
   "ARMOR-NODE-ELECTRICAL": {
    "art": true,
-   "at": "2026-12-14T04:42:06Z",
-   "exp": "2027-01-13T04:41:29Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-ELECTRICAL/actions/runs/49211782523",
+   "at": "2026-12-22T10:24:53Z",
+   "checked": true,
+   "exp": "2026-12-29T10:23:09Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-ELECTRICAL/actions/runs/51032442781",
    "wf": "firmware-build.yml"
   },
   "ARMOR-NODE-HMI": {
@@ -52,9 +53,10 @@
   },
   "ARMOR-NODE-SOLAR": {
    "art": true,
-   "at": "2026-12-18T22:43:28Z",
-   "exp": "2026-12-25T22:17:38Z",
-   "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/50399205822",
+   "at": "2026-12-22T10:26:16Z",
+   "checked": true,
+   "exp": "2026-12-29T10:23:09Z",
+   "url": "https://github.com/JuanenRac/ARMOR-NODE-SOLAR/actions/runs/51032403892",
    "wf": "firmware-build.yml"
   },
   "ARMOR-SERVER": {
@@ -66,22 +68,23 @@
   },
   "ARMOR-SERVER-AI": {
    "art": true,
-   "at": "2026-12-17T21:23:12Z",
-   "exp": "2026-12-24T21:22:26Z",
-   "url": "https://github.com/JuanenRac/ARMOR-SERVER-AI/actions/runs/50160698524",
+   "at": "2026-12-22T11:22:35Z",
+   "checked": true,
+   "exp": "2026-12-29T11:16:04Z",
+   "url": "https://github.com/JuanenRac/ARMOR-SERVER-AI/actions/runs/51043106517",
    "wf": "package-build.yml"
   },
   "ARMOR-STUDIO": {
    "art": true,
-   "at": "2026-12-19T13:58:43Z",
-   "exp": "2026-12-26T13:57:38Z",
-   "url": "https://github.com/JuanenRac/ARMOR-STUDIO/actions/runs/50495832411",
+   "at": "2026-12-22T10:21:01Z",
+   "checked": true,
+   "exp": "2026-12-29T10:19:59Z",
+   "url": "https://github.com/JuanenRac/ARMOR-STUDIO/actions/runs/51032384466",
    "wf": "package-build.yml"
   },
   "ARMOR-VOICE-AI": {
    "art": true,
    "at": "2026-12-22T07:52:07Z",
-   "checked": true,
    "exp": "2026-12-29T07:51:19Z",
    "url": "https://github.com/JuanenRac/ARMOR-VOICE-AI/actions/runs/51004261254",
    "wf": "package-build.yml"
@@ -89,7 +92,6 @@
   "ARMOR-WATCH": {
    "art": true,
    "at": "2026-12-22T09:14:11Z",
-   "checked": true,
    "exp": "2026-12-29T09:12:11Z",
    "url": "https://github.com/JuanenRac/ARMOR-WATCH/actions/runs/51017943620",
    "wf": "apk-build.yml"
@@ -104,7 +106,6 @@
   "EH3D-NODE-BUNGARD": {
    "art": true,
    "at": "2026-12-22T02:19:15Z",
-   "checked": true,
    "exp": "2026-12-29T02:18:06Z",
    "url": "https://github.com/JuanenRac/EH3D-NODE-BUNGARD/actions/runs/50952087064",
    "wf": "firmware-build.yml"
@@ -112,7 +113,6 @@
   "EH3D-NODE-BUNGARD-AUX": {
    "art": true,
    "at": "2026-12-22T02:19:37Z",
-   "checked": true,
    "exp": "2026-12-29T02:18:13Z",
    "url": "https://github.com/JuanenRac/EH3D-NODE-BUNGARD-AUX/actions/runs/50952092842",
    "wf": "firmware-build.yml"
@@ -120,7 +120,6 @@
   "EH3D-NODE-BUNGARD-HMI": {
    "art": true,
    "at": "2026-12-22T03:50:49Z",
-   "checked": true,
    "exp": "2026-12-29T03:49:49Z",
    "url": "https://github.com/JuanenRac/EH3D-NODE-BUNGARD-HMI/actions/runs/50965981802",
    "wf": "firmware-build.yml"
@@ -128,7 +127,6 @@
   "EH3D-NODE-HMI-GUI": {
    "art": true,
    "at": "2026-12-22T03:43:24Z",
-   "checked": true,
    "exp": "2026-12-29T03:42:38Z",
    "url": "https://github.com/JuanenRac/EH3D-NODE-HMI-GUI/actions/runs/50964946819",
    "wf": "firmware-build.yml"
@@ -259,6 +257,158 @@
    "url": "https://github.com/JuanenRac/HYDRA-UMC-WATCH/actions/runs/49325878946",
    "wf": "binaries-build.yml"
   },
+  "NEXUSWAVE-API": {
+   "art": true,
+   "at": "2026-12-22T10:49:35Z",
+   "checked": true,
+   "exp": "2026-12-29T10:48:55Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-API/actions/runs/51038142794",
+   "wf": "package-build.yml"
+  },
+  "NEXUSWAVE-CORE": {
+   "art": true,
+   "at": "2026-12-22T10:49:55Z",
+   "checked": true,
+   "exp": "2026-12-29T10:49:04Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-CORE/actions/runs/51038193154",
+   "wf": "package-build.yml"
+  },
+  "NEXUSWAVE-HMI-LOCAL": {
+   "art": true,
+   "at": "2026-12-22T11:03:59Z",
+   "checked": true,
+   "exp": "2026-12-29T11:02:51Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-HMI-LOCAL/actions/runs/51040340563",
+   "wf": "firmware-build.yml"
+  },
+  "NEXUSWAVE-MONITORING": {
+   "art": true,
+   "at": "2026-12-22T10:49:51Z",
+   "checked": true,
+   "exp": "2026-12-29T10:49:17Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-MONITORING/actions/runs/51038225902",
+   "wf": "package-build.yml"
+  },
+  "NEXUSWAVE-NODE-IP-MPX": {
+   "art": true,
+   "at": "2026-12-22T11:07:11Z",
+   "checked": true,
+   "exp": "2026-12-29T11:03:20Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-IP-MPX/actions/runs/51040366622",
+   "wf": "firmware-build.yml"
+  },
+  "NEXUSWAVE-SDK": {
+   "art": true,
+   "at": "2026-12-22T10:50:47Z",
+   "checked": true,
+   "exp": "2026-12-29T10:50:05Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-SDK/actions/runs/51038359854",
+   "wf": "package-build.yml"
+  },
+  "NEXUSWAVE-SERVER": {
+   "art": true,
+   "at": "2026-12-22T10:50:50Z",
+   "checked": true,
+   "exp": "2026-12-29T10:50:10Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-SERVER/actions/runs/51038387469",
+   "wf": "package-build.yml"
+  },
+  "NEXUSWAVE-STUDIO": {
+   "art": true,
+   "at": "2026-12-22T10:51:01Z",
+   "checked": true,
+   "exp": "2026-12-29T10:50:26Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-STUDIO/actions/runs/51038440309",
+   "wf": "package-build.yml"
+  },
+  "NEXUSWAVE-TEST": {
+   "art": true,
+   "at": "2026-12-22T10:50:14Z",
+   "checked": true,
+   "exp": "2026-12-29T10:49:25Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-TEST/actions/runs/51038254730",
+   "wf": "package-build.yml"
+  },
+  "NEXUSWAVE-TOOLS": {
+   "art": true,
+   "at": "2026-12-22T10:50:07Z",
+   "checked": true,
+   "exp": "2026-12-29T10:49:34Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-TOOLS/actions/runs/51038286858",
+   "wf": "package-build.yml"
+  },
+  "NEXUSWAVE-UPDATER": {
+   "art": true,
+   "at": "2026-12-22T10:57:52Z",
+   "checked": true,
+   "exp": "2026-12-29T10:57:11Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-UPDATER/actions/runs/51039535689",
+   "wf": "package-build.yml"
+  },
+  "SYNWAVE-CORE": {
+   "art": true,
+   "at": "2026-12-22T10:38:55Z",
+   "checked": true,
+   "exp": "2027-01-21T10:38:25Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-CORE/actions/runs/51036132618",
+   "wf": "package-build.yml"
+  },
+  "SYNWAVE-HMI": {
+   "art": true,
+   "at": "2026-12-22T10:41:03Z",
+   "checked": true,
+   "exp": "2027-01-21T10:40:41Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-HMI/actions/runs/51036186840",
+   "wf": "package-build.yml"
+  },
+  "SYNWAVE-RF-ANALYZER": {
+   "art": true,
+   "at": "2026-12-22T10:39:41Z",
+   "checked": true,
+   "exp": "2027-01-21T10:39:09Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-RF-ANALYZER/actions/runs/51036235051",
+   "wf": "package-build.yml"
+  },
+  "SYNWAVE-SDK": {
+   "art": true,
+   "at": "2026-12-22T10:40:03Z",
+   "checked": true,
+   "exp": "2027-01-21T10:39:30Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-SDK/actions/runs/51036261787",
+   "wf": "package-build.yml"
+  },
+  "SYNWAVE-SERVER": {
+   "art": true,
+   "at": "2026-12-22T10:39:45Z",
+   "checked": true,
+   "exp": "2027-01-21T10:39:16Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-SERVER/actions/runs/51036284914",
+   "wf": "package-build.yml"
+  },
+  "SYNWAVE-STUDIO": {
+   "art": true,
+   "at": "2026-12-22T10:40:30Z",
+   "checked": true,
+   "exp": "2027-01-21T10:40:12Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-STUDIO/actions/runs/51036311834",
+   "wf": "package-build.yml"
+  },
+  "SYNWAVE-TEST": {
+   "art": true,
+   "at": "2026-12-22T10:40:39Z",
+   "checked": true,
+   "exp": "2027-01-21T10:40:17Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-TEST/actions/runs/51036332882",
+   "wf": "package-build.yml"
+  },
+  "SYNWAVE-UPDATER": {
+   "art": true,
+   "at": "2026-12-22T10:40:27Z",
+   "checked": true,
+   "exp": "2027-01-21T10:40:04Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-UPDATER/actions/runs/51036358447",
+   "wf": "package-build.yml"
+  },
   "URTC-COMMON": {
    "art": true,
    "at": "2026-12-19T13:58:58Z",
@@ -269,7 +419,6 @@
   "URTC-FLASHER": {
    "art": true,
    "at": "2026-12-22T02:20:44Z",
-   "checked": true,
    "exp": "2026-12-29T02:19:12Z",
    "url": "https://github.com/JuanenRac/URTC-FLASHER/actions/runs/50952281682",
    "wf": "exe-build.yml"
@@ -284,7 +433,6 @@
   "URTC-TESTER": {
    "art": true,
    "at": "2026-12-22T02:15:17Z",
-   "checked": true,
    "exp": "2026-12-29T02:13:47Z",
    "url": "https://github.com/JuanenRac/URTC-TESTER/actions/runs/50951198873",
    "wf": "exe-build.yml"
@@ -349,8 +497,8 @@
    }
   },
   "ARMOR-NODE-ELECTRICAL": {
-   "fp": "1d1c6c6c9f4c0750",
-   "on": "2026-12-14",
+   "fp": "44b390f9236d4843",
+   "on": "2026-12-22",
    "r": {
     "ak": 3,
     "an": 3,
@@ -376,8 +524,8 @@
    }
   },
   "ARMOR-NODE-SOLAR": {
-   "fp": "09de647f86a18f01",
-   "on": "2026-12-19",
+   "fp": "749a34a1eed963bc",
+   "on": "2026-12-22",
    "r": {
     "ak": 3,
     "an": 3,
@@ -385,7 +533,7 @@
    }
   },
   "ARMOR-NODE-SOLAR-HMI": {
-   "fp": "4de3fdd86a6a7c89",
+   "fp": "3c4d81f8357d8fea",
    "on": "2026-12-22",
    "r": {
     "ak": 0,
@@ -412,8 +560,8 @@
    }
   },
   "ARMOR-STUDIO": {
-   "fp": "205287cd6576b384",
-   "on": "2026-12-19",
+   "fp": "b998052c80bdd33e",
+   "on": "2026-12-22",
    "r": {
     "ak": 1,
     "an": 1,
@@ -691,8 +839,8 @@
    }
   },
   "EH3D-SERVER": {
-   "fp": "037ea87fe9f32f6f",
-   "on": "2026-12-19",
+   "fp": "d3f535fdcbc1df7c",
+   "on": "2026-12-22",
    "r": {
     "ak": 3,
     "an": 3,
@@ -727,8 +875,8 @@
    }
   },
   "EH3D-TOOL-MANAGER": {
-   "fp": "5e019dfd21ee0597",
-   "on": "2026-12-19",
+   "fp": "6ffffdae1bb5d975",
+   "on": "2026-12-22",
    "r": {
     "ak": 3,
     "an": 3,
@@ -984,7 +1132,7 @@
    }
   },
   "ARMOR-NODE-ELECTRICAL": {
-   "fp": "1d1c6c6c9f4c0750",
+   "fp": "44b390f9236d4843",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1029,7 +1177,7 @@
    }
   },
   "ARMOR-NODE-SOLAR": {
-   "fp": "09de647f86a18f01",
+   "fp": "749a34a1eed963bc",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1044,7 +1192,7 @@
    }
   },
   "ARMOR-NODE-SOLAR-HMI": {
-   "fp": "4de3fdd86a6a7c89",
+   "fp": "3c4d81f8357d8fea",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1090,7 +1238,7 @@
    }
   },
   "ARMOR-STUDIO": {
-   "fp": "205287cd6576b384",
+   "fp": "b998052c80bdd33e",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1514,7 +1662,7 @@
    }
   },
   "EH3D-SERVER": {
-   "fp": "037ea87fe9f32f6f",
+   "fp": "d3f535fdcbc1df7c",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1570,7 +1718,7 @@
    }
   },
   "EH3D-TOOL-MANAGER": {
-   "fp": "5e019dfd21ee0597",
+   "fp": "6ffffdae1bb5d975",
    "r": {
     "bad": 0,
     "ho": 0,
