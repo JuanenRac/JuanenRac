@@ -1,13 +1,13 @@
 {
- "asof": "2026-12-22T17:05:37Z",
+ "asof": "2026-12-22T21:07:17Z",
  "ci": {
-  "checked": 735,
+  "checked": 841,
   "red": [
    {
-    "repo": "EH3D-AUTOLEVEL",
-    "since": "2026-12-22T13:56:06Z",
+    "repo": "NEXUSWAVE-SDK",
+    "since": "2026-12-22T20:31:37Z",
     "streak": 1,
-    "wf": "release-binaries.yml"
+    "wf": "ci.yml"
    }
   ],
   "red_total": 1
@@ -25,33 +25,33 @@
     "repo": "ARMOR-NODE-SOLAR"
    },
    {
-    "min24": 295,
-    "min7": 612,
+    "min24": 324,
+    "min7": 641,
     "repo": "EH3D-PHOENIX-PCB"
    },
    {
-    "min24": 290,
-    "min7": 290,
+    "min24": 299,
+    "min7": 299,
     "repo": "ARMOR-NODE-SOLAR-HMI"
    },
    {
-    "min24": 265,
-    "min7": 297,
+    "min24": 281,
+    "min7": 313,
     "repo": "EH3D-COMMON"
    },
    {
-    "min24": 247,
-    "min7": 372,
-    "repo": "URTC-DOCS"
+    "min24": 278,
+    "min7": 381,
+    "repo": "EH3D-SERVER"
    }
   ],
-  "total24": 9376,
-  "total7": 27768,
+  "total24": 10473,
+  "total7": 28239,
   "warn": false
  },
  "delivery": {
   "clmis": [
-   "EH3D-AUTOLEVEL"
+   "EH3D-PHOENIX-PCB"
   ],
   "eco": {
    "armor": {
@@ -118,7 +118,7 @@
   "eh3d": {
    "cand": 0,
    "read": 41,
-   "red": 1,
+   "red": 0,
    "repos": 41,
    "unpub": 0
   },
@@ -139,12 +139,12 @@
   "nexuswave": {
    "cand": 4,
    "read": 23,
-   "red": 0,
+   "red": 1,
    "repos": 23,
    "unpub": 0
   },
   "synwave": {
-   "cand": 8,
+   "cand": 12,
    "read": 25,
    "red": 0,
    "repos": 25,
@@ -159,6 +159,36 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-22T21:07:17Z",
+   "kind": "red_new",
+   "repo": "NEXUSWAVE-SDK",
+   "wf": "ci.yml"
+  },
+  {
+   "at": "2026-12-22T21:07:17Z",
+   "kind": "red_ok",
+   "repo": "EH3D-AUTOLEVEL",
+   "wf": "release-binaries.yml"
+  },
+  {
+   "at": "2026-12-22T21:07:17Z",
+   "kind": "released",
+   "repo": "EH3D-AUTOLEVEL",
+   "tag": "v0.2.0"
+  },
+  {
+   "at": "2026-12-22T21:07:17Z",
+   "kind": "released",
+   "repo": "EH3D-BUNGARD-GUI",
+   "tag": "v0.4.2"
+  },
+  {
+   "at": "2026-12-22T21:07:17Z",
+   "kind": "released",
+   "repo": "EH3D-SUITE-LAUNCHER",
+   "tag": "v0.1.3"
+  },
   {
    "at": "2026-12-22T17:05:37Z",
    "kind": "red_ok",
@@ -308,53 +338,105 @@
    "kind": "red_new",
    "repo": "EH3D-AUTOLEVEL",
    "wf": "release-binaries.yml"
-  },
-  {
-   "at": "2026-12-22T15:35:50Z",
-   "kind": "red_ok",
-   "repo": "EH3D-DRILLPRO",
-   "wf": "release-binaries.yml"
-  },
-  {
-   "at": "2026-12-22T15:35:50Z",
-   "kind": "red_ok",
-   "repo": "EH3D-ISOCAM",
-   "wf": "release-binaries.yml"
-  },
-  {
-   "at": "2026-12-22T15:35:50Z",
-   "kind": "released",
-   "repo": "ARMOR-NETWORK",
-   "tag": "v0.2.2"
-  },
-  {
-   "at": "2026-12-22T15:35:50Z",
-   "kind": "released",
-   "repo": "ARMOR-NODE-ALARM",
-   "tag": "v0.6.8"
-  },
-  {
-   "at": "2026-12-22T15:35:50Z",
-   "kind": "released",
-   "repo": "ARMOR-NODE-HMI",
-   "tag": "v0.6.3"
   }
  ],
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 90
+  "gap_minutes": 245
  },
  "hygiene": {
-  "allowed_missing": [],
-  "gaps": 2,
+  "allowed_missing": [
+   "EH3D-ANDROID-CONTROL",
+   "EH3D-AUTOLEVEL",
+   "EH3D-CAM-DEBUGGER",
+   "EH3D-COMMON",
+   "EH3D-COMPONENT-INTELLIGENCE",
+   "EH3D-CORE-LIBS",
+   "EH3D-DESIGN-EXPLORER",
+   "EH3D-DESIGN-HISTORY",
+   "EH3D-DESIGN-VERIFIER",
+   "EH3D-DOCS",
+   "EH3D-DRILLPRO",
+   "EH3D-GERBERVIEWER",
+   "EH3D-HYDRA-BRIDGE",
+   "EH3D-IOS-CONTROL",
+   "EH3D-ISOCAM",
+   "EH3D-LAB-BRIDGE",
+   "EH3D-MANUFACTURING-PROFILE",
+   "EH3D-NODE-BUNGARD",
+   "EH3D-NODE-BUNGARD-AUX",
+   "EH3D-NODE-BUNGARD-HMI",
+   "EH3D-NODE-HMI-GUI",
+   "EH3D-NODE-PNP-FEEDER",
+   "EH3D-NODE-PNP-HEAD",
+   "EH3D-PHOENIX-3DP",
+   "EH3D-PHOENIX-CNC",
+   "EH3D-PHOENIX-LASER",
+   "EH3D-PHOENIX-PNP",
+   "EH3D-PROJECT-PASSPORT",
+   "EH3D-ROUTEPRO",
+   "EH3D-STENCILCAM",
+   "EH3D-STUDIO",
+   "EH3D-SUITE-LAUNCHER",
+   "EH3D-THERMAL-LAB",
+   "EH3D-TOOL-MANAGER",
+   "EH3D-UPDATER",
+   "EH3D-VALIDATION-LAB",
+   "EH3D-VISION-STUDIO",
+   "ELECTRO-HOBBY-3D-UPDATER",
+   "HYDRA-UMC-BRIDGE-AMR",
+   "HYDRA-UMC-BRIDGE-CNC"
+  ],
+  "gaps": 63,
   "ruleset_checked": 184,
   "ruleset_missing": [
    "EH3D-NODE-PNP-FEEDER",
    "EH3D-NODE-PNP-HEAD"
   ],
-  "settings_checked": 0,
-  "sha_missing": []
+  "settings_checked": 184,
+  "sha_missing": [
+   "EH3D-ANDROID-CONTROL",
+   "EH3D-AUTOLEVEL",
+   "EH3D-CAM-DEBUGGER",
+   "EH3D-COMMON",
+   "EH3D-COMPONENT-INTELLIGENCE",
+   "EH3D-CORE-LIBS",
+   "EH3D-DESIGN-EXPLORER",
+   "EH3D-DESIGN-HISTORY",
+   "EH3D-DESIGN-VERIFIER",
+   "EH3D-DOCS",
+   "EH3D-DRILLPRO",
+   "EH3D-GERBERVIEWER",
+   "EH3D-HYDRA-BRIDGE",
+   "EH3D-IOS-CONTROL",
+   "EH3D-ISOCAM",
+   "EH3D-LAB-BRIDGE",
+   "EH3D-MANUFACTURING-PROFILE",
+   "EH3D-NODE-BUNGARD",
+   "EH3D-NODE-BUNGARD-AUX",
+   "EH3D-NODE-BUNGARD-HMI",
+   "EH3D-NODE-HMI-GUI",
+   "EH3D-NODE-PNP-FEEDER",
+   "EH3D-NODE-PNP-HEAD",
+   "EH3D-PHOENIX-3DP",
+   "EH3D-PHOENIX-CNC",
+   "EH3D-PHOENIX-LASER",
+   "EH3D-PHOENIX-PNP",
+   "EH3D-PROJECT-PASSPORT",
+   "EH3D-ROUTEPRO",
+   "EH3D-STENCILCAM",
+   "EH3D-STUDIO",
+   "EH3D-SUITE-LAUNCHER",
+   "EH3D-THERMAL-LAB",
+   "EH3D-TOOL-MANAGER",
+   "EH3D-UPDATER",
+   "EH3D-VALIDATION-LAB",
+   "EH3D-VISION-STUDIO",
+   "ELECTRO-HOBBY-3D-UPDATER",
+   "HYDRA-UMC-BRIDGE-AMR",
+   "HYDRA-UMC-BRIDGE-CNC"
+  ]
  },
  "parte": [
   {
@@ -362,8 +444,8 @@
    "level": "warn",
    "p": {
     "bad": 0,
-    "cand": 22,
-    "hyg": 2,
+    "cand": 26,
+    "hyg": 63,
     "red": 1
    }
   },
@@ -372,7 +454,7 @@
    "level": "warn",
    "p": {
     "list": [
-     "EH3D-AUTOLEVEL"
+     "NEXUSWAVE-SDK"
     ],
     "n": 1
    }
@@ -390,13 +472,17 @@
      "NEXUSWAVE-NETWORK",
      "NEXUSWAVE-WATCH-ANDROID",
      "SYNWAVE-ANDROID",
+     "SYNWAVE-BROADCAST",
+     "SYNWAVE-FIRMWARE",
      "SYNWAVE-FPGA",
+     "SYNWAVE-HARDWARE",
      "SYNWAVE-INFRA",
      "SYNWAVE-OS",
      "SYNWAVE-PA",
      "SYNWAVE-POWER",
      "SYNWAVE-RF",
      "SYNWAVE-TOOLS",
+     "SYNWAVE-WATCH-ANDROID",
      "TOOLS-GITHUB-ACTIONS-MONITOR",
      "URTC",
      "URTC-COMMON",
@@ -405,7 +491,7 @@
      "URTC-VISION-TOOL",
      "URTC-WEB-STUDIO"
     ],
-    "n": 22
+    "n": 26
    }
   },
   {
@@ -418,19 +504,35 @@
     ],
     "n": 2
    }
-  },
-  {
-   "key": "settings",
-   "level": "info",
-   "p": {
-    "m": 184,
-    "n": 0
-   }
   }
  ],
  "read": 184,
  "releases": {
   "candidates": [
+   {
+    "entries": 17,
+    "published": null,
+    "repo": "NEXUSWAVE-ANDROID",
+    "tag": ""
+   },
+   {
+    "entries": 16,
+    "published": null,
+    "repo": "SYNWAVE-OS",
+    "tag": ""
+   },
+   {
+    "entries": 16,
+    "published": "2026-12-17T21:29:25Z",
+    "repo": "TOOLS-GITHUB-ACTIONS-MONITOR",
+    "tag": "v2.2.4"
+   },
+   {
+    "entries": 15,
+    "published": null,
+    "repo": "SYNWAVE-ANDROID",
+    "tag": ""
+   },
    {
     "entries": 14,
     "published": "2026-12-19T14:53:35Z",
@@ -439,9 +541,15 @@
    },
    {
     "entries": 11,
-    "published": "2026-12-17T21:29:25Z",
-    "repo": "TOOLS-GITHUB-ACTIONS-MONITOR",
-    "tag": "v2.2.4"
+    "published": null,
+    "repo": "NEXUSWAVE-NETWORK",
+    "tag": ""
+   },
+   {
+    "entries": 10,
+    "published": null,
+    "repo": "SYNWAVE-FPGA",
+    "tag": ""
    },
    {
     "entries": 10,
@@ -452,31 +560,25 @@
    {
     "entries": 9,
     "published": null,
-    "repo": "NEXUSWAVE-NETWORK",
+    "repo": "SYNWAVE-INFRA",
     "tag": ""
    },
    {
-    "entries": 8,
+    "entries": 9,
     "published": null,
-    "repo": "NEXUSWAVE-ANDROID",
+    "repo": "SYNWAVE-PA",
+    "tag": ""
+   },
+   {
+    "entries": 9,
+    "published": null,
+    "repo": "SYNWAVE-TOOLS",
     "tag": ""
    },
    {
     "entries": 8,
     "published": null,
     "repo": "NEXUSWAVE-WATCH-ANDROID",
-    "tag": ""
-   },
-   {
-    "entries": 8,
-    "published": null,
-    "repo": "SYNWAVE-ANDROID",
-    "tag": ""
-   },
-   {
-    "entries": 8,
-    "published": null,
-    "repo": "SYNWAVE-PA",
     "tag": ""
    },
    {
@@ -500,7 +602,7 @@
    {
     "entries": 7,
     "published": null,
-    "repo": "SYNWAVE-FPGA",
+    "repo": "NEXUSWAVE-HARDWARE",
     "tag": ""
    },
    {
@@ -522,18 +624,6 @@
     "tag": "v0.1.6"
    },
    {
-    "entries": 6,
-    "published": null,
-    "repo": "SYNWAVE-INFRA",
-    "tag": ""
-   },
-   {
-    "entries": 6,
-    "published": null,
-    "repo": "SYNWAVE-TOOLS",
-    "tag": ""
-   },
-   {
     "entries": 5,
     "published": "2026-12-19T14:57:56Z",
     "repo": "ARMOR-ANDROID-CONTROL",
@@ -548,13 +638,25 @@
    {
     "entries": 5,
     "published": null,
-    "repo": "NEXUSWAVE-HARDWARE",
+    "repo": "SYNWAVE-BROADCAST",
     "tag": ""
    },
    {
     "entries": 5,
     "published": null,
-    "repo": "SYNWAVE-OS",
+    "repo": "SYNWAVE-FIRMWARE",
+    "tag": ""
+   },
+   {
+    "entries": 5,
+    "published": null,
+    "repo": "SYNWAVE-HARDWARE",
+    "tag": ""
+   },
+   {
+    "entries": 5,
+    "published": null,
+    "repo": "SYNWAVE-WATCH-ANDROID",
     "tag": ""
    },
    {
@@ -566,7 +668,7 @@
   ],
   "days": 2.0,
   "min_entries": 5,
-  "total": 22
+  "total": 26
  },
  "repos": 184,
  "schema": 1,
@@ -602,8 +704,8 @@
   "ARMOR-VOICE-AI": "v0.4.3",
   "ARMOR-WATCH": "v0.0.7",
   "EH3D-ANDROID-CONTROL": "v0.2.8",
-  "EH3D-AUTOLEVEL": "v0.1.9",
-  "EH3D-BUNGARD-GUI": "v0.4.1",
+  "EH3D-AUTOLEVEL": "v0.2.0",
+  "EH3D-BUNGARD-GUI": "v0.4.2",
   "EH3D-CAM-DEBUGGER": "v0.1.5",
   "EH3D-COMMON": "v0.5.0",
   "EH3D-COMPONENT-INTELLIGENCE": "v0.0.9",
@@ -636,7 +738,7 @@
   "EH3D-SERVER": "v0.3.6",
   "EH3D-STENCILCAM": "v0.2.1",
   "EH3D-STUDIO": "v0.3.3",
-  "EH3D-SUITE-LAUNCHER": "v0.1.2",
+  "EH3D-SUITE-LAUNCHER": "v0.1.3",
   "EH3D-THERMAL-LAB": "v0.0.8",
   "EH3D-TOOL-MANAGER": "v0.1.8",
   "EH3D-UPDATER": "v0.1.3",
@@ -779,7 +881,7 @@
    7,
    39,
    46,
-   22
+   26
   ],
   "dates": [
    "2026-11-14",
@@ -843,7 +945,7 @@
    85,
    85,
    85,
-   2
+   63
   ],
   "min": [
    12143,
@@ -875,7 +977,7 @@
    11706,
    2540,
    125,
-   9376
+   10473
   ],
   "red": [
    0,
