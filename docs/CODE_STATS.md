@@ -11,7 +11,7 @@ that changes day by day. The figures are counted, not declared: a script reads t
 |---|---|
 | `scripts/code_stats.py` | Lists the public repositories of the owner, takes a shallow clone (`git clone --depth 1`) of each one in a temporary directory of its own, counts the lines and deletes the clone. Standard library only. |
 | `code-stats-config.json` | The rules: which ecosystem a repository belongs to (by name prefix), its type, what is excluded, what is a test or a translation, and how the history is thinned out. Nothing of this is in the code. |
-| `.github/workflows/code-stats.yml` | Runs the script every day and on demand. The counting job has a read-only token; only the publishing job can write, and it commits the two data files. Every action is pinned to a full commit. |
+| `.github/workflows/code-stats.yml` | Runs the script on demand. The counting job has a read-only token; only the publishing job can write, and it commits the two data files. Every action is pinned to a full commit. |
 | `data/code-stats.json` | The figures of the last run: one record per repository. |
 | `data/code-history.json` | One snapshot per day (totals, by ecosystem and by type), thinned out as it gets older. |
 | `scripts/dashboard_code*.py` | Reads the two files when the dashboard is built, checks them against a whitelist and embeds them in the page; the tab draws everything in the browser. |

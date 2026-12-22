@@ -32,8 +32,8 @@ Chaque ligne est une partie de ce dépôt et le feu dit où elle en est aujourd'
 
 | Domaine | État | Ce que cela veut dire ici |
 |---|---|---|
-| Tableau de bord et surveillance | 🟢 | Le tableau de bord d'état, la surveillance de la CI, la matrice de santé, la vérification des liens et le résumé des versions s'exécutent de façon planifiée dans GitHub Actions, et leurs dernières exécutions réussissent. |
-| Tests | 🟢 | 950 tests réussissent (`python -m unittest discover -s tests`) : le catalogue, la surveillance, les bannières, l'amorçage de la feuille de route des sept tableaux (HYDRA-UMC, URTC, A.R.M.O.R., EH3D, SYNWAVE, NEXUSWAVE et Tools), la parité des README et le tableau de bord (ses onglets, graphiques, la sentinelle et les sept groupes au même niveau). |
+| Tableau de bord et surveillance | 🟡 | GitHub Actions reconstruit le tableau de bord quand son propre code change ou quand quelqu'un lance la construction. Aucun flux ne tourne sur minuterie : la surveillance de la CI, la matrice de santé, la vérification des liens et le résumé des versions ne s'exécutent qu'à la main. |
+| Tests | 🟢 | 965 tests réussissent (`python -m unittest discover -s tests`) : le catalogue, la surveillance, les bannières, l'amorçage de la feuille de route des sept tableaux (HYDRA-UMC, URTC, A.R.M.O.R., EH3D, SYNWAVE, NEXUSWAVE et Tools), la parité des README et le tableau de bord (ses onglets, graphiques, la sentinelle et les sept groupes au même niveau). |
 | Catalogue et versions | 🟢 | La Version et la Description de chaque tableau de projets sont remplies par des scripts à partir du manifeste de chaque dépôt et d'un unique fichier de descriptions vérifié, et le CI échoue si l'une d'elles dérive. |
 | Barres de progression | 🟢 | Le pourcentage de chaque écosystème est calculé par `scripts/ecosystem_progress.py` à partir de la maturité et de la preuve que chaque dépôt déclare dans son propre manifeste, plus ses versions publiées, ses tests, son CI au vert et sa documentation en huit langues, et renouvelé avec le tableau de bord ; le jalon de 100 % reste un écosystème entièrement intégré fonctionnant sur du matériel réel. |
 | Parité en huit langues | 🟢 | Les huit fichiers README gardent les mêmes sections, les mêmes liens GitHub et le même nombre de lignes de tableau, et un test échoue si l'un d'eux dérive. |
@@ -73,7 +73,7 @@ Un septième groupe, **Outils (Tools)**, a sa propre section plus bas.
 
 Bienvenue dans l'**écosystème HYDRA-UMC**, une plateforme de robotique industrielle multicouche allant du micrologiciel bas niveau en temps réel à l'IA cognitive de haut niveau. Cette organisation héberge de nombreux projets spécialisés conçus pour fonctionner en parfaite synchronie pour l'automatisation de micro-usines et la robotique en escarmouche (swarm robotics).
 
-**Outil de mise à jour :** [HYDRA-UMC-UPDATER](https://github.com/JuanenRac/HYDRA-UMC-UPDATER) détecte, installe et met à jour les dépôts de cet écosystème ; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) le fait pour les quatre.
+**Outil de mise à jour :** [HYDRA-UMC-UPDATER](https://github.com/JuanenRac/HYDRA-UMC-UPDATER) détecte, installe et met à jour les dépôts de cet écosystème ; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) le fait pour les six.
 
 ## 📈 Progression de l'écosystème
 
@@ -316,7 +316,7 @@ Nouveau dans l'écosystème ? `./starter-kit.sh` (ou `starter-kit.bat` sous Wind
 
 **URTC (Universal Robot Tool Controller)** est un produit à part entière, et non un dossier de sous-système HYDRA-UMC : micrologiciel en temps réel et une famille d'outils de bureau/web pour l'effecteur final d'un robot, développés, versionnés et maintenus de manière indépendante. Un changeur d'outils équipé d'URTC se coordonne avec le contrôleur de cellule d'HYDRA-UMC sur FDCAN, mais le comportement en temps réel, le chien de garde et l'état sûr de l'outil relèvent de la propre autorité d'URTC — le contrôleur de cellule ne peut pas contourner cela, et URTC ne dépend pas d'HYDRA-UMC pour être développé, flashé ou diagnostiqué.
 
-**Outil de mise à jour :** [URTC-UPDATER](https://github.com/JuanenRac/URTC-UPDATER) détecte, installe et met à jour les dépôts de cet écosystème ; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) le fait pour les quatre.
+**Outil de mise à jour :** [URTC-UPDATER](https://github.com/JuanenRac/URTC-UPDATER) détecte, installe et met à jour les dépôts de cet écosystème ; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) le fait pour les six.
 
 <!-- progress:urtc -->
 `\[███████████▍░░░░░░░░] 57%` — Calculé à partir de données réelles : la maturité et la preuve que chacun de ses 11 dépôts déclare dans son propre manifeste, plus ses versions publiées, ses tests, son CI au vert et sa documentation en huit langues. Le jalon de 100 % est un écosystème entièrement intégré fonctionnant sur du matériel réel.
@@ -391,7 +391,7 @@ Chaque profil d'outil possède son propre chien de garde (watchdog) et son compo
 
 **A.R.M.O.R. (Autonomous Radar \& Multimodal Observation Range)** est un écosystème public distinct de sécurité périmétrique et de domotique — aucun lien avec HYDRA-UMC ou URTC si ce n'est le même auteur et les mêmes conventions d'ingénierie (manifestes versionnés, contrat de message partagé, interfaces en huit langues). Ses nœuds de terrain surveillent le périmètre d'une propriété ainsi que son installation solaire/électrique ; son serveur central et ses clients permettent à un opérateur de voir et d'agir sur ce qu'ils signalent. Les notes de version et de maturité ci-dessous proviennent directement du manifeste et de la matrice de capacités de chaque dépôt, selon la même convention d'honnêteté qu'utilise déjà le tableau de bord d'HYDRA-UMC.
 
-**Outil de mise à jour :** [ARMOR-UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER) détecte, installe et met à jour les dépôts de cet écosystème ; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) le fait pour les quatre.
+**Outil de mise à jour :** [ARMOR-UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER) détecte, installe et met à jour les dépôts de cet écosystème ; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) le fait pour les six.
 
 <!-- progress:armor -->
 `\[█████████████▊░░░░░░] 69%` — Calculé à partir de données réelles : la maturité et la preuve que chacun de ses 21 dépôts déclare dans son propre manifeste, plus ses versions publiées, ses tests, son CI au vert et sa documentation en huit langues. Le jalon de 100 % est un écosystème entièrement intégré fonctionnant sur du matériel réel.
@@ -482,7 +482,7 @@ A.R.M.O.R. suit la même règle que le tableau de bord d'HYDRA-UMC applique déj
 
 **EH3D Fabrication Suite** est un écosystème logiciel multi-dépôt dédié, conçu sur mesure pour le prototypage rapide de circuits imprimés (PCB), la préparation de trajectoires d'outils FAO, l'inspection par vision par ordinateur, la gestion Pick \& Place (PnP) et le contrôle CNC/Laser multi-machines. Il offre une interopérabilité native avec les nœuds matériels **HYDRA-UMC** (STM32H7 + Jetson Orin NX + NPU Hailo) ainsi qu'une flotte de machines d'atelier comprenant des systèmes de fraisage industriels (Bungard CCD via passerelles RS-232 ESP32-S3), des routeurs CNC (JuanenCNC) et des graveurs laser à diode (JuanenLaser).
 
-**Outil de mise à jour :** [EH3D-UPDATER](https://github.com/JuanenRac/EH3D-UPDATER) détecte, installe et met à jour les dépôts de cet écosystème ; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) le fait pour les quatre.
+**Outil de mise à jour :** [EH3D-UPDATER](https://github.com/JuanenRac/EH3D-UPDATER) détecte, installe et met à jour les dépôts de cet écosystème ; [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) le fait pour les six.
 
 <!-- progress:eh3d -->
 `\[██████████░░░░░░░░░░] 50%` — Calculé à partir de données réelles : la maturité et la preuve que chacun de ses 41 dépôts déclare dans son propre manifeste, plus ses versions publiées, ses tests, son CI au vert et sa documentation en huit langues. Le jalon de 100 % est un écosystème entièrement intégré fonctionnant sur du matériel réel.

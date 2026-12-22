@@ -32,8 +32,8 @@
 
 | 领域 | 状态 | 在这里的含义 |
 |---|---|---|
-| 仪表板与监控 | 🟢 | 状态仪表板、CI 监控、健康矩阵、链接检查和发布摘要都在 GitHub Actions 中定时运行，最近一次运行均已通过。 |
-| 测试 | 🟢 | 950 项测试通过（`python -m unittest discover -s tests`）：目录、监控、横幅、七个看板（HYDRA-UMC、URTC、A.R.M.O.R.、EH3D、SYNWAVE、NEXUSWAVE 和 Tools）的路线图初始化、README 一致性，以及仪表盘（各标签页、图表、哨兵和同一水平的七个分组）。 |
+| 仪表板与监控 | 🟡 | 当仪表板自身代码发生变化或有人手动启动构建时，GitHub Actions 才会重新生成它。没有任何工作流定时运行：CI 监控、健康矩阵、链接检查和发布摘要只能手动运行。 |
+| 测试 | 🟢 | 965 项测试通过（`python -m unittest discover -s tests`）：目录、监控、横幅、七个看板（HYDRA-UMC、URTC、A.R.M.O.R.、EH3D、SYNWAVE、NEXUSWAVE 和 Tools）的路线图初始化、README 一致性，以及仪表盘（各标签页、图表、哨兵和同一水平的七个分组）。 |
 | 目录与版本 | 🟢 | 每张项目表的版本和说明都由脚本分别根据各仓库自己的清单和一个经过检查的说明文件填写；任何一项出现偏差，CI 就会失败。 |
 | 进度条 | 🟢 | 每个生态系统的百分比由 `scripts/ecosystem_progress.py` 根据各仓库在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档计算，并随仪表盘一起刷新；100% 的里程碑仍然是一个完全集成并在真实硬件上运行的生态系统。 |
 | 八种语言一致性 | 🟢 | 八份 README 保持相同的章节、相同的 GitHub 链接和相同的表格行数，其中任何一份偏离时测试都会失败。 |
@@ -73,7 +73,7 @@
 
 欢迎来到 **HYDRA-UMC 生态系统**，这是一个多层工业机器人平台，跨越了从底层实时固件到高层认知 AI 的各个领域。该组织托管了许多专门的项目，旨在完美协同工作，以实现微型工厂自动化和群集机器人技术。
 
-**更新器：** [HYDRA-UMC-UPDATER](https://github.com/JuanenRac/HYDRA-UMC-UPDATER) 检测、安装并更新该生态系统的仓库；[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 则对全部四个生态系统这样做。
+**更新器：** [HYDRA-UMC-UPDATER](https://github.com/JuanenRac/HYDRA-UMC-UPDATER) 检测、安装并更新该生态系统的仓库；[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 则对全部六个生态系统这样做。
 
 ## 📈 生态系统进展
 
@@ -316,7 +316,7 @@ v1.1 生态系统是一个分层的产品平台：它构建在成熟的 Linux �
 
 **URTC (Universal Robot Tool Controller)** 是一个独立的产品，而不是 HYDRA-UMC 的子系统文件夹：它是针对机器人末端执行器的实时固件及一系列桌面/Web 工具，由独立开发、版本控制和维护。配备 URTC 的换刀装置通过 FDCAN 与 HYDRA-UMC 的单元控制器进行协调，但工具自身的实时行为、看门狗和安全状态属于 URTC 自己的权限——单元控制器无法绕过它，且 URTC 的开发、烧录或诊断也不依赖于 HYDRA-UMC。
 
-**更新器：** [URTC-UPDATER](https://github.com/JuanenRac/URTC-UPDATER) 检测、安装并更新该生态系统的仓库；[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 则对全部四个生态系统这样做。
+**更新器：** [URTC-UPDATER](https://github.com/JuanenRac/URTC-UPDATER) 检测、安装并更新该生态系统的仓库；[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 则对全部六个生态系统这样做。
 
 <!-- progress:urtc -->
 `\[███████████▍░░░░░░░░] 57%` — 根据真实数据计算：其 11 个仓库各自在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档。100% 的里程碑是一个完全集成并在真实硬件上运行的生态系统。
@@ -391,7 +391,7 @@ v1.1 生态系统是一个分层的产品平台：它构建在成熟的 Linux �
 
 **A.R.M.O.R. (Autonomous Radar \& Multimodal Observation Range)** 是一个独立的公开周界安全与家庭自动化生态系统——除了相同的作者和相同的工程惯例（版本化清单、共享消息契约、八语言接口）外，与 HYDRA-UMC 或 URTC 无关。其现场节点监视物业的周界以及太阳能/电气设施；其中央服务器和客户端允许操作员查看其报告的内容并采取行动。以下版本和成熟度说明直接来自各个仓库自身的清单和能力矩阵，这与 HYDRA-UMC 仪表板已经使用的诚实原则完全一致。
 
-**更新器：** [ARMOR-UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER) 检测、安装并更新该生态系统的仓库；[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 则对全部四个生态系统这样做。
+**更新器：** [ARMOR-UPDATER](https://github.com/JuanenRac/ARMOR-UPDATER) 检测、安装并更新该生态系统的仓库；[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 则对全部六个生态系统这样做。
 
 <!-- progress:armor -->
 `\[█████████████▊░░░░░░] 69%` — 根据真实数据计算：其 21 个仓库各自在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档。100% 的里程碑是一个完全集成并在真实硬件上运行的生态系统。
@@ -482,7 +482,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 
 **EH3D Fabrication Suite** 是一个专门的、多仓库的软件生态系统，专为印制电路板（PCB）快速原型制作、CAM 刀具路径准备、计算机视觉检查、贴片机（PnP）管理以及多机 CNC/激光控制而定制。它提供与 **HYDRA-UMC** 硬件节点（STM32H7 + Jetson Orin NX + Hailo NPU）的原生互操作性，同时拥有一支车间机械车队，包括工业铣削系统（通过 ESP32-S3 RS-232 网关连接的 Bungard CCD）、CNC 雕刻机（JuanenCNC）和二极管激光雕刻机（JuanenLaser）。
 
-**更新器：** [EH3D-UPDATER](https://github.com/JuanenRac/EH3D-UPDATER) 检测、安装并更新该生态系统的仓库；[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 则对全部四个生态系统这样做。
+**更新器：** [EH3D-UPDATER](https://github.com/JuanenRac/EH3D-UPDATER) 检测、安装并更新该生态系统的仓库；[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 则对全部六个生态系统这样做。
 
 <!-- progress:eh3d -->
 `\[██████████░░░░░░░░░░] 50%` — 根据真实数据计算：其 41 个仓库各自在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档。100% 的里程碑是一个完全集成并在真实硬件上运行的生态系统。
