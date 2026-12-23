@@ -47,14 +47,14 @@ MAX_ENGLISH = 140
 
 # The "Catalogue and versions" row of the status table at the top of each README.
 STATUS_ROW = {
-    "README.md": "| Catalogue and versions | 🟢 | The Version and the Description of every project table are filled by scripts from each repository's own manifest and from one checked descriptions file, and the CI fails if either drifts. |",
-    "README_spa.md": "| Catálogo y versiones | 🟢 | La Versión y la Descripción de cada tabla de proyectos se rellenan con scripts a partir del manifiesto de cada repositorio y de un único fichero de descripciones comprobado, y la CI falla si alguna se desvía. |",
-    "README_deu.md": "| Katalog und Versionen | 🟢 | Version und Beschreibung jeder Projekttabelle werden von Skripten aus dem Manifest des jeweiligen Repositorys und aus einer einzigen geprüften Beschreibungsdatei gefüllt, und das CI schlägt fehl, wenn eines davon abweicht. |",
-    "README_fra.md": "| Catalogue et versions | 🟢 | La Version et la Description de chaque tableau de projets sont remplies par des scripts à partir du manifeste de chaque dépôt et d'un unique fichier de descriptions vérifié, et le CI échoue si l'une d'elles dérive. |",
-    "README_ita.md": "| Catalogo e versioni | 🟢 | La Versione e la Descrizione di ogni tabella di progetti sono compilate da script a partire dal manifesto di ciascun repository e da un unico file di descrizioni verificato, e la CI fallisce se una delle due si discosta. |",
-    "README_jpn.md": "| カタログとバージョン | 🟢 | 各プロジェクト表のバージョンと説明は、スクリプトが各リポジトリ自身のマニフェストと、検査される 1 つの説明ファイルから埋めます。どちらかがずれると CI が失敗します。 |",
-    "README_zho.md": "| 目录与版本 | 🟢 | 每张项目表的版本和说明都由脚本分别根据各仓库自己的清单和一个经过检查的说明文件填写；任何一项出现偏差，CI 就会失败。 |",
-    "README_por.md": "| Catálogo e versões | 🟢 | A Versão e a Descrição de cada tabela de projetos são preenchidas por scripts a partir do manifesto de cada repositório e de um único ficheiro de descrições verificado, e o CI falha se alguma se desviar. |",
+    "README.md": "| Catalogue and versions | 🟢 | The Version (the last published release; `*` marks the manifest version of a repository with no release yet) and the Description of every project table are filled by scripts, and the CI fails if either drifts. |",
+    "README_spa.md": "| Catálogo y versiones | 🟢 | La Versión (la última release publicada; `*` marca la versión del manifiesto de un repositorio que aún no tiene release) y la Descripción de cada tabla de proyectos las rellenan scripts, y la CI falla si alguna se desvía. |",
+    "README_deu.md": "| Katalog und Versionen | 🟢 | Version (die zuletzt veröffentlichte Release; `*` kennzeichnet die Manifestversion eines Repositorys ohne Release) und Beschreibung jeder Projekttabelle werden von Skripten gefüllt, und das CI schlägt fehl, wenn eines davon abweicht. |",
+    "README_fra.md": "| Catalogue et versions | 🟢 | La Version (la dernière release publiée ; `*` signale la version du manifeste d'un dépôt encore sans release) et la Description de chaque tableau de projets sont remplies par des scripts, et le CI échoue si l'une d'elles dérive. |",
+    "README_ita.md": "| Catalogo e versioni | 🟢 | La Versione (l'ultima release pubblicata; `*` indica la versione del manifesto di un repository ancora senza release) e la Descrizione di ogni tabella di progetti sono compilate da script, e la CI fallisce se una delle due si discosta. |",
+    "README_jpn.md": "| カタログとバージョン | 🟢 | 各プロジェクト表のバージョン（最後に公開されたリリース。`*` はまだリリースのないリポジトリのマニフェストのバージョン）と説明はスクリプトが埋めます。どちらかがずれると CI が失敗します。 |",
+    "README_zho.md": "| 目录与版本 | 🟢 | 每张项目表的版本（最近发布的版本；`*` 表示尚无发布版本的仓库的清单版本）和说明都由脚本填写；任何一项出现偏差，CI 就会失败。 |",
+    "README_por.md": "| Catálogo e versões | 🟢 | A Versão (a última release publicada; `*` marca a versão do manifesto de um repositório ainda sem release) e a Descrição de cada tabela de projetos são preenchidas por scripts, e o CI falha se alguma se desviar. |",
 }
 
 

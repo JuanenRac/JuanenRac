@@ -330,7 +330,9 @@ def reconcile(src: Sources) -> Report:
             got = version_key(file_version)
             if got is not None and wanted is not None and _padded(got, wanted)[0] != _padded(got, wanted)[1]:
                 state, notes = FAILED, [f"manifest says {manifest_version}, the version file says {file_version}"]
-        shown = readme_versions.get(name)
+        shown = str(readme_versions.get(name) or "").rstrip("*") or None
+        # The README shows the last release (or the manifest for a repository with none): either is right.
+        released = version_key((dashboard_release.get(name) or {}).get("tag"))
         if readme_main is None:
             if state == OK:
                 state, notes = UNVERIFIED, ["the profile README could not be read"]
@@ -338,7 +340,8 @@ def reconcile(src: Sources) -> Report:
             pass        # the catalogue check names it
         else:
             got = version_key(shown)
-            if got is not None and wanted is not None and _padded(got, wanted)[0] != _padded(got, wanted)[1]:
+            known = [k for k in (wanted, released) if k is not None]
+            if got is not None and known and all(_padded(got, k)[0] != _padded(got, k)[1] for k in known):
                 state = FAILED
                 notes.append(f"the README table says {shown}, the manifest {manifest_version}")
         release = dashboard_release.get(name)
