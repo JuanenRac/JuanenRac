@@ -1,9 +1,16 @@
 {
- "asof": "2026-12-23T15:54:31Z",
+ "asof": "2026-12-23T21:57:35Z",
  "ci": {
-  "checked": 773,
-  "red": [],
-  "red_total": 0
+  "checked": 867,
+  "red": [
+   {
+    "repo": "ARMOR-IOS-CONTROL",
+    "since": "2026-12-23T16:02:42Z",
+    "streak": 1,
+    "wf": "swift-tests.yml"
+   }
+  ],
+  "red_total": 1
  },
  "compute": {
   "top": [
@@ -18,33 +25,32 @@
     "repo": "EH3D-ISOCAM"
    },
    {
-    "min24": 762,
+    "min24": 687,
     "min7": 1068,
     "repo": "EH3D-SERVER"
    },
    {
-    "min24": 705,
+    "min24": 519,
     "min7": 1276,
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
-    "min24": 530,
+    "min24": 456,
     "min7": 530,
     "repo": "SYNWAVE-HMI"
    },
    {
-    "min24": 332,
-    "min7": 944,
-    "repo": "EH3D-PHOENIX-PCB"
+    "min24": 326,
+    "min7": 326,
+    "repo": "SYNWAVE-STUDIO"
    }
   ],
-  "total24": 18936,
-  "total7": 42471,
+  "total24": 17485,
+  "total7": 42517,
   "warn": true
  },
  "delivery": {
   "clmis": [
-   "EH3D-PHOENIX-PCB",
    "URTC"
   ],
   "eco": {
@@ -56,7 +62,7 @@
     "tagahead": 0
    },
    "eh3d": {
-    "clmis": 1,
+    "clmis": 0,
     "nonotes": 0,
     "read": 42,
     "repos": 42,
@@ -107,7 +113,7 @@
   "armor": {
    "cand": 1,
    "read": 21,
-   "red": 0,
+   "red": 1,
    "repos": 21,
    "unpub": 0
   },
@@ -126,7 +132,7 @@
    "unpub": 0
   },
   "hydra-umc": {
-   "cand": 1,
+   "cand": 3,
    "read": 59,
    "red": 0,
    "repos": 59,
@@ -155,6 +161,18 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-23T21:57:35Z",
+   "kind": "red_new",
+   "repo": "ARMOR-IOS-CONTROL",
+   "wf": "swift-tests.yml"
+  },
+  {
+   "at": "2026-12-23T21:57:35Z",
+   "kind": "released",
+   "repo": "EH3D-PHOENIX-PCB",
+   "tag": "v0.3.2"
+  },
   {
    "at": "2026-12-23T15:54:31Z",
    "kind": "red_ok",
@@ -322,36 +340,106 @@
    "kind": "released",
    "repo": "EH3D-BUNGARD-GUI",
    "tag": "v0.4.4"
-  },
-  {
-   "at": "2026-12-23T11:26:24Z",
-   "kind": "released",
-   "repo": "EH3D-CAM-DEBUGGER",
-   "tag": "v0.1.7"
-  },
-  {
-   "at": "2026-12-23T11:26:24Z",
-   "kind": "released",
-   "repo": "EH3D-CORE-LIBS",
-   "tag": "v0.2.1"
   }
  ],
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 270
+  "gap_minutes": 365
  },
  "hygiene": {
-  "allowed_missing": [],
-  "gaps": 3,
+  "allowed_missing": [
+   "EH3D-ANDROID-CONTROL",
+   "EH3D-AUTOLEVEL",
+   "EH3D-BUNGARD-GUI",
+   "EH3D-CAM-DEBUGGER",
+   "EH3D-COMMON",
+   "EH3D-COMPONENT-INTELLIGENCE",
+   "EH3D-CORE-LIBS",
+   "EH3D-DESIGN-EXPLORER",
+   "EH3D-DESIGN-HISTORY",
+   "EH3D-DESIGN-VERIFIER",
+   "EH3D-DOCS",
+   "EH3D-DRILLPRO",
+   "EH3D-GERBERVIEWER",
+   "EH3D-HYDRA-BRIDGE",
+   "EH3D-IOS-CONTROL",
+   "EH3D-ISOCAM",
+   "EH3D-LAB-BRIDGE",
+   "EH3D-MANUFACTURING-PROFILE",
+   "EH3D-NODE-BUNGARD",
+   "EH3D-NODE-BUNGARD-AUX",
+   "EH3D-NODE-BUNGARD-HMI",
+   "EH3D-NODE-HMI-GUI",
+   "EH3D-NODE-PNP-FEEDER",
+   "EH3D-NODE-PNP-HEAD",
+   "EH3D-PHOENIX-3DP",
+   "EH3D-PHOENIX-CAD",
+   "EH3D-PHOENIX-CNC",
+   "EH3D-PHOENIX-LASER",
+   "EH3D-PHOENIX-PCB",
+   "EH3D-PHOENIX-PNP",
+   "EH3D-PROJECT-PASSPORT",
+   "EH3D-ROUTEPRO",
+   "EH3D-SERVER",
+   "EH3D-STENCILCAM",
+   "EH3D-STUDIO",
+   "EH3D-SUITE-LAUNCHER",
+   "EH3D-THERMAL-LAB",
+   "EH3D-TOOL-MANAGER",
+   "EH3D-UPDATER",
+   "EH3D-VALIDATION-LAB"
+  ],
+  "gaps": 69,
   "ruleset_checked": 186,
   "ruleset_missing": [
    "EH3D-NODE-PNP-FEEDER",
    "EH3D-NODE-PNP-HEAD",
    "SYNWAVE-IOS"
   ],
-  "settings_checked": 0,
-  "sha_missing": []
+  "settings_checked": 186,
+  "sha_missing": [
+   "EH3D-ANDROID-CONTROL",
+   "EH3D-AUTOLEVEL",
+   "EH3D-BUNGARD-GUI",
+   "EH3D-CAM-DEBUGGER",
+   "EH3D-COMMON",
+   "EH3D-COMPONENT-INTELLIGENCE",
+   "EH3D-CORE-LIBS",
+   "EH3D-DESIGN-EXPLORER",
+   "EH3D-DESIGN-HISTORY",
+   "EH3D-DESIGN-VERIFIER",
+   "EH3D-DOCS",
+   "EH3D-DRILLPRO",
+   "EH3D-GERBERVIEWER",
+   "EH3D-HYDRA-BRIDGE",
+   "EH3D-IOS-CONTROL",
+   "EH3D-ISOCAM",
+   "EH3D-LAB-BRIDGE",
+   "EH3D-MANUFACTURING-PROFILE",
+   "EH3D-NODE-BUNGARD",
+   "EH3D-NODE-BUNGARD-AUX",
+   "EH3D-NODE-BUNGARD-HMI",
+   "EH3D-NODE-HMI-GUI",
+   "EH3D-NODE-PNP-FEEDER",
+   "EH3D-NODE-PNP-HEAD",
+   "EH3D-PHOENIX-3DP",
+   "EH3D-PHOENIX-CAD",
+   "EH3D-PHOENIX-CNC",
+   "EH3D-PHOENIX-LASER",
+   "EH3D-PHOENIX-PCB",
+   "EH3D-PHOENIX-PNP",
+   "EH3D-PROJECT-PASSPORT",
+   "EH3D-ROUTEPRO",
+   "EH3D-SERVER",
+   "EH3D-STENCILCAM",
+   "EH3D-STUDIO",
+   "EH3D-SUITE-LAUNCHER",
+   "EH3D-THERMAL-LAB",
+   "EH3D-TOOL-MANAGER",
+   "EH3D-UPDATER",
+   "EH3D-VALIDATION-LAB"
+  ]
  },
  "parte": [
   {
@@ -359,9 +447,19 @@
    "level": "warn",
    "p": {
     "bad": 0,
-    "cand": 4,
-    "hyg": 3,
-    "red": 0
+    "cand": 6,
+    "hyg": 69,
+    "red": 1
+   }
+  },
+  {
+   "key": "red",
+   "level": "warn",
+   "p": {
+    "list": [
+     "ARMOR-IOS-CONTROL"
+    ],
+    "n": 1
    }
   },
   {
@@ -370,11 +468,13 @@
    "p": {
     "list": [
      "ARMOR-IOS-CONTROL",
+     "HYDRA-UMC-OPCUA-SERVER",
+     "HYDRA-UMC-OS",
      "HYDRA-UMC-UPDATER",
      "SYNWAVE-ANDROID",
      "SYNWAVE-HARDWARE"
     ],
-    "n": 4
+    "n": 6
    }
   },
   {
@@ -400,18 +500,10 @@
    }
   },
   {
-   "key": "settings",
-   "level": "info",
-   "p": {
-    "m": 186,
-    "n": 0
-   }
-  },
-  {
    "key": "compute",
    "level": "warn",
    "p": {
-    "min": 18936
+    "min": 17485
    }
   }
  ],
@@ -438,6 +530,18 @@
    },
    {
     "entries": 5,
+    "published": "2026-12-18T21:47:58Z",
+    "repo": "HYDRA-UMC-OPCUA-SERVER",
+    "tag": "v0.3.2"
+   },
+   {
+    "entries": 5,
+    "published": "2026-12-18T01:15:08Z",
+    "repo": "HYDRA-UMC-OS",
+    "tag": "v0.7.1"
+   },
+   {
+    "entries": 5,
     "published": "2026-12-17T23:03:07Z",
     "repo": "HYDRA-UMC-UPDATER",
     "tag": "v0.6.2"
@@ -445,7 +549,7 @@
   ],
   "days": 2.0,
   "min_entries": 5,
-  "total": 4
+  "total": 6
  },
  "repos": 186,
  "schema": 1,
@@ -508,7 +612,7 @@
   "EH3D-PHOENIX-CAD": "v0.2.4",
   "EH3D-PHOENIX-CNC": "v0.3.5",
   "EH3D-PHOENIX-LASER": "v0.2.6",
-  "EH3D-PHOENIX-PCB": "v0.3.1",
+  "EH3D-PHOENIX-PCB": "v0.3.2",
   "EH3D-PHOENIX-PNP": "v0.2.5",
   "EH3D-PROJECT-PASSPORT": "v0.1.0",
   "EH3D-ROUTEPRO": "v0.3.0",
@@ -673,7 +777,7 @@
    39,
    46,
    26,
-   4
+   6
   ],
   "dates": [
    "2026-11-15",
@@ -737,7 +841,7 @@
    85,
    85,
    63,
-   3
+   69
   ],
   "min": [
    12581,
@@ -769,7 +873,7 @@
    2540,
    125,
    10473,
-   18936
+   17485
   ],
   "red": [
    1,
@@ -801,7 +905,7 @@
    1,
    1,
    1,
-   0
+   1
   ]
  },
  "unpublished": {
