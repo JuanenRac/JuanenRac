@@ -4,6 +4,8 @@ All notable changes to this profile repository are documented here.
 
 ## [Unreleased]
 
+## [0.0.4] - New repositories, versions from the last release and uniform project tables
+
 - **The Version column shows the last published release:** every project table takes the tag of the newest release of each repository (pre-releases count); a repository with no release yet shows the version of its manifest followed by `*`. The reconciliation compares the table with the release in the same way.
 - **New repositories in the catalogues:** SYNWAVE-IOS, NEXUSWAVE-IOS and EH3D-WATCH are listed in the eight READMEs, with their descriptions, and the two iPhone apps join the client cards of the dashboard architecture.
 - **Profile texts brought up to date:** SYNWAVE and NEXUSWAVE no longer say that no repository has a release or that everything is at 0.0.1, the monitor and its Android app are described as they are released, and `VERSION.md` shows the versions of today.
