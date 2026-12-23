@@ -31406,11 +31406,11 @@
   },
   {
    "actions": {
-    "fail": 190,
-    "min": 16647,
-    "ok": 4374,
-    "other": 67,
-    "runs": 4631
+    "fail": 200,
+    "min": 18936,
+    "ok": 4416,
+    "other": 62,
+    "runs": 4678
    },
    "areas": {
     "armor": {
@@ -31458,7 +31458,7 @@
      "docs": 100,
      "hardware": 0,
      "production": 0,
-     "releases": 96,
+     "releases": 100,
      "simulation": 9,
      "software": 0,
      "tests": 96
@@ -31468,10 +31468,10 @@
      "docs": 100,
      "hardware": 0,
      "production": 0,
-     "releases": 88,
-     "simulation": 24,
+     "releases": 85,
+     "simulation": 23,
      "software": 0,
-     "tests": 80
+     "tests": 77
     },
     "urtc": {
      "ci": 100,
@@ -31581,7 +31581,7 @@
     ],
     "EH3D-ANDROID-CONTROL": [
      0,
-     "0.2.9"
+     "0.3.0"
     ],
     "EH3D-AUTOLEVEL": [
      1,
@@ -31597,7 +31597,7 @@
     ],
     "EH3D-COMMON": [
      1,
-     "0.5.0"
+     "0.5.1"
     ],
     "EH3D-COMPONENT-INTELLIGENCE": [
      0,
@@ -31637,7 +31637,7 @@
     ],
     "EH3D-IOS-CONTROL": [
      0,
-     "0.2.8"
+     "0.2.9"
     ],
     "EH3D-ISOCAM": [
      1,
@@ -31653,19 +31653,19 @@
     ],
     "EH3D-NODE-BUNGARD": [
      1,
-     "0.1.8"
+     "0.1.9"
     ],
     "EH3D-NODE-BUNGARD-AUX": [
      0,
-     "0.1.7"
+     "0.1.8"
     ],
     "EH3D-NODE-BUNGARD-HMI": [
      0,
-     "0.2.3"
+     "0.2.4"
     ],
     "EH3D-NODE-HMI-GUI": [
      0,
-     "0.2.2"
+     "0.2.3"
     ],
     "EH3D-NODE-PNP-FEEDER": [
      0,
@@ -31681,7 +31681,7 @@
     ],
     "EH3D-PHOENIX-CAD": [
      0,
-     "0.2.3"
+     "0.2.4"
     ],
     "EH3D-PHOENIX-CNC": [
      1,
@@ -31693,7 +31693,7 @@
     ],
     "EH3D-PHOENIX-PCB": [
      0,
-     "0.3.1"
+     "0.3.2"
     ],
     "EH3D-PHOENIX-PNP": [
      1,
@@ -31749,7 +31749,7 @@
     ],
     "ELECTRO-HOBBY-3D-UPDATER": [
      1,
-     "0.2.1"
+     "0.2.2"
     ],
     "HYDRA-UMC": [
      0,
@@ -31929,7 +31929,7 @@
     ],
     "HYDRA-UMC-STUDIO": [
      1,
-     "0.8.3.0"
+     "0.8.3.1"
     ],
     "HYDRA-UMC-STUDIO-KIT": [
      1,
@@ -32065,7 +32065,7 @@
     ],
     "NEXUSWAVE-TOOLS": [
      0,
-     "0.0.2"
+     "0.0.3"
     ],
     "NEXUSWAVE-UI": [
      0,
@@ -32097,7 +32097,7 @@
     ],
     "SYNWAVE-DOCS": [
      0,
-     "0.0.2"
+     "0.0.3"
     ],
     "SYNWAVE-ENCODER": [
      0,
@@ -32161,7 +32161,7 @@
     ],
     "SYNWAVE-SERVER": [
      0,
-     "0.0.3"
+     "0.0.4"
     ],
     "SYNWAVE-STUDIO": [
      0,
@@ -32241,10 +32241,10 @@
     ]
    },
    "sentinel": {
-    "cand": 3,
+    "cand": 4,
     "gaps": 3,
-    "min": 16647,
-    "red": 1
+    "min": 18936,
+    "red": 0
    },
    "tests": {
     "ARMOR-ANDROID-CONTROL": 799,
@@ -32267,7 +32267,7 @@
     "ARMOR-VISION": 409,
     "ARMOR-VOICE-AI": 351,
     "ARMOR-WATCH": 225,
-    "EH3D-ANDROID-CONTROL": 654,
+    "EH3D-ANDROID-CONTROL": 661,
     "EH3D-AUTOLEVEL": 355,
     "EH3D-BUNGARD-GUI": 766,
     "EH3D-CAM-DEBUGGER": 267,
@@ -32277,35 +32277,35 @@
     "EH3D-DESIGN-EXPLORER": 177,
     "EH3D-DESIGN-HISTORY": 172,
     "EH3D-DESIGN-VERIFIER": 170,
-    "EH3D-DOCS": 670,
+    "EH3D-DOCS": 673,
     "EH3D-DRILLPRO": 568,
     "EH3D-GERBERVIEWER": 259,
     "EH3D-HYDRA-BRIDGE": 116,
-    "EH3D-IOS-CONTROL": 648,
+    "EH3D-IOS-CONTROL": 651,
     "EH3D-ISOCAM": 670,
     "EH3D-LAB-BRIDGE": 199,
     "EH3D-MANUFACTURING-PROFILE": 182,
     "EH3D-NODE-PNP-FEEDER": 151,
     "EH3D-NODE-PNP-HEAD": 145,
     "EH3D-PHOENIX-3DP": 1750,
-    "EH3D-PHOENIX-CAD": 2205,
+    "EH3D-PHOENIX-CAD": 2221,
     "EH3D-PHOENIX-CNC": 1572,
     "EH3D-PHOENIX-LASER": 1466,
     "EH3D-PHOENIX-PCB": 7125,
     "EH3D-PHOENIX-PNP": 2316,
     "EH3D-PROJECT-PASSPORT": 175,
     "EH3D-ROUTEPRO": 215,
-    "EH3D-SERVER": 1613,
+    "EH3D-SERVER": 1616,
     "EH3D-STENCILCAM": 380,
-    "EH3D-STUDIO": 929,
+    "EH3D-STUDIO": 955,
     "EH3D-SUITE-LAUNCHER": 263,
     "EH3D-THERMAL-LAB": 182,
     "EH3D-TOOL-MANAGER": 332,
-    "EH3D-UPDATER": 804,
+    "EH3D-UPDATER": 862,
     "EH3D-VALIDATION-LAB": 259,
     "EH3D-VISION-STUDIO": 987,
-    "EH3D-WATCH": 71,
-    "ELECTRO-HOBBY-3D-UPDATER": 196,
+    "EH3D-WATCH": 80,
+    "ELECTRO-HOBBY-3D-UPDATER": 218,
     "HYDRA-UMC": 1587,
     "HYDRA-UMC-ANDROID-CONTROL": 908,
     "HYDRA-UMC-ANOMALY-DETECTOR": 589,
@@ -32365,6 +32365,44 @@
     "HYDRA-UMC-VLA-ENGINE": 592,
     "HYDRA-UMC-VOICE-UI": 633,
     "HYDRA-UMC-WATCH": 224,
+    "NEXUSWAVE-API": 34,
+    "NEXUSWAVE-AUDIO-DSP": 59,
+    "NEXUSWAVE-CORE": 96,
+    "NEXUSWAVE-DOCS": 12,
+    "NEXUSWAVE-FIRMWARE": 9,
+    "NEXUSWAVE-HARDWARE": 16,
+    "NEXUSWAVE-HMI-LOCAL": 22,
+    "NEXUSWAVE-MONITORING": 105,
+    "NEXUSWAVE-NETWORK": 57,
+    "NEXUSWAVE-NODE-AUDIO-PROCESSOR": 8,
+    "NEXUSWAVE-NODE-IP-MPX": 22,
+    "NEXUSWAVE-NODE-TRANSMITTER-CONTROL": 7,
+    "NEXUSWAVE-SDK": 98,
+    "NEXUSWAVE-SERVER": 200,
+    "NEXUSWAVE-STUDIO": 99,
+    "NEXUSWAVE-TEST": 100,
+    "NEXUSWAVE-TOOLS": 101,
+    "NEXUSWAVE-UI": 42,
+    "NEXUSWAVE-UPDATER": 1217,
+    "SYNWAVE-BROADCAST": 38,
+    "SYNWAVE-CONTROL": 17,
+    "SYNWAVE-CORE": 191,
+    "SYNWAVE-DOCS": 7,
+    "SYNWAVE-ENCODER": 20,
+    "SYNWAVE-FIRMWARE": 6,
+    "SYNWAVE-HARDWARE": 17,
+    "SYNWAVE-HMI": 29,
+    "SYNWAVE-INFRA": 55,
+    "SYNWAVE-MEDIA": 7,
+    "SYNWAVE-MUX": 22,
+    "SYNWAVE-PA": 66,
+    "SYNWAVE-POWER": 65,
+    "SYNWAVE-RF": 5,
+    "SYNWAVE-RF-ANALYZER": 76,
+    "SYNWAVE-STUDIO": 306,
+    "SYNWAVE-TEST": 239,
+    "SYNWAVE-TOOLS": 29,
+    "SYNWAVE-UPDATER": 1117,
     "TOOLS-GITHUB-ACTIONS-MONITOR": 7025,
     "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID": 153,
     "URTC": 403,
