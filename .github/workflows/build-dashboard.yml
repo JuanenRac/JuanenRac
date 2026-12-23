@@ -291,6 +291,9 @@ jobs:
       # generation step above.
       # -----------------------------------------------------------------------
       - name: Sync README project versions
+        env:
+          # Reads the published releases of the public repositories.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python scripts/sync_readme_versions.py
 

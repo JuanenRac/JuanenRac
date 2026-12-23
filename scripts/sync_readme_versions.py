@@ -5,8 +5,9 @@
 # GPL-3.0 - see LICENSE.md
 #
 # Fills in (and keeps current) the "Version" column of every project-catalog
-# table in every README_*.md, reading each repository's own real manifest -
-# never typed by hand, and never stale.
+# table in every README_*.md: the tag of the last published release of each
+# repository (pre-releases count) and, for a repository with no release yet, the
+# version of its own manifest on main followed by "*" - never typed by hand.
 #
 # A table with only a Repository/Description column pair is upgraded to
 # three columns the first time this runs; a table that already has a
@@ -30,7 +31,9 @@
 from __future__ import annotations
 
 import json
+import os
 import re
+import subprocess
 import sys
 import urllib.error
 import urllib.request
@@ -111,6 +114,53 @@ def repo_version(name: str) -> str | None:
     return version
 
 
+NO_RELEASE_MARK = "*"       # after a version that comes from the manifest: the repository has no release yet
+_release_cache: dict[str, str | None] = {}
+
+
+class ReleaseUnreadable(Exception):
+    """The releases of a repository could not be read: the cell of the README stays as it is."""
+
+
+def latest_release(name: str) -> str | None:
+    """The version of the last published release (pre-releases included, drafts not), or None when there is none."""
+    if name in _release_cache:
+        return _release_cache[name]
+    path = f"repos/JuanenRac/{name}/releases?per_page=10"
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    try:
+        if token:
+            request = urllib.request.Request(f"https://api.github.com/{path}", headers={
+                "User-Agent": API_USER_AGENT, "Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"})
+            with urllib.request.urlopen(request, timeout=RAW_REQUEST_TIMEOUT_S) as response:
+                releases = json.loads(response.read().decode("utf-8"))
+        else:
+            out = subprocess.run(["gh", "api", path], capture_output=True, text=True, encoding="utf-8", timeout=60)
+            if out.returncode != 0:
+                raise ReleaseUnreadable(name)
+            releases = json.loads(out.stdout)
+    except (OSError, ValueError, subprocess.SubprocessError) as exc:
+        raise ReleaseUnreadable(name) from exc
+    published = [r for r in releases if isinstance(r, dict) and not r.get("draft") and r.get("tag_name")]
+    published.sort(key=lambda r: str(r.get("published_at") or ""), reverse=True)
+    version = str(published[0]["tag_name"]).removeprefix("v") if published else None
+    _release_cache[name] = version
+    return version
+
+
+def shown_version(name: str) -> str | None:
+    """What the Version cell says, or None to leave the cell as it is."""
+    try:
+        released = latest_release(name)
+    except ReleaseUnreadable:
+        print(f"SYNC_README_VERSIONS=UNREAD releases of {name}; its cell is kept")
+        return None
+    if released:
+        return released
+    version = repo_version(name)
+    return f"{version}{NO_RELEASE_MARK}" if version else None
+
+
 def split_row(line: str) -> list[str] | None:
     """Splits a real markdown table row into its cells, or None if `line`
     is not one (doesn't start and end with the pipe a table row needs)."""
@@ -151,7 +201,7 @@ def process(lines: list[str], version_header: str) -> tuple[list[str], int]:
                 if row_cells is None or not REPO_LINK.match(row_cells[0]):
                     break
                 match = REPO_LINK.match(row_cells[0])
-                version = repo_version(match.group(2)) or (row_cells[1] if has_version_column else "?")
+                version = shown_version(match.group(2)) or (row_cells[1] if has_version_column else "?")
                 description = row_cells[-1]
                 new_line = f"| {row_cells[0]} | {version} | {description} |"
                 if not lines[i].startswith("| "):   # the translations keep their rows compact: |repo|version|description|

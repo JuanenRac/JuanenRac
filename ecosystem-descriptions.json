@@ -976,6 +976,16 @@
       "zh": "用手机或平板监控和控制 SYNWAVE 的 Android 应用。",
       "pt": "A aplicação Android para supervisionar e controlar o SYNWAVE a partir de um telemóvel ou tablet."
     },
+    "SYNWAVE-IOS": {
+      "en": "The iPhone application to supervise and control SYNWAVE; not tried on a device.",
+      "es": "La aplicación para iPhone para supervisar y controlar SYNWAVE; sin probar en un dispositivo.",
+      "de": "Die iPhone-App zum Überwachen und Steuern von SYNWAVE; noch auf keinem Gerät erprobt.",
+      "fr": "L'application iPhone pour superviser et piloter SYNWAVE ; pas encore essayée sur un appareil.",
+      "it": "L'applicazione per iPhone per supervisionare e comandare SYNWAVE; non provata su un dispositivo.",
+      "ja": "SYNWAVE を監視・操作する iPhone アプリ。実機では未確認です。",
+      "zh": "用于监控和操作 SYNWAVE 的 iPhone 应用；尚未在设备上试用。",
+      "pt": "A aplicação para iPhone para supervisionar e controlar o SYNWAVE; ainda não testada num dispositivo."
+    },
     "SYNWAVE-WATCH-ANDROID": {
       "en": "The Wear OS application for alerts and a short status summary on the wrist.",
       "es": "La aplicación Wear OS para alertas y un resumen breve del estado en la muñeca.",
@@ -1137,14 +1147,14 @@
       "pt": "Ferramentas de desenvolvimento: validadores, diagnóstico, análise de registos e apoios de laboratório."
     },
     "SYNWAVE-UPDATER": {
-      "en": "Finds, installs and updates the SYNWAVE repositories; a skeleton, with no releases to install yet.",
-      "es": "Detecta, instala y actualiza los repositorios de SYNWAVE; un esqueleto, todavía sin releases que instalar.",
-      "de": "Findet, installiert und aktualisiert die SYNWAVE-Repositorys; ein Grundgerüst, noch ohne installierbare Releases.",
-      "fr": "Détecte, installe et met à jour les dépôts SYNWAVE ; un squelette, sans version publiée à installer pour l'instant.",
-      "it": "Rileva, installa e aggiorna i repository SYNWAVE; uno scheletro, ancora senza release da installare.",
-      "ja": "SYNWAVE のリポジトリを検出、インストール、更新します。まだ骨組みで、インストールできるリリースはありません。",
-      "zh": "检测、安装和更新 SYNWAVE 仓库；目前仅为框架，尚无可安装的发布版本。",
-      "pt": "Deteta, instala e atualiza os repositórios SYNWAVE; um esqueleto, ainda sem releases para instalar."
+      "en": "Finds, installs and updates the SYNWAVE repositories; a skeleton.",
+      "es": "Detecta, instala y actualiza los repositorios de SYNWAVE; un esqueleto.",
+      "de": "Findet, installiert und aktualisiert die SYNWAVE-Repositorys; ein Grundgerüst.",
+      "fr": "Détecte, installe et met à jour les dépôts SYNWAVE ; un squelette.",
+      "it": "Rileva, installa e aggiorna i repository SYNWAVE; uno scheletro.",
+      "ja": "SYNWAVE のリポジトリを検出、インストール、更新します。まだ骨組みです。",
+      "zh": "检测、安装和更新 SYNWAVE 仓库；目前仅为框架。",
+      "pt": "Deteta, instala e atualiza os repositórios SYNWAVE; um esqueleto."
     },
     "SYNWAVE-TEST": {
       "en": "Simulators, conformance vectors and test benches for the whole ecosystem.",
@@ -1366,6 +1376,16 @@
       "zh": "Android 远程操作与监控。",
       "pt": "Operação remota e supervisão em Android."
     },
+    "NEXUSWAVE-IOS": {
+      "en": "Remote operation and monitoring on iPhone; not tried on a device.",
+      "es": "Operación y monitorización remotas en iPhone; sin probar en un dispositivo.",
+      "de": "Fernbedienung und Überwachung auf dem iPhone; noch auf keinem Gerät erprobt.",
+      "fr": "Exploitation et surveillance à distance sur iPhone ; pas encore essayée sur un appareil.",
+      "it": "Gestione e monitoraggio da remoto su iPhone; non provata su un dispositivo.",
+      "ja": "iPhone での遠隔操作と監視。実機では未確認です。",
+      "zh": "在 iPhone 上进行远程操作和监控；尚未在设备上试用。",
+      "pt": "Operação e monitorização remotas no iPhone; ainda não testada num dispositivo."
+    },
     "NEXUSWAVE-WATCH-ANDROID": {
       "en": "State and alarms on a Wear OS watch.",
       "es": "Estado y alarmas en un reloj Wear OS.",
@@ -1387,14 +1407,14 @@
       "pt": "Utilitários de teste, diagnóstico e manutenção."
     },
     "NEXUSWAVE-UPDATER": {
-      "en": "Finds, installs and updates the NEXUSWAVE repositories; a skeleton, with no releases to install yet.",
-      "es": "Detecta, instala y actualiza los repositorios de NEXUSWAVE; un esqueleto, todavía sin releases que instalar.",
-      "de": "Findet, installiert und aktualisiert die NEXUSWAVE-Repositorys; ein Grundgerüst, noch ohne installierbare Releases.",
-      "fr": "Détecte, installe et met à jour les dépôts NEXUSWAVE ; un squelette, sans version publiée à installer pour l'instant.",
-      "it": "Rileva, installa e aggiorna i repository NEXUSWAVE; uno scheletro, ancora senza release da installare.",
-      "ja": "NEXUSWAVE のリポジトリを検出、インストール、更新します。まだ骨組みで、インストールできるリリースはありません。",
-      "zh": "检测、安装和更新 NEXUSWAVE 仓库；目前仅为框架，尚无可安装的发布版本。",
-      "pt": "Deteta, instala e atualiza os repositórios NEXUSWAVE; um esqueleto, ainda sem releases para instalar."
+      "en": "Finds, installs and updates the NEXUSWAVE repositories; a skeleton.",
+      "es": "Detecta, instala y actualiza los repositorios de NEXUSWAVE; un esqueleto.",
+      "de": "Findet, installiert und aktualisiert die NEXUSWAVE-Repositorys; ein Grundgerüst.",
+      "fr": "Détecte, installe et met à jour les dépôts NEXUSWAVE ; un squelette.",
+      "it": "Rileva, installa e aggiorna i repository NEXUSWAVE; uno scheletro.",
+      "ja": "NEXUSWAVE のリポジトリを検出、インストール、更新します。まだ骨組みです。",
+      "zh": "检测、安装和更新 NEXUSWAVE 仓库；目前仅为框架。",
+      "pt": "Deteta, instala e atualiza os repositórios NEXUSWAVE; um esqueleto."
     }
   }
 }

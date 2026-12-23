@@ -23,7 +23,7 @@ the firmware has run on a board.
 
 | Component | Version | Source |
 |---|---|---|
-| Robot Controller Board (G474) — firmware | 0.3.6 | `HYDRA-UMC/src/mcu_stm32g474/boot/bootloader_common.h` |
+| Robot Controller Board (G474) — firmware | 0.3.7 | `HYDRA-UMC/src/mcu_stm32g474/boot/bootloader_common.h` |
 | Robot Controller Board (G474) — bootloader | 0.2.1 | `HYDRA-UMC/src/mcu_stm32g474/boot/bootloader_common.h` |
 | Kinematic Brain (H745, CM7) — firmware | 0.1.8 | `HYDRA-UMC/src/mcu_stm32h757/CM7/boot/bootloader_common.h` |
 | Kinematic Brain (H745, CM7) — bootloader | 0.2.1 | `HYDRA-UMC/src/mcu_stm32h757/CM7/boot/bootloader_common.h` |
@@ -37,8 +37,8 @@ All 6 components are incremental (application and bootloader alike),
 
 | Component | Version | Source |
 |---|---|---|
-| Main board — application firmware | 0.5.7 | `URTC/src/F303-master/firmware_common.h` |
-| Main board — bootloader | 0.5.9 | `URTC/src/F303-master/boot/bootloader_common.h` |
+| Main board — application firmware | 0.5.8 | `URTC/src/F303-master/firmware_common.h` |
+| Main board — bootloader | 0.6.0 | `URTC/src/F303-master/boot/bootloader_common.h` |
 | Expansion slave — application firmware | 0.3.3 | `URTC/src/F303-slave/slave_common.h` |
 | Expansion slave — bootloader | 0.3.8 | `URTC/src/F303-slave/boot/slaveboot_common.h` |
 
@@ -51,17 +51,17 @@ synced copy of the matching application's `FIRMWARE_VERSION_*`
 | Project | Version | Source |
 |---|---|---|
 | HYDRA-UMC-STUDIO (web client, React/Vite) | 0.8.3.0 | `HYDRA-UMC-STUDIO/package.json` |
-| HYDRA-UMC-SERVER (backend, Node/Express) | 0.8.3.9 | `HYDRA-UMC-SERVER/package.json` |
-| URTC-WEB-STUDIO (Web Serial CAN Tester) | 0.5.9 | `URTC-WEB-STUDIO/package.json` |
-| HYDRA-UMC-ANDROID-CONTROL | 0.8.1.3 | `HYDRA-UMC-ANDROID-CONTROL/app/version.properties` |
+| HYDRA-UMC-SERVER (backend, Node/Express) | 0.8.4.0 | `HYDRA-UMC-SERVER/package.json` |
+| URTC-WEB-STUDIO (Web Serial CAN Tester) | 0.6.0 | `URTC-WEB-STUDIO/package.json` |
+| HYDRA-UMC-ANDROID-CONTROL | 0.8.1.4 | `HYDRA-UMC-ANDROID-CONTROL/app/version.properties` |
 | HYDRA-UMC-IOS-CONTROL (Flutter) | 0.4.2 | `HYDRA-UMC-IOS-CONTROL/pubspec.yaml` |
-| HYDRA-UMC-DSI (Flutter) | 0.4.3 | `HYDRA-UMC-DSI/pubspec.yaml` |
+| HYDRA-UMC-DSI (Flutter) | 0.4.4 | `HYDRA-UMC-DSI/pubspec.yaml` |
 | HYDRA-UMC-SUITE (Python/PySide6) | 0.8.1.5 | `HYDRA-UMC-SUITE/hydra_suite/__init__.py` |
 | HYDRA-UMC-EDITOR-URDF (Python/PySide6) | 0.2.5 | `HYDRA-UMC-EDITOR-URDF/hydra_editor_urdf/__init__.py` |
-| URTC-FLASHER (Python, Qt Quick + Tk) | 0.6.7 | `URTC-FLASHER/flasher_config.py` |
-| URTC-TESTER (Python, Qt Quick + Tk) | 0.6.6 | `URTC-TESTER/tester_config.py` |
+| URTC-FLASHER (Python, Qt Quick + Tk) | 0.6.8 | `URTC-FLASHER/flasher_config.py` |
+| URTC-TESTER (Python, Qt Quick + Tk) | 0.6.7 | `URTC-TESTER/tester_config.py` |
 | HYDRA-UMC-UPDATER (Python) | 0.6.2 | `HYDRA-UMC-UPDATER/src/hydra_umc_updater/__init__.py` |
-| URTC-UPDATER (Python) | 0.3.9 | `URTC-UPDATER/src/urtc_updater/__init__.py` |
+| URTC-UPDATER (Python) | 0.4.0 | `URTC-UPDATER/src/urtc_updater/__init__.py` |
 
 ## Other projects
 
@@ -72,37 +72,37 @@ maturity and evidence are declared by each repository's own manifest.
 | Project | Version | Decided stack | Source |
 |---|---|---|---|
 | HYDRA-UMC-TOOL-CLI | 0.2.4 | Go | project manifest |
-| HYDRA-UMC-DASHBOARD-AI | 0.2.8 | TypeScript/React | project manifest |
-| HYDRA-UMC-MQTT-BROKER | 0.2.5 | Node/TypeScript | project manifest |
+| HYDRA-UMC-DASHBOARD-AI | 0.2.9 | TypeScript/React | project manifest |
+| HYDRA-UMC-MQTT-BROKER | 0.2.6 | Node/TypeScript | project manifest |
 | HYDRA-UMC-PRODUCTION-REPORTS | 0.2.6 | Python | project manifest |
 | HYDRA-UMC-MTCONNECT-ADAPTER | 0.2.7 | Node/TypeScript | project manifest |
 | HYDRA-UMC-OPCUA-SERVER | 0.3.2 | Node/TypeScript | project manifest |
-| HYDRA-UMC-GATEWAY-INDUSTRIAL (parent) | 0.2.4 | Node/TypeScript | project manifest |
+| HYDRA-UMC-GATEWAY-INDUSTRIAL (parent) | 0.2.5 | Node/TypeScript | project manifest |
 | HYDRA-UMC-TELEMETRY-COLLECTOR | 0.2.6 | Go | project manifest |
-| HYDRA-UMC-NODE-HEALING | 0.2.8 | Go | project manifest |
-| HYDRA-UMC-JOB-DISPATCHER | 0.3.3 | Go | project manifest |
+| HYDRA-UMC-NODE-HEALING | 0.2.9 | Go | project manifest |
+| HYDRA-UMC-JOB-DISPATCHER | 0.3.4 | Go | project manifest |
 | HYDRA-UMC-DATALAKE (parent) | 0.3.0 | Python | project manifest |
 | HYDRA-UMC-DOCS-QA | 0.2.4 | Python | project manifest |
 | HYDRA-UMC-VOICE-UI | 0.2.9 | Python | project manifest |
-| HYDRA-UMC-WATCH | 0.3.8 | Kotlin (WearOS) | project manifest |
-| HYDRA-UMC-SWARM-SYNC | 0.2.3 | Rust | project manifest |
+| HYDRA-UMC-WATCH | 0.3.9 | Kotlin (WearOS) | project manifest |
+| HYDRA-UMC-SWARM-SYNC | 0.2.4 | Rust | project manifest |
 | HYDRA-UMC-ANOMALY-DETECTOR | 0.2.9 | Python | project manifest |
 | HYDRA-UMC-SEMANTIC-PLANNER | 0.2.4 | Python | project manifest |
-| HYDRA-UMC-PATH-PLANNER-3D | 0.1.7 | Rust | project manifest |
-| HYDRA-UMC-ORCHESTRATOR (parent) | 0.3.0 | Rust | project manifest |
+| HYDRA-UMC-PATH-PLANNER-3D | 0.1.8 | Rust | project manifest |
+| HYDRA-UMC-ORCHESTRATOR (parent) | 0.3.1 | Rust | project manifest |
 | HYDRA-UMC-COGNITIVE-NODE (parent) | 0.2.5 | Python | project manifest |
 | HYDRA-UMC-SYNTHETIC-DATA-GEN | 0.1.9 | Python | project manifest |
 | HYDRA-UMC-VISUAL-SERVOING-API | 0.2.9 | Python | project manifest |
 | HYDRA-UMC-SAFETY-ZONES | 0.3.0 | Python | project manifest |
-| HYDRA-UMC-DETECTION-HEF | 0.2.4 | Python | project manifest |
+| HYDRA-UMC-DETECTION-HEF | 0.2.5 | Python | project manifest |
 | HYDRA-UMC-VISION-STREAMER | 0.2.9 | Python | project manifest |
 | HYDRA-UMC-VISION-NODE (parent) | 0.2.7 | Python | project manifest |
 | HYDRA-UMC-VLA-ENGINE | 0.2.8 | Python | project manifest |
-| URTC-SMART-RACK | 0.3.2 | C (STM32G4) | project manifest |
-| URTC-VISION-TOOL | 0.2.6 | C (STM32) + Python | project manifest |
-| HYDRA-UMC-PHYSICS-REPLICA | 0.1.7 | Rust | project manifest |
-| HYDRA-UMC-HIL-BRIDGE | 0.2.0 | Rust | project manifest |
-| HYDRA-UMC-TWIN (parent) | 0.2.2 | Rust (Bevy) | project manifest |
+| URTC-SMART-RACK | 0.3.3 | C (STM32G4) | project manifest |
+| URTC-VISION-TOOL | 0.2.7 | C (STM32) + Python | project manifest |
+| HYDRA-UMC-PHYSICS-REPLICA | 0.1.8 | Rust | project manifest |
+| HYDRA-UMC-HIL-BRIDGE | 0.2.1 | Rust | project manifest |
+| HYDRA-UMC-TWIN (parent) | 0.2.3 | Rust (Bevy) | project manifest |
 
 These projects are being built one at a time, following an internal work
 order (easiest/most fun → hardest).
