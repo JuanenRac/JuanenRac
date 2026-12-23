@@ -2,9 +2,10 @@
  "builds": {
   "ARMOR-ANDROID-CONTROL": {
    "art": true,
-   "at": "2026-12-19T14:56:37Z",
-   "exp": "2026-12-26T14:55:34Z",
-   "url": "https://github.com/JuanenRac/ARMOR-ANDROID-CONTROL/actions/runs/50501209574",
+   "at": "2026-12-23T02:18:19Z",
+   "checked": true,
+   "exp": "2026-12-30T02:09:28Z",
+   "url": "https://github.com/JuanenRac/ARMOR-ANDROID-CONTROL/actions/runs/51224112235",
    "wf": "apk-build.yml"
   },
   "ARMOR-DEVOPS": {
@@ -93,37 +94,42 @@
   },
   "EH3D-ANDROID-CONTROL": {
    "art": true,
-   "at": "2026-12-18T21:11:08Z",
-   "exp": "2026-12-25T21:09:54Z",
-   "url": "https://github.com/JuanenRac/EH3D-ANDROID-CONTROL/actions/runs/50388396171",
+   "at": "2026-12-22T22:00:23Z",
+   "checked": true,
+   "exp": "2026-12-29T21:59:08Z",
+   "url": "https://github.com/JuanenRac/EH3D-ANDROID-CONTROL/actions/runs/51179775518",
    "wf": "apk-build.yml"
   },
   "EH3D-NODE-BUNGARD": {
    "art": true,
-   "at": "2026-12-22T15:14:20Z",
-   "exp": "2026-12-29T15:13:22Z",
-   "url": "https://github.com/JuanenRac/EH3D-NODE-BUNGARD/actions/runs/51091848094",
+   "at": "2026-12-23T11:05:15Z",
+   "checked": true,
+   "exp": "2026-12-30T11:02:00Z",
+   "url": "https://github.com/JuanenRac/EH3D-NODE-BUNGARD/actions/runs/51315224365",
    "wf": "firmware-build.yml"
   },
   "EH3D-NODE-BUNGARD-AUX": {
    "art": true,
-   "at": "2026-12-22T15:49:42Z",
-   "exp": "2026-12-29T15:48:16Z",
-   "url": "https://github.com/JuanenRac/EH3D-NODE-BUNGARD-AUX/actions/runs/51099873318",
+   "at": "2026-12-23T11:04:05Z",
+   "checked": true,
+   "exp": "2026-12-30T11:01:31Z",
+   "url": "https://github.com/JuanenRac/EH3D-NODE-BUNGARD-AUX/actions/runs/51315224409",
    "wf": "firmware-build.yml"
   },
   "EH3D-NODE-BUNGARD-HMI": {
    "art": true,
-   "at": "2026-12-22T15:25:54Z",
-   "exp": "2026-12-29T15:24:49Z",
-   "url": "https://github.com/JuanenRac/EH3D-NODE-BUNGARD-HMI/actions/runs/51094362977",
+   "at": "2026-12-23T09:22:23Z",
+   "checked": true,
+   "exp": "2026-12-30T09:21:20Z",
+   "url": "https://github.com/JuanenRac/EH3D-NODE-BUNGARD-HMI/actions/runs/51295965342",
    "wf": "firmware-build.yml"
   },
   "EH3D-NODE-HMI-GUI": {
    "art": true,
-   "at": "2026-12-22T15:38:52Z",
-   "exp": "2026-12-29T15:37:45Z",
-   "url": "https://github.com/JuanenRac/EH3D-NODE-HMI-GUI/actions/runs/51097301754",
+   "at": "2026-12-23T09:21:33Z",
+   "checked": true,
+   "exp": "2026-12-30T09:20:48Z",
+   "url": "https://github.com/JuanenRac/EH3D-NODE-HMI-GUI/actions/runs/51295844387",
    "wf": "firmware-build.yml"
   },
   "HYDRA-UMC": {
@@ -167,14 +173,6 @@
    "exp": "2026-12-29T11:37:41Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-ORCHESTRATOR/actions/runs/51047483159",
    "wf": "binaries-build.yml"
-  },
-  "HYDRA-UMC-OS": {
-   "art": false,
-   "at": "2026-11-05T11:04:22Z",
-   "checked": true,
-   "exp": "",
-   "url": "https://github.com/JuanenRac/HYDRA-UMC-OS/actions/runs/42015723936",
-   "wf": "package-build.yml"
   },
   "HYDRA-UMC-OS-REBUILDER": {
    "art": true,
@@ -260,11 +258,20 @@
    "url": "https://github.com/JuanenRac/HYDRA-UMC-WATCH/actions/runs/51047806768",
    "wf": "binaries-build.yml"
   },
+  "NEXUSWAVE-ANDROID": {
+   "art": true,
+   "at": "2026-12-23T08:57:24Z",
+   "checked": true,
+   "exp": "2026-12-30T08:51:25Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-ANDROID/actions/runs/51289639178",
+   "wf": "apk-build.yml"
+  },
   "NEXUSWAVE-API": {
    "art": true,
-   "at": "2026-12-22T12:58:46Z",
-   "exp": "2026-12-29T12:58:07Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-API/actions/runs/51063293028",
+   "at": "2026-12-23T08:52:45Z",
+   "checked": true,
+   "exp": "2026-12-30T08:45:57Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-API/actions/runs/51289552839",
    "wf": "package-build.yml"
   },
   "NEXUSWAVE-CORE": {
@@ -274,11 +281,20 @@
    "url": "https://github.com/JuanenRac/NEXUSWAVE-CORE/actions/runs/51062597047",
    "wf": "package-build.yml"
   },
+  "NEXUSWAVE-FIRMWARE": {
+   "art": true,
+   "at": "2026-12-23T06:31:08Z",
+   "checked": true,
+   "exp": "2026-12-30T06:30:36Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-FIRMWARE/actions/runs/51265809067",
+   "wf": "firmware-build.yml"
+  },
   "NEXUSWAVE-HMI-LOCAL": {
    "art": true,
-   "at": "2026-12-22T13:39:03Z",
-   "exp": "2026-12-29T13:38:25Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-HMI-LOCAL/actions/runs/51071085203",
+   "at": "2026-12-23T08:57:59Z",
+   "checked": true,
+   "exp": "2026-12-30T08:52:04Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-HMI-LOCAL/actions/runs/51289628596",
    "wf": "firmware-build.yml"
   },
   "NEXUSWAVE-MONITORING": {
@@ -288,33 +304,68 @@
    "url": "https://github.com/JuanenRac/NEXUSWAVE-MONITORING/actions/runs/51066858616",
    "wf": "package-build.yml"
   },
+  "NEXUSWAVE-NODE-AUDIO-PROCESSOR": {
+   "art": true,
+   "at": "2026-12-23T06:05:31Z",
+   "checked": true,
+   "exp": "2026-12-30T06:02:51Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-AUDIO-PROCESSOR/actions/runs/51261309657",
+   "wf": "firmware-build.yml"
+  },
   "NEXUSWAVE-NODE-IP-MPX": {
    "art": true,
-   "at": "2026-12-22T20:54:43Z",
+   "at": "2026-12-23T08:53:27Z",
    "checked": true,
-   "exp": "2026-12-29T20:54:29Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-IP-MPX/actions/runs/51166271945",
+   "exp": "2026-12-30T08:50:50Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-IP-MPX/actions/runs/51289613583",
+   "wf": "firmware-build.yml"
+  },
+  "NEXUSWAVE-NODE-MONITOR": {
+   "art": true,
+   "at": "2026-12-23T11:13:46Z",
+   "checked": true,
+   "exp": "2026-12-30T11:13:32Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-MONITOR/actions/runs/51317128179",
+   "wf": "firmware-build.yml"
+  },
+  "NEXUSWAVE-NODE-RDS": {
+   "art": true,
+   "at": "2026-12-23T11:14:08Z",
+   "checked": true,
+   "exp": "2026-12-30T11:13:45Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-RDS/actions/runs/51317170604",
+   "wf": "firmware-build.yml"
+  },
+  "NEXUSWAVE-NODE-TRANSMITTER-CONTROL": {
+   "art": true,
+   "at": "2026-12-23T03:24:28Z",
+   "checked": true,
+   "exp": "2026-12-30T03:22:57Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-TRANSMITTER-CONTROL/actions/runs/51236151032",
    "wf": "firmware-build.yml"
   },
   "NEXUSWAVE-SDK": {
    "art": true,
-   "at": "2026-12-22T13:03:42Z",
-   "exp": "2026-12-29T13:02:54Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-SDK/actions/runs/51064253912",
+   "at": "2026-12-23T08:50:42Z",
+   "checked": true,
+   "exp": "2026-12-30T08:46:10Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-SDK/actions/runs/51289583663",
    "wf": "package-build.yml"
   },
   "NEXUSWAVE-SERVER": {
    "art": true,
-   "at": "2026-12-22T13:20:38Z",
-   "exp": "2026-12-29T13:20:00Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-SERVER/actions/runs/51067705730",
+   "at": "2026-12-23T08:49:52Z",
+   "checked": true,
+   "exp": "2026-12-30T08:47:06Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-SERVER/actions/runs/51289569477",
    "wf": "package-build.yml"
   },
   "NEXUSWAVE-STUDIO": {
    "art": true,
-   "at": "2026-12-22T13:25:17Z",
-   "exp": "2026-12-29T13:24:34Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-STUDIO/actions/runs/51068674775",
+   "at": "2026-12-23T08:48:24Z",
+   "checked": true,
+   "exp": "2026-12-30T08:45:41Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-STUDIO/actions/runs/51289599204",
    "wf": "package-build.yml"
   },
   "NEXUSWAVE-TEST": {
@@ -338,18 +389,44 @@
    "url": "https://github.com/JuanenRac/NEXUSWAVE-UPDATER/actions/runs/51084138167",
    "wf": "package-build.yml"
   },
+  "NEXUSWAVE-WATCH-ANDROID": {
+   "art": true,
+   "at": "2026-12-23T08:52:42Z",
+   "checked": true,
+   "exp": "2026-12-30T08:48:26Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-WATCH-ANDROID/actions/runs/51289651758",
+   "wf": "apk-build.yml"
+  },
+  "SYNWAVE-ANDROID": {
+   "art": true,
+   "at": "2026-12-23T03:45:02Z",
+   "checked": true,
+   "exp": "2026-12-30T03:44:20Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-ANDROID/actions/runs/51239980106",
+   "wf": "apk-build.yml"
+  },
   "SYNWAVE-CORE": {
    "art": true,
-   "at": "2026-12-22T15:28:15Z",
-   "exp": "2027-01-21T15:27:52Z",
-   "url": "https://github.com/JuanenRac/SYNWAVE-CORE/actions/runs/51095782919",
+   "at": "2026-12-23T11:23:32Z",
+   "checked": true,
+   "exp": "2027-01-22T11:22:52Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-CORE/actions/runs/51319144797",
    "wf": "package-build.yml"
+  },
+  "SYNWAVE-FIRMWARE": {
+   "art": true,
+   "at": "2026-12-23T11:12:05Z",
+   "checked": true,
+   "exp": "2026-12-30T11:11:44Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-FIRMWARE/actions/runs/51316994684",
+   "wf": "firmware-build.yml"
   },
   "SYNWAVE-HMI": {
    "art": true,
-   "at": "2026-12-22T16:13:30Z",
-   "exp": "2027-01-21T16:13:01Z",
-   "url": "https://github.com/JuanenRac/SYNWAVE-HMI/actions/runs/51105508497",
+   "at": "2026-12-23T03:39:37Z",
+   "checked": true,
+   "exp": "2027-01-22T03:39:11Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-HMI/actions/runs/51238904613",
    "wf": "package-build.yml"
   },
   "SYNWAVE-RF-ANALYZER": {
@@ -368,23 +445,26 @@
   },
   "SYNWAVE-SERVER": {
    "art": true,
-   "at": "2026-12-22T15:32:55Z",
-   "exp": "2027-01-21T15:32:37Z",
-   "url": "https://github.com/JuanenRac/SYNWAVE-SERVER/actions/runs/51096926142",
+   "at": "2026-12-23T03:17:36Z",
+   "checked": true,
+   "exp": "2027-01-22T03:16:47Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-SERVER/actions/runs/51236023371",
    "wf": "package-build.yml"
   },
   "SYNWAVE-STUDIO": {
    "art": true,
-   "at": "2026-12-22T15:43:10Z",
-   "exp": "2027-01-21T15:42:51Z",
-   "url": "https://github.com/JuanenRac/SYNWAVE-STUDIO/actions/runs/51099248380",
+   "at": "2026-12-23T03:18:55Z",
+   "checked": true,
+   "exp": "2027-01-22T03:18:30Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-STUDIO/actions/runs/51236301337",
    "wf": "package-build.yml"
   },
   "SYNWAVE-TEST": {
    "art": true,
-   "at": "2026-12-22T16:26:37Z",
-   "exp": "2027-01-21T16:26:17Z",
-   "url": "https://github.com/JuanenRac/SYNWAVE-TEST/actions/runs/51109191424",
+   "at": "2026-12-23T11:10:44Z",
+   "checked": true,
+   "exp": "2027-01-22T11:10:11Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-TEST/actions/runs/51317441172",
    "wf": "package-build.yml"
   },
   "SYNWAVE-UPDATER": {
@@ -394,62 +474,60 @@
    "url": "https://github.com/JuanenRac/SYNWAVE-UPDATER/actions/runs/51111522104",
    "wf": "package-build.yml"
   },
-  "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID": {
+  "SYNWAVE-WATCH-ANDROID": {
    "art": true,
-   "at": "2026-12-03T22:23:15Z",
+   "at": "2026-12-23T08:54:43Z",
    "checked": true,
-   "exp": "2027-01-02T22:22:36Z",
-   "url": "https://github.com/JuanenRac/TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID/actions/runs/47215958868",
+   "exp": "2026-12-30T08:49:53Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-WATCH-ANDROID/actions/runs/51289661924",
    "wf": "apk-build.yml"
-  },
-  "URTC": {
-   "art": false,
-   "at": "2026-11-13T06:59:36Z",
-   "checked": true,
-   "exp": "",
-   "url": "https://github.com/JuanenRac/URTC/actions/runs/43382065628",
-   "wf": "firmware-build.yml"
   },
   "URTC-COMMON": {
    "art": true,
-   "at": "2026-12-19T13:58:58Z",
-   "exp": "2026-12-26T13:57:43Z",
-   "url": "https://github.com/JuanenRac/URTC-COMMON/actions/runs/50495838312",
+   "at": "2026-12-23T02:07:02Z",
+   "checked": true,
+   "exp": "2026-12-30T01:45:02Z",
+   "url": "https://github.com/JuanenRac/URTC-COMMON/actions/runs/51220680028",
    "wf": "release-files-build.yml"
   },
   "URTC-FLASHER": {
    "art": true,
-   "at": "2026-12-22T02:20:44Z",
-   "exp": "2026-12-29T02:19:12Z",
-   "url": "https://github.com/JuanenRac/URTC-FLASHER/actions/runs/50952281682",
+   "at": "2026-12-23T02:07:19Z",
+   "checked": true,
+   "exp": "2026-12-30T01:57:58Z",
+   "url": "https://github.com/JuanenRac/URTC-FLASHER/actions/runs/51220690899",
    "wf": "exe-build.yml"
   },
   "URTC-SMART-RACK": {
    "art": true,
-   "at": "2026-12-19T13:59:21Z",
-   "exp": "2026-12-26T13:58:35Z",
-   "url": "https://github.com/JuanenRac/URTC-SMART-RACK/actions/runs/50495843623",
+   "at": "2026-12-23T02:34:56Z",
+   "checked": true,
+   "exp": "2026-12-30T02:31:44Z",
+   "url": "https://github.com/JuanenRac/URTC-SMART-RACK/actions/runs/51224823345",
    "wf": "firmware-build.yml"
   },
   "URTC-TESTER": {
    "art": true,
-   "at": "2026-12-22T02:15:17Z",
-   "exp": "2026-12-29T02:13:47Z",
-   "url": "https://github.com/JuanenRac/URTC-TESTER/actions/runs/50951198873",
+   "at": "2026-12-23T02:31:48Z",
+   "checked": true,
+   "exp": "2026-12-30T02:18:00Z",
+   "url": "https://github.com/JuanenRac/URTC-TESTER/actions/runs/51224832930",
    "wf": "exe-build.yml"
   },
   "URTC-UPDATER": {
    "art": true,
-   "at": "2026-12-19T14:52:12Z",
-   "exp": "2026-12-26T14:51:06Z",
-   "url": "https://github.com/JuanenRac/URTC-UPDATER/actions/runs/50501146888",
+   "at": "2026-12-23T01:59:50Z",
+   "checked": true,
+   "exp": "2026-12-30T01:52:54Z",
+   "url": "https://github.com/JuanenRac/URTC-UPDATER/actions/runs/51220710882",
    "wf": "package-build.yml"
   },
   "URTC-VISION-TOOL": {
    "art": true,
-   "at": "2026-12-19T13:59:42Z",
-   "exp": "2026-12-26T13:58:46Z",
-   "url": "https://github.com/JuanenRac/URTC-VISION-TOOL/actions/runs/50495840745",
+   "at": "2026-12-23T02:18:28Z",
+   "checked": true,
+   "exp": "2026-12-30T02:16:02Z",
+   "url": "https://github.com/JuanenRac/URTC-VISION-TOOL/actions/runs/51224812610",
    "wf": "firmware-build.yml"
   },
   "URTC-WEB-STUDIO": {
@@ -462,8 +540,8 @@
  },
  "presence": {
   "ARMOR-ANDROID-CONTROL": {
-   "fp": "3650284e09a65fce",
-   "on": "2026-12-22",
+   "fp": "7d5aa28a691cfa9e",
+   "on": "2026-12-23",
    "r": {
     "ak": 0,
     "an": 1,
@@ -588,8 +666,8 @@
    }
   },
   "EH3D-ANDROID-CONTROL": {
-   "fp": "c363dc4f8dcba0fc",
-   "on": "2026-12-22",
+   "fp": "2c052ce4384708d9",
+   "on": "2026-12-23",
    "r": {
     "ak": 0,
     "an": 1,
@@ -597,8 +675,8 @@
    }
   },
   "EH3D-AUTOLEVEL": {
-   "fp": "83b3fc8c59cb57d9",
-   "on": "2026-12-22",
+   "fp": "6d9e9df90cc0d12d",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -606,8 +684,8 @@
    }
   },
   "EH3D-BUNGARD-GUI": {
-   "fp": "5f76abf531d70552",
-   "on": "2026-12-22",
+   "fp": "608e9c7dd25f168a",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -615,8 +693,8 @@
    }
   },
   "EH3D-CAM-DEBUGGER": {
-   "fp": "7e9989d167417573",
-   "on": "2026-12-22",
+   "fp": "75e0809bbacf3707",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -642,8 +720,8 @@
    }
   },
   "EH3D-CORE-LIBS": {
-   "fp": "202e1b85ad4a07c3",
-   "on": "2026-12-22",
+   "fp": "b7f315d72cbe0a1c",
+   "on": "2026-12-23",
    "r": {
     "ak": 0,
     "an": 2,
@@ -651,8 +729,8 @@
    }
   },
   "EH3D-DESIGN-EXPLORER": {
-   "fp": "c5123d26d22260fc",
-   "on": "2026-12-22",
+   "fp": "f7af90e82215d485",
+   "on": "2026-12-23",
    "r": {
     "ak": 0,
     "an": 2,
@@ -678,8 +756,8 @@
    }
   },
   "EH3D-DOCS": {
-   "fp": "e55e9c86a5d3548c",
-   "on": "2026-12-21",
+   "fp": "0394fd2aa0a07387",
+   "on": "2026-12-23",
    "r": {
     "ak": 0,
     "an": 2,
@@ -687,8 +765,8 @@
    }
   },
   "EH3D-DRILLPRO": {
-   "fp": "0ca7c199d6017836",
-   "on": "2026-12-22",
+   "fp": "0a0b3aec72f42f7f",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -696,8 +774,8 @@
    }
   },
   "EH3D-GERBERVIEWER": {
-   "fp": "86910fd7ea650729",
-   "on": "2026-12-22",
+   "fp": "1a07551c2f192532",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -705,8 +783,8 @@
    }
   },
   "EH3D-HYDRA-BRIDGE": {
-   "fp": "45fcf315a8d19b9c",
-   "on": "2026-12-21",
+   "fp": "f926bf23827e8360",
+   "on": "2026-12-23",
    "r": {
     "ak": 0,
     "an": 2,
@@ -714,8 +792,8 @@
    }
   },
   "EH3D-IOS-CONTROL": {
-   "fp": "3bd45f312ba85806",
-   "on": "2026-12-22",
+   "fp": "4ff3864f2161aff6",
+   "on": "2026-12-23",
    "r": {
     "ak": 0,
     "an": 2,
@@ -723,8 +801,8 @@
    }
   },
   "EH3D-ISOCAM": {
-   "fp": "0fbd5e60e63a8fb3",
-   "on": "2026-12-22",
+   "fp": "fbc965ed16767133",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -741,8 +819,8 @@
    }
   },
   "EH3D-MANUFACTURING-PROFILE": {
-   "fp": "9a6d44611cb50d56",
-   "on": "2026-12-22",
+   "fp": "8dc6a9fa1b54b609",
+   "on": "2026-12-23",
    "r": {
     "ak": 0,
     "an": 2,
@@ -750,8 +828,8 @@
    }
   },
   "EH3D-NODE-BUNGARD": {
-   "fp": "7e4ae8dab9e527da",
-   "on": "2026-12-22",
+   "fp": "e428d428b7900a46",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -759,8 +837,8 @@
    }
   },
   "EH3D-NODE-BUNGARD-AUX": {
-   "fp": "e76635af7d8e8878",
-   "on": "2026-12-22",
+   "fp": "0824d15ae902b85d",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -768,8 +846,8 @@
    }
   },
   "EH3D-NODE-BUNGARD-HMI": {
-   "fp": "a26cd79253a2d838",
-   "on": "2026-12-22",
+   "fp": "303bd6c6b2bd844f",
+   "on": "2026-12-23",
    "r": {
     "ak": 2,
     "an": 2,
@@ -777,8 +855,8 @@
    }
   },
   "EH3D-NODE-HMI-GUI": {
-   "fp": "fef095c27b88d527",
-   "on": "2026-12-22",
+   "fp": "cc6c2eb402ac5c96",
+   "on": "2026-12-23",
    "r": {
     "ak": 2,
     "an": 2,
@@ -786,8 +864,8 @@
    }
   },
   "EH3D-NODE-PNP-FEEDER": {
-   "fp": "ac41fc30483ed2df",
-   "on": "2026-12-22",
+   "fp": "4a494c135f90156b",
+   "on": "2026-12-23",
    "r": {
     "ak": 0,
     "an": 2,
@@ -795,8 +873,8 @@
    }
   },
   "EH3D-NODE-PNP-HEAD": {
-   "fp": "3072a054c3366ac7",
-   "on": "2026-12-22",
+   "fp": "2a983e9a19cd105f",
+   "on": "2026-12-23",
    "r": {
     "ak": 0,
     "an": 2,
@@ -804,8 +882,8 @@
    }
   },
   "EH3D-PHOENIX-3DP": {
-   "fp": "c50a02ac098805c7",
-   "on": "2026-12-19",
+   "fp": "2850b50d176f82fb",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -813,8 +891,8 @@
    }
   },
   "EH3D-PHOENIX-CAD": {
-   "fp": "d7c32dd79236b334",
-   "on": "2026-12-19",
+   "fp": "ae2744651604792e",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -822,8 +900,8 @@
    }
   },
   "EH3D-PHOENIX-CNC": {
-   "fp": "04f1e3352319d13b",
-   "on": "2026-12-19",
+   "fp": "181822551b801502",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -831,8 +909,8 @@
    }
   },
   "EH3D-PHOENIX-LASER": {
-   "fp": "39abffa9d5fe32c5",
-   "on": "2026-12-19",
+   "fp": "7f4700a37a0b1a39",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -840,8 +918,8 @@
    }
   },
   "EH3D-PHOENIX-PCB": {
-   "fp": "1c8b7fad5316e741",
-   "on": "2026-12-19",
+   "fp": "4d5c8bd78d122f8b",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -849,8 +927,8 @@
    }
   },
   "EH3D-PHOENIX-PNP": {
-   "fp": "b11cd6490e5270a6",
-   "on": "2026-12-19",
+   "fp": "e877318bf5407fd2",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -867,8 +945,8 @@
    }
   },
   "EH3D-ROUTEPRO": {
-   "fp": "a38fe9f29adbba66",
-   "on": "2026-12-22",
+   "fp": "0b680d8da6721ed6",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -876,8 +954,8 @@
    }
   },
   "EH3D-SERVER": {
-   "fp": "d3f535fdcbc1df7c",
-   "on": "2026-12-22",
+   "fp": "021e9979d8adb536",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -885,8 +963,8 @@
    }
   },
   "EH3D-STENCILCAM": {
-   "fp": "56d3125cd73c662c",
-   "on": "2026-12-22",
+   "fp": "6c46ec4d039991d4",
+   "on": "2026-12-23",
    "r": {
     "ak": 3,
     "an": 3,
@@ -894,20 +972,11 @@
    }
   },
   "EH3D-STUDIO": {
-   "fp": "6545da6099b44513",
-   "on": "2026-12-22",
+   "fp": "81b2bc8b8bccc3ce",
+   "on": "2026-12-23",
    "r": {
     "ak": 1,
     "an": 1,
-    "at": "present"
-   }
-  },
-  "EH3D-SUITE-LAUNCHER": {
-   "fp": "238da0ea1394f6fa",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 3,
-    "an": 3,
     "at": "present"
    }
   },
@@ -920,44 +989,8 @@
     "at": "absent"
    }
   },
-  "EH3D-TOOL-MANAGER": {
-   "fp": "6ffffdae1bb5d975",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 3,
-    "an": 3,
-    "at": "present"
-   }
-  },
   "EH3D-VALIDATION-LAB": {
    "fp": "15997e0456d808d3",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 0,
-    "an": 2,
-    "at": "absent"
-   }
-  },
-  "EH3D-VISION-STUDIO": {
-   "fp": "07573421a63a9ebd",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 3,
-    "an": 3,
-    "at": "present"
-   }
-  },
-  "EH3D-WATCH": {
-   "fp": "07376f9a7cd84ae9",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 0,
-    "an": 2,
-    "at": "absent"
-   }
-  },
-  "ELECTRO-HOBBY-3D-UPDATER": {
-   "fp": "e5057a4cc57b0329",
    "on": "2026-12-22",
    "r": {
     "ak": 0,
@@ -1073,15 +1106,6 @@
     "at": "absent"
    }
   },
-  "NEXUSWAVE-API": {
-   "fp": "79ce8f6c332c68b1",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 2,
-    "an": 2,
-    "at": "present"
-   }
-  },
   "NEXUSWAVE-CORE": {
    "fp": "2818466817ffe31d",
    "on": "2026-12-22",
@@ -1091,53 +1115,8 @@
     "at": "present"
    }
   },
-  "NEXUSWAVE-HMI-LOCAL": {
-   "fp": "c95ff382554951b2",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 2,
-    "an": 2,
-    "at": "present"
-   }
-  },
   "NEXUSWAVE-MONITORING": {
    "fp": "bb4e8f087a86bb09",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 1,
-    "an": 1,
-    "at": "present"
-   }
-  },
-  "NEXUSWAVE-NODE-IP-MPX": {
-   "fp": "dd0b59b8406ec30f",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 2,
-    "an": 2,
-    "at": "present"
-   }
-  },
-  "NEXUSWAVE-SDK": {
-   "fp": "2ebe5eeef690cce2",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 2,
-    "an": 2,
-    "at": "present"
-   }
-  },
-  "NEXUSWAVE-SERVER": {
-   "fp": "a184dafb5e8a9829",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 1,
-    "an": 1,
-    "at": "present"
-   }
-  },
-  "NEXUSWAVE-STUDIO": {
-   "fp": "15e9fce68398e260",
    "on": "2026-12-22",
    "r": {
     "ak": 1,
@@ -1172,24 +1151,6 @@
     "at": "present"
    }
   },
-  "SYNWAVE-CORE": {
-   "fp": "fe80db8b7e81c310",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 2,
-    "an": 2,
-    "at": "present"
-   }
-  },
-  "SYNWAVE-HMI": {
-   "fp": "b2ba2961910c238e",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 2,
-    "an": 2,
-    "at": "present"
-   }
-  },
   "SYNWAVE-RF-ANALYZER": {
    "fp": "e8dde3e18b649279",
    "on": "2026-12-22",
@@ -1208,33 +1169,6 @@
     "at": "present"
    }
   },
-  "SYNWAVE-SERVER": {
-   "fp": "9aca436a4155f12a",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 1,
-    "an": 1,
-    "at": "present"
-   }
-  },
-  "SYNWAVE-STUDIO": {
-   "fp": "0d5ae87e5d328b1d",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 1,
-    "an": 1,
-    "at": "present"
-   }
-  },
-  "SYNWAVE-TEST": {
-   "fp": "f6ba6caf4dda5c41",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 2,
-    "an": 2,
-    "at": "present"
-   }
-  },
   "SYNWAVE-UPDATER": {
    "fp": "385c6b1dad7561c0",
    "on": "2026-12-22",
@@ -1244,75 +1178,12 @@
     "at": "present"
    }
   },
-  "TOOLS-GITHUB-ACTIONS-MONITOR": {
-   "fp": "23fb5a0e83307ef8",
-   "on": "2026-12-18",
-   "r": {
-    "ak": 1,
-    "an": 1,
-    "at": "present"
-   }
-  },
   "URTC": {
    "fp": "630788fbabc05a18",
    "on": "2026-12-19",
    "r": {
     "ak": 3,
     "an": 3,
-    "at": "present"
-   }
-  },
-  "URTC-COMMON": {
-   "fp": "c5f99f9cebd582ad",
-   "on": "2026-12-19",
-   "r": {
-    "ak": 2,
-    "an": 2,
-    "at": "present"
-   }
-  },
-  "URTC-FLASHER": {
-   "fp": "b454487daf92d21a",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 1,
-    "an": 1,
-    "at": "present"
-   }
-  },
-  "URTC-SMART-RACK": {
-   "fp": "da5bc38af49fe138",
-   "on": "2026-12-19",
-   "r": {
-    "ak": 1,
-    "an": 1,
-    "at": "present"
-   }
-  },
-  "URTC-TESTER": {
-   "fp": "69294d1c906a8a1d",
-   "on": "2026-12-22",
-   "r": {
-    "ak": 1,
-    "an": 1,
-    "at": "present"
-   }
-  },
-  "URTC-UPDATER": {
-   "fp": "e777e57f5fc1f8cf",
-   "on": "2026-12-19",
-   "r": {
-    "ak": 3,
-    "an": 3,
-    "at": "present"
-   }
-  },
-  "URTC-VISION-TOOL": {
-   "fp": "b6c6492cab39d354",
-   "on": "2026-12-19",
-   "r": {
-    "ak": 1,
-    "an": 1,
     "at": "present"
    }
   }
@@ -1505,7 +1376,7 @@
    }
   },
   "EH3D-ANDROID-CONTROL": {
-   "fp": "c363dc4f8dcba0fc",
+   "fp": "2c052ce4384708d9",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1519,7 +1390,7 @@
    }
   },
   "EH3D-AUTOLEVEL": {
-   "fp": "83b3fc8c59cb57d9",
+   "fp": "6d9e9df90cc0d12d",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1533,7 +1404,7 @@
    }
   },
   "EH3D-BUNGARD-GUI": {
-   "fp": "5f76abf531d70552",
+   "fp": "608e9c7dd25f168a",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1547,7 +1418,7 @@
    }
   },
   "EH3D-CAM-DEBUGGER": {
-   "fp": "7e9989d167417573",
+   "fp": "75e0809bbacf3707",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1589,7 +1460,7 @@
    }
   },
   "EH3D-CORE-LIBS": {
-   "fp": "202e1b85ad4a07c3",
+   "fp": "b7f315d72cbe0a1c",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1603,7 +1474,7 @@
    }
   },
   "EH3D-DESIGN-EXPLORER": {
-   "fp": "c5123d26d22260fc",
+   "fp": "f7af90e82215d485",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1645,7 +1516,7 @@
    }
   },
   "EH3D-DOCS": {
-   "fp": "e55e9c86a5d3548c",
+   "fp": "0394fd2aa0a07387",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1659,7 +1530,7 @@
    }
   },
   "EH3D-DRILLPRO": {
-   "fp": "0ca7c199d6017836",
+   "fp": "0a0b3aec72f42f7f",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1673,7 +1544,7 @@
    }
   },
   "EH3D-GERBERVIEWER": {
-   "fp": "86910fd7ea650729",
+   "fp": "1a07551c2f192532",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1687,7 +1558,7 @@
    }
   },
   "EH3D-HYDRA-BRIDGE": {
-   "fp": "45fcf315a8d19b9c",
+   "fp": "f926bf23827e8360",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1701,7 +1572,7 @@
    }
   },
   "EH3D-IOS-CONTROL": {
-   "fp": "3bd45f312ba85806",
+   "fp": "4ff3864f2161aff6",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1715,7 +1586,7 @@
    }
   },
   "EH3D-ISOCAM": {
-   "fp": "0fbd5e60e63a8fb3",
+   "fp": "fbc965ed16767133",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1743,7 +1614,7 @@
    }
   },
   "EH3D-MANUFACTURING-PROFILE": {
-   "fp": "9a6d44611cb50d56",
+   "fp": "8dc6a9fa1b54b609",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1757,7 +1628,7 @@
    }
   },
   "EH3D-NODE-BUNGARD": {
-   "fp": "7e4ae8dab9e527da",
+   "fp": "e428d428b7900a46",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1771,7 +1642,7 @@
    }
   },
   "EH3D-NODE-BUNGARD-AUX": {
-   "fp": "e76635af7d8e8878",
+   "fp": "0824d15ae902b85d",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1785,7 +1656,7 @@
    }
   },
   "EH3D-NODE-BUNGARD-HMI": {
-   "fp": "a26cd79253a2d838",
+   "fp": "303bd6c6b2bd844f",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1799,7 +1670,7 @@
    }
   },
   "EH3D-NODE-HMI-GUI": {
-   "fp": "fef095c27b88d527",
+   "fp": "cc6c2eb402ac5c96",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1813,7 +1684,7 @@
    }
   },
   "EH3D-NODE-PNP-FEEDER": {
-   "fp": "ac41fc30483ed2df",
+   "fp": "4a494c135f90156b",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1827,7 +1698,7 @@
    }
   },
   "EH3D-NODE-PNP-HEAD": {
-   "fp": "3072a054c3366ac7",
+   "fp": "2a983e9a19cd105f",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1841,7 +1712,7 @@
    }
   },
   "EH3D-PHOENIX-3DP": {
-   "fp": "c50a02ac098805c7",
+   "fp": "2850b50d176f82fb",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1855,7 +1726,7 @@
    }
   },
   "EH3D-PHOENIX-CAD": {
-   "fp": "d7c32dd79236b334",
+   "fp": "ae2744651604792e",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1869,7 +1740,7 @@
    }
   },
   "EH3D-PHOENIX-CNC": {
-   "fp": "04f1e3352319d13b",
+   "fp": "181822551b801502",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1883,7 +1754,7 @@
    }
   },
   "EH3D-PHOENIX-LASER": {
-   "fp": "39abffa9d5fe32c5",
+   "fp": "7f4700a37a0b1a39",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1897,7 +1768,7 @@
    }
   },
   "EH3D-PHOENIX-PCB": {
-   "fp": "1c8b7fad5316e741",
+   "fp": "4d5c8bd78d122f8b",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1911,7 +1782,7 @@
    }
   },
   "EH3D-PHOENIX-PNP": {
-   "fp": "b11cd6490e5270a6",
+   "fp": "e877318bf5407fd2",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1939,7 +1810,7 @@
    }
   },
   "EH3D-ROUTEPRO": {
-   "fp": "a38fe9f29adbba66",
+   "fp": "0b680d8da6721ed6",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1953,7 +1824,7 @@
    }
   },
   "EH3D-SERVER": {
-   "fp": "d3f535fdcbc1df7c",
+   "fp": "021e9979d8adb536",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1967,7 +1838,7 @@
    }
   },
   "EH3D-STENCILCAM": {
-   "fp": "56d3125cd73c662c",
+   "fp": "6c46ec4d039991d4",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1981,7 +1852,7 @@
    }
   },
   "EH3D-STUDIO": {
-   "fp": "6545da6099b44513",
+   "fp": "81b2bc8b8bccc3ce",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -1995,7 +1866,7 @@
    }
   },
   "EH3D-SUITE-LAUNCHER": {
-   "fp": "238da0ea1394f6fa",
+   "fp": "c3288203730b1cc3",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -2023,7 +1894,7 @@
    }
   },
   "EH3D-TOOL-MANAGER": {
-   "fp": "6ffffdae1bb5d975",
+   "fp": "6e1719107423ee02",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -2031,6 +1902,20 @@
     "s": "unverifiable",
     "sch": [],
     "unk": 6,
+    "why": [
+     "family"
+    ]
+   }
+  },
+  "EH3D-UPDATER": {
+   "fp": "a140b357a254f6fa",
+   "r": {
+    "bad": 0,
+    "ho": 0,
+    "ok": 0,
+    "s": "unverifiable",
+    "sch": [],
+    "unk": 3,
     "why": [
      "family"
     ]
@@ -2051,7 +1936,7 @@
    }
   },
   "EH3D-VISION-STUDIO": {
-   "fp": "07573421a63a9ebd",
+   "fp": "3704e49e6d58f4d8",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -2065,7 +1950,7 @@
    }
   },
   "EH3D-WATCH": {
-   "fp": "07376f9a7cd84ae9",
+   "fp": "46977d8541f690ac",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -2079,7 +1964,7 @@
    }
   },
   "ELECTRO-HOBBY-3D-UPDATER": {
-   "fp": "e5057a4cc57b0329",
+   "fp": "d9cfe9109c4f0da9",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -2364,8 +2249,50 @@
     "why": []
    }
   },
+  "SYNWAVE-HMI": {
+   "fp": "f3c19f90e0e1bb64",
+   "r": {
+    "bad": 0,
+    "ho": 0,
+    "ok": 0,
+    "s": "unverifiable",
+    "sch": [],
+    "unk": 1,
+    "why": [
+     "family"
+    ]
+   }
+  },
+  "SYNWAVE-SERVER": {
+   "fp": "b97e6da6fe602098",
+   "r": {
+    "bad": 0,
+    "ho": 0,
+    "ok": 0,
+    "s": "unverifiable",
+    "sch": [],
+    "unk": 1,
+    "why": [
+     "family"
+    ]
+   }
+  },
+  "SYNWAVE-STUDIO": {
+   "fp": "fa3aae7991f73479",
+   "r": {
+    "bad": 0,
+    "ho": 0,
+    "ok": 0,
+    "s": "unverifiable",
+    "sch": [],
+    "unk": 1,
+    "why": [
+     "family"
+    ]
+   }
+  },
   "TOOLS-GITHUB-ACTIONS-MONITOR": {
-   "fp": "23fb5a0e83307ef8",
+   "fp": "8605393581dc712a",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -2393,7 +2320,7 @@
    }
   },
   "URTC-COMMON": {
-   "fp": "c5f99f9cebd582ad",
+   "fp": "c66f8f5241431654",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -2407,7 +2334,7 @@
    }
   },
   "URTC-FLASHER": {
-   "fp": "b454487daf92d21a",
+   "fp": "32507dc81da02b6c",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -2421,7 +2348,7 @@
    }
   },
   "URTC-SMART-RACK": {
-   "fp": "da5bc38af49fe138",
+   "fp": "a90bd34f6cc3ebd4",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -2435,7 +2362,7 @@
    }
   },
   "URTC-TESTER": {
-   "fp": "69294d1c906a8a1d",
+   "fp": "702f236f143db9be",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -2449,7 +2376,7 @@
    }
   },
   "URTC-UPDATER": {
-   "fp": "e777e57f5fc1f8cf",
+   "fp": "d6450a1f6e218178",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -2463,7 +2390,7 @@
    }
   },
   "URTC-VISION-TOOL": {
-   "fp": "b6c6492cab39d354",
+   "fp": "3b82bdd0b2c51b34",
    "r": {
     "bad": 0,
     "ho": 0,
