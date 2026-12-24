@@ -1147,14 +1147,14 @@
       "pt": "Ferramentas de desenvolvimento: validadores, diagnóstico, análise de registos e apoios de laboratório."
     },
     "SYNWAVE-UPDATER": {
-      "en": "Finds, installs and updates the SYNWAVE repositories; a skeleton.",
-      "es": "Detecta, instala y actualiza los repositorios de SYNWAVE; un esqueleto.",
-      "de": "Findet, installiert und aktualisiert die SYNWAVE-Repositorys; ein Grundgerüst.",
-      "fr": "Détecte, installe et met à jour les dépôts SYNWAVE ; un squelette.",
-      "it": "Rileva, installa e aggiorna i repository SYNWAVE; uno scheletro.",
-      "ja": "SYNWAVE のリポジトリを検出、インストール、更新します。まだ骨組みです。",
-      "zh": "检测、安装和更新 SYNWAVE 仓库；目前仅为框架。",
-      "pt": "Deteta, instala e atualiza os repositórios SYNWAVE; um esqueleto."
+      "en": "Finds, installs and updates the SYNWAVE repositories; an early version.",
+      "es": "Detecta, instala y actualiza los repositorios de SYNWAVE; versión inicial.",
+      "de": "Findet, installiert und aktualisiert die SYNWAVE-Repositorys; eine frühe Version.",
+      "fr": "Détecte, installe et met à jour les dépôts SYNWAVE ; une version initiale.",
+      "it": "Rileva, installa e aggiorna i repository SYNWAVE; una versione iniziale.",
+      "ja": "SYNWAVE のリポジトリを検出、インストール、更新します。まだ初期版です。",
+      "zh": "检测、安装和更新 SYNWAVE 仓库；目前为早期版本。",
+      "pt": "Deteta, instala e atualiza os repositórios SYNWAVE; uma versão inicial."
     },
     "SYNWAVE-TEST": {
       "en": "Simulators, conformance vectors and test benches for the whole ecosystem.",
@@ -1407,14 +1407,14 @@
       "pt": "Utilitários de teste, diagnóstico e manutenção."
     },
     "NEXUSWAVE-UPDATER": {
-      "en": "Finds, installs and updates the NEXUSWAVE repositories; a skeleton.",
-      "es": "Detecta, instala y actualiza los repositorios de NEXUSWAVE; un esqueleto.",
-      "de": "Findet, installiert und aktualisiert die NEXUSWAVE-Repositorys; ein Grundgerüst.",
-      "fr": "Détecte, installe et met à jour les dépôts NEXUSWAVE ; un squelette.",
-      "it": "Rileva, installa e aggiorna i repository NEXUSWAVE; uno scheletro.",
-      "ja": "NEXUSWAVE のリポジトリを検出、インストール、更新します。まだ骨組みです。",
-      "zh": "检测、安装和更新 NEXUSWAVE 仓库；目前仅为框架。",
-      "pt": "Deteta, instala e atualiza os repositórios NEXUSWAVE; um esqueleto."
+      "en": "Finds, installs and updates the NEXUSWAVE repositories; an early version.",
+      "es": "Detecta, instala y actualiza los repositorios de NEXUSWAVE; versión inicial.",
+      "de": "Findet, installiert und aktualisiert die NEXUSWAVE-Repositorys; eine frühe Version.",
+      "fr": "Détecte, installe et met à jour les dépôts NEXUSWAVE ; une version initiale.",
+      "it": "Rileva, installa e aggiorna i repository NEXUSWAVE; una versione iniziale.",
+      "ja": "NEXUSWAVE のリポジトリを検出、インストール、更新します。まだ初期版です。",
+      "zh": "检测、安装和更新 NEXUSWAVE 仓库；目前为早期版本。",
+      "pt": "Deteta, instala e atualiza os repositórios NEXUSWAVE; uma versão inicial."
     }
   }
 }

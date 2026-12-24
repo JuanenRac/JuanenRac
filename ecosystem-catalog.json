@@ -40,7 +40,7 @@
       "manifest_file": "synwave.project.json",
       "updater": "SYNWAVE-UPDATER",
       "updater_module": "synwave_updater",
-      "note": "SYNWAVE: a digital FM and DAB transmitter and exciter project, still at the skeleton stage; the dashboard reads its manifests directly."
+      "note": "SYNWAVE: a digital FM and DAB transmitter and exciter project, at an early stage; the dashboard reads its manifests directly."
     },
     {
       "key": "nexuswave",
@@ -48,7 +48,7 @@
       "manifest_file": "nexuswave.project.json",
       "updater": "NEXUSWAVE-UPDATER",
       "updater_module": "nexuswave_updater",
-      "note": "NEXUSWAVE: an analog FM broadcast platform that works with MPX baseband, still at the skeleton stage; the dashboard reads its manifests directly."
+      "note": "NEXUSWAVE: an analog FM broadcast platform that works with MPX baseband, at an early stage; the dashboard reads its manifests directly."
     },
     {
       "key": "electro-hobby-3d",

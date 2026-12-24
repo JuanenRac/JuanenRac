@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/Ecosystems-6%20%2B%20Tools-00E5FF.svg" alt="Seis ecosistemas y el grupo de herramientas">
 </p>
 
-Seis ecosistemas de ingeniería independientes, un solo autor. **HYDRA-UMC** es una plataforma de robótica industrial multicapa, desde firmware en tiempo real hasta IA cognitiva. **URTC** es su subsistema universal de herramientas robotizadas: firmware en tiempo real y herramientas de escritorio/web para el efector final de un robot, desarrollado como un producto propio con versionado independiente y herramientas de mantenimiento. **A.R.M.O.R.** es un ecosistema público y separado de seguridad perimetral y domótica: detección de presencia por radar, monitorización solar y eléctrica, y un controlador central con clientes web y móviles. **EH3D Fabrication Suite** es un ecosistema de software integrado para la creación de prototipos de PCB, procesamiento CAM, inspección por visión artificial, gestión de Pick \& Place y control de CNC/láser que interactúa con el hardware de HYDRA-UMC y maquinaria de taller especializada. **SYNWAVE** y **NEXUSWAVE** son dos ecosistemas de radiodifusión en su primera fase: SYNWAVE para transmisores digitales de FM y DAB, NEXUSWAVE para FM analógica sobre la banda base MPX. Ambos siguen siendo esqueletos y nada de ellos se ha probado en hardware real.
+Seis ecosistemas de ingeniería independientes, un solo autor. **HYDRA-UMC** es una plataforma de robótica industrial multicapa, desde firmware en tiempo real hasta IA cognitiva. **URTC** es su subsistema universal de herramientas robotizadas: firmware en tiempo real y herramientas de escritorio/web para el efector final de un robot, desarrollado como un producto propio con versionado independiente y herramientas de mantenimiento. **A.R.M.O.R.** es un ecosistema público y separado de seguridad perimetral y domótica: detección de presencia por radar, monitorización solar y eléctrica, y un controlador central con clientes web y móviles. **EH3D Fabrication Suite** es un ecosistema de software integrado para la creación de prototipos de PCB, procesamiento CAM, inspección por visión artificial, gestión de Pick \& Place y control de CNC/láser que interactúa con el hardware de HYDRA-UMC y maquinaria de taller especializada. **SYNWAVE** y **NEXUSWAVE** son dos ecosistemas de radiodifusión en su primera fase: SYNWAVE para transmisores digitales de FM y DAB, NEXUSWAVE para FM analógica sobre la banda base MPX. Ambos están en una fase inicial y nada de ellos se ha probado en hardware real.
 
 
 ## 🚦 Estado del proyecto
@@ -622,7 +622,7 @@ Calculado para todo el ecosistema con datos reales, nunca a mano; una bombilla p
 
 **SYNWAVE** es un proyecto de transmisor y excitador digital de FM y DAB: servidor, studio web, panel local, clientes móviles y de reloj, la cadena de señal, FPGA, RF y el hardware que los rodea. Las frecuencias y potencias son objetivos de diseño, no resultados medidos.
 
-**Actualizador:** [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) (un esqueleto) detecta, instala y actualiza los repositorios de este ecosistema, y [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) le cede el trabajo. No todos los repositorios tienen todavía una release; en su canal por defecto no hay nada que instalar de los que no la tienen.
+**Actualizador:** [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) (versión inicial) detecta, instala y actualiza los repositorios de este ecosistema, y [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) le cede el trabajo. No todos los repositorios tienen todavía una release; en su canal por defecto no hay nada que instalar de los que no la tienen.
 
 <!-- progress:synwave -->
 `\[█████░░░░░░░░░░░░░░░] 25%` — Calculado con datos reales: la madurez y la evidencia que cada uno de sus 26 repositorios declara en su propio manifiesto, más sus versiones publicadas, sus pruebas, su CI en verde y su documentación en ocho idiomas. El hito del 100% es un ecosistema totalmente integrado operando sobre hardware real.
@@ -695,7 +695,7 @@ Calculado para todo el ecosistema con datos reales, nunca a mano; una bombilla p
 | <img src="icons/repos/SYNWAVE-OS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑OS](https://github.com/JuanenRac/SYNWAVE-OS) | 0.0.2 | La imagen Linux del módulo de cómputo, con sus servicios, actualización y recuperación. |
 | <img src="icons/repos/SYNWAVE-INFRA.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑INFRA](https://github.com/JuanenRac/SYNWAVE-INFRA) | 0.0.1 | Entrega: empaquetado, firma, listas de componentes, despliegue y vuelta atrás. |
 | <img src="icons/repos/SYNWAVE-TOOLS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑TOOLS](https://github.com/JuanenRac/SYNWAVE-TOOLS) | 0.0.1 | Herramientas de desarrollo: validadores, diagnóstico, análisis de registros y ayudas de laboratorio. |
-| <img src="icons/repos/SYNWAVE-UPDATER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) | 0.0.2 | Detecta, instala y actualiza los repositorios de SYNWAVE; un esqueleto. |
+| <img src="icons/repos/SYNWAVE-UPDATER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) | 0.0.2 | Detecta, instala y actualiza los repositorios de SYNWAVE; versión inicial. |
 | <img src="icons/repos/SYNWAVE-TEST.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑TEST](https://github.com/JuanenRac/SYNWAVE-TEST) | 0.0.3 | Simuladores, vectores de conformidad y bancos de prueba para todo el ecosistema. |
 | <img src="icons/repos/SYNWAVE-SDK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑SDK](https://github.com/JuanenRac/SYNWAVE-SDK) | 0.0.3 | Librerías cliente para programas que usan la API pública de SYNWAVE. |
 
@@ -715,7 +715,7 @@ Calculado para todo el ecosistema con datos reales, nunca a mano; una bombilla p
 
 **NEXUSWAVE** es un proyecto de plataforma de radiodifusión FM analógica: audio IP, procesado, MPX estéreo y RDS sobre la banda base MPX, monitorización y supervisión de transmisores mediante nodos de campo, un servidor y un studio web. No genera ni amplifica RF.
 
-**Actualizador:** [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) (un esqueleto) detecta, instala y actualiza los repositorios de este ecosistema, y [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) le cede el trabajo. No todos los repositorios tienen todavía una release; en su canal por defecto no hay nada que instalar de los que no la tienen.
+**Actualizador:** [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) (versión inicial) detecta, instala y actualiza los repositorios de este ecosistema, y [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) le cede el trabajo. No todos los repositorios tienen todavía una release; en su canal por defecto no hay nada que instalar de los que no la tienen.
 
 <!-- progress:nexuswave -->
 `\[████▊░░░░░░░░░░░░░░░] 24%` — Calculado con datos reales: la madurez y la evidencia que cada uno de sus 23 repositorios declara en su propio manifiesto, más sus versiones publicadas, sus pruebas, su CI en verde y su documentación en ocho idiomas. El hito del 100% es un ecosistema totalmente integrado operando sobre hardware real.
@@ -788,7 +788,7 @@ Calculado para todo el ecosistema con datos reales, nunca a mano; una bombilla p
 | <img src="icons/repos/NEXUSWAVE-IOS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑IOS](https://github.com/JuanenRac/NEXUSWAVE-IOS) | - | Operación y monitorización remotas en iPhone; sin probar en un dispositivo. |
 | <img src="icons/repos/NEXUSWAVE-WATCH-ANDROID.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑WATCH‑ANDROID](https://github.com/JuanenRac/NEXUSWAVE-WATCH-ANDROID) | 0.0.1 | Estado y alarmas en un reloj Wear OS. |
 | <img src="icons/repos/NEXUSWAVE-TOOLS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑TOOLS](https://github.com/JuanenRac/NEXUSWAVE-TOOLS) | 0.0.3 | Utilidades de prueba, diagnóstico y mantenimiento. |
-| <img src="icons/repos/NEXUSWAVE-UPDATER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) | 0.0.2 | Detecta, instala y actualiza los repositorios de NEXUSWAVE; un esqueleto. |
+| <img src="icons/repos/NEXUSWAVE-UPDATER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) | 0.0.2 | Detecta, instala y actualiza los repositorios de NEXUSWAVE; versión inicial. |
 
 ---
 
