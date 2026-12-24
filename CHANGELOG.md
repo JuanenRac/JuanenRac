@@ -4,6 +4,7 @@ All notable changes to this profile repository are documented here.
 
 ## [Unreleased]
 
+- The dashboard and the status notes of the eight READMEs say that SYNWAVE and NEXUSWAVE are in early development, with their software built without hardware and nothing run on real hardware, instead of calling them skeletons. Maturity does not change.
 - The eight READMEs and the ecosystem descriptions present SYNWAVE, NEXUSWAVE and their updaters as early stage projects in place of calling them skeletons.
 
 ## [0.0.4] - New repositories, versions from the last release and uniform project tables

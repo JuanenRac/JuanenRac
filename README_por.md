@@ -646,7 +646,7 @@ Calculado para todo o ecossistema com dados reais, nunca à mão; uma luz passa 
 <!-- /status:synwave -->
 
 > [!IMPORTANT]
-> **Primeira fase: esqueleto.** Os repositórios contêm estrutura, contratos e primeiros testes. Nada emite por predefinição e nada correu em hardware real.
+> **Desenvolvimento inicial.** O software está a ser construído e testado sem hardware. Nada emite por predefinição e nada correu em hardware real.
 
 ## 🏗️ Como o SYNWAVE está construído
 
@@ -739,7 +739,7 @@ Calculado para todo o ecossistema com dados reais, nunca à mão; uma luz passa 
 <!-- /status:nexuswave -->
 
 > [!IMPORTANT]
-> **Primeira fase: esqueleto.** Os repositórios contêm estrutura, contratos e primeiros testes. Nenhuma placa foi projetada e nada correu em hardware real.
+> **Desenvolvimento inicial.** O software está a ser construído e testado sem hardware. Nenhuma placa foi projetada e nada correu em hardware real.
 
 ## 🏗️ Como o NEXUSWAVE está construído
 

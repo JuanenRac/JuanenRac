@@ -646,7 +646,7 @@ Calcolato per l'intero ecosistema da dati reali, mai a mano; una spia diventa ve
 <!-- /status:synwave -->
 
 > [!IMPORTANT]
-> **Prima fase: scheletro.** I repository contengono struttura, contratti e primi test. Nulla trasmette per impostazione predefinita e nulla ha girato su hardware reale.
+> **Prime fasi di sviluppo.** Il software viene realizzato e provato senza hardware. Nulla trasmette per impostazione predefinita e nulla ha girato su hardware reale.
 
 ## 🏗️ Come è costruito SYNWAVE
 
@@ -739,7 +739,7 @@ Calcolato per l'intero ecosistema da dati reali, mai a mano; una spia diventa ve
 <!-- /status:nexuswave -->
 
 > [!IMPORTANT]
-> **Prima fase: scheletro.** I repository contengono struttura, contratti e primi test. Nessuna scheda è stata progettata e nulla ha girato su hardware reale.
+> **Prime fasi di sviluppo.** Il software viene realizzato e provato senza hardware. Nessuna scheda è stata progettata e nulla ha girato su hardware reale.
 
 ## 🏗️ Come è costruito NEXUSWAVE
 

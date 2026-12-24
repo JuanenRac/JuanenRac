@@ -646,7 +646,7 @@ Für das gesamte Ökosystem aus realen Daten berechnet, nie von Hand; eine Ampel
 <!-- /status:synwave -->
 
 > [!IMPORTANT]
-> **Erste Phase: Gerüst.** Die Repositories enthalten Struktur, Verträge und erste Tests. Standardmäßig sendet nichts, und nichts lief auf echter Hardware.
+> **Frühe Entwicklung.** Die Software wird ohne Hardware entwickelt und getestet. Standardmäßig sendet nichts, und nichts lief auf echter Hardware.
 
 ## 🏗️ Wie SYNWAVE aufgebaut ist
 
@@ -739,7 +739,7 @@ Für das gesamte Ökosystem aus realen Daten berechnet, nie von Hand; eine Ampel
 <!-- /status:nexuswave -->
 
 > [!IMPORTANT]
-> **Erste Phase: Gerüst.** Die Repositories enthalten Struktur, Verträge und erste Tests. Es wurde noch keine Platine entworfen, und nichts lief auf echter Hardware.
+> **Frühe Entwicklung.** Die Software wird ohne Hardware entwickelt und getestet. Es wurde noch keine Platine entworfen, und nichts lief auf echter Hardware.
 
 ## 🏗️ Wie NEXUSWAVE aufgebaut ist
 

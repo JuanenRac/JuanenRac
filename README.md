@@ -648,7 +648,7 @@ Calculated for the whole ecosystem from real data, never typed by hand; a light 
 <!-- /status:synwave -->
 
 > [!IMPORTANT]
-> **First stage: skeleton.** The repositories hold structure, contracts and first tests. Nothing transmits by default and nothing has run on real hardware.
+> **Early development.** The software is being built and tested without hardware. Nothing transmits by default and nothing has run on real hardware.
 
 ## 🏗️ How SYNWAVE Is Built
 
@@ -741,7 +741,7 @@ Calculated for the whole ecosystem from real data, never typed by hand; a light 
 <!-- /status:nexuswave -->
 
 > [!IMPORTANT]
-> **First stage: skeleton.** The repositories hold structure, contracts and first tests. No board has been designed and nothing has run on real hardware.
+> **Early development.** The software is being built and tested without hardware. No board has been designed and nothing has run on real hardware.
 
 ## 🏗️ How NEXUSWAVE Is Built
 
