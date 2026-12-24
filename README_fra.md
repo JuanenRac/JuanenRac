@@ -646,7 +646,7 @@ Calculé pour tout l'écosystème à partir de données réelles, jamais à la m
 <!-- /status:synwave -->
 
 > [!IMPORTANT]
-> **Première étape : squelette.** Les dépôts contiennent la structure, les contrats et les premiers tests. Rien n'émet par défaut et rien n'a tourné sur du matériel réel.
+> **Début de développement.** Le logiciel est construit et testé sans matériel. Rien n'émet par défaut et rien n'a tourné sur du matériel réel.
 
 ## 🏗️ Comment SYNWAVE est construit
 
@@ -739,7 +739,7 @@ Calculé pour tout l'écosystème à partir de données réelles, jamais à la m
 <!-- /status:nexuswave -->
 
 > [!IMPORTANT]
-> **Première étape : squelette.** Les dépôts contiennent la structure, les contrats et les premiers tests. Aucune carte n'a été conçue et rien n'a tourné sur du matériel réel.
+> **Début de développement.** Le logiciel est construit et testé sans matériel. Aucune carte n'a été conçue et rien n'a tourné sur du matériel réel.
 
 ## 🏗️ Comment NEXUSWAVE est construit
 

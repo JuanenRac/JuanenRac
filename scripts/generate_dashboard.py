@@ -91,7 +91,6 @@ import dashboard_pins
 import dashboard_pins_texts
 import dashboard_presence
 import dashboard_presence_texts
-import dashboard_presence_ui
 import dashboard_signatures
 import dashboard_delivery_ui
 import dashboard_delivery_texts
@@ -1399,7 +1398,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
 # public technical model stays equally available in every dashboard language.
 ARCHITECTURE_TRANSLATIONS: dict[str, dict[str, str]] = {
     "en": {
-        "architecture_intro": "Electro Hobby 3D is six independent engineering ecosystems by the same author: HYDRA-UMC (industrial multi-robot platform), URTC (its universal robot-tool subsystem, an independent product with its own firmware) A.R.M.O.R. (perimeter security and home automation) and EH3D (a PCB, CNC and laser fabrication suite), plus SYNWAVE (digital FM and DAB transmission) and NEXUSWAVE (analog FM broadcast), both at the skeleton stage. This dashboard discovers and lists every one of them live; each ecosystem's own family groups are labeled below, and HYDRA-UMC's own deeper architecture is detailed in the section right after this one.",
+        "architecture_intro": "Electro Hobby 3D is six independent engineering ecosystems by the same author: HYDRA-UMC (industrial multi-robot platform), URTC (its universal robot-tool subsystem, an independent product with its own firmware) A.R.M.O.R. (perimeter security and home automation) and EH3D (a PCB, CNC and laser fabrication suite), plus SYNWAVE (digital FM and DAB transmission) and NEXUSWAVE (analog FM broadcast), both in early development. This dashboard discovers and lists every one of them live; each ecosystem's own family groups are labeled below, and HYDRA-UMC's own deeper architecture is detailed in the section right after this one.",
         "architecture_section": "HYDRA-UMC: System architecture", "architecture_platform_title": "Platform foundation", "architecture_platform_body": "Raspberry Pi OS ARM64 remains the operating-system base. The HYDRA-UMC layer adds device profiles, diagnostics and service lifecycle.",
         "architecture_contracts_title": "Contracts and operations", "architecture_contracts_body": "The SDK defines stable data and command contracts; Server, UI and tools use those contracts instead of raw hardware protocols.",
         "architecture_perception_title": "Perception and intelligence", "architecture_perception_body": "Vision and AI are optional capabilities. Their output is validated before it can influence a mission; they are never safety authority.",
@@ -1435,8 +1434,8 @@ ARCHITECTURE_TRANSLATIONS: dict[str, dict[str, str]] = {
         "architecture_a_card6_title": "Signed releases and updates",
         "architecture_a_card6_body": "Node firmware is published with a SHA-256 and an Ed25519 signature, and both a node and ARMOR-SERVER refuse a release without a valid one. The maintenance helper of ARMOR-DEVOPS checks an Ed25519 signature on each service package before unpacking it, which is how ARMOR-STUDIO updates the central machine; the private key never goes to GitHub. A firmware file uploaded by hand is not checked.",
         "table_eh3d_banner": "EH3D Fabrication Suite - for PCB milling, CNC, laser and pick-and-place work, same author.",
-        "table_synwave_banner": "SYNWAVE - a digital FM and DAB transmitter and exciter project, at the skeleton stage, same author.",
-        "table_nexuswave_banner": "NEXUSWAVE - an analog FM broadcast platform on MPX baseband, at the skeleton stage, same author.",
+        "table_synwave_banner": "SYNWAVE - a digital FM and DAB transmitter and exciter project, in early development, same author.",
+        "table_nexuswave_banner": "NEXUSWAVE - an analog FM broadcast platform on MPX baseband, in early development, same author.",
         "table_electro_hobby_3d_banner": "Tools - the programs that sit above the ecosystems and update or watch any of them.",
         "architecture_section_e": "EH3D: System architecture",
         "architecture_e_card1_title": "One project file",
@@ -1459,7 +1458,7 @@ ARCHITECTURE_TRANSLATIONS: dict[str, dict[str, str]] = {
         "architecture_e_rel_body": "Only EH3D-COMMON (the project container and the machine types) exists as published code so far, the parsers of EH3D-CORE-LIBS are being written and every other repository of the suite is planned. Nothing here has run on a machine yet, and the link with the vision of HYDRA-UMC is a plan, not a feature.",
     },
     "es": {
-        "architecture_intro": "Electro Hobby 3D son seis ecosistemas de ingeniería independientes del mismo autor: HYDRA-UMC (plataforma industrial multi-robot), URTC (su subsistema universal de herramientas, un producto independiente con firmware propio) A.R.M.O.R. (seguridad perimetral y automatización del hogar) y EH3D (una suite de fabricación de PCB, CNC y láser), además de SYNWAVE (transmisión digital de FM y DAB) y NEXUSWAVE (radiodifusión FM analógica), ambos en fase de esqueleto. Este panel descubre y lista los seis en vivo; los grupos de familia de cada ecosistema aparecen etiquetados más abajo, y la arquitectura propia de cada uno se detalla en su propia sección más abajo.",
+        "architecture_intro": "Electro Hobby 3D son seis ecosistemas de ingeniería independientes del mismo autor: HYDRA-UMC (plataforma industrial multi-robot), URTC (su subsistema universal de herramientas, un producto independiente con firmware propio) A.R.M.O.R. (seguridad perimetral y automatización del hogar) y EH3D (una suite de fabricación de PCB, CNC y láser), además de SYNWAVE (transmisión digital de FM y DAB) y NEXUSWAVE (radiodifusión FM analógica), ambos en desarrollo inicial. Este panel descubre y lista los seis en vivo; los grupos de familia de cada ecosistema aparecen etiquetados más abajo, y la arquitectura propia de cada uno se detalla en su propia sección más abajo.",
         "architecture_section": "HYDRA-UMC: Arquitectura del sistema", "architecture_platform_title": "Base de plataforma", "architecture_platform_body": "Raspberry Pi OS ARM64 mantiene el papel de sistema operativo base. La capa HYDRA-UMC aporta perfiles de dispositivo, diagnóstico y ciclo de vida de servicios.",
         "architecture_contracts_title": "Contratos y operaciones", "architecture_contracts_body": "El SDK define contratos estables de datos y comandos; Server, las interfaces y las herramientas los usan en lugar de protocolos de hardware sin abstraer.",
         "architecture_perception_title": "Percepción e inteligencia", "architecture_perception_body": "La visión y la IA son capacidades opcionales. Su salida se valida antes de influir en una misión y nunca tiene autoridad de seguridad.",
@@ -1495,8 +1494,8 @@ ARCHITECTURE_TRANSLATIONS: dict[str, dict[str, str]] = {
         "architecture_a_card6_title": "Releases y actualizaciones firmadas",
         "architecture_a_card6_body": "El firmware de los nodos se publica con un SHA-256 y una firma Ed25519, y tanto un nodo como ARMOR-SERVER rechazan una release sin una firma válida. El ayudante de mantenimiento de ARMOR-DEVOPS comprueba una firma Ed25519 en cada paquete de servicio antes de desempaquetarlo, que es como ARMOR-STUDIO actualiza la máquina central; la clave privada nunca va a GitHub. Un archivo de firmware subido a mano no se comprueba.",
         "table_eh3d_banner": "EH3D Fabrication Suite - para fresado de PCB, CNC, láser y pick and place, del mismo autor.",
-        "table_synwave_banner": "SYNWAVE - un proyecto de transmisor y excitador digital de FM y DAB, en fase de esqueleto, del mismo autor.",
-        "table_nexuswave_banner": "NEXUSWAVE - una plataforma de radiodifusión FM analógica sobre banda base MPX, en fase de esqueleto, del mismo autor.",
+        "table_synwave_banner": "SYNWAVE - un proyecto de transmisor y excitador digital de FM y DAB, en desarrollo inicial, del mismo autor.",
+        "table_nexuswave_banner": "NEXUSWAVE - una plataforma de radiodifusión FM analógica sobre banda base MPX, en desarrollo inicial, del mismo autor.",
         "table_electro_hobby_3d_banner": "Herramientas - los programas que están por encima de los ecosistemas y actualizan o vigilan cualquiera de ellos.",
         "architecture_section_e": "EH3D: Arquitectura del sistema",
         "architecture_e_card1_title": "Un solo fichero de proyecto",
@@ -1519,7 +1518,7 @@ ARCHITECTURE_TRANSLATIONS: dict[str, dict[str, str]] = {
         "architecture_e_rel_body": "Hasta ahora solo EH3D-COMMON (el contenedor de proyecto y los tipos de máquina) existe como código publicado, los lectores de EH3D-CORE-LIBS se están escribiendo y el resto de repositorios de la suite están planificados. Nada de esto se ha ejecutado aún en una máquina, y el enlace con la visión de HYDRA-UMC es un plan, no una funcionalidad.",
     },
     "fr": {
-        "architecture_intro": "Electro Hobby 3D regroupe six écosystèmes d'ingénierie indépendants du même auteur : HYDRA-UMC (plateforme industrielle multi-robot), URTC (son sous-système universel d'outils, un produit indépendant avec son propre firmware) A.R.M.O.R. (sécurité périmétrique et domotique) et EH3D (une suite de fabrication de circuits imprimés, CNC et laser), ainsi que SYNWAVE (émission numérique FM et DAB) et NEXUSWAVE (radiodiffusion FM analogique), tous deux au stade du squelette. Ce tableau de bord découvre et liste les six en direct ; les groupes de famille de chaque écosystème sont indiqués plus bas, et l'architecture propre de chacun est détaillée dans sa propre section plus bas.",
+        "architecture_intro": "Electro Hobby 3D regroupe six écosystèmes d'ingénierie indépendants du même auteur : HYDRA-UMC (plateforme industrielle multi-robot), URTC (son sous-système universel d'outils, un produit indépendant avec son propre firmware) A.R.M.O.R. (sécurité périmétrique et domotique) et EH3D (une suite de fabrication de circuits imprimés, CNC et laser), ainsi que SYNWAVE (émission numérique FM et DAB) et NEXUSWAVE (radiodiffusion FM analogique), tous deux en début de développement. Ce tableau de bord découvre et liste les six en direct ; les groupes de famille de chaque écosystème sont indiqués plus bas, et l'architecture propre de chacun est détaillée dans sa propre section plus bas.",
         "architecture_section": "HYDRA-UMC : Architecture du système", "architecture_platform_title": "Fondation de plateforme", "architecture_platform_body": "Raspberry Pi OS ARM64 reste la base du système d’exploitation. La couche HYDRA-UMC apporte profils d’appareil, diagnostic et cycle de vie des services.",
         "architecture_contracts_title": "Contrats et opérations", "architecture_contracts_body": "Le SDK définit des contrats stables de données et de commandes ; Server, les interfaces et les outils les utilisent au lieu de protocoles matériels bruts.",
         "architecture_perception_title": "Perception et intelligence", "architecture_perception_body": "La vision et l’IA sont des capacités optionnelles. Leur sortie est validée avant d’influencer une mission et n’a jamais autorité sur la sécurité.",
@@ -1555,8 +1554,8 @@ ARCHITECTURE_TRANSLATIONS: dict[str, dict[str, str]] = {
         "architecture_a_card6_title": "Releases et mises à jour signées",
         "architecture_a_card6_body": "Le firmware des nœuds est publié avec un SHA-256 et une signature Ed25519, et un nœud comme ARMOR-SERVER refusent une release sans signature valide. L'assistant de maintenance d'ARMOR-DEVOPS vérifie une signature Ed25519 sur chaque paquet de service avant de le décompresser, ce qui permet à ARMOR-STUDIO de mettre à jour la machine centrale ; la clé privée ne va jamais sur GitHub. Un fichier de firmware envoyé à la main n'est pas vérifié.",
         "table_eh3d_banner": "EH3D Fabrication Suite - pour le fraisage de circuits imprimés, la CNC, le laser et le pick and place, du même auteur.",
-        "table_synwave_banner": "SYNWAVE - un projet d'émetteur et d'excitateur numérique FM et DAB, au stade du squelette, du même auteur.",
-        "table_nexuswave_banner": "NEXUSWAVE - une plateforme de radiodiffusion FM analogique sur la bande de base MPX, au stade du squelette, du même auteur.",
+        "table_synwave_banner": "SYNWAVE - un projet d'émetteur et d'excitateur numérique FM et DAB, en début de développement, du même auteur.",
+        "table_nexuswave_banner": "NEXUSWAVE - une plateforme de radiodiffusion FM analogique sur la bande de base MPX, en début de développement, du même auteur.",
         "table_electro_hobby_3d_banner": "Outils - les programmes placés au-dessus des écosystèmes, qui mettent à jour ou surveillent n'importe lequel d'entre eux.",
         "architecture_section_e": "EH3D : Architecture du système",
         "architecture_e_card1_title": "Un seul fichier de projet",
@@ -1579,7 +1578,7 @@ ARCHITECTURE_TRANSLATIONS: dict[str, dict[str, str]] = {
         "architecture_e_rel_body": "Pour l'instant seul EH3D-COMMON (le conteneur de projet et les types de machine) existe comme code publié, les lecteurs d'EH3D-CORE-LIBS sont en cours d'écriture et tous les autres dépôts de la suite sont prévus. Rien de tout cela n'a encore tourné sur une machine, et le lien avec la vision de HYDRA-UMC est un projet, pas une fonction.",
     },
     "it": {
-        "architecture_intro": "Electro Hobby 3D è composto da sei ecosistemi ingegneristici indipendenti dello stesso autore: HYDRA-UMC (piattaforma industriale multi-robot), URTC (il suo sottosistema universale di utensili, un prodotto indipendente con firmware proprio) A.R.M.O.R. (sicurezza perimetrale e domotica) ed EH3D (una suite di fabbricazione di PCB, CNC e laser), oltre a SYNWAVE (trasmissione digitale FM e DAB) e NEXUSWAVE (radiodiffusione FM analogica), entrambi allo stadio di scheletro. Questa dashboard scopre ed elenca tutti e sei dal vivo; i gruppi di famiglia di ogni ecosistema sono etichettati più sotto, e l'architettura propria di ciascuno è descritta nella sua sezione più sotto.",
+        "architecture_intro": "Electro Hobby 3D è composto da sei ecosistemi ingegneristici indipendenti dello stesso autore: HYDRA-UMC (piattaforma industriale multi-robot), URTC (il suo sottosistema universale di utensili, un prodotto indipendente con firmware proprio) A.R.M.O.R. (sicurezza perimetrale e domotica) ed EH3D (una suite di fabbricazione di PCB, CNC e laser), oltre a SYNWAVE (trasmissione digitale FM e DAB) e NEXUSWAVE (radiodiffusione FM analogica), entrambi nelle prime fasi di sviluppo. Questa dashboard scopre ed elenca tutti e sei dal vivo; i gruppi di famiglia di ogni ecosistema sono etichettati più sotto, e l'architettura propria di ciascuno è descritta nella sua sezione più sotto.",
         "architecture_section": "HYDRA-UMC: Architettura del sistema", "architecture_platform_title": "Fondazione della piattaforma", "architecture_platform_body": "Raspberry Pi OS ARM64 rimane la base del sistema operativo. Il livello HYDRA-UMC aggiunge profili dispositivo, diagnostica e ciclo di vita dei servizi.",
         "architecture_contracts_title": "Contratti e operazioni", "architecture_contracts_body": "L’SDK definisce contratti stabili per dati e comandi; Server, UI e strumenti li usano invece di protocolli hardware grezzi.",
         "architecture_perception_title": "Percezione e intelligenza", "architecture_perception_body": "Visione e IA sono capacità opzionali. Il loro output viene convalidato prima di influire su una missione e non ha mai autorità sulla sicurezza.",
@@ -1615,8 +1614,8 @@ ARCHITECTURE_TRANSLATIONS: dict[str, dict[str, str]] = {
         "architecture_a_card6_title": "Release e aggiornamenti firmati",
         "architecture_a_card6_body": "Il firmware dei nodi è pubblicato con uno SHA-256 e una firma Ed25519, e sia un nodo sia ARMOR-SERVER rifiutano una release senza firma valida. L'assistente di manutenzione di ARMOR-DEVOPS controlla una firma Ed25519 su ogni pacchetto di servizio prima di scompattarlo, ed è così che ARMOR-STUDIO aggiorna la macchina centrale; la chiave privata non va mai su GitHub. Un file firmware caricato a mano non viene controllato.",
         "table_eh3d_banner": "EH3D Fabrication Suite - per fresatura di PCB, CNC, laser e pick and place, dello stesso autore.",
-        "table_synwave_banner": "SYNWAVE - un progetto di trasmettitore ed eccitatore digitale FM e DAB, allo stadio di scheletro, dello stesso autore.",
-        "table_nexuswave_banner": "NEXUSWAVE - una piattaforma di radiodiffusione FM analogica sulla banda base MPX, allo stadio di scheletro, dello stesso autore.",
+        "table_synwave_banner": "SYNWAVE - un progetto di trasmettitore ed eccitatore digitale FM e DAB, nelle prime fasi di sviluppo, dello stesso autore.",
+        "table_nexuswave_banner": "NEXUSWAVE - una piattaforma di radiodiffusione FM analogica sulla banda base MPX, nelle prime fasi di sviluppo, dello stesso autore.",
         "table_electro_hobby_3d_banner": "Strumenti - i programmi che stanno sopra gli ecosistemi e aggiornano o sorvegliano ciascuno di essi.",
         "architecture_section_e": "EH3D: Architettura del sistema",
         "architecture_e_card1_title": "Un solo file di progetto",
@@ -1639,7 +1638,7 @@ ARCHITECTURE_TRANSLATIONS: dict[str, dict[str, str]] = {
         "architecture_e_rel_body": "Finora solo EH3D-COMMON (il contenitore di progetto e i tipi di macchina) esiste come codice pubblicato, i lettori di EH3D-CORE-LIBS sono in scrittura e ogni altro repository della suite è pianificato. Nulla di tutto ciò è ancora stato eseguito su una macchina, e il collegamento con la visione di HYDRA-UMC è un piano, non una funzione.",
     },
     "de": {
-        "architecture_intro": "Electro Hobby 3D besteht aus sechs unabhängigen Engineering-Ökosystemen desselben Autors: HYDRA-UMC (industrielle Multi-Roboter-Plattform), URTC (dessen universelles Werkzeug-Subsystem, ein eigenständiges Produkt mit eigener Firmware) A.R.M.O.R. (Perimetersicherheit und Hausautomation) und EH3D (eine Fertigungssuite für Leiterplatten, CNC und Laser), dazu SYNWAVE (digitale FM- und DAB-Aussendung) und NEXUSWAVE (analoger FM-Rundfunk), beide noch im Gerüststadium. Dieses Dashboard entdeckt und listet alle sechs live auf; die Familiengruppen jedes Ökosystems sind weiter unten gekennzeichnet, und die eigene Architektur jedes Ökosystems wird in seinem eigenen Abschnitt weiter unten beschrieben.",
+        "architecture_intro": "Electro Hobby 3D besteht aus sechs unabhängigen Engineering-Ökosystemen desselben Autors: HYDRA-UMC (industrielle Multi-Roboter-Plattform), URTC (dessen universelles Werkzeug-Subsystem, ein eigenständiges Produkt mit eigener Firmware) A.R.M.O.R. (Perimetersicherheit und Hausautomation) und EH3D (eine Fertigungssuite für Leiterplatten, CNC und Laser), dazu SYNWAVE (digitale FM- und DAB-Aussendung) und NEXUSWAVE (analoger FM-Rundfunk), beide noch in einer frühen Entwicklungsphase. Dieses Dashboard entdeckt und listet alle sechs live auf; die Familiengruppen jedes Ökosystems sind weiter unten gekennzeichnet, und die eigene Architektur jedes Ökosystems wird in seinem eigenen Abschnitt weiter unten beschrieben.",
         "architecture_section": "HYDRA-UMC: Systemarchitektur", "architecture_platform_title": "Plattformbasis", "architecture_platform_body": "Raspberry Pi OS ARM64 bleibt die Betriebssystembasis. Die HYDRA-UMC-Schicht ergänzt Geräteprofile, Diagnose und den Lebenszyklus der Dienste.",
         "architecture_contracts_title": "Verträge und Betrieb", "architecture_contracts_body": "Das SDK definiert stabile Daten- und Befehlsverträge; Server, Oberflächen und Werkzeuge verwenden sie statt roher Hardwareprotokolle.",
         "architecture_perception_title": "Wahrnehmung und Intelligenz", "architecture_perception_body": "Vision und KI sind optionale Fähigkeiten. Ihre Ausgabe wird validiert, bevor sie eine Mission beeinflussen kann; sie besitzen nie Sicherheitsautorität.",
@@ -1675,8 +1674,8 @@ ARCHITECTURE_TRANSLATIONS: dict[str, dict[str, str]] = {
         "architecture_a_card6_title": "Signierte Releases und Updates",
         "architecture_a_card6_body": "Knoten-Firmware wird mit einem SHA-256 und einer Ed25519-Signatur veröffentlicht, und sowohl ein Knoten als auch ARMOR-SERVER lehnen ein Release ohne gültige Signatur ab. Der Wartungshelfer von ARMOR-DEVOPS prüft eine Ed25519-Signatur an jedem Dienstpaket, bevor er es entpackt; so aktualisiert ARMOR-STUDIO die zentrale Maschine, und der private Schlüssel gelangt nie zu GitHub. Eine von Hand hochgeladene Firmware-Datei wird nicht geprüft.",
         "table_eh3d_banner": "EH3D Fabrication Suite - für Leiterplattenfräsen, CNC, Laser und Bestücken, desselben Autors.",
-        "table_synwave_banner": "SYNWAVE - ein Projekt für einen digitalen FM- und DAB-Sender, noch im Gerüststadium, desselben Autors.",
-        "table_nexuswave_banner": "NEXUSWAVE - eine Plattform für analogen FM-Rundfunk im MPX-Basisband, noch im Gerüststadium, desselben Autors.",
+        "table_synwave_banner": "SYNWAVE - ein Projekt für einen digitalen FM- und DAB-Sender, noch in früher Entwicklung, desselben Autors.",
+        "table_nexuswave_banner": "NEXUSWAVE - eine Plattform für analogen FM-Rundfunk im MPX-Basisband, noch in früher Entwicklung, desselben Autors.",
         "table_electro_hobby_3d_banner": "Werkzeuge - die Programme oberhalb der Ökosysteme, mit denen sich jedes von ihnen aktualisieren oder überwachen lässt.",
         "architecture_section_e": "EH3D: Systemarchitektur",
         "architecture_e_card1_title": "Eine Projektdatei",
@@ -1699,7 +1698,7 @@ ARCHITECTURE_TRANSLATIONS: dict[str, dict[str, str]] = {
         "architecture_e_rel_body": "Bisher existiert nur EH3D-COMMON (der Projektcontainer und die Maschinentypen) als veröffentlichter Code, die Parser von EH3D-CORE-LIBS werden geschrieben und jedes andere Repository der Suite ist geplant. Nichts davon ist bisher auf einer Maschine gelaufen, und die Verbindung zur Bildverarbeitung von HYDRA-UMC ist ein Plan, keine Funktion.",
     },
     "zh": {
-        "architecture_intro": "Electro Hobby 3D 是同一作者打造的六个独立工程生态系统：HYDRA-UMC（工业多机器人平台）、URTC（其通用工具子系统，一个拥有自己固件的独立产品）、A.R.M.O.R.（周界安防与家庭自动化）和 EH3D（PCB、CNC 与激光加工套件），以及处于骨架阶段的 SYNWAVE（数字 FM 与 DAB 发射）和 NEXUSWAVE（模拟 FM 广播）。本仪表板实时发现并列出这六者；下方按生态系统标注了各自的家族分组，每个生态系统自身的架构详见其下方的独立小节。",
+        "architecture_intro": "Electro Hobby 3D 是同一作者打造的六个独立工程生态系统：HYDRA-UMC（工业多机器人平台）、URTC（其通用工具子系统，一个拥有自己固件的独立产品）、A.R.M.O.R.（周界安防与家庭自动化）和 EH3D（PCB、CNC 与激光加工套件），以及处于早期开发阶段的 SYNWAVE（数字 FM 与 DAB 发射）和 NEXUSWAVE（模拟 FM 广播）。本仪表板实时发现并列出这六者；下方按生态系统标注了各自的家族分组，每个生态系统自身的架构详见其下方的独立小节。",
         "architecture_section": "HYDRA-UMC：系统架构", "architecture_platform_title": "平台基础", "architecture_platform_body": "Raspberry Pi OS ARM64 仍是操作系统基础。HYDRA-UMC 层增加设备配置文件、诊断和服务生命周期。",
         "architecture_contracts_title": "契约与运维", "architecture_contracts_body": "SDK 定义稳定的数据和命令契约；Server、界面和工具使用这些契约，而不是原始硬件协议。",
         "architecture_perception_title": "感知与智能", "architecture_perception_body": "视觉和 AI 是可选能力。其输出在影响任务前必须经过验证，且永远不拥有安全权限。",
@@ -1735,8 +1734,8 @@ ARCHITECTURE_TRANSLATIONS: dict[str, dict[str, str]] = {
         "architecture_a_card6_title": "签名发布与更新",
         "architecture_a_card6_body": "节点固件附带 SHA-256 和 Ed25519 签名发布，节点和 ARMOR-SERVER 都会拒绝没有有效签名的发布。ARMOR-DEVOPS 的维护助手在解包每个服务包之前会校验其 Ed25519 签名，ARMOR-STUDIO 正是以此更新中央机器；私钥从不上传到 GitHub。手动上传的固件文件不做检查。",
         "table_eh3d_banner": "EH3D Fabrication Suite —— 用于 PCB 铣削、CNC、激光和贴片作业，同一作者。",
-        "table_synwave_banner": "SYNWAVE —— 数字 FM 与 DAB 发射机项目，处于骨架阶段，同一作者。",
-        "table_nexuswave_banner": "NEXUSWAVE —— 基于 MPX 基带的模拟 FM 广播平台，处于骨架阶段，同一作者。",
+        "table_synwave_banner": "SYNWAVE —— 数字 FM 与 DAB 发射机项目，处于早期开发阶段，同一作者。",
+        "table_nexuswave_banner": "NEXUSWAVE —— 基于 MPX 基带的模拟 FM 广播平台，处于早期开发阶段，同一作者。",
         "table_electro_hobby_3d_banner": "工具 —— 位于各生态系统之上、可更新或监视其中任何一个的程序。",
         "architecture_section_e": "EH3D：系统架构",
         "architecture_e_card1_title": "一个项目文件",
@@ -1759,7 +1758,7 @@ ARCHITECTURE_TRANSLATIONS: dict[str, dict[str, str]] = {
         "architecture_e_rel_body": "到目前为止，只有 EH3D-COMMON（项目容器和机器类型）已作为已发布的代码存在，EH3D-CORE-LIBS 的解析器正在编写，套件中的其余仓库都只是计划。这里的一切都还没有在真实机器上运行过，与 HYDRA-UMC 视觉的联动是计划，而不是已有功能。",
     },
     "ja": {
-        "architecture_intro": "Electro Hobby 3D は、同じ著者による6つの独立したエンジニアリングエコシステムです:HYDRA-UMC(産業用マルチロボットプラットフォーム)、URTC(その汎用ツールサブシステムで、独自のファームウェアを持つ独立した製品)、A.R.M.O.R.(周辺セキュリティとホームオートメーション)、そして EH3D(基板・CNC・レーザー加工スイート)、加えて骨組み段階の SYNWAVE(デジタル FM・DAB 送信)と NEXUSWAVE(アナログ FM 放送)。このダッシュボードは6つ全てをライブで検出・一覧表示します。各エコシステムのファミリーグループは以下にラベル付けされており、それぞれの詳しいアーキテクチャは以下の各セクションで説明されます。",
+        "architecture_intro": "Electro Hobby 3D は、同じ著者による6つの独立したエンジニアリングエコシステムです:HYDRA-UMC(産業用マルチロボットプラットフォーム)、URTC(その汎用ツールサブシステムで、独自のファームウェアを持つ独立した製品)、A.R.M.O.R.(周辺セキュリティとホームオートメーション)、そして EH3D(基板・CNC・レーザー加工スイート)、加えて開発初期の SYNWAVE(デジタル FM・DAB 送信)と NEXUSWAVE(アナログ FM 放送)。このダッシュボードは6つ全てをライブで検出・一覧表示します。各エコシステムのファミリーグループは以下にラベル付けされており、それぞれの詳しいアーキテクチャは以下の各セクションで説明されます。",
         "architecture_section": "HYDRA-UMC:システムアーキテクチャ", "architecture_platform_title": "プラットフォーム基盤", "architecture_platform_body": "Raspberry Pi OS ARM64 は OS の基盤として残ります。HYDRA-UMC 層はデバイスプロファイル、診断、サービスライフサイクルを追加します。",
         "architecture_contracts_title": "契約と運用", "architecture_contracts_body": "SDK は安定したデータおよびコマンド契約を定義し、Server、UI、ツールは生のハードウェアプロトコルの代わりにそれを使用します。",
         "architecture_perception_title": "知覚とインテリジェンス", "architecture_perception_body": "Vision と AI は任意の能力です。出力はミッションに影響する前に検証され、安全権限を持つことはありません。",
@@ -1795,8 +1794,8 @@ ARCHITECTURE_TRANSLATIONS: dict[str, dict[str, str]] = {
         "architecture_a_card6_title": "署名付きリリースとアップデート",
         "architecture_a_card6_body": "ノードのファームウェアは SHA-256 と Ed25519 署名付きで公開され、ノードも ARMOR-SERVER も有効な署名のないリリースを拒否します。ARMOR-DEVOPS のメンテナンスヘルパーは各サービスパッケージを展開する前に Ed25519 署名を検証し、ARMOR-STUDIO はこの方法で中央マシンを更新します。秘密鍵は GitHub には置かれません。手動でアップロードしたファームウェアファイルは検査されません。",
         "table_eh3d_banner": "EH3D Fabrication Suite — 基板切削、CNC、レーザー、ピックアンドプレース向けのエコシステムです。同じ作者によるものです。",
-        "table_synwave_banner": "SYNWAVE — デジタル FM・DAB 送信機のプロジェクトで、骨組みの段階です。同じ著者によるものです。",
-        "table_nexuswave_banner": "NEXUSWAVE — MPX ベースバンドのアナログ FM 放送プラットフォームで、骨組みの段階です。同じ著者によるものです。",
+        "table_synwave_banner": "SYNWAVE — デジタル FM・DAB 送信機のプロジェクトで、開発の初期段階です。同じ著者によるものです。",
+        "table_nexuswave_banner": "NEXUSWAVE — MPX ベースバンドのアナログ FM 放送プラットフォームで、開発の初期段階です。同じ著者によるものです。",
         "table_electro_hobby_3d_banner": "ツール — 各エコシステムの上位に位置し、そのいずれも更新または監視できるプログラムです。",
         "architecture_section_e": "EH3D：システムアーキテクチャ",
         "architecture_e_card1_title": "ひとつのプロジェクトファイル",
@@ -1819,7 +1818,7 @@ ARCHITECTURE_TRANSLATIONS: dict[str, dict[str, str]] = {
         "architecture_e_rel_body": "これまでに公開されたコードとして存在するのは EH3D-COMMON（プロジェクトコンテナとマシンの型）だけで、EH3D-CORE-LIBS のパーサーは作成中、スイートのそれ以外のリポジトリはすべて計画段階です。ここにあるものはまだ実機で動かしたことがなく、HYDRA-UMC のビジョンとの連携は機能ではなく計画です。",
     },
     "pt": {
-        "architecture_intro": "A Electro Hobby 3D é composta por seis ecossistemas de engenharia independentes do mesmo autor: HYDRA-UMC (plataforma industrial multirrobô), URTC (o seu subsistema universal de ferramentas, um produto independente com firmware próprio) A.R.M.O.R. (segurança perimetral e automação doméstica) e EH3D (uma suite de fabrico de PCB, CNC e laser), além do SYNWAVE (emissão digital de FM e DAB) e do NEXUSWAVE (radiodifusão FM analógica), ambos na fase de esqueleto. Este painel descobre e lista os seis em direto; os grupos de família de cada ecossistema aparecem identificados mais abaixo, e a arquitetura própria de cada um é descrita na sua própria secção mais abaixo.",
+        "architecture_intro": "A Electro Hobby 3D é composta por seis ecossistemas de engenharia independentes do mesmo autor: HYDRA-UMC (plataforma industrial multirrobô), URTC (o seu subsistema universal de ferramentas, um produto independente com firmware próprio) A.R.M.O.R. (segurança perimetral e automação doméstica) e EH3D (uma suite de fabrico de PCB, CNC e laser), além do SYNWAVE (emissão digital de FM e DAB) e do NEXUSWAVE (radiodifusão FM analógica), ambos em desenvolvimento inicial. Este painel descobre e lista os seis em direto; os grupos de família de cada ecossistema aparecem identificados mais abaixo, e a arquitetura própria de cada um é descrita na sua própria secção mais abaixo.",
         "architecture_section": "HYDRA-UMC: Arquitetura do sistema", "architecture_platform_title": "Base da plataforma", "architecture_platform_body": "O Raspberry Pi OS ARM64 continua a ser a base do sistema operativo. A camada HYDRA-UMC acrescenta perfis de dispositivo, diagnóstico e ciclo de vida dos serviços.",
         "architecture_contracts_title": "Contratos e operações", "architecture_contracts_body": "O SDK define contratos estáveis de dados e comandos; o Server, as interfaces e as ferramentas usam-nos em vez de protocolos de hardware em bruto.",
         "architecture_perception_title": "Perceção e inteligência", "architecture_perception_body": "A visão e a IA são capacidades opcionais. A sua saída é validada antes de poder influenciar uma missão e nunca tem autoridade de segurança.",
@@ -1855,8 +1854,8 @@ ARCHITECTURE_TRANSLATIONS: dict[str, dict[str, str]] = {
         "architecture_a_card6_title": "Releases e atualizações assinadas",
         "architecture_a_card6_body": "O firmware dos nós é publicado com um SHA-256 e uma assinatura Ed25519, e tanto um nó como o ARMOR-SERVER recusam uma release sem assinatura válida. O auxiliar de manutenção do ARMOR-DEVOPS verifica uma assinatura Ed25519 em cada pacote de serviço antes de o desempacotar, e é assim que o ARMOR-STUDIO atualiza a máquina central; a chave privada nunca vai para o GitHub. Um ficheiro de firmware carregado à mão não é verificado.",
         "table_eh3d_banner": "EH3D Fabrication Suite - para fresagem de PCB, CNC, laser e pick and place, do mesmo autor.",
-        "table_synwave_banner": "SYNWAVE - um projeto de emissor e excitador digital de FM e DAB, na fase de esqueleto, do mesmo autor.",
-        "table_nexuswave_banner": "NEXUSWAVE - uma plataforma de radiodifusão FM analógica sobre a banda base MPX, na fase de esqueleto, do mesmo autor.",
+        "table_synwave_banner": "SYNWAVE - um projeto de emissor e excitador digital de FM e DAB, em desenvolvimento inicial, do mesmo autor.",
+        "table_nexuswave_banner": "NEXUSWAVE - uma plataforma de radiodifusão FM analógica sobre a banda base MPX, em desenvolvimento inicial, do mesmo autor.",
         "table_electro_hobby_3d_banner": "Ferramentas - os programas que ficam acima dos ecossistemas e atualizam ou vigiam qualquer um deles.",
         "architecture_section_e": "EH3D: Arquitetura do sistema",
         "architecture_e_card1_title": "Um só ficheiro de projeto",
@@ -2727,8 +2726,8 @@ ECOSYSTEM_BANNER_FALLBACK_TEXT: dict[str, str] = {
     "urtc": "URTC - an independent product with its own firmware and maintenance tools, coordinated with HYDRA-UMC over FDCAN.",
     "armor": "A.R.M.O.R. - a separate, public perimeter-security and home-automation ecosystem, same author.",
     "eh3d": "EH3D Fabrication Suite - for PCB milling, CNC, laser and pick-and-place work, same author.",
-    "synwave": "SYNWAVE - a digital FM and DAB transmitter and exciter project, at the skeleton stage, same author.",
-    "nexuswave": "NEXUSWAVE - an analog FM broadcast platform on MPX baseband, at the skeleton stage, same author.",
+    "synwave": "SYNWAVE - a digital FM and DAB transmitter and exciter project, in early development, same author.",
+    "nexuswave": "NEXUSWAVE - an analog FM broadcast platform on MPX baseband, in early development, same author.",
     "electro-hobby-3d": "Tools - the programs that sit above the ecosystems and update or watch any of them.",
 }
 
@@ -5457,7 +5456,7 @@ def render_html(
       same author: HYDRA-UMC (industrial multi-robot platform), URTC (its
       universal robot-tool subsystem, an independent product with its own
       firmware), A.R.M.O.R. (perimeter security and home automation) and
-      EH3D (a PCB, CNC and laser fabrication suite), plus SYNWAVE (digital FM and DAB transmission) and NEXUSWAVE (analog FM broadcast), both at the skeleton stage.
+      EH3D (a PCB, CNC and laser fabrication suite), plus SYNWAVE (digital FM and DAB transmission) and NEXUSWAVE (analog FM broadcast), both in early development.
       This dashboard discovers and lists every one of them live; each
       ecosystem's own family groups are labeled below, and HYDRA-UMC's own
       deeper architecture is detailed in the section right after this one.
