@@ -21,7 +21,7 @@
   <img src="https://img.shields.io/badge/Ecosystems-6%20%2B%20Tools-00E5FF.svg" alt="六个生态系统和工具组">
 </p>
 
-六个独立的工程生态系统，出自同一位作者。**HYDRA-UMC** 是一个多层工业机器人平台，涵盖从实时固件到认知 AI 的全栈技术。**URTC** 是其通用的机器人工具子系统：专为机器人的末端执行器开发的实时固件和桌面/Web 工具，作为独立产品开发，拥有独立版本控制和维护工具。**A.R.M.O.R.** 是一个独立且公开的周界安全与家庭自动化生态系统——雷达存在检测、太阳能与电力监测，以及带有网页端和移动端客户端的中央协调器。**EH3D Fabrication Suite** 是一个集成的软件生态系统，用于 PCB 原型制作、CAM 处理、计算机视觉检测、贴片机（Pick \& Place）管理以及与 HYDRA-UMC 硬件和专用车间机械对接的 CNC/激光控制。 **SYNWAVE** 和 **NEXUSWAVE** 是两个处于起步阶段的广播生态系统：SYNWAVE 面向数字 FM 与 DAB 发射机，NEXUSWAVE 面向 MPX 基带上的模拟 FM。两者目前仍是骨架，尚未在真实硬件上做过任何测试。
+六个独立的工程生态系统，出自同一位作者。**HYDRA-UMC** 是一个多层工业机器人平台，涵盖从实时固件到认知 AI 的全栈技术。**URTC** 是其通用的机器人工具子系统：专为机器人的末端执行器开发的实时固件和桌面/Web 工具，作为独立产品开发，拥有独立版本控制和维护工具。**A.R.M.O.R.** 是一个独立且公开的周界安全与家庭自动化生态系统——雷达存在检测、太阳能与电力监测，以及带有网页端和移动端客户端的中央协调器。**EH3D Fabrication Suite** 是一个集成的软件生态系统，用于 PCB 原型制作、CAM 处理、计算机视觉检测、贴片机（Pick \& Place）管理以及与 HYDRA-UMC 硬件和专用车间机械对接的 CNC/激光控制。 **SYNWAVE** 和 **NEXUSWAVE** 是两个处于起步阶段的广播生态系统：SYNWAVE 面向数字 FM 与 DAB 发射机，NEXUSWAVE 面向 MPX 基带上的模拟 FM。两者目前仍处于初期阶段，尚未在真实硬件上做过任何测试。
 
 
 ## 🚦 项目状态
@@ -622,7 +622,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 
 **SYNWAVE** 是一个数字 FM 与 DAB 发射机和激励器项目：服务器、Web Studio、本地面板、手机与手表客户端、信号链、FPGA、射频及周边硬件。频率和功率是设计目标，不是实测结果。
 
-**更新器:**[SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER)(仅为框架)负责发现、安装和更新该生态系统的仓库,[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 把工作交给它。并非所有仓库都已发布版本;对于尚未发布版本的仓库,它在默认通道上没有可安装的内容。
+**更新器:**[SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER)(早期版本)负责发现、安装和更新该生态系统的仓库,[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 把工作交给它。并非所有仓库都已发布版本;对于尚未发布版本的仓库,它在默认通道上没有可安装的内容。
 
 <!-- progress:synwave -->
 `\[█████░░░░░░░░░░░░░░░] 25%` — 根据真实数据计算：其 26 个仓库各自在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档。100% 的里程碑是一个完全集成并在真实硬件上运行的生态系统。
@@ -695,7 +695,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 | <img src="icons/repos/SYNWAVE-OS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑OS](https://github.com/JuanenRac/SYNWAVE-OS) | 0.0.2 | 计算模块的 Linux 镜像，包含服务、更新和恢复功能。 |
 | <img src="icons/repos/SYNWAVE-INFRA.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑INFRA](https://github.com/JuanenRac/SYNWAVE-INFRA) | 0.0.1 | 交付：打包、签名、组件清单、部署和回滚。 |
 | <img src="icons/repos/SYNWAVE-TOOLS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑TOOLS](https://github.com/JuanenRac/SYNWAVE-TOOLS) | 0.0.1 | 开发工具：校验器、诊断、日志分析和实验室辅助工具。 |
-| <img src="icons/repos/SYNWAVE-UPDATER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) | 0.0.2 | 检测、安装和更新 SYNWAVE 仓库；目前仅为框架。 |
+| <img src="icons/repos/SYNWAVE-UPDATER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) | 0.0.2 | 检测、安装和更新 SYNWAVE 仓库；目前为早期版本。 |
 | <img src="icons/repos/SYNWAVE-TEST.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑TEST](https://github.com/JuanenRac/SYNWAVE-TEST) | 0.0.3 | 面向整个生态系统的模拟器、一致性向量和测试台。 |
 | <img src="icons/repos/SYNWAVE-SDK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑SDK](https://github.com/JuanenRac/SYNWAVE-SDK) | 0.0.3 | 供调用 SYNWAVE 公共 API 的程序使用的客户端库。 |
 
@@ -715,7 +715,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 
 **NEXUSWAVE** 是一个模拟 FM 广播平台项目：IP 音频、处理、MPX 基带上的立体声 MPX 与 RDS，通过现场节点进行监测和发射机管理，并配有服务器和 Web Studio。它不产生也不放大射频信号。
 
-**更新器:**[NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER)(仅为框架)负责发现、安装和更新该生态系统的仓库,[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 把工作交给它。并非所有仓库都已发布版本;对于尚未发布版本的仓库,它在默认通道上没有可安装的内容。
+**更新器:**[NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER)(早期版本)负责发现、安装和更新该生态系统的仓库,[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 把工作交给它。并非所有仓库都已发布版本;对于尚未发布版本的仓库,它在默认通道上没有可安装的内容。
 
 <!-- progress:nexuswave -->
 `\[████▊░░░░░░░░░░░░░░░] 24%` — 根据真实数据计算：其 23 个仓库各自在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档。100% 的里程碑是一个完全集成并在真实硬件上运行的生态系统。
@@ -788,7 +788,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 | <img src="icons/repos/NEXUSWAVE-IOS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑IOS](https://github.com/JuanenRac/NEXUSWAVE-IOS) | - | 在 iPhone 上进行远程操作和监控；尚未在设备上试用。 |
 | <img src="icons/repos/NEXUSWAVE-WATCH-ANDROID.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑WATCH‑ANDROID](https://github.com/JuanenRac/NEXUSWAVE-WATCH-ANDROID) | 0.0.1 | Wear OS 手表上的状态与告警。 |
 | <img src="icons/repos/NEXUSWAVE-TOOLS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑TOOLS](https://github.com/JuanenRac/NEXUSWAVE-TOOLS) | 0.0.3 | 测试、诊断与维护工具。 |
-| <img src="icons/repos/NEXUSWAVE-UPDATER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) | 0.0.2 | 检测、安装和更新 NEXUSWAVE 仓库；目前仅为框架。 |
+| <img src="icons/repos/NEXUSWAVE-UPDATER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) | 0.0.2 | 检测、安装和更新 NEXUSWAVE 仓库；目前为早期版本。 |
 
 ---
 

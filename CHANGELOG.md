@@ -4,6 +4,8 @@ All notable changes to this profile repository are documented here.
 
 ## [Unreleased]
 
+- The eight READMEs and the ecosystem descriptions present SYNWAVE, NEXUSWAVE and their updaters as early stage projects in place of calling them skeletons.
+
 ## [0.0.4] - New repositories, versions from the last release and uniform project tables
 
 - **The Version column shows the last published release:** every project table takes the tag of the newest release of each repository (pre-releases count); a repository with no release yet shows the version of its manifest followed by `*`. The reconciliation compares the table with the release in the same way.

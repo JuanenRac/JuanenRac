@@ -622,7 +622,7 @@ Für das gesamte Ökosystem aus realen Daten berechnet, nie von Hand; eine Ampel
 
 **SYNWAVE** ist ein Projekt für einen digitalen FM- und DAB-Sender mit Exciter: Server, Web-Studio, lokales Bedienfeld, Mobil- und Uhren-Clients, die Signalkette, FPGA, HF und die Hardware darum herum. Frequenzen und Leistungen sind Entwicklungsziele, keine Messergebnisse.
 
-**Updater:** [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) (ein Grundgerüst) findet, installiert und aktualisiert die Repositorys dieses Ökosystems, und [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) übergibt an ihn. Noch hat nicht jedes Repository eine Release; für die ohne Release gibt es in seinem Standardkanal nichts zu installieren.
+**Updater:** [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) (frühe Version) findet, installiert und aktualisiert die Repositorys dieses Ökosystems, und [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) übergibt an ihn. Noch hat nicht jedes Repository eine Release; für die ohne Release gibt es in seinem Standardkanal nichts zu installieren.
 
 <!-- progress:synwave -->
 `\[█████░░░░░░░░░░░░░░░] 25%` — Aus realen Daten berechnet: die Reife und der Nachweis, die jedes seiner 26 Repositories in seinem eigenen Manifest angibt, dazu seine veröffentlichten Versionen, seine Tests, sein grünes CI und seine Dokumentation in acht Sprachen. Der 100%-Meilenstein ist ein vollständig integriertes Ökosystem auf echter Hardware.
@@ -695,7 +695,7 @@ Für das gesamte Ökosystem aus realen Daten berechnet, nie von Hand; eine Ampel
 | <img src="icons/repos/SYNWAVE-OS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑OS](https://github.com/JuanenRac/SYNWAVE-OS) | 0.0.2 | Das Linux-Abbild des Rechenmoduls mit Diensten, Aktualisierung und Wiederherstellung. |
 | <img src="icons/repos/SYNWAVE-INFRA.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑INFRA](https://github.com/JuanenRac/SYNWAVE-INFRA) | 0.0.1 | Auslieferung: Paketierung, Signierung, Komponentenlisten, Bereitstellung und Rücknahme. |
 | <img src="icons/repos/SYNWAVE-TOOLS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑TOOLS](https://github.com/JuanenRac/SYNWAVE-TOOLS) | 0.0.1 | Entwicklerwerkzeuge: Prüfer, Diagnose, Protokollanalyse und Laborhilfen. |
-| <img src="icons/repos/SYNWAVE-UPDATER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) | 0.0.2 | Findet, installiert und aktualisiert die SYNWAVE-Repositorys; ein Grundgerüst. |
+| <img src="icons/repos/SYNWAVE-UPDATER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) | 0.0.2 | Findet, installiert und aktualisiert die SYNWAVE-Repositorys; eine frühe Version. |
 | <img src="icons/repos/SYNWAVE-TEST.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑TEST](https://github.com/JuanenRac/SYNWAVE-TEST) | 0.0.3 | Simulatoren, Konformitätsvektoren und Prüfstände für das gesamte Ökosystem. |
 | <img src="icons/repos/SYNWAVE-SDK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑SDK](https://github.com/JuanenRac/SYNWAVE-SDK) | 0.0.3 | Client-Bibliotheken für Programme, die die öffentliche API von SYNWAVE nutzen. |
 
@@ -715,7 +715,7 @@ Für das gesamte Ökosystem aus realen Daten berechnet, nie von Hand; eine Ampel
 
 **NEXUSWAVE** ist ein Projekt für eine Plattform für analogen FM-Rundfunk: IP-Audio, Verarbeitung, Stereo-MPX und RDS auf dem MPX-Basisband, Überwachung und Aufsicht über Sender durch Feldknoten, einen Server und ein Web-Studio. Es erzeugt und verstärkt keine HF.
 
-**Updater:** [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) (ein Grundgerüst) findet, installiert und aktualisiert die Repositorys dieses Ökosystems, und [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) übergibt an ihn. Noch hat nicht jedes Repository eine Release; für die ohne Release gibt es in seinem Standardkanal nichts zu installieren.
+**Updater:** [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) (frühe Version) findet, installiert und aktualisiert die Repositorys dieses Ökosystems, und [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) übergibt an ihn. Noch hat nicht jedes Repository eine Release; für die ohne Release gibt es in seinem Standardkanal nichts zu installieren.
 
 <!-- progress:nexuswave -->
 `\[████▊░░░░░░░░░░░░░░░] 24%` — Aus realen Daten berechnet: die Reife und der Nachweis, die jedes seiner 23 Repositories in seinem eigenen Manifest angibt, dazu seine veröffentlichten Versionen, seine Tests, sein grünes CI und seine Dokumentation in acht Sprachen. Der 100%-Meilenstein ist ein vollständig integriertes Ökosystem auf echter Hardware.
@@ -788,7 +788,7 @@ Für das gesamte Ökosystem aus realen Daten berechnet, nie von Hand; eine Ampel
 | <img src="icons/repos/NEXUSWAVE-IOS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑IOS](https://github.com/JuanenRac/NEXUSWAVE-IOS) | - | Fernbedienung und Überwachung auf dem iPhone; noch auf keinem Gerät erprobt. |
 | <img src="icons/repos/NEXUSWAVE-WATCH-ANDROID.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑WATCH‑ANDROID](https://github.com/JuanenRac/NEXUSWAVE-WATCH-ANDROID) | 0.0.1 | Zustand und Alarme auf einer Wear-OS-Uhr. |
 | <img src="icons/repos/NEXUSWAVE-TOOLS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑TOOLS](https://github.com/JuanenRac/NEXUSWAVE-TOOLS) | 0.0.3 | Werkzeuge für Test, Diagnose und Wartung. |
-| <img src="icons/repos/NEXUSWAVE-UPDATER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) | 0.0.2 | Findet, installiert und aktualisiert die NEXUSWAVE-Repositorys; ein Grundgerüst. |
+| <img src="icons/repos/NEXUSWAVE-UPDATER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) | 0.0.2 | Findet, installiert und aktualisiert die NEXUSWAVE-Repositorys; eine frühe Version. |
 
 ---
 
