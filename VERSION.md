@@ -54,7 +54,7 @@ synced copy of the matching application's `FIRMWARE_VERSION_*`
 | HYDRA-UMC-SERVER (backend, Node/Express) | 0.8.4.0 | `HYDRA-UMC-SERVER/package.json` |
 | URTC-WEB-STUDIO (Web Serial CAN Tester) | 0.6.0 | `URTC-WEB-STUDIO/package.json` |
 | HYDRA-UMC-ANDROID-CONTROL | 0.8.1.4 | `HYDRA-UMC-ANDROID-CONTROL/app/version.properties` |
-| HYDRA-UMC-IOS-CONTROL (Flutter) | 0.4.2 | `HYDRA-UMC-IOS-CONTROL/pubspec.yaml` |
+| HYDRA-UMC-IOS-CONTROL (SwiftUI) | 0.4.2 | `HYDRA-UMC-IOS-CONTROL/hydra-umc.project.json` |
 | HYDRA-UMC-DSI (Flutter) | 0.4.4 | `HYDRA-UMC-DSI/pubspec.yaml` |
 | HYDRA-UMC-SUITE (Python/PySide6) | 0.8.1.5 | `HYDRA-UMC-SUITE/hydra_suite/__init__.py` |
 | HYDRA-UMC-EDITOR-URDF (Python/PySide6) | 0.2.5 | `HYDRA-UMC-EDITOR-URDF/hydra_editor_urdf/__init__.py` |
