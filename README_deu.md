@@ -637,7 +637,7 @@ Für das gesamte Ökosystem aus realen Daten berechnet, nie von Hand; eine Ampel
 | --- | :---: | --- | --- |
 | Software | 🔴 | `░░░░░░░░░░ 0%` | 0 von 26 Repositories sind mindestens funktionsfähig, nach der Reife, die jedes in seinem eigenen Manifest angibt. |
 | Tests | 🟡 | `███████▊░░ 77%` | 20 von 26 Repositories haben automatische Tests. |
-| Kontinuierliche Integration | 🟢 | `██████████ 100%` | 26 von 26 Repositories haben den letzten CI-Lauf auf dem Hauptzweig grün. |
+| Kontinuierliche Integration | 🟢 | `█████████▋ 96%` | 25 von 26 Repositories haben den letzten CI-Lauf auf dem Hauptzweig grün. |
 | Veröffentlichte Versionen | 🟡 | `████████▊░ 88%` | 23 von 26 Repositories haben mindestens eine Version veröffentlicht. |
 | Dokumentation | 🟢 | `██████████ 100%` | 26 von 26 Repositories haben die README in den acht Sprachen. |
 | Simulation | 🔴 | `██▎░░░░░░░ 23%` | 6 von 26 Repositories wurden mindestens in einem Simulator geprüft. |

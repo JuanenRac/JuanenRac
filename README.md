@@ -639,7 +639,7 @@ Calculated for the whole ecosystem from real data, never typed by hand; a light 
 | --- | :---: | --- | --- |
 | Software | 🔴 | `░░░░░░░░░░ 0%` | 0 of 26 repositories are at least functional, by the maturity each declares in its own manifest. |
 | Tests | 🟡 | `███████▊░░ 77%` | 20 of 26 repositories have automated tests. |
-| Continuous integration | 🟢 | `██████████ 100%` | 26 of 26 repositories have the last CI run on the main branch green. |
+| Continuous integration | 🟢 | `█████████▋ 96%` | 25 of 26 repositories have the last CI run on the main branch green. |
 | Releases | 🟡 | `████████▊░ 88%` | 23 of 26 repositories have published at least one release. |
 | Documentation | 🟢 | `██████████ 100%` | 26 of 26 repositories have the README in the eight languages. |
 | Simulation | 🔴 | `██▎░░░░░░░ 23%` | 6 of 26 repositories have been checked at least in a simulator. |

@@ -1,52 +1,58 @@
 {
- "asof": "2026-12-23T21:57:35Z",
+ "asof": "2026-12-24T03:01:15Z",
  "ci": {
-  "checked": 867,
+  "checked": 777,
   "red": [
    {
-    "repo": "ARMOR-IOS-CONTROL",
-    "since": "2026-12-23T16:02:42Z",
+    "repo": "SYNWAVE-TEST",
+    "since": "2026-12-24T02:34:06Z",
     "streak": 1,
-    "wf": "swift-tests.yml"
+    "wf": "ci.yml"
+   },
+   {
+    "repo": "SYNWAVE-TEST",
+    "since": "2026-12-24T02:34:05Z",
+    "streak": 1,
+    "wf": "station.yml"
    }
   ],
-  "red_total": 1
+  "red_total": 2
  },
  "compute": {
   "top": [
    {
-    "min24": 1394,
+    "min24": 3617,
+    "min7": 3757,
+    "repo": "ARMOR-DOCS"
+   },
+   {
+    "min24": 1368,
     "min7": 1455,
     "repo": "EH3D-STENCILCAM"
    },
    {
-    "min24": 1338,
+    "min24": 1326,
     "min7": 1415,
     "repo": "EH3D-ISOCAM"
    },
    {
-    "min24": 687,
+    "min24": 539,
     "min7": 1068,
     "repo": "EH3D-SERVER"
    },
    {
-    "min24": 519,
+    "min24": 371,
     "min7": 1276,
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
-    "min24": 456,
-    "min7": 530,
-    "repo": "SYNWAVE-HMI"
-   },
-   {
-    "min24": 326,
-    "min7": 326,
+    "min24": 322,
+    "min7": 322,
     "repo": "SYNWAVE-STUDIO"
    }
   ],
-  "total24": 17485,
-  "total7": 42517,
+  "total24": 17291,
+  "total7": 46813,
   "warn": true
  },
  "delivery": {
@@ -113,7 +119,7 @@
   "armor": {
    "cand": 1,
    "read": 21,
-   "red": 1,
+   "red": 0,
    "repos": 21,
    "unpub": 0
   },
@@ -132,7 +138,7 @@
    "unpub": 0
   },
   "hydra-umc": {
-   "cand": 3,
+   "cand": 8,
    "read": 59,
    "red": 0,
    "repos": 59,
@@ -148,7 +154,7 @@
   "synwave": {
    "cand": 2,
    "read": 26,
-   "red": 0,
+   "red": 1,
    "repos": 26,
    "unpub": 0
   },
@@ -161,6 +167,24 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-24T03:01:15Z",
+   "kind": "red_new",
+   "repo": "SYNWAVE-TEST",
+   "wf": "ci.yml"
+  },
+  {
+   "at": "2026-12-24T03:01:15Z",
+   "kind": "red_new",
+   "repo": "SYNWAVE-TEST",
+   "wf": "station.yml"
+  },
+  {
+   "at": "2026-12-24T03:01:15Z",
+   "kind": "red_ok",
+   "repo": "ARMOR-IOS-CONTROL",
+   "wf": "swift-tests.yml"
+  },
   {
    "at": "2026-12-23T21:57:35Z",
    "kind": "red_new",
@@ -322,124 +346,24 @@
    "kind": "released",
    "repo": "ARMOR-ANDROID-CONTROL",
    "tag": "v0.8.2.0"
-  },
-  {
-   "at": "2026-12-23T11:26:24Z",
-   "kind": "released",
-   "repo": "EH3D-ANDROID-CONTROL",
-   "tag": "v0.2.9"
-  },
-  {
-   "at": "2026-12-23T11:26:24Z",
-   "kind": "released",
-   "repo": "EH3D-AUTOLEVEL",
-   "tag": "v0.2.1"
-  },
-  {
-   "at": "2026-12-23T11:26:24Z",
-   "kind": "released",
-   "repo": "EH3D-BUNGARD-GUI",
-   "tag": "v0.4.4"
   }
  ],
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 365
+  "gap_minutes": 305
  },
  "hygiene": {
-  "allowed_missing": [
-   "EH3D-ANDROID-CONTROL",
-   "EH3D-AUTOLEVEL",
-   "EH3D-BUNGARD-GUI",
-   "EH3D-CAM-DEBUGGER",
-   "EH3D-COMMON",
-   "EH3D-COMPONENT-INTELLIGENCE",
-   "EH3D-CORE-LIBS",
-   "EH3D-DESIGN-EXPLORER",
-   "EH3D-DESIGN-HISTORY",
-   "EH3D-DESIGN-VERIFIER",
-   "EH3D-DOCS",
-   "EH3D-DRILLPRO",
-   "EH3D-GERBERVIEWER",
-   "EH3D-HYDRA-BRIDGE",
-   "EH3D-IOS-CONTROL",
-   "EH3D-ISOCAM",
-   "EH3D-LAB-BRIDGE",
-   "EH3D-MANUFACTURING-PROFILE",
-   "EH3D-NODE-BUNGARD",
-   "EH3D-NODE-BUNGARD-AUX",
-   "EH3D-NODE-BUNGARD-HMI",
-   "EH3D-NODE-HMI-GUI",
-   "EH3D-NODE-PNP-FEEDER",
-   "EH3D-NODE-PNP-HEAD",
-   "EH3D-PHOENIX-3DP",
-   "EH3D-PHOENIX-CAD",
-   "EH3D-PHOENIX-CNC",
-   "EH3D-PHOENIX-LASER",
-   "EH3D-PHOENIX-PCB",
-   "EH3D-PHOENIX-PNP",
-   "EH3D-PROJECT-PASSPORT",
-   "EH3D-ROUTEPRO",
-   "EH3D-SERVER",
-   "EH3D-STENCILCAM",
-   "EH3D-STUDIO",
-   "EH3D-SUITE-LAUNCHER",
-   "EH3D-THERMAL-LAB",
-   "EH3D-TOOL-MANAGER",
-   "EH3D-UPDATER",
-   "EH3D-VALIDATION-LAB"
-  ],
-  "gaps": 69,
+  "allowed_missing": [],
+  "gaps": 3,
   "ruleset_checked": 186,
   "ruleset_missing": [
    "EH3D-NODE-PNP-FEEDER",
    "EH3D-NODE-PNP-HEAD",
    "SYNWAVE-IOS"
   ],
-  "settings_checked": 186,
-  "sha_missing": [
-   "EH3D-ANDROID-CONTROL",
-   "EH3D-AUTOLEVEL",
-   "EH3D-BUNGARD-GUI",
-   "EH3D-CAM-DEBUGGER",
-   "EH3D-COMMON",
-   "EH3D-COMPONENT-INTELLIGENCE",
-   "EH3D-CORE-LIBS",
-   "EH3D-DESIGN-EXPLORER",
-   "EH3D-DESIGN-HISTORY",
-   "EH3D-DESIGN-VERIFIER",
-   "EH3D-DOCS",
-   "EH3D-DRILLPRO",
-   "EH3D-GERBERVIEWER",
-   "EH3D-HYDRA-BRIDGE",
-   "EH3D-IOS-CONTROL",
-   "EH3D-ISOCAM",
-   "EH3D-LAB-BRIDGE",
-   "EH3D-MANUFACTURING-PROFILE",
-   "EH3D-NODE-BUNGARD",
-   "EH3D-NODE-BUNGARD-AUX",
-   "EH3D-NODE-BUNGARD-HMI",
-   "EH3D-NODE-HMI-GUI",
-   "EH3D-NODE-PNP-FEEDER",
-   "EH3D-NODE-PNP-HEAD",
-   "EH3D-PHOENIX-3DP",
-   "EH3D-PHOENIX-CAD",
-   "EH3D-PHOENIX-CNC",
-   "EH3D-PHOENIX-LASER",
-   "EH3D-PHOENIX-PCB",
-   "EH3D-PHOENIX-PNP",
-   "EH3D-PROJECT-PASSPORT",
-   "EH3D-ROUTEPRO",
-   "EH3D-SERVER",
-   "EH3D-STENCILCAM",
-   "EH3D-STUDIO",
-   "EH3D-SUITE-LAUNCHER",
-   "EH3D-THERMAL-LAB",
-   "EH3D-TOOL-MANAGER",
-   "EH3D-UPDATER",
-   "EH3D-VALIDATION-LAB"
-  ]
+  "settings_checked": 0,
+  "sha_missing": []
  },
  "parte": [
   {
@@ -447,9 +371,9 @@
    "level": "warn",
    "p": {
     "bad": 0,
-    "cand": 6,
-    "hyg": 69,
-    "red": 1
+    "cand": 11,
+    "hyg": 3,
+    "red": 2
    }
   },
   {
@@ -457,9 +381,9 @@
    "level": "warn",
    "p": {
     "list": [
-     "ARMOR-IOS-CONTROL"
+     "SYNWAVE-TEST"
     ],
-    "n": 1
+    "n": 2
    }
   },
   {
@@ -468,13 +392,18 @@
    "p": {
     "list": [
      "ARMOR-IOS-CONTROL",
+     "HYDRA-UMC-BRIDGE-CNC",
+     "HYDRA-UMC-BRIDGE-LASER",
+     "HYDRA-UMC-BRIDGE-OPENPNP",
+     "HYDRA-UMC-MTCONNECT-ADAPTER",
      "HYDRA-UMC-OPCUA-SERVER",
+     "HYDRA-UMC-OPS-AGENT",
      "HYDRA-UMC-OS",
      "HYDRA-UMC-UPDATER",
      "SYNWAVE-ANDROID",
      "SYNWAVE-HARDWARE"
     ],
-    "n": 6
+    "n": 11
    }
   },
   {
@@ -500,10 +429,18 @@
    }
   },
   {
+   "key": "settings",
+   "level": "info",
+   "p": {
+    "m": 186,
+    "n": 0
+   }
+  },
+  {
    "key": "compute",
    "level": "warn",
    "p": {
-    "min": 17485
+    "min": 17291
    }
   }
  ],
@@ -511,22 +448,52 @@
  "releases": {
   "candidates": [
    {
-    "entries": 9,
+    "entries": 10,
     "published": null,
     "repo": "SYNWAVE-HARDWARE",
     "tag": ""
    },
    {
-    "entries": 8,
+    "entries": 9,
     "published": null,
     "repo": "SYNWAVE-ANDROID",
     "tag": ""
    },
    {
-    "entries": 7,
+    "entries": 8,
     "published": "2026-12-19T13:53:59Z",
     "repo": "ARMOR-IOS-CONTROL",
     "tag": "v0.1.6"
+   },
+   {
+    "entries": 7,
+    "published": "2026-12-18T01:15:08Z",
+    "repo": "HYDRA-UMC-OS",
+    "tag": "v0.7.1"
+   },
+   {
+    "entries": 5,
+    "published": "2026-12-18T07:04:59Z",
+    "repo": "HYDRA-UMC-BRIDGE-CNC",
+    "tag": "v0.3.2"
+   },
+   {
+    "entries": 5,
+    "published": "2026-12-18T07:11:13Z",
+    "repo": "HYDRA-UMC-BRIDGE-LASER",
+    "tag": "v0.2.9"
+   },
+   {
+    "entries": 5,
+    "published": "2026-12-18T07:14:44Z",
+    "repo": "HYDRA-UMC-BRIDGE-OPENPNP",
+    "tag": "v0.3.0"
+   },
+   {
+    "entries": 5,
+    "published": "2026-12-18T21:47:31Z",
+    "repo": "HYDRA-UMC-MTCONNECT-ADAPTER",
+    "tag": "v0.2.7"
    },
    {
     "entries": 5,
@@ -536,9 +503,9 @@
    },
    {
     "entries": 5,
-    "published": "2026-12-18T01:15:08Z",
-    "repo": "HYDRA-UMC-OS",
-    "tag": "v0.7.1"
+    "published": "2026-12-18T00:28:53Z",
+    "repo": "HYDRA-UMC-OPS-AGENT",
+    "tag": "v0.2.7"
    },
    {
     "entries": 5,
@@ -549,7 +516,7 @@
   ],
   "days": 2.0,
   "min_entries": 5,
-  "total": 6
+  "total": 11
  },
  "repos": 186,
  "schema": 1,
@@ -748,7 +715,6 @@
  },
  "trend": {
   "cand": [
-   1,
    13,
    41,
    47,
@@ -777,10 +743,10 @@
    39,
    46,
    26,
-   6
+   6,
+   11
   ],
   "dates": [
-   "2026-11-15",
    "2026-11-16",
    "2026-11-17",
    "2026-11-18",
@@ -809,10 +775,10 @@
    "2026-12-20",
    "2026-12-21",
    "2026-12-22",
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-24"
   ],
   "gaps": [
-   0,
    0,
    0,
    0,
@@ -841,10 +807,10 @@
    85,
    85,
    63,
-   69
+   69,
+   3
   ],
   "min": [
-   12581,
    16336,
    10185,
    5009,
@@ -873,10 +839,10 @@
    2540,
    125,
    10473,
-   17485
+   17485,
+   17291
   ],
   "red": [
-   1,
    1,
    2,
    0,
@@ -905,7 +871,8 @@
    1,
    1,
    1,
-   1
+   1,
+   2
   ]
  },
  "unpublished": {

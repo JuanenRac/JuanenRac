@@ -168,14 +168,6 @@
    "url": "https://github.com/JuanenRac/HYDRA-UMC-ORCHESTRATOR/actions/runs/51047483159",
    "wf": "binaries-build.yml"
   },
-  "HYDRA-UMC-OS": {
-   "art": false,
-   "at": "2026-11-05T11:04:22Z",
-   "checked": true,
-   "exp": "",
-   "url": "https://github.com/JuanenRac/HYDRA-UMC-OS/actions/runs/42015723936",
-   "wf": "package-build.yml"
-  },
   "HYDRA-UMC-OS-REBUILDER": {
    "art": true,
    "at": "2026-12-22T12:08:48Z",
@@ -283,9 +275,10 @@
   },
   "NEXUSWAVE-FIRMWARE": {
    "art": true,
-   "at": "2026-12-23T12:21:08Z",
-   "exp": "2026-12-30T12:19:42Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-FIRMWARE/actions/runs/51329273080",
+   "at": "2026-12-24T02:28:14Z",
+   "checked": true,
+   "exp": "2026-12-31T02:27:43Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-FIRMWARE/actions/runs/51490865858",
    "wf": "firmware-build.yml"
   },
   "NEXUSWAVE-HMI-LOCAL": {
@@ -304,37 +297,42 @@
   },
   "NEXUSWAVE-NODE-AUDIO-PROCESSOR": {
    "art": true,
-   "at": "2026-12-23T12:32:43Z",
-   "exp": "2026-12-30T12:28:33Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-AUDIO-PROCESSOR/actions/runs/51329495076",
+   "at": "2026-12-24T02:29:01Z",
+   "checked": true,
+   "exp": "2026-12-31T02:27:44Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-AUDIO-PROCESSOR/actions/runs/51491030416",
    "wf": "firmware-build.yml"
   },
   "NEXUSWAVE-NODE-IP-MPX": {
    "art": true,
-   "at": "2026-12-23T12:34:02Z",
-   "exp": "2026-12-30T12:31:41Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-IP-MPX/actions/runs/51329539989",
+   "at": "2026-12-24T02:29:25Z",
+   "checked": true,
+   "exp": "2026-12-31T02:28:39Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-IP-MPX/actions/runs/51491067142",
    "wf": "firmware-build.yml"
   },
   "NEXUSWAVE-NODE-MONITOR": {
    "art": true,
-   "at": "2026-12-23T12:49:23Z",
-   "exp": "2026-12-30T12:46:41Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-MONITOR/actions/runs/51334434500",
+   "at": "2026-12-24T02:30:19Z",
+   "checked": true,
+   "exp": "2026-12-31T02:28:34Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-MONITOR/actions/runs/51491099724",
    "wf": "firmware-build.yml"
   },
   "NEXUSWAVE-NODE-RDS": {
    "art": true,
-   "at": "2026-12-23T12:57:34Z",
-   "exp": "2026-12-30T12:56:01Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-RDS/actions/runs/51336513480",
+   "at": "2026-12-24T02:29:12Z",
+   "checked": true,
+   "exp": "2026-12-31T02:28:40Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-RDS/actions/runs/51491124956",
    "wf": "firmware-build.yml"
   },
   "NEXUSWAVE-NODE-TRANSMITTER-CONTROL": {
    "art": true,
-   "at": "2026-12-23T13:15:40Z",
-   "exp": "2026-12-30T13:15:22Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-TRANSMITTER-CONTROL/actions/runs/51340688980",
+   "at": "2026-12-24T02:29:22Z",
+   "checked": true,
+   "exp": "2026-12-31T02:28:46Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-TRANSMITTER-CONTROL/actions/runs/51491151393",
    "wf": "firmware-build.yml"
   },
   "NEXUSWAVE-SDK": {
@@ -402,9 +400,10 @@
   },
   "SYNWAVE-FIRMWARE": {
    "art": true,
-   "at": "2026-12-23T15:23:34Z",
-   "exp": "2026-12-30T15:23:18Z",
-   "url": "https://github.com/JuanenRac/SYNWAVE-FIRMWARE/actions/runs/51366878423",
+   "at": "2026-12-24T02:37:40Z",
+   "checked": true,
+   "exp": "2026-12-31T02:37:10Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-FIRMWARE/actions/runs/51492424075",
    "wf": "firmware-build.yml"
   },
   "SYNWAVE-HMI": {
@@ -462,22 +461,6 @@
    "exp": "2026-12-30T08:49:53Z",
    "url": "https://github.com/JuanenRac/SYNWAVE-WATCH-ANDROID/actions/runs/51289661924",
    "wf": "apk-build.yml"
-  },
-  "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID": {
-   "art": true,
-   "at": "2026-12-03T22:23:15Z",
-   "checked": true,
-   "exp": "2027-01-02T22:22:36Z",
-   "url": "https://github.com/JuanenRac/TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID/actions/runs/47215958868",
-   "wf": "apk-build.yml"
-  },
-  "URTC": {
-   "art": false,
-   "at": "2026-11-13T06:59:36Z",
-   "checked": true,
-   "exp": "",
-   "url": "https://github.com/JuanenRac/URTC/actions/runs/43382065628",
-   "wf": "firmware-build.yml"
   },
   "URTC-COMMON": {
    "art": true,

@@ -637,7 +637,7 @@ Calculado para todo el ecosistema con datos reales, nunca a mano; una bombilla p
 | --- | :---: | --- | --- |
 | Software | 🔴 | `░░░░░░░░░░ 0%` | 0 de 26 repositorios son al menos funcionales, según la madurez que cada uno declara en su propio manifiesto. |
 | Pruebas | 🟡 | `███████▊░░ 77%` | 20 de 26 repositorios tienen pruebas automáticas. |
-| Integración continua | 🟢 | `██████████ 100%` | 26 de 26 repositorios tienen en verde la última ejecución de la CI en la rama principal. |
+| Integración continua | 🟢 | `█████████▋ 96%` | 25 de 26 repositorios tienen en verde la última ejecución de la CI en la rama principal. |
 | Versiones publicadas | 🟡 | `████████▊░ 88%` | 23 de 26 repositorios han publicado al menos una versión. |
 | Documentación | 🟢 | `██████████ 100%` | 26 de 26 repositorios tienen el README en los ocho idiomas. |
 | Simulación | 🔴 | `██▎░░░░░░░ 23%` | 6 de 26 repositorios se han comprobado al menos en un simulador. |

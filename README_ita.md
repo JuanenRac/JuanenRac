@@ -637,7 +637,7 @@ Calcolato per l'intero ecosistema da dati reali, mai a mano; una spia diventa ve
 | --- | :---: | --- | --- |
 | Software | 🔴 | `░░░░░░░░░░ 0%` | 0 repository su 26 sono almeno funzionali, secondo la maturità che ciascuno dichiara nel proprio manifesto. |
 | Test | 🟡 | `███████▊░░ 77%` | 20 repository su 26 hanno test automatici. |
-| Integrazione continua | 🟢 | `██████████ 100%` | 26 repository su 26 hanno l'ultima esecuzione della CI sul ramo principale verde. |
+| Integrazione continua | 🟢 | `█████████▋ 96%` | 25 repository su 26 hanno l'ultima esecuzione della CI sul ramo principale verde. |
 | Versioni pubblicate | 🟡 | `████████▊░ 88%` | 23 repository su 26 hanno pubblicato almeno una versione. |
 | Documentazione | 🟢 | `██████████ 100%` | 26 repository su 26 hanno il README nelle otto lingue. |
 | Simulazione | 🔴 | `██▎░░░░░░░ 23%` | 6 repository su 26 sono stati verificati almeno in un simulatore. |

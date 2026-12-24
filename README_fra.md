@@ -637,7 +637,7 @@ Calculé pour tout l'écosystème à partir de données réelles, jamais à la m
 | --- | :---: | --- | --- |
 | Logiciel | 🔴 | `░░░░░░░░░░ 0%` | 0 dépôts sur 26 sont au moins fonctionnels, selon la maturité que chacun déclare dans son propre manifeste. |
 | Tests | 🟡 | `███████▊░░ 77%` | 20 dépôts sur 26 ont des tests automatiques. |
-| Intégration continue | 🟢 | `██████████ 100%` | 26 dépôts sur 26 ont la dernière exécution de la CI sur la branche principale au vert. |
+| Intégration continue | 🟢 | `█████████▋ 96%` | 25 dépôts sur 26 ont la dernière exécution de la CI sur la branche principale au vert. |
 | Versions publiées | 🟡 | `████████▊░ 88%` | 23 dépôts sur 26 ont publié au moins une version. |
 | Documentation | 🟢 | `██████████ 100%` | 26 dépôts sur 26 ont le README dans les huit langues. |
 | Simulation | 🔴 | `██▎░░░░░░░ 23%` | 6 dépôts sur 26 ont été vérifiés au moins dans un simulateur. |
