@@ -639,7 +639,7 @@ Calculated for the whole ecosystem from real data, never typed by hand; a light 
 | --- | :---: | --- | --- |
 | Software | 🔴 | `░░░░░░░░░░ 0%` | 0 of 26 repositories are at least functional, by the maturity each declares in its own manifest. |
 | Tests | 🟡 | `███████▊░░ 77%` | 20 of 26 repositories have automated tests. |
-| Continuous integration | 🟢 | `█████████▋ 96%` | 25 of 26 repositories have the last CI run on the main branch green. |
+| Continuous integration | 🟢 | `██████████ 100%` | 26 of 26 repositories have the last CI run on the main branch green. |
 | Releases | 🟡 | `████████▊░ 88%` | 23 of 26 repositories have published at least one release. |
 | Documentation | 🟢 | `██████████ 100%` | 26 of 26 repositories have the README in the eight languages. |
 | Simulation | 🔴 | `██▎░░░░░░░ 23%` | 6 of 26 repositories have been checked at least in a simulator. |
@@ -664,7 +664,7 @@ Calculated for the whole ecosystem from real data, never typed by hand; a light 
 | :--- | :--- | :--- |
 | <img src="icons/repos/SYNWAVE-CORE.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑CORE](https://github.com/JuanenRac/SYNWAVE-CORE) | 0.0.4 | The shared model of SYNWAVE: the contracts and definitions the other repositories build on. |
 | <img src="icons/repos/SYNWAVE-DOCS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑DOCS](https://github.com/JuanenRac/SYNWAVE-DOCS) | 0.0.3 | The public documentation of SYNWAVE and the tools that draw the brand and write the README files of every repository. |
-| <img src="icons/repos/SYNWAVE-SERVER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑SERVER](https://github.com/JuanenRac/SYNWAVE-SERVER) | 0.0.4 | The server of SYNWAVE: the single point that clients talk to for API, state and orchestration. |
+| <img src="icons/repos/SYNWAVE-SERVER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑SERVER](https://github.com/JuanenRac/SYNWAVE-SERVER) | 0.0.5 | The server of SYNWAVE: the single point that clients talk to for API, state and orchestration. |
 | <img src="icons/repos/SYNWAVE-STUDIO.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑STUDIO](https://github.com/JuanenRac/SYNWAVE-STUDIO) | 0.0.4 | The web application to configure and operate SYNWAVE from a computer. |
 | <img src="icons/repos/SYNWAVE-HMI.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑HMI](https://github.com/JuanenRac/SYNWAVE-HMI) | 0.0.3 | The local console of the equipment, on an ESP32-P4 touch display. |
 | <img src="icons/repos/SYNWAVE-ANDROID.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑ANDROID](https://github.com/JuanenRac/SYNWAVE-ANDROID) | 0.0.1* | The Android application to supervise and control SYNWAVE from a phone or tablet. |

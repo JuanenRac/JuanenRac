@@ -637,7 +637,7 @@ A.R.M.O.R.は、HYDRA-UMCのダッシュボードですでに適用されてい�
 | --- | :---: | --- | --- |
 | ソフトウェア | 🔴 | `░░░░░░░░░░ 0%` | 26 件中 0 件のリポジトリが、各自のマニフェストで宣言した成熟度で少なくとも「機能する」段階です。 |
 | テスト | 🟡 | `███████▊░░ 77%` | 26 件中 20 件のリポジトリに自動テストがあります。 |
-| 継続的インテグレーション | 🟢 | `█████████▋ 96%` | 26 件中 25 件のリポジトリで、メインブランチの直近の CI 実行が成功しています。 |
+| 継続的インテグレーション | 🟢 | `██████████ 100%` | 26 件中 26 件のリポジトリで、メインブランチの直近の CI 実行が成功しています。 |
 | 公開リリース | 🟡 | `████████▊░ 88%` | 26 件中 23 件のリポジトリが、少なくとも 1 つのリリースを公開しています。 |
 | ドキュメント | 🟢 | `██████████ 100%` | 26 件中 26 件のリポジトリに、8 言語すべての README があります。 |
 | シミュレーション | 🔴 | `██▎░░░░░░░ 23%` | 26 件中 6 件のリポジトリが、少なくともシミュレーターで検証されています。 |
@@ -662,7 +662,7 @@ A.R.M.O.R.は、HYDRA-UMCのダッシュボードですでに適用されてい�
 | :--- | :--- | :--- |
 | <img src="icons/repos/SYNWAVE-CORE.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑CORE](https://github.com/JuanenRac/SYNWAVE-CORE) | 0.0.4 | SYNWAVE の共通モデル。他のリポジトリが土台にする契約と定義です。 |
 | <img src="icons/repos/SYNWAVE-DOCS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑DOCS](https://github.com/JuanenRac/SYNWAVE-DOCS) | 0.0.3 | SYNWAVE の公開ドキュメントと、ブランド画像と全リポジトリの README を生成するツールです。 |
-| <img src="icons/repos/SYNWAVE-SERVER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑SERVER](https://github.com/JuanenRac/SYNWAVE-SERVER) | 0.0.4 | SYNWAVE のサーバー。API、状態、オーケストレーションについてクライアントが接続する唯一の窓口です。 |
+| <img src="icons/repos/SYNWAVE-SERVER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑SERVER](https://github.com/JuanenRac/SYNWAVE-SERVER) | 0.0.5 | SYNWAVE のサーバー。API、状態、オーケストレーションについてクライアントが接続する唯一の窓口です。 |
 | <img src="icons/repos/SYNWAVE-STUDIO.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑STUDIO](https://github.com/JuanenRac/SYNWAVE-STUDIO) | 0.0.4 | コンピューターから SYNWAVE を設定・操作する Web アプリケーションです。 |
 | <img src="icons/repos/SYNWAVE-HMI.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑HMI](https://github.com/JuanenRac/SYNWAVE-HMI) | 0.0.3 | ESP32-P4 タッチディスプレイ上の、装置のローカル操作卓です。 |
 | <img src="icons/repos/SYNWAVE-ANDROID.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑ANDROID](https://github.com/JuanenRac/SYNWAVE-ANDROID) | 0.0.1* | スマートフォンやタブレットから SYNWAVE を監視・操作する Android アプリです。 |

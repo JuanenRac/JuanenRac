@@ -637,7 +637,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 | --- | :---: | --- | --- |
 | 软件 | 🔴 | `░░░░░░░░░░ 0%` | 26 个仓库中有 0 个至少达到可用阶段，依据是各自清单中声明的成熟度。 |
 | 测试 | 🟡 | `███████▊░░ 77%` | 26 个仓库中有 20 个有自动化测试。 |
-| 持续集成 | 🟢 | `█████████▋ 96%` | 26 个仓库中有 25 个在主分支上最近一次 CI 运行为绿色。 |
+| 持续集成 | 🟢 | `██████████ 100%` | 26 个仓库中有 26 个在主分支上最近一次 CI 运行为绿色。 |
 | 已发布版本 | 🟡 | `████████▊░ 88%` | 26 个仓库中有 23 个至少发布过一个版本。 |
 | 文档 | 🟢 | `██████████ 100%` | 26 个仓库中有 26 个提供八种语言的 README。 |
 | 仿真 | 🔴 | `██▎░░░░░░░ 23%` | 26 个仓库中有 6 个至少在仿真器中验证过。 |
@@ -662,7 +662,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 | :--- | :--- | :--- |
 | <img src="icons/repos/SYNWAVE-CORE.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑CORE](https://github.com/JuanenRac/SYNWAVE-CORE) | 0.0.4 | SYNWAVE 的共享模型：其他仓库所依赖的契约和定义。 |
 | <img src="icons/repos/SYNWAVE-DOCS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑DOCS](https://github.com/JuanenRac/SYNWAVE-DOCS) | 0.0.3 | SYNWAVE 的公开文档，以及绘制品牌图形并生成所有仓库 README 的工具。 |
-| <img src="icons/repos/SYNWAVE-SERVER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑SERVER](https://github.com/JuanenRac/SYNWAVE-SERVER) | 0.0.4 | SYNWAVE 的服务器：客户端获取 API、状态和编排功能的唯一入口。 |
+| <img src="icons/repos/SYNWAVE-SERVER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑SERVER](https://github.com/JuanenRac/SYNWAVE-SERVER) | 0.0.5 | SYNWAVE 的服务器：客户端获取 API、状态和编排功能的唯一入口。 |
 | <img src="icons/repos/SYNWAVE-STUDIO.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑STUDIO](https://github.com/JuanenRac/SYNWAVE-STUDIO) | 0.0.4 | 用于在电脑上配置和操作 SYNWAVE 的 Web 应用。 |
 | <img src="icons/repos/SYNWAVE-HMI.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑HMI](https://github.com/JuanenRac/SYNWAVE-HMI) | 0.0.3 | 设备的本地控制台，运行在 ESP32-P4 触摸屏上。 |
 | <img src="icons/repos/SYNWAVE-ANDROID.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑ANDROID](https://github.com/JuanenRac/SYNWAVE-ANDROID) | 0.0.1* | 用手机或平板监控和控制 SYNWAVE 的 Android 应用。 |

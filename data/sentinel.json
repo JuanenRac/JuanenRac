@@ -1,22 +1,9 @@
 {
- "asof": "2026-12-24T03:01:15Z",
+ "asof": "2026-12-24T03:51:16Z",
  "ci": {
-  "checked": 777,
-  "red": [
-   {
-    "repo": "SYNWAVE-TEST",
-    "since": "2026-12-24T02:34:06Z",
-    "streak": 1,
-    "wf": "ci.yml"
-   },
-   {
-    "repo": "SYNWAVE-TEST",
-    "since": "2026-12-24T02:34:05Z",
-    "streak": 1,
-    "wf": "station.yml"
-   }
-  ],
-  "red_total": 2
+  "checked": 779,
+  "red": [],
+  "red_total": 0
  },
  "compute": {
   "top": [
@@ -26,33 +13,33 @@
     "repo": "ARMOR-DOCS"
    },
    {
-    "min24": 1368,
-    "min7": 1455,
+    "min24": 1388,
+    "min7": 1475,
     "repo": "EH3D-STENCILCAM"
    },
    {
-    "min24": 1326,
-    "min7": 1415,
+    "min24": 1344,
+    "min7": 1434,
     "repo": "EH3D-ISOCAM"
    },
    {
-    "min24": 539,
+    "min24": 516,
     "min7": 1068,
     "repo": "EH3D-SERVER"
    },
    {
-    "min24": 371,
-    "min7": 1276,
-    "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
+    "min24": 435,
+    "min7": 435,
+    "repo": "SYNWAVE-STUDIO"
    },
    {
-    "min24": 322,
-    "min7": 322,
-    "repo": "SYNWAVE-STUDIO"
+    "min24": 421,
+    "min7": 1185,
+    "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    }
   ],
-  "total24": 17291,
-  "total7": 46813,
+  "total24": 17922,
+  "total7": 47604,
   "warn": true
  },
  "delivery": {
@@ -154,7 +141,7 @@
   "synwave": {
    "cand": 2,
    "read": 26,
-   "red": 1,
+   "red": 0,
    "repos": 26,
    "unpub": 0
   },
@@ -167,6 +154,24 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-24T03:51:16Z",
+   "kind": "red_ok",
+   "repo": "SYNWAVE-TEST",
+   "wf": "ci.yml"
+  },
+  {
+   "at": "2026-12-24T03:51:16Z",
+   "kind": "red_ok",
+   "repo": "SYNWAVE-TEST",
+   "wf": "station.yml"
+  },
+  {
+   "at": "2026-12-24T03:51:16Z",
+   "kind": "released",
+   "repo": "SYNWAVE-SERVER",
+   "tag": "v0.0.5"
+  },
   {
    "at": "2026-12-24T03:01:15Z",
    "kind": "red_new",
@@ -328,30 +333,12 @@
    "kind": "released",
    "repo": "SYNWAVE-STUDIO",
    "tag": "v0.0.4"
-  },
-  {
-   "at": "2026-12-23T11:26:24Z",
-   "kind": "red_new",
-   "repo": "SYNWAVE-SDK",
-   "wf": "ci.yml"
-  },
-  {
-   "at": "2026-12-23T11:26:24Z",
-   "kind": "red_ok",
-   "repo": "NEXUSWAVE-SDK",
-   "wf": "ci.yml"
-  },
-  {
-   "at": "2026-12-23T11:26:24Z",
-   "kind": "released",
-   "repo": "ARMOR-ANDROID-CONTROL",
-   "tag": "v0.8.2.0"
   }
  ],
  "health": {
   "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 305
+  "gap_minutes": 55
  },
  "hygiene": {
   "allowed_missing": [],
@@ -373,17 +360,7 @@
     "bad": 0,
     "cand": 11,
     "hyg": 3,
-    "red": 2
-   }
-  },
-  {
-   "key": "red",
-   "level": "warn",
-   "p": {
-    "list": [
-     "SYNWAVE-TEST"
-    ],
-    "n": 2
+    "red": 0
    }
   },
   {
@@ -440,7 +417,7 @@
    "key": "compute",
    "level": "warn",
    "p": {
-    "min": 17291
+    "min": 17922
    }
   }
  ],
@@ -450,13 +427,13 @@
    {
     "entries": 10,
     "published": null,
-    "repo": "SYNWAVE-HARDWARE",
+    "repo": "SYNWAVE-ANDROID",
     "tag": ""
    },
    {
-    "entries": 9,
+    "entries": 10,
     "published": null,
-    "repo": "SYNWAVE-ANDROID",
+    "repo": "SYNWAVE-HARDWARE",
     "tag": ""
    },
    {
@@ -464,6 +441,12 @@
     "published": "2026-12-19T13:53:59Z",
     "repo": "ARMOR-IOS-CONTROL",
     "tag": "v0.1.6"
+   },
+   {
+    "entries": 7,
+    "published": "2026-12-18T00:28:53Z",
+    "repo": "HYDRA-UMC-OPS-AGENT",
+    "tag": "v0.2.7"
    },
    {
     "entries": 7,
@@ -500,12 +483,6 @@
     "published": "2026-12-18T21:47:58Z",
     "repo": "HYDRA-UMC-OPCUA-SERVER",
     "tag": "v0.3.2"
-   },
-   {
-    "entries": 5,
-    "published": "2026-12-18T00:28:53Z",
-    "repo": "HYDRA-UMC-OPS-AGENT",
-    "tag": "v0.2.7"
    },
    {
     "entries": 5,
@@ -693,7 +670,7 @@
   "SYNWAVE-RF": "v0.0.1",
   "SYNWAVE-RF-ANALYZER": "v0.0.2",
   "SYNWAVE-SDK": "v0.0.3",
-  "SYNWAVE-SERVER": "v0.0.4",
+  "SYNWAVE-SERVER": "v0.0.5",
   "SYNWAVE-STUDIO": "v0.0.4",
   "SYNWAVE-TEST": "v0.0.3",
   "SYNWAVE-TOOLS": "v0.0.1",
@@ -840,7 +817,7 @@
    125,
    10473,
    17485,
-   17291
+   17922
   ],
   "red": [
    1,
@@ -872,7 +849,7 @@
    1,
    1,
    1,
-   2
+   0
   ]
  },
  "unpublished": {

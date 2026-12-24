@@ -637,7 +637,7 @@ Calculado para todo o ecossistema com dados reais, nunca à mão; uma luz passa 
 | --- | :---: | --- | --- |
 | Software | 🔴 | `░░░░░░░░░░ 0%` | 0 de 26 repositórios são pelo menos funcionais, segundo a maturidade que cada um declara no seu próprio manifesto. |
 | Testes | 🟡 | `███████▊░░ 77%` | 20 de 26 repositórios têm testes automáticos. |
-| Integração contínua | 🟢 | `█████████▋ 96%` | 25 de 26 repositórios têm a última execução do CI no ramo principal em verde. |
+| Integração contínua | 🟢 | `██████████ 100%` | 26 de 26 repositórios têm a última execução do CI no ramo principal em verde. |
 | Versões publicadas | 🟡 | `████████▊░ 88%` | 23 de 26 repositórios publicaram pelo menos uma versão. |
 | Documentação | 🟢 | `██████████ 100%` | 26 de 26 repositórios têm o README nas oito línguas. |
 | Simulação | 🔴 | `██▎░░░░░░░ 23%` | 6 de 26 repositórios foram verificados pelo menos num simulador. |
@@ -662,7 +662,7 @@ Calculado para todo o ecossistema com dados reais, nunca à mão; uma luz passa 
 | :--- | :--- | :--- |
 | <img src="icons/repos/SYNWAVE-CORE.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑CORE](https://github.com/JuanenRac/SYNWAVE-CORE) | 0.0.4 | O modelo comum do SYNWAVE: os contratos e definições em que os outros repositórios assentam. |
 | <img src="icons/repos/SYNWAVE-DOCS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑DOCS](https://github.com/JuanenRac/SYNWAVE-DOCS) | 0.0.3 | A documentação pública do SYNWAVE e as ferramentas que desenham a marca e escrevem os README de todos os repositórios. |
-| <img src="icons/repos/SYNWAVE-SERVER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑SERVER](https://github.com/JuanenRac/SYNWAVE-SERVER) | 0.0.4 | O servidor do SYNWAVE: o ponto único com que os clientes falam para a API, o estado e a orquestração. |
+| <img src="icons/repos/SYNWAVE-SERVER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑SERVER](https://github.com/JuanenRac/SYNWAVE-SERVER) | 0.0.5 | O servidor do SYNWAVE: o ponto único com que os clientes falam para a API, o estado e a orquestração. |
 | <img src="icons/repos/SYNWAVE-STUDIO.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑STUDIO](https://github.com/JuanenRac/SYNWAVE-STUDIO) | 0.0.4 | A aplicação web para configurar e operar o SYNWAVE a partir de um computador. |
 | <img src="icons/repos/SYNWAVE-HMI.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑HMI](https://github.com/JuanenRac/SYNWAVE-HMI) | 0.0.3 | A consola local do equipamento, num ecrã tátil ESP32-P4. |
 | <img src="icons/repos/SYNWAVE-ANDROID.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑ANDROID](https://github.com/JuanenRac/SYNWAVE-ANDROID) | 0.0.1* | A aplicação Android para supervisionar e controlar o SYNWAVE a partir de um telemóvel ou tablet. |

@@ -32420,11 +32420,11 @@
   },
   {
    "actions": {
-    "fail": 164,
-    "min": 17291,
-    "ok": 3300,
-    "other": 53,
-    "runs": 3517
+    "fail": 158,
+    "min": 17922,
+    "ok": 3327,
+    "other": 92,
+    "runs": 3577
    },
    "areas": {
     "armor": {
@@ -32478,7 +32478,7 @@
      "tests": 96
     },
     "synwave": {
-     "ci": 100,
+     "ci": 96,
      "docs": 100,
      "hardware": 0,
      "production": 0,
@@ -33175,7 +33175,7 @@
     ],
     "SYNWAVE-SERVER": [
      0,
-     "0.0.4"
+     "0.0.5"
     ],
     "SYNWAVE-STUDIO": [
      0,
@@ -33257,8 +33257,8 @@
    "sentinel": {
     "cand": 11,
     "gaps": 3,
-    "min": 17291,
-    "red": 2
+    "min": 17922,
+    "red": 0
    },
    "tests": {
     "ARMOR-ANDROID-CONTROL": 799,
@@ -33302,10 +33302,10 @@
     "EH3D-NODE-PNP-FEEDER": 151,
     "EH3D-NODE-PNP-HEAD": 145,
     "EH3D-PHOENIX-3DP": 1750,
-    "EH3D-PHOENIX-CAD": 2221,
+    "EH3D-PHOENIX-CAD": 2240,
     "EH3D-PHOENIX-CNC": 1572,
     "EH3D-PHOENIX-LASER": 1466,
-    "EH3D-PHOENIX-PCB": 7125,
+    "EH3D-PHOENIX-PCB": 7160,
     "EH3D-PHOENIX-PNP": 2316,
     "EH3D-PROJECT-PASSPORT": 175,
     "EH3D-ROUTEPRO": 215,
@@ -33416,8 +33416,9 @@
     "SYNWAVE-POWER": 65,
     "SYNWAVE-RF": 5,
     "SYNWAVE-RF-ANALYZER": 76,
-    "SYNWAVE-STUDIO": 306,
-    "SYNWAVE-TEST": 279,
+    "SYNWAVE-SDK": 197,
+    "SYNWAVE-STUDIO": 324,
+    "SYNWAVE-TEST": 280,
     "SYNWAVE-TOOLS": 29,
     "SYNWAVE-UPDATER": 1117,
     "TOOLS-GITHUB-ACTIONS-MONITOR": 7025,
