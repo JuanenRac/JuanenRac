@@ -50,7 +50,7 @@ synced copy of the matching application's `FIRMWARE_VERSION_*`
 
 | Project | Version | Source |
 |---|---|---|
-| HYDRA-UMC-STUDIO (web client, React/Vite) | 0.8.3.0 | `HYDRA-UMC-STUDIO/package.json` |
+| HYDRA-UMC-STUDIO (web client, React/Vite) | 0.8.3.1 | `HYDRA-UMC-STUDIO/hydra-umc.project.json` |
 | HYDRA-UMC-SERVER (backend, Node/Express) | 0.8.4.0 | `HYDRA-UMC-SERVER/package.json` |
 | URTC-WEB-STUDIO (Web Serial CAN Tester) | 0.6.0 | `URTC-WEB-STUDIO/package.json` |
 | HYDRA-UMC-ANDROID-CONTROL | 0.8.1.4 | `HYDRA-UMC-ANDROID-CONTROL/app/version.properties` |

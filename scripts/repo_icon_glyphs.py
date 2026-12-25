@@ -200,7 +200,7 @@ ROLE_BY_SUFFIX = {
     "MTCONNECT-ADAPTER": "plug", "BRIDGE-ROS2": "topics", "BRIDGE-OPENPNP": "pickplace", "BRIDGE-PRINTER3D": "printer",
     "BRIDGE-CNC": "endmill", "BRIDGE-LASER": "laser", "BRIDGE-DROIDS": "droid", "BRIDGE-AMR": "cart", "BRIDGE-UAV": "drone",
     "TOOL-CLI": "terminal", "DASHBOARD-AI": "gaugeai", "UPDATER": "updater", "OS-REBUILDER": "sdcard", "OPS-AGENT": "stethoscope",
-    "DEVELOPER-NODE": "code", "DEV-SERVER": "sandbox", "DOCS": "docs",
+    "DEVELOPER-NODE": "code", "DEV-SERVER": "sandbox", "DOCS": "docs", "SPEC": "tree",
     "FLASHER": "bolt", "TESTER": "probe", "WEB-STUDIO": "browser", "SMART-RACK": "rack", "VISION-TOOL": "thermocam",
     "COMMON": "common", "GATEWAY": "firewall", "DEVTOOLS": "tools",
     "DEVOPS": "containers", "SIMULATOR": "playloop", "NODE-RADAR": "radar", "NODE-SOLAR": "solar", "NODE-ELECTRICAL": "meter",
