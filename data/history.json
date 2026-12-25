@@ -33451,11 +33451,11 @@
   },
   {
    "actions": {
-    "fail": 130,
-    "min": 19227,
-    "ok": 4232,
-    "other": 116,
-    "runs": 4478
+    "fail": 116,
+    "min": 16413,
+    "ok": 3784,
+    "other": 74,
+    "runs": 3974
    },
    "areas": {
     "armor": {
@@ -33630,19 +33630,19 @@
     ],
     "EH3D-AUTOLEVEL": [
      1,
-     "0.2.3"
+     "0.2.4"
     ],
     "EH3D-BUNGARD-GUI": [
      1,
-     "0.4.7"
+     "0.4.8"
     ],
     "EH3D-CAM-DEBUGGER": [
      1,
-     "0.1.8"
+     "0.1.9"
     ],
     "EH3D-COMMON": [
      1,
-     "0.5.2"
+     "0.5.3"
     ],
     "EH3D-COMPONENT-INTELLIGENCE": [
      0,
@@ -33650,7 +33650,7 @@
     ],
     "EH3D-CORE-LIBS": [
      1,
-     "0.2.2"
+     "0.2.3"
     ],
     "EH3D-DESIGN-EXPLORER": [
      0,
@@ -33670,11 +33670,11 @@
     ],
     "EH3D-DRILLPRO": [
      1,
-     "0.3.4"
+     "0.3.5"
     ],
     "EH3D-GERBERVIEWER": [
      1,
-     "0.1.9"
+     "0.2.0"
     ],
     "EH3D-HYDRA-BRIDGE": [
      0,
@@ -33686,7 +33686,7 @@
     ],
     "EH3D-ISOCAM": [
      1,
-     "0.3.0"
+     "0.3.1"
     ],
     "EH3D-LAB-BRIDGE": [
      0,
@@ -33706,11 +33706,11 @@
     ],
     "EH3D-NODE-BUNGARD-HMI": [
      0,
-     "0.2.4"
+     "0.2.5"
     ],
     "EH3D-NODE-HMI-GUI": [
      0,
-     "0.2.3"
+     "0.2.4"
     ],
     "EH3D-NODE-PNP-FEEDER": [
      0,
@@ -33722,27 +33722,27 @@
     ],
     "EH3D-PHOENIX-3DP": [
      1,
-     "0.2.1"
+     "0.2.2"
     ],
     "EH3D-PHOENIX-CAD": [
      0,
-     "0.2.5"
+     "0.2.6"
     ],
     "EH3D-PHOENIX-CNC": [
      1,
-     "0.3.6"
+     "0.3.7"
     ],
     "EH3D-PHOENIX-LASER": [
      1,
-     "0.2.7"
+     "0.2.8"
     ],
     "EH3D-PHOENIX-PCB": [
      0,
-     "0.3.3"
+     "0.3.4"
     ],
     "EH3D-PHOENIX-PNP": [
      1,
-     "0.2.7"
+     "0.2.8"
     ],
     "EH3D-PROJECT-PASSPORT": [
      0,
@@ -33750,27 +33750,27 @@
     ],
     "EH3D-ROUTEPRO": [
      1,
-     "0.3.1"
+     "0.3.2"
     ],
     "EH3D-SERVER": [
      1,
-     "0.4.4"
+     "0.4.5"
     ],
     "EH3D-SPEC": [
      1,
-     "1.0.0"
+     "1.0.1"
     ],
     "EH3D-STENCILCAM": [
      1,
-     "0.2.4"
+     "0.2.5"
     ],
     "EH3D-STUDIO": [
      1,
-     "0.3.5"
+     "0.3.6"
     ],
     "EH3D-SUITE-LAUNCHER": [
      1,
-     "0.1.5"
+     "0.1.6"
     ],
     "EH3D-THERMAL-LAB": [
      0,
@@ -33790,7 +33790,7 @@
     ],
     "EH3D-VISION-STUDIO": [
      1,
-     "0.2.3"
+     "0.2.4"
     ],
     "EH3D-WATCH": [
      0,
@@ -33798,7 +33798,7 @@
     ],
     "ELECTRO-HOBBY-3D-UPDATER": [
      1,
-     "0.2.2"
+     "0.2.3"
     ],
     "HYDRA-UMC": [
      0,
@@ -34038,19 +34038,19 @@
     ],
     "NEXUSWAVE-ANDROID": [
      0,
-     "0.0.2"
+     "0.0.3"
     ],
     "NEXUSWAVE-API": [
      0,
-     "0.0.3"
+     "0.0.4"
     ],
     "NEXUSWAVE-AUDIO-DSP": [
      0,
-     "0.0.3"
+     "0.0.4"
     ],
     "NEXUSWAVE-CORE": [
      0,
-     "0.0.3"
+     "0.0.4"
     ],
     "NEXUSWAVE-DOCS": [
      0,
@@ -34058,7 +34058,7 @@
     ],
     "NEXUSWAVE-FIRMWARE": [
      0,
-     "0.0.3"
+     "0.0.4"
     ],
     "NEXUSWAVE-HARDWARE": [
      0,
@@ -34066,7 +34066,7 @@
     ],
     "NEXUSWAVE-HMI-LOCAL": [
      0,
-     "0.0.6"
+     "0.0.7"
     ],
     "NEXUSWAVE-IOS": [
      0,
@@ -34074,43 +34074,43 @@
     ],
     "NEXUSWAVE-MONITORING": [
      0,
-     "0.0.4"
+     "0.0.5"
     ],
     "NEXUSWAVE-NETWORK": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "NEXUSWAVE-NODE-AUDIO-PROCESSOR": [
      0,
-     "0.0.3"
+     "0.0.4"
     ],
     "NEXUSWAVE-NODE-IP-MPX": [
      0,
-     "0.0.4"
+     "0.0.5"
     ],
     "NEXUSWAVE-NODE-MONITOR": [
      0,
-     "0.0.4"
+     "0.0.5"
     ],
     "NEXUSWAVE-NODE-RDS": [
      0,
-     "0.0.4"
+     "0.0.5"
     ],
     "NEXUSWAVE-NODE-TRANSMITTER-CONTROL": [
      0,
-     "0.0.3"
+     "0.0.4"
     ],
     "NEXUSWAVE-SDK": [
      0,
-     "0.0.4"
+     "0.0.5"
     ],
     "NEXUSWAVE-SERVER": [
      0,
-     "0.0.5"
+     "0.0.6"
     ],
     "NEXUSWAVE-STUDIO": [
      0,
-     "0.0.5"
+     "0.0.6"
     ],
     "NEXUSWAVE-TEST": [
      0,
@@ -34118,7 +34118,7 @@
     ],
     "NEXUSWAVE-TOOLS": [
      0,
-     "0.0.3"
+     "0.0.4"
     ],
     "NEXUSWAVE-UI": [
      0,
@@ -34126,43 +34126,43 @@
     ],
     "NEXUSWAVE-UPDATER": [
      0,
-     "0.0.3"
+     "0.0.4"
     ],
     "NEXUSWAVE-WATCH-ANDROID": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-ANDROID": [
      0,
-     "0.0.2"
+     "0.0.3"
     ],
     "SYNWAVE-BROADCAST": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-CONTROL": [
      0,
-     "0.0.4"
+     "0.0.5"
     ],
     "SYNWAVE-CORE": [
      0,
-     "0.0.5"
+     "0.0.6"
     ],
     "SYNWAVE-DOCS": [
      0,
-     "0.0.4"
+     "0.0.5"
     ],
     "SYNWAVE-ENCODER": [
      0,
-     "0.0.5"
+     "0.0.6"
     ],
     "SYNWAVE-FIRMWARE": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-FPGA": [
      0,
-     "0.0.2"
+     "0.0.3"
     ],
     "SYNWAVE-HARDWARE": [
      0,
@@ -34170,11 +34170,11 @@
     ],
     "SYNWAVE-HMI": [
      0,
-     "0.0.5"
+     "0.0.6"
     ],
     "SYNWAVE-INFRA": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-IOS": [
      0,
@@ -34182,51 +34182,51 @@
     ],
     "SYNWAVE-MEDIA": [
      0,
-     "0.0.3"
+     "0.0.4"
     ],
     "SYNWAVE-MUX": [
      0,
-     "0.0.5"
+     "0.0.6"
     ],
     "SYNWAVE-OS": [
      0,
-     "0.0.4"
+     "0.0.5"
     ],
     "SYNWAVE-PA": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-POWER": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-RF": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "SYNWAVE-RF-ANALYZER": [
      0,
-     "0.0.4"
+     "0.0.5"
     ],
     "SYNWAVE-SDK": [
      0,
-     "0.0.5"
+     "0.0.6"
     ],
     "SYNWAVE-SERVER": [
      0,
-     "0.0.7"
+     "0.0.8"
     ],
     "SYNWAVE-STUDIO": [
      0,
-     "0.0.6"
+     "0.0.7"
     ],
     "SYNWAVE-TEST": [
      0,
-     "0.0.4"
+     "0.0.5"
     ],
     "SYNWAVE-TOOLS": [
      0,
-     "0.0.3"
+     "0.0.4"
     ],
     "SYNWAVE-UPDATER": [
      0,
@@ -34234,7 +34234,7 @@
     ],
     "SYNWAVE-WATCH-ANDROID": [
      0,
-     "0.0.1"
+     "0.0.2"
     ],
     "TOOLS-GITHUB-ACTIONS-MONITOR": [
      1,
@@ -34294,9 +34294,9 @@
     ]
    },
    "sentinel": {
-    "cand": 13,
-    "gaps": 175,
-    "min": 19227,
+    "cand": 14,
+    "gaps": 180,
+    "min": 16413,
     "red": 1
    },
    "tests": {
@@ -34320,13 +34320,13 @@
     "ARMOR-VISION": 409,
     "ARMOR-VOICE-AI": 351,
     "ARMOR-WATCH": 225,
-    "EH3D-ANDROID-CONTROL": 661,
+    "EH3D-ANDROID-CONTROL": 682,
     "EH3D-AUTOLEVEL": 355,
-    "EH3D-BUNGARD-GUI": 791,
+    "EH3D-BUNGARD-GUI": 793,
     "EH3D-CAM-DEBUGGER": 267,
-    "EH3D-COMMON": 1517,
+    "EH3D-COMMON": 1540,
     "EH3D-COMPONENT-INTELLIGENCE": 258,
-    "EH3D-CORE-LIBS": 693,
+    "EH3D-CORE-LIBS": 713,
     "EH3D-DESIGN-EXPLORER": 180,
     "EH3D-DESIGN-HISTORY": 175,
     "EH3D-DESIGN-VERIFIER": 172,
@@ -34334,29 +34334,29 @@
     "EH3D-DRILLPRO": 568,
     "EH3D-GERBERVIEWER": 263,
     "EH3D-HYDRA-BRIDGE": 116,
-    "EH3D-IOS-CONTROL": 651,
+    "EH3D-IOS-CONTROL": 653,
     "EH3D-ISOCAM": 670,
     "EH3D-LAB-BRIDGE": 199,
     "EH3D-MANUFACTURING-PROFILE": 182,
     "EH3D-NODE-PNP-FEEDER": 151,
     "EH3D-NODE-PNP-HEAD": 165,
-    "EH3D-PHOENIX-3DP": 1750,
+    "EH3D-PHOENIX-3DP": 1751,
     "EH3D-PHOENIX-CAD": 2249,
     "EH3D-PHOENIX-CNC": 1578,
     "EH3D-PHOENIX-LASER": 1479,
-    "EH3D-PHOENIX-PCB": 7196,
-    "EH3D-PHOENIX-PNP": 2319,
+    "EH3D-PHOENIX-PCB": 7197,
+    "EH3D-PHOENIX-PNP": 2325,
     "EH3D-PROJECT-PASSPORT": 177,
     "EH3D-ROUTEPRO": 215,
-    "EH3D-SERVER": 1650,
+    "EH3D-SERVER": 1663,
     "EH3D-STENCILCAM": 380,
-    "EH3D-STUDIO": 1040,
+    "EH3D-STUDIO": 1062,
     "EH3D-SUITE-LAUNCHER": 263,
     "EH3D-THERMAL-LAB": 182,
     "EH3D-TOOL-MANAGER": 332,
     "EH3D-UPDATER": 887,
     "EH3D-VALIDATION-LAB": 261,
-    "EH3D-VISION-STUDIO": 987,
+    "EH3D-VISION-STUDIO": 988,
     "EH3D-WATCH": 93,
     "ELECTRO-HOBBY-3D-UPDATER": 224,
     "HYDRA-UMC": 1587,
@@ -34439,7 +34439,7 @@
     "NEXUSWAVE-TOOLS": 127,
     "NEXUSWAVE-UI": 42,
     "NEXUSWAVE-UPDATER": 1217,
-    "SYNWAVE-ANDROID": 121,
+    "SYNWAVE-ANDROID": 129,
     "SYNWAVE-BROADCAST": 41,
     "SYNWAVE-CONTROL": 26,
     "SYNWAVE-CORE": 250,
@@ -34448,21 +34448,21 @@
     "SYNWAVE-FIRMWARE": 17,
     "SYNWAVE-FPGA": 27,
     "SYNWAVE-HARDWARE": 17,
-    "SYNWAVE-HMI": 31,
+    "SYNWAVE-HMI": 32,
     "SYNWAVE-INFRA": 58,
     "SYNWAVE-IOS": 64,
     "SYNWAVE-MEDIA": 14,
     "SYNWAVE-MUX": 36,
-    "SYNWAVE-OS": 91,
+    "SYNWAVE-OS": 98,
     "SYNWAVE-PA": 66,
     "SYNWAVE-POWER": 74,
-    "SYNWAVE-RF": 8,
-    "SYNWAVE-RF-ANALYZER": 182,
-    "SYNWAVE-SDK": 224,
-    "SYNWAVE-SERVER": 442,
-    "SYNWAVE-STUDIO": 464,
-    "SYNWAVE-TEST": 326,
-    "SYNWAVE-TOOLS": 138,
+    "SYNWAVE-RF": 10,
+    "SYNWAVE-RF-ANALYZER": 196,
+    "SYNWAVE-SDK": 180,
+    "SYNWAVE-SERVER": 450,
+    "SYNWAVE-STUDIO": 471,
+    "SYNWAVE-TEST": 261,
+    "SYNWAVE-TOOLS": 137,
     "SYNWAVE-UPDATER": 1117,
     "SYNWAVE-WATCH-ANDROID": 32,
     "TOOLS-GITHUB-ACTIONS-MONITOR": 7077,
