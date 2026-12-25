@@ -1,7 +1,7 @@
 {
- "asof": "2026-12-25T09:07:57Z",
+ "asof": "2026-12-25T11:01:43Z",
  "ci": {
-  "checked": 905,
+  "checked": 899,
   "red": [
    {
     "repo": "SYNWAVE-IOS",
@@ -15,12 +15,12 @@
  "compute": {
   "top": [
    {
-    "min24": 1086,
+    "min24": 956,
     "min7": 1448,
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
-    "min24": 643,
+    "min24": 621,
     "min7": 1468,
     "repo": "EH3D-PHOENIX-PCB"
    },
@@ -30,28 +30,27 @@
     "repo": "SYNWAVE-ENCODER"
    },
    {
-    "min24": 462,
+    "min24": 453,
+    "min7": 516,
+    "repo": "SYNWAVE-RF-ANALYZER"
+   },
+   {
+    "min24": 432,
     "min7": 926,
     "repo": "EH3D-PHOENIX-PNP"
    },
    {
-    "min24": 451,
-    "min7": 548,
-    "repo": "SYNWAVE-RF-ANALYZER"
-   },
-   {
-    "min24": 406,
-    "min7": 411,
+    "min24": 410,
+    "min7": 422,
     "repo": "NEXUSWAVE-NODE-IP-MPX"
    }
   ],
-  "total24": 12966,
-  "total7": 50259,
+  "total24": 12395,
+  "total7": 49982,
   "warn": true
  },
  "delivery": {
   "clmis": [
-   "SYNWAVE-TOOLS",
    "URTC"
   ],
   "eco": {
@@ -91,7 +90,7 @@
     "tagahead": 0
    },
    "synwave": {
-    "clmis": 1,
+    "clmis": 0,
     "nonotes": 0,
     "read": 26,
     "repos": 26,
@@ -133,7 +132,7 @@
    "unpub": 0
   },
   "hydra-umc": {
-   "cand": 1,
+   "cand": 0,
    "read": 59,
    "red": 0,
    "repos": 59,
@@ -151,7 +150,7 @@
    "read": 26,
    "red": 1,
    "repos": 26,
-   "unpub": 1
+   "unpub": 0
   },
   "urtc": {
    "cand": 0,
@@ -162,6 +161,144 @@
   }
  },
  "events": [
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "EH3D-ANDROID-CONTROL",
+   "tag": "v0.3.3"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "HYDRA-UMC-ANDROID-CONTROL",
+   "tag": "v0.8.1.5"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-ANDROID",
+   "tag": "v0.0.4"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-API",
+   "tag": "v0.0.5"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-AUDIO-DSP",
+   "tag": "v0.0.5"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-DOCS",
+   "tag": "v0.0.5"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-FIRMWARE",
+   "tag": "v0.0.5"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-NODE-AUDIO-PROCESSOR",
+   "tag": "v0.0.5"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-NODE-IP-MPX",
+   "tag": "v0.0.6"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-NODE-MONITOR",
+   "tag": "v0.0.6"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-NODE-RDS",
+   "tag": "v0.0.6"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-NODE-TRANSMITTER-CONTROL",
+   "tag": "v0.0.5"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-SDK",
+   "tag": "v0.0.6"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-SERVER",
+   "tag": "v0.0.7"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-STUDIO",
+   "tag": "v0.0.7"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "SYNWAVE-ANDROID",
+   "tag": "v0.0.4"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "SYNWAVE-DOCS",
+   "tag": "v0.0.6"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "SYNWAVE-HMI",
+   "tag": "v0.0.7"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "SYNWAVE-MEDIA",
+   "tag": "v0.0.5"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "SYNWAVE-MUX",
+   "tag": "v0.0.7"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "SYNWAVE-SERVER",
+   "tag": "v0.0.9"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "SYNWAVE-STUDIO",
+   "tag": "v0.0.8"
+  },
+  {
+   "at": "2026-12-25T11:01:43Z",
+   "kind": "released",
+   "repo": "SYNWAVE-TOOLS",
+   "tag": "v0.0.4"
+  },
   {
    "at": "2026-12-25T09:07:57Z",
    "kind": "released",
@@ -203,150 +340,12 @@
    "kind": "released",
    "repo": "HYDRA-UMC-LOCAL-TECHNICIAN",
    "tag": "v0.2.7"
-  },
-  {
-   "at": "2026-12-25T09:07:57Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-MTCONNECT-ADAPTER",
-   "tag": "v0.2.8"
-  },
-  {
-   "at": "2026-12-25T09:07:57Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-OPCUA-SERVER",
-   "tag": "v0.3.3"
-  },
-  {
-   "at": "2026-12-25T09:07:57Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-OPS-AGENT",
-   "tag": "v0.2.8"
-  },
-  {
-   "at": "2026-12-25T09:07:57Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-OS",
-   "tag": "v0.7.2"
-  },
-  {
-   "at": "2026-12-25T09:07:57Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-STUDIO",
-   "tag": "v0.8.3.2"
-  },
-  {
-   "at": "2026-12-25T09:07:57Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-TOOL-CLI",
-   "tag": "v0.2.5"
-  },
-  {
-   "at": "2026-12-25T09:07:57Z",
-   "kind": "released",
-   "repo": "HYDRA-UMC-UPDATER",
-   "tag": "v0.6.3"
-  },
-  {
-   "at": "2026-12-25T06:23:10Z",
-   "kind": "released",
-   "repo": "EH3D-AUTOLEVEL",
-   "tag": "v0.2.4"
-  },
-  {
-   "at": "2026-12-25T06:23:10Z",
-   "kind": "released",
-   "repo": "EH3D-BUNGARD-GUI",
-   "tag": "v0.4.8"
-  },
-  {
-   "at": "2026-12-25T06:23:10Z",
-   "kind": "released",
-   "repo": "EH3D-CAM-DEBUGGER",
-   "tag": "v0.1.9"
-  },
-  {
-   "at": "2026-12-25T06:23:10Z",
-   "kind": "released",
-   "repo": "EH3D-COMMON",
-   "tag": "v0.5.3"
-  },
-  {
-   "at": "2026-12-25T06:23:10Z",
-   "kind": "released",
-   "repo": "EH3D-CORE-LIBS",
-   "tag": "v0.2.3"
-  },
-  {
-   "at": "2026-12-25T06:23:10Z",
-   "kind": "released",
-   "repo": "EH3D-DRILLPRO",
-   "tag": "v0.3.5"
-  },
-  {
-   "at": "2026-12-25T06:23:10Z",
-   "kind": "released",
-   "repo": "EH3D-GERBERVIEWER",
-   "tag": "v0.2.0"
-  },
-  {
-   "at": "2026-12-25T06:23:10Z",
-   "kind": "released",
-   "repo": "EH3D-ISOCAM",
-   "tag": "v0.3.1"
-  },
-  {
-   "at": "2026-12-25T06:23:10Z",
-   "kind": "released",
-   "repo": "EH3D-NODE-BUNGARD-HMI",
-   "tag": "v0.2.5"
-  },
-  {
-   "at": "2026-12-25T06:23:10Z",
-   "kind": "released",
-   "repo": "EH3D-NODE-HMI-GUI",
-   "tag": "v0.2.4"
-  },
-  {
-   "at": "2026-12-25T06:23:10Z",
-   "kind": "released",
-   "repo": "EH3D-PHOENIX-3DP",
-   "tag": "v0.2.2"
-  },
-  {
-   "at": "2026-12-25T06:23:10Z",
-   "kind": "released",
-   "repo": "EH3D-PHOENIX-CAD",
-   "tag": "v0.2.6"
-  },
-  {
-   "at": "2026-12-25T06:23:10Z",
-   "kind": "released",
-   "repo": "EH3D-PHOENIX-CNC",
-   "tag": "v0.3.7"
-  },
-  {
-   "at": "2026-12-25T06:23:10Z",
-   "kind": "released",
-   "repo": "EH3D-PHOENIX-LASER",
-   "tag": "v0.2.8"
-  },
-  {
-   "at": "2026-12-25T06:23:10Z",
-   "kind": "released",
-   "repo": "EH3D-PHOENIX-PNP",
-   "tag": "v0.2.8"
-  },
-  {
-   "at": "2026-12-25T06:23:10Z",
-   "kind": "released",
-   "repo": "EH3D-ROUTEPRO",
-   "tag": "v0.3.2"
   }
  ],
  "health": {
-  "age_minutes": 10,
+  "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 165
+  "gap_minutes": 115
  },
  "hygiene": {
   "allowed_missing": [
@@ -391,7 +390,7 @@
    "EH3D-NODE-HMI-GUI",
    "EH3D-NODE-PNP-FEEDER"
   ],
-  "gaps": 177,
+  "gaps": 180,
   "ruleset_checked": 188,
   "ruleset_missing": [
    "EH3D-NODE-PNP-FEEDER",
@@ -449,8 +448,8 @@
    "level": "bad",
    "p": {
     "bad": 0,
-    "cand": 4,
-    "hyg": 177,
+    "cand": 3,
+    "hyg": 180,
     "red": 1
    }
   },
@@ -470,11 +469,10 @@
    "p": {
     "list": [
      "ARMOR-IOS-CONTROL",
-     "HYDRA-UMC-ANDROID-CONTROL",
      "SYNWAVE-IOS",
      "TOOLS-GITHUB-ACTIONS-MONITOR"
     ],
-    "n": 4
+    "n": 3
    }
   },
   {
@@ -482,10 +480,9 @@
    "level": "warn",
    "p": {
     "list": [
-     "SYNWAVE-TOOLS",
      "URTC"
     ],
-    "n": 2
+    "n": 1
    }
   },
   {
@@ -505,7 +502,7 @@
    "key": "compute",
    "level": "warn",
    "p": {
-    "min": 12966
+    "min": 12395
    }
   }
  ],
@@ -529,17 +526,11 @@
     "published": "2026-12-19T13:53:59Z",
     "repo": "ARMOR-IOS-CONTROL",
     "tag": "v0.1.6"
-   },
-   {
-    "entries": 5,
-    "published": "2026-12-22T12:15:14Z",
-    "repo": "HYDRA-UMC-ANDROID-CONTROL",
-    "tag": "v0.8.1.4"
    }
   ],
   "days": 2.0,
   "min_entries": 5,
-  "total": 4
+  "total": 3
  },
  "repos": 188,
  "schema": 1,
@@ -574,7 +565,7 @@
   "ARMOR-VISION": "v0.2.2",
   "ARMOR-VOICE-AI": "v0.4.3",
   "ARMOR-WATCH": "v0.0.7",
-  "EH3D-ANDROID-CONTROL": "v0.3.2",
+  "EH3D-ANDROID-CONTROL": "v0.3.3",
   "EH3D-AUTOLEVEL": "v0.2.4",
   "EH3D-BUNGARD-GUI": "v0.4.8",
   "EH3D-CAM-DEBUGGER": "v0.1.9",
@@ -619,7 +610,7 @@
   "EH3D-WATCH": "v0.0.4",
   "ELECTRO-HOBBY-3D-UPDATER": "v0.2.3",
   "HYDRA-UMC": "v0.3.7",
-  "HYDRA-UMC-ANDROID-CONTROL": "v0.8.1.4",
+  "HYDRA-UMC-ANDROID-CONTROL": "v0.8.1.5",
   "HYDRA-UMC-ANOMALY-DETECTOR": "v0.2.9",
   "HYDRA-UMC-BRIDGE-AMR": "v0.2.5",
   "HYDRA-UMC-BRIDGE-CNC": "v0.3.3",
@@ -677,52 +668,52 @@
   "HYDRA-UMC-VLA-ENGINE": "v0.2.8",
   "HYDRA-UMC-VOICE-UI": "v0.2.9",
   "HYDRA-UMC-WATCH": "v0.3.9",
-  "NEXUSWAVE-ANDROID": "v0.0.3",
-  "NEXUSWAVE-API": "v0.0.4",
-  "NEXUSWAVE-AUDIO-DSP": "v0.0.4",
+  "NEXUSWAVE-ANDROID": "v0.0.4",
+  "NEXUSWAVE-API": "v0.0.5",
+  "NEXUSWAVE-AUDIO-DSP": "v0.0.5",
   "NEXUSWAVE-CORE": "v0.0.4",
-  "NEXUSWAVE-DOCS": "v0.0.4",
-  "NEXUSWAVE-FIRMWARE": "v0.0.4",
+  "NEXUSWAVE-DOCS": "v0.0.5",
+  "NEXUSWAVE-FIRMWARE": "v0.0.5",
   "NEXUSWAVE-HARDWARE": "v0.0.1",
   "NEXUSWAVE-HMI-LOCAL": "v0.0.7",
   "NEXUSWAVE-MONITORING": "v0.0.5",
   "NEXUSWAVE-NETWORK": "v0.0.2",
-  "NEXUSWAVE-NODE-AUDIO-PROCESSOR": "v0.0.4",
-  "NEXUSWAVE-NODE-IP-MPX": "v0.0.5",
-  "NEXUSWAVE-NODE-MONITOR": "v0.0.5",
-  "NEXUSWAVE-NODE-RDS": "v0.0.5",
-  "NEXUSWAVE-NODE-TRANSMITTER-CONTROL": "v0.0.4",
-  "NEXUSWAVE-SDK": "v0.0.5",
-  "NEXUSWAVE-SERVER": "v0.0.6",
-  "NEXUSWAVE-STUDIO": "v0.0.6",
+  "NEXUSWAVE-NODE-AUDIO-PROCESSOR": "v0.0.5",
+  "NEXUSWAVE-NODE-IP-MPX": "v0.0.6",
+  "NEXUSWAVE-NODE-MONITOR": "v0.0.6",
+  "NEXUSWAVE-NODE-RDS": "v0.0.6",
+  "NEXUSWAVE-NODE-TRANSMITTER-CONTROL": "v0.0.5",
+  "NEXUSWAVE-SDK": "v0.0.6",
+  "NEXUSWAVE-SERVER": "v0.0.7",
+  "NEXUSWAVE-STUDIO": "v0.0.7",
   "NEXUSWAVE-TEST": "v0.0.3",
   "NEXUSWAVE-TOOLS": "v0.0.4",
   "NEXUSWAVE-UI": "v0.0.3",
   "NEXUSWAVE-UPDATER": "v0.0.4",
   "NEXUSWAVE-WATCH-ANDROID": "v0.0.2",
-  "SYNWAVE-ANDROID": "v0.0.3",
+  "SYNWAVE-ANDROID": "v0.0.4",
   "SYNWAVE-BROADCAST": "v0.0.2",
   "SYNWAVE-CONTROL": "v0.0.5",
   "SYNWAVE-CORE": "v0.0.6",
-  "SYNWAVE-DOCS": "v0.0.5",
+  "SYNWAVE-DOCS": "v0.0.6",
   "SYNWAVE-ENCODER": "v0.0.6",
   "SYNWAVE-FIRMWARE": "v0.0.2",
   "SYNWAVE-FPGA": "v0.0.3",
   "SYNWAVE-HARDWARE": "v0.0.1",
-  "SYNWAVE-HMI": "v0.0.6",
+  "SYNWAVE-HMI": "v0.0.7",
   "SYNWAVE-INFRA": "v0.0.2",
-  "SYNWAVE-MEDIA": "v0.0.4",
-  "SYNWAVE-MUX": "v0.0.6",
+  "SYNWAVE-MEDIA": "v0.0.5",
+  "SYNWAVE-MUX": "v0.0.7",
   "SYNWAVE-OS": "v0.0.5",
   "SYNWAVE-PA": "v0.0.2",
   "SYNWAVE-POWER": "v0.0.2",
   "SYNWAVE-RF": "v0.0.2",
   "SYNWAVE-RF-ANALYZER": "v0.0.5",
   "SYNWAVE-SDK": "v0.0.6",
-  "SYNWAVE-SERVER": "v0.0.8",
-  "SYNWAVE-STUDIO": "v0.0.7",
+  "SYNWAVE-SERVER": "v0.0.9",
+  "SYNWAVE-STUDIO": "v0.0.8",
   "SYNWAVE-TEST": "v0.0.5",
-  "SYNWAVE-TOOLS": "v0.0.3",
+  "SYNWAVE-TOOLS": "v0.0.4",
   "SYNWAVE-UPDATER": "v0.0.3",
   "SYNWAVE-WATCH-ANDROID": "v0.0.2",
   "TOOLS-GITHUB-ACTIONS-MONITOR": "v2.2.5",
@@ -770,7 +761,7 @@
    26,
    6,
    13,
-   4
+   3
   ],
   "dates": [
    "2026-11-17",
@@ -834,7 +825,7 @@
    63,
    69,
    60,
-   177
+   180
   ],
   "min": [
    10185,
@@ -866,7 +857,7 @@
    10473,
    17485,
    24465,
-   12966
+   12395
   ],
   "red": [
    2,
@@ -904,16 +895,11 @@
  "unpublished": {
   "rows": [
    {
-    "repo": "SYNWAVE-TOOLS",
-    "tag": "v0.0.3",
-    "version": "0.0.4"
-   },
-   {
     "repo": "URTC",
     "tag": "v0.5.7",
     "version": "0.5.8"
    }
   ],
-  "total": 2
+  "total": 1
  }
 }

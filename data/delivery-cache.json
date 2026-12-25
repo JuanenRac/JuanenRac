@@ -3,7 +3,6 @@
   "ARMOR-ANDROID-CONTROL": {
    "art": true,
    "at": "2026-12-25T07:46:04Z",
-   "checked": true,
    "exp": "2027-01-01T07:43:52Z",
    "url": "https://github.com/JuanenRac/ARMOR-ANDROID-CONTROL/actions/runs/51748950842",
    "wf": "apk-build.yml"
@@ -92,13 +91,6 @@
    "url": "https://github.com/JuanenRac/ARMOR-WATCH/actions/runs/51017943620",
    "wf": "apk-build.yml"
   },
-  "EH3D-ANDROID-CONTROL": {
-   "art": true,
-   "at": "2026-12-24T12:48:29Z",
-   "exp": "2026-12-31T12:43:32Z",
-   "url": "https://github.com/JuanenRac/EH3D-ANDROID-CONTROL/actions/runs/51586480767",
-   "wf": "apk-build.yml"
-  },
   "EH3D-NODE-BUNGARD": {
    "art": true,
    "at": "2026-12-24T16:22:19Z",
@@ -136,9 +128,10 @@
   },
   "HYDRA-UMC-ANDROID-CONTROL": {
    "art": true,
-   "at": "2026-12-22T11:58:17Z",
-   "exp": "2026-12-29T11:57:16Z",
-   "url": "https://github.com/JuanenRac/HYDRA-UMC-ANDROID-CONTROL/actions/runs/51050248145",
+   "at": "2026-12-25T10:15:42Z",
+   "checked": true,
+   "exp": "2027-01-01T10:14:24Z",
+   "url": "https://github.com/JuanenRac/HYDRA-UMC-ANDROID-CONTROL/actions/runs/51768182407",
    "wf": "binaries-build.yml"
   },
   "HYDRA-UMC-HIL-BRIDGE": {
@@ -208,7 +201,6 @@
   "HYDRA-UMC-STUDIO": {
    "art": true,
    "at": "2026-12-25T08:18:01Z",
-   "checked": true,
    "exp": "2027-01-01T08:16:35Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-STUDIO/actions/runs/51753644654",
    "wf": "dist-build.yml"
@@ -237,7 +229,6 @@
   "HYDRA-UMC-TOOL-CLI": {
    "art": true,
    "at": "2026-12-25T08:14:00Z",
-   "checked": true,
    "exp": "2027-01-01T08:12:58Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-TOOL-CLI/actions/runs/51753219659",
    "wf": "binaries-build.yml"
@@ -252,7 +243,6 @@
   "HYDRA-UMC-UPDATER": {
    "art": true,
    "at": "2026-12-25T08:12:13Z",
-   "checked": true,
    "exp": "2027-01-01T08:11:28Z",
    "url": "https://github.com/JuanenRac/HYDRA-UMC-UPDATER/actions/runs/51753086139",
    "wf": "package-build.yml"
@@ -266,16 +256,18 @@
   },
   "NEXUSWAVE-ANDROID": {
    "art": true,
-   "at": "2026-12-25T03:23:51Z",
-   "exp": "2027-01-01T03:22:48Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-ANDROID/actions/runs/51716089859",
+   "at": "2026-12-25T10:04:27Z",
+   "checked": true,
+   "exp": "2027-01-01T10:03:03Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-ANDROID/actions/runs/51766992208",
    "wf": "apk-build.yml"
   },
   "NEXUSWAVE-API": {
    "art": true,
-   "at": "2026-12-25T02:57:15Z",
-   "exp": "2027-01-01T02:56:24Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-API/actions/runs/51713029626",
+   "at": "2026-12-25T09:52:08Z",
+   "checked": true,
+   "exp": "2027-01-01T09:51:19Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-API/actions/runs/51765892078",
    "wf": "package-build.yml"
   },
   "NEXUSWAVE-CORE": {
@@ -287,10 +279,10 @@
   },
   "NEXUSWAVE-FIRMWARE": {
    "art": true,
-   "at": "2026-12-25T08:51:52Z",
+   "at": "2026-12-25T10:00:35Z",
    "checked": true,
-   "exp": "2027-01-01T08:51:38Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-FIRMWARE/actions/runs/51757765427",
+   "exp": "2027-01-01T09:59:49Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-FIRMWARE/actions/runs/51766537620",
    "wf": "firmware-build.yml"
   },
   "NEXUSWAVE-HMI-LOCAL": {
@@ -309,63 +301,66 @@
   },
   "NEXUSWAVE-NODE-AUDIO-PROCESSOR": {
    "art": true,
-   "at": "2026-12-25T08:04:06Z",
+   "at": "2026-12-25T10:29:25Z",
    "checked": true,
-   "exp": "2027-01-01T08:03:39Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-AUDIO-PROCESSOR/actions/runs/51751453716",
+   "exp": "2027-01-01T10:28:38Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-AUDIO-PROCESSOR/actions/runs/51770067844",
    "wf": "firmware-build.yml"
   },
   "NEXUSWAVE-NODE-IP-MPX": {
    "art": true,
-   "at": "2026-12-25T09:10:34Z",
+   "at": "2026-12-25T10:15:26Z",
    "checked": true,
-   "exp": "2027-01-01T09:10:20Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-IP-MPX/actions/runs/51759963178",
+   "exp": "2027-01-01T10:14:37Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-IP-MPX/actions/runs/51768164153",
    "wf": "firmware-build.yml"
   },
   "NEXUSWAVE-NODE-MONITOR": {
    "art": true,
-   "at": "2026-12-25T08:04:47Z",
+   "at": "2026-12-25T10:36:45Z",
    "checked": true,
-   "exp": "2027-01-01T08:03:21Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-MONITOR/actions/runs/51751499787",
+   "exp": "2027-01-01T10:36:01Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-MONITOR/actions/runs/51770928745",
    "wf": "firmware-build.yml"
   },
   "NEXUSWAVE-NODE-RDS": {
    "art": true,
-   "at": "2026-12-25T09:08:56Z",
+   "at": "2026-12-25T10:07:51Z",
    "checked": true,
-   "exp": "2027-01-01T09:08:37Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-RDS/actions/runs/51759940438",
+   "exp": "2027-01-01T10:07:06Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-RDS/actions/runs/51767257410",
    "wf": "firmware-build.yml"
   },
   "NEXUSWAVE-NODE-TRANSMITTER-CONTROL": {
    "art": true,
-   "at": "2026-12-25T08:52:10Z",
+   "at": "2026-12-25T10:22:36Z",
    "checked": true,
-   "exp": "2027-01-01T08:51:54Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-TRANSMITTER-CONTROL/actions/runs/51757789701",
+   "exp": "2027-01-01T10:21:39Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-NODE-TRANSMITTER-CONTROL/actions/runs/51769176042",
    "wf": "firmware-build.yml"
   },
   "NEXUSWAVE-SDK": {
    "art": true,
-   "at": "2026-12-25T03:31:33Z",
-   "exp": "2027-01-01T03:30:49Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-SDK/actions/runs/51717417996",
+   "at": "2026-12-25T09:55:28Z",
+   "checked": true,
+   "exp": "2027-01-01T09:54:34Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-SDK/actions/runs/51766279276",
    "wf": "package-build.yml"
   },
   "NEXUSWAVE-SERVER": {
    "art": true,
-   "at": "2026-12-25T02:52:33Z",
-   "exp": "2027-01-01T02:51:50Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-SERVER/actions/runs/51712461189",
+   "at": "2026-12-25T09:45:21Z",
+   "checked": true,
+   "exp": "2027-01-01T09:44:35Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-SERVER/actions/runs/51765058022",
    "wf": "package-build.yml"
   },
   "NEXUSWAVE-STUDIO": {
    "art": true,
-   "at": "2026-12-25T02:55:03Z",
-   "exp": "2027-01-01T02:54:11Z",
-   "url": "https://github.com/JuanenRac/NEXUSWAVE-STUDIO/actions/runs/51712753531",
+   "at": "2026-12-25T09:48:44Z",
+   "checked": true,
+   "exp": "2027-01-01T09:47:59Z",
+   "url": "https://github.com/JuanenRac/NEXUSWAVE-STUDIO/actions/runs/51765481184",
    "wf": "package-build.yml"
   },
   "NEXUSWAVE-TEST": {
@@ -398,9 +393,10 @@
   },
   "SYNWAVE-ANDROID": {
    "art": true,
-   "at": "2026-12-25T05:30:28Z",
-   "exp": "2027-01-01T05:28:51Z",
-   "url": "https://github.com/JuanenRac/SYNWAVE-ANDROID/actions/runs/51731757536",
+   "at": "2026-12-25T09:53:36Z",
+   "checked": true,
+   "exp": "2027-01-01T09:52:13Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-ANDROID/actions/runs/51765637368",
    "wf": "apk-build.yml"
   },
   "SYNWAVE-CORE": {
@@ -413,16 +409,16 @@
   "SYNWAVE-FIRMWARE": {
    "art": true,
    "at": "2026-12-25T07:57:57Z",
-   "checked": true,
    "exp": "2027-01-01T07:57:14Z",
    "url": "https://github.com/JuanenRac/SYNWAVE-FIRMWARE/actions/runs/51750662602",
    "wf": "firmware-build.yml"
   },
   "SYNWAVE-HMI": {
    "art": true,
-   "at": "2026-12-25T05:24:39Z",
-   "exp": "2027-01-24T05:24:11Z",
-   "url": "https://github.com/JuanenRac/SYNWAVE-HMI/actions/runs/51730789477",
+   "at": "2026-12-25T09:46:29Z",
+   "checked": true,
+   "exp": "2027-01-24T09:46:06Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-HMI/actions/runs/51764712327",
    "wf": "package-build.yml"
   },
   "SYNWAVE-RF-ANALYZER": {
@@ -441,16 +437,18 @@
   },
   "SYNWAVE-SERVER": {
    "art": true,
-   "at": "2026-12-25T05:45:13Z",
-   "exp": "2027-01-24T05:44:54Z",
-   "url": "https://github.com/JuanenRac/SYNWAVE-SERVER/actions/runs/51734093995",
+   "at": "2026-12-25T09:37:01Z",
+   "checked": true,
+   "exp": "2027-01-24T09:36:37Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-SERVER/actions/runs/51764075545",
    "wf": "package-build.yml"
   },
   "SYNWAVE-STUDIO": {
    "art": true,
-   "at": "2026-12-25T04:53:06Z",
-   "exp": "2027-01-24T04:52:49Z",
-   "url": "https://github.com/JuanenRac/SYNWAVE-STUDIO/actions/runs/51727563539",
+   "at": "2026-12-25T09:39:42Z",
+   "checked": true,
+   "exp": "2027-01-24T09:39:19Z",
+   "url": "https://github.com/JuanenRac/SYNWAVE-STUDIO/actions/runs/51764410100",
    "wf": "package-build.yml"
   },
   "SYNWAVE-TEST": {
@@ -667,8 +665,8 @@
    }
   },
   "EH3D-ANDROID-CONTROL": {
-   "fp": "50078fa50db894a6",
-   "on": "2026-12-24",
+   "fp": "7d41acf7aacb8a2f",
+   "on": "2026-12-25",
    "r": {
     "ak": 0,
     "an": 1,
@@ -1072,7 +1070,7 @@
    }
   },
   "HYDRA-UMC-ANDROID-CONTROL": {
-   "fp": "bee152143c285d04",
+   "fp": "59e8130fbbfbe5a3",
    "on": "2026-12-25",
    "r": {
     "ak": 0,
@@ -1171,7 +1169,7 @@
    }
   },
   "NEXUSWAVE-ANDROID": {
-   "fp": "fa9e9e7350622f35",
+   "fp": "d4ee9398184114fa",
    "on": "2026-12-25",
    "r": {
     "ak": 0,
@@ -1180,7 +1178,7 @@
    }
   },
   "NEXUSWAVE-API": {
-   "fp": "83026726ece4eb49",
+   "fp": "aa11217060f2b902",
    "on": "2026-12-25",
    "r": {
     "ak": 2,
@@ -1198,7 +1196,7 @@
    }
   },
   "NEXUSWAVE-FIRMWARE": {
-   "fp": "a4d7b685b84be361",
+   "fp": "6ea42e3a4578251e",
    "on": "2026-12-25",
    "r": {
     "ak": 3,
@@ -1225,7 +1223,7 @@
    }
   },
   "NEXUSWAVE-NODE-AUDIO-PROCESSOR": {
-   "fp": "380872800ef022a3",
+   "fp": "98417567f5e74827",
    "on": "2026-12-25",
    "r": {
     "ak": 3,
@@ -1234,7 +1232,7 @@
    }
   },
   "NEXUSWAVE-NODE-IP-MPX": {
-   "fp": "57cda75bd4d3ccc0",
+   "fp": "44358c8d6d581bf3",
    "on": "2026-12-25",
    "r": {
     "ak": 3,
@@ -1243,7 +1241,7 @@
    }
   },
   "NEXUSWAVE-NODE-MONITOR": {
-   "fp": "e47906cb5921223e",
+   "fp": "f88cac31aef80fe5",
    "on": "2026-12-25",
    "r": {
     "ak": 3,
@@ -1252,7 +1250,7 @@
    }
   },
   "NEXUSWAVE-NODE-RDS": {
-   "fp": "8e36d103bdcc31a6",
+   "fp": "41173ce50158fd80",
    "on": "2026-12-25",
    "r": {
     "ak": 3,
@@ -1261,7 +1259,7 @@
    }
   },
   "NEXUSWAVE-NODE-TRANSMITTER-CONTROL": {
-   "fp": "54f58a80876523f1",
+   "fp": "bd99c17b75b4b0d5",
    "on": "2026-12-25",
    "r": {
     "ak": 3,
@@ -1270,7 +1268,7 @@
    }
   },
   "NEXUSWAVE-SDK": {
-   "fp": "ee6c50b8d0603c40",
+   "fp": "f63c4bf0b5331f18",
    "on": "2026-12-25",
    "r": {
     "ak": 2,
@@ -1279,7 +1277,7 @@
    }
   },
   "NEXUSWAVE-SERVER": {
-   "fp": "85c9a8ff8e6ceab9",
+   "fp": "39c4a75377d88bae",
    "on": "2026-12-25",
    "r": {
     "ak": 2,
@@ -1288,7 +1286,7 @@
    }
   },
   "NEXUSWAVE-STUDIO": {
-   "fp": "056cb354cea6b3e3",
+   "fp": "6951e729669a4469",
    "on": "2026-12-25",
    "r": {
     "ak": 1,
@@ -1333,7 +1331,7 @@
    }
   },
   "SYNWAVE-ANDROID": {
-   "fp": "55a489cbc187a8e0",
+   "fp": "1c588669d35bf12f",
    "on": "2026-12-25",
    "r": {
     "ak": 0,
@@ -1360,7 +1358,7 @@
    }
   },
   "SYNWAVE-HMI": {
-   "fp": "38e202e25f6f6b20",
+   "fp": "b68c6ce00976d30c",
    "on": "2026-12-25",
    "r": {
     "ak": 2,
@@ -1387,7 +1385,7 @@
    }
   },
   "SYNWAVE-SERVER": {
-   "fp": "9ad508e4206e765a",
+   "fp": "258e493a8d00c8a9",
    "on": "2026-12-25",
    "r": {
     "ak": 1,
@@ -1396,7 +1394,7 @@
    }
   },
   "SYNWAVE-STUDIO": {
-   "fp": "805863906d451c39",
+   "fp": "fb58837c28d3d905",
    "on": "2026-12-25",
    "r": {
     "ak": 1,
@@ -1692,7 +1690,7 @@
    }
   },
   "EH3D-ANDROID-CONTROL": {
-   "fp": "50078fa50db894a6",
+   "fp": "7d41acf7aacb8a2f",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -2324,7 +2322,7 @@
    }
   },
   "HYDRA-UMC-ANDROID-CONTROL": {
-   "fp": "bee152143c285d04",
+   "fp": "59e8130fbbfbe5a3",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -2582,7 +2580,7 @@
    }
   },
   "SYNWAVE-HMI": {
-   "fp": "38e202e25f6f6b20",
+   "fp": "b68c6ce00976d30c",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -2610,7 +2608,7 @@
    }
   },
   "SYNWAVE-SERVER": {
-   "fp": "9ad508e4206e765a",
+   "fp": "258e493a8d00c8a9",
    "r": {
     "bad": 0,
     "ho": 0,
@@ -2624,7 +2622,7 @@
    }
   },
   "SYNWAVE-STUDIO": {
-   "fp": "805863906d451c39",
+   "fp": "fb58837c28d3d905",
    "r": {
     "bad": 0,
     "ho": 0,
