@@ -966,6 +966,16 @@
       "zh": "设备的本地控制台，运行在 ESP32-P4 触摸屏上。",
       "pt": "A consola local do equipamento, num ecrã tátil ESP32-P4."
     },
+    "SYNWAVE-HMI-NETWORK": {
+      "en": "The network version of the local screen, on an ESP32-P4 touch display with Ethernet.",
+      "es": "La versión de red de la pantalla local, en una pantalla táctil ESP32-P4 con Ethernet.",
+      "de": "Die Netzwerkversion des lokalen Bildschirms, auf einem ESP32-P4-Touchdisplay mit Ethernet.",
+      "fr": "La version réseau de l'écran local, sur un écran tactile ESP32-P4 avec Ethernet.",
+      "it": "La versione di rete dello schermo locale, su un display touch ESP32-P4 con Ethernet.",
+      "ja": "ローカル画面のネットワーク版で、Ethernet 付き ESP32-P4 タッチディスプレイで動きます。",
+      "zh": "本地屏幕的网络版本，运行在带以太网的 ESP32-P4 触摸屏上。",
+      "pt": "A versão de rede do ecrã local, num ecrã tátil ESP32-P4 com Ethernet."
+    },
     "SYNWAVE-ANDROID": {
       "en": "The Android application to supervise and control SYNWAVE from a phone or tablet.",
       "es": "La aplicación Android para supervisar y controlar SYNWAVE desde un móvil o una tableta.",
@@ -1306,7 +1316,7 @@
       "zh": "电子、结构与模拟 MPX 链路。",
       "pt": "Eletrónica, mecânica e cadeia MPX analógica."
     },
-    "NEXUSWAVE-HMI-LOCAL": {
+    "NEXUSWAVE-HMI": {
       "en": "Local touch screen of operation.",
       "es": "Pantalla táctil local de operación.",
       "de": "Lokaler Touchscreen zur Bedienung.",
@@ -1315,6 +1325,16 @@
       "ja": "操作用のローカルタッチスクリーン。",
       "zh": "本地操作触摸屏。",
       "pt": "Ecrã tátil local de operação."
+    },
+    "NEXUSWAVE-HMI-NETWORK": {
+      "en": "The network version of the local screen, on an ESP32-P4 touch display with Ethernet.",
+      "es": "La versión de red de la pantalla local, en una pantalla táctil ESP32-P4 con Ethernet.",
+      "de": "Die Netzwerkversion des lokalen Bildschirms, auf einem ESP32-P4-Touchdisplay mit Ethernet.",
+      "fr": "La version réseau de l'écran local, sur un écran tactile ESP32-P4 avec Ethernet.",
+      "it": "La versione di rete dello schermo locale, su un display touch ESP32-P4 con Ethernet.",
+      "ja": "ローカル画面のネットワーク版で、Ethernet 付き ESP32-P4 タッチディスプレイで動きます。",
+      "zh": "本地屏幕的网络版本，运行在带以太网的 ESP32-P4 触摸屏上。",
+      "pt": "A versão de rede do ecrã local, num ecrã tátil ESP32-P4 com Ethernet."
     },
     "NEXUSWAVE-SERVER": {
       "en": "API server of NEXUSWAVE.",

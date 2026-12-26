@@ -28,7 +28,7 @@
     "order": ["firmware", "apps", "services", "tools", "docs"],
     "rules": [
       {"type": "docs", "match": ["*-DOCS", "*-DOCS-QA"]},
-      {"type": "firmware", "match": ["ARMOR-NODE-*", "EH3D-NODE-*", "HYDRA-UMC", "URTC", "URTC-SMART-RACK", "SYNWAVE-FIRMWARE", "SYNWAVE-HMI", "NEXUSWAVE-FIRMWARE", "NEXUSWAVE-HMI-LOCAL", "NEXUSWAVE-NODE-*"]},
+      {"type": "firmware", "match": ["ARMOR-NODE-*", "EH3D-NODE-*", "HYDRA-UMC", "URTC", "URTC-SMART-RACK", "SYNWAVE-FIRMWARE", "SYNWAVE-HMI", "NEXUSWAVE-FIRMWARE", "NEXUSWAVE-HMI", "NEXUSWAVE-NODE-*"]},
       {
         "type": "apps",
         "match": [

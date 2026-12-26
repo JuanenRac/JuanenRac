@@ -885,7 +885,7 @@ NEXUSWAVE_ITEMS = (
     _item("Shared web components", "NEXUSWAVE-UI", "Clients", "Scaffolding", "Documentation", "Low",
           "Components and design rules shared by the web clients.",
           "The console uses the components and they pass their tests.", hardware="None"),
-    _item("Local touch screen", "NEXUSWAVE-HMI-LOCAL", "Clients", "Scaffolding", "Documentation", "Low",
+    _item("Local touch screen", "NEXUSWAVE-HMI", "Clients", "Scaffolding", "Documentation", "Low",
           "Operate the equipment from a screen on it.",
           "The candidate display is verified and the screen is built and checked on it.", hardware="HMI display"),
     _item("Android client", "NEXUSWAVE-ANDROID", "Clients", "Scaffolding", "Documentation", "Low",
