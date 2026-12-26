@@ -1,7 +1,7 @@
 {
- "asof": "2026-12-26T12:16:24Z",
+ "asof": "2026-12-26T20:14:08Z",
  "ci": {
-  "checked": 915,
+  "checked": 918,
   "red": [
    {
     "repo": "SYNWAVE-IOS",
@@ -20,33 +20,33 @@
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
    },
    {
-    "min24": 451,
-    "min7": 451,
+    "min24": 438,
+    "min7": 438,
     "repo": "SYNWAVE-FPGA"
    },
    {
-    "min24": 417,
-    "min7": 417,
+    "min24": 420,
+    "min7": 420,
     "repo": "SYNWAVE-OS"
    },
    {
-    "min24": 329,
-    "min7": 396,
+    "min24": 409,
+    "min7": 409,
+    "repo": "NEXUSWAVE-ANDROID"
+   },
+   {
+    "min24": 355,
+    "min7": 355,
     "repo": "SYNWAVE-HMI"
    },
    {
-    "min24": 315,
-    "min7": 315,
+    "min24": 293,
+    "min7": 293,
     "repo": "SYNWAVE-MUX"
-   },
-   {
-    "min24": 314,
-    "min7": 345,
-    "repo": "SYNWAVE-TEST"
    }
   ],
-  "total24": 5963,
-  "total7": 44541,
+  "total24": 6312,
+  "total7": 42799,
   "warn": false
  },
  "delivery": {
@@ -85,15 +85,15 @@
    "nexuswave": {
     "clmis": 0,
     "nonotes": 0,
-    "read": 24,
-    "repos": 24,
+    "read": 25,
+    "repos": 25,
     "tagahead": 0
    },
    "synwave": {
     "clmis": 0,
     "nonotes": 0,
-    "read": 26,
-    "repos": 26,
+    "read": 27,
+    "repos": 27,
     "tagahead": 0
    },
    "urtc": {
@@ -139,17 +139,17 @@
    "unpub": 0
   },
   "nexuswave": {
-   "cand": 2,
-   "read": 24,
+   "cand": 0,
+   "read": 25,
    "red": 0,
-   "repos": 24,
+   "repos": 25,
    "unpub": 0
   },
   "synwave": {
    "cand": 1,
-   "read": 26,
+   "read": 27,
    "red": 1,
-   "repos": 26,
+   "repos": 27,
    "unpub": 0
   },
   "urtc": {
@@ -162,190 +162,190 @@
  },
  "events": [
   {
-   "at": "2026-12-26T12:16:24Z",
+   "at": "2026-12-26T20:14:08Z",
    "kind": "released",
-   "repo": "NEXUSWAVE-ANDROID",
-   "tag": "v0.0.5"
-  },
-  {
-   "at": "2026-12-26T12:16:24Z",
-   "kind": "released",
-   "repo": "NEXUSWAVE-FIRMWARE",
+   "repo": "NEXUSWAVE-AUDIO-DSP",
    "tag": "v0.0.6"
   },
   {
-   "at": "2026-12-26T12:16:24Z",
+   "at": "2026-12-26T20:14:08Z",
    "kind": "released",
-   "repo": "NEXUSWAVE-HMI-LOCAL",
-   "tag": "v0.0.9"
-  },
-  {
-   "at": "2026-12-26T12:16:24Z",
-   "kind": "released",
-   "repo": "NEXUSWAVE-STUDIO",
-   "tag": "v0.1.0"
-  },
-  {
-   "at": "2026-12-26T12:16:24Z",
-   "kind": "released",
-   "repo": "SYNWAVE-ANDROID",
+   "repo": "NEXUSWAVE-DOCS",
    "tag": "v0.0.6"
   },
   {
-   "at": "2026-12-26T12:16:24Z",
+   "at": "2026-12-26T20:14:08Z",
    "kind": "released",
-   "repo": "SYNWAVE-BROADCAST",
-   "tag": "v0.0.4"
+   "repo": "NEXUSWAVE-HARDWARE",
+   "tag": "v0.0.2"
   },
   {
-   "at": "2026-12-26T12:16:24Z",
+   "at": "2026-12-26T20:14:08Z",
    "kind": "released",
-   "repo": "SYNWAVE-CONTROL",
-   "tag": "v0.0.7"
-  },
-  {
-   "at": "2026-12-26T12:16:24Z",
-   "kind": "released",
-   "repo": "SYNWAVE-CORE",
-   "tag": "v0.0.7"
-  },
-  {
-   "at": "2026-12-26T12:16:24Z",
-   "kind": "released",
-   "repo": "SYNWAVE-DOCS",
-   "tag": "v0.0.8"
-  },
-  {
-   "at": "2026-12-26T12:16:24Z",
-   "kind": "released",
-   "repo": "SYNWAVE-FIRMWARE",
+   "repo": "NEXUSWAVE-NETWORK",
    "tag": "v0.0.3"
   },
   {
-   "at": "2026-12-26T12:16:24Z",
+   "at": "2026-12-26T20:14:08Z",
    "kind": "released",
-   "repo": "SYNWAVE-FPGA",
+   "repo": "NEXUSWAVE-UI",
+   "tag": "v0.0.4"
+  },
+  {
+   "at": "2026-12-26T20:14:08Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-WATCH-ANDROID",
+   "tag": "v0.0.3"
+  },
+  {
+   "at": "2026-12-26T20:07:01Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-ANDROID",
    "tag": "v0.0.6"
   },
   {
-   "at": "2026-12-26T12:16:24Z",
+   "at": "2026-12-26T20:07:01Z",
    "kind": "released",
-   "repo": "SYNWAVE-HMI",
-   "tag": "v0.0.9"
+   "repo": "NEXUSWAVE-API",
+   "tag": "v0.0.7"
   },
   {
-   "at": "2026-12-26T12:16:24Z",
+   "at": "2026-12-26T20:07:01Z",
    "kind": "released",
-   "repo": "SYNWAVE-MUX",
-   "tag": "v0.1.1"
+   "repo": "NEXUSWAVE-CORE",
+   "tag": "v0.0.6"
   },
   {
-   "at": "2026-12-26T12:16:24Z",
+   "at": "2026-12-26T20:07:01Z",
    "kind": "released",
-   "repo": "SYNWAVE-OS",
+   "repo": "NEXUSWAVE-FIRMWARE",
+   "tag": "v0.0.7"
+  },
+  {
+   "at": "2026-12-26T20:07:01Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-HMI-LOCAL",
+   "tag": "v0.1.0"
+  },
+  {
+   "at": "2026-12-26T20:07:01Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-MONITORING",
+   "tag": "v0.0.7"
+  },
+  {
+   "at": "2026-12-26T20:07:01Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-NODE-AUDIO-PROCESSOR",
+   "tag": "v0.0.6"
+  },
+  {
+   "at": "2026-12-26T20:07:01Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-NODE-IP-MPX",
    "tag": "v0.0.8"
   },
   {
-   "at": "2026-12-26T12:16:24Z",
+   "at": "2026-12-26T20:07:01Z",
    "kind": "released",
-   "repo": "SYNWAVE-SDK",
+   "repo": "NEXUSWAVE-NODE-MONITOR",
    "tag": "v0.0.7"
   },
   {
-   "at": "2026-12-26T12:16:24Z",
+   "at": "2026-12-26T20:07:01Z",
    "kind": "released",
-   "repo": "SYNWAVE-SERVER",
-   "tag": "v0.1.6"
+   "repo": "NEXUSWAVE-NODE-RDS",
+   "tag": "v0.0.8"
   },
   {
-   "at": "2026-12-26T12:16:24Z",
+   "at": "2026-12-26T20:07:01Z",
    "kind": "released",
-   "repo": "SYNWAVE-STUDIO",
-   "tag": "v0.1.5"
-  },
-  {
-   "at": "2026-12-26T12:16:24Z",
-   "kind": "released",
-   "repo": "SYNWAVE-TEST",
+   "repo": "NEXUSWAVE-NODE-TRANSMITTER-CONTROL",
    "tag": "v0.0.6"
   },
   {
-   "at": "2026-12-26T12:16:24Z",
+   "at": "2026-12-26T20:07:01Z",
    "kind": "released",
-   "repo": "SYNWAVE-TOOLS",
+   "repo": "NEXUSWAVE-SDK",
    "tag": "v0.0.7"
   },
   {
-   "at": "2026-12-26T12:16:24Z",
+   "at": "2026-12-26T20:07:01Z",
    "kind": "released",
-   "repo": "TOOLS-GITHUB-ACTIONS-MONITOR",
-   "tag": "v2.2.7"
+   "repo": "NEXUSWAVE-SERVER",
+   "tag": "v0.1.0"
   },
   {
-   "at": "2026-12-26T03:47:07Z",
-   "kind": "red_ok",
-   "repo": "EH3D-ANDROID-CONTROL",
-   "wf": "ci.yml"
+   "at": "2026-12-26T20:07:01Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-STUDIO",
+   "tag": "v0.1.2"
   },
   {
-   "at": "2026-12-26T03:47:07Z",
+   "at": "2026-12-26T20:07:01Z",
    "kind": "released",
-   "repo": "EH3D-ANDROID-CONTROL",
-   "tag": "v0.3.4"
+   "repo": "NEXUSWAVE-TEST",
+   "tag": "v0.0.4"
   },
   {
-   "at": "2026-12-26T03:47:07Z",
+   "at": "2026-12-26T20:07:01Z",
    "kind": "released",
-   "repo": "EH3D-COMMON",
-   "tag": "v0.5.4"
-  },
-  {
-   "at": "2026-12-26T03:47:07Z",
-   "kind": "released",
-   "repo": "EH3D-PHOENIX-PCB",
-   "tag": "v0.3.5"
-  },
-  {
-   "at": "2026-12-26T03:47:07Z",
-   "kind": "released",
-   "repo": "NEXUSWAVE-CORE",
+   "repo": "NEXUSWAVE-TOOLS",
    "tag": "v0.0.5"
   },
   {
-   "at": "2026-12-26T03:47:07Z",
+   "at": "2026-12-26T20:07:01Z",
    "kind": "released",
-   "repo": "NEXUSWAVE-HMI-LOCAL",
+   "repo": "NEXUSWAVE-UPDATER",
+   "tag": "v0.0.5"
+  },
+  {
+   "at": "2026-12-26T20:07:01Z",
+   "kind": "released",
+   "repo": "SYNWAVE-ANDROID",
+   "tag": "v0.0.7"
+  },
+  {
+   "at": "2026-12-26T20:07:01Z",
+   "kind": "released",
+   "repo": "SYNWAVE-BROADCAST",
+   "tag": "v0.0.5"
+  },
+  {
+   "at": "2026-12-26T20:07:01Z",
+   "kind": "released",
+   "repo": "SYNWAVE-CORE",
    "tag": "v0.0.8"
   },
   {
-   "at": "2026-12-26T03:47:07Z",
+   "at": "2026-12-26T20:07:01Z",
    "kind": "released",
-   "repo": "NEXUSWAVE-MONITORING",
-   "tag": "v0.0.6"
-  },
-  {
-   "at": "2026-12-26T03:47:07Z",
-   "kind": "released",
-   "repo": "NEXUSWAVE-NODE-IP-MPX",
-   "tag": "v0.0.7"
-  },
-  {
-   "at": "2026-12-26T03:47:07Z",
-   "kind": "released",
-   "repo": "NEXUSWAVE-NODE-RDS",
-   "tag": "v0.0.7"
-  },
-  {
-   "at": "2026-12-26T03:47:07Z",
-   "kind": "released",
-   "repo": "NEXUSWAVE-SERVER",
+   "repo": "SYNWAVE-DOCS",
    "tag": "v0.0.9"
+  },
+  {
+   "at": "2026-12-26T20:07:01Z",
+   "kind": "released",
+   "repo": "SYNWAVE-ENCODER",
+   "tag": "v0.0.9"
+  },
+  {
+   "at": "2026-12-26T20:07:01Z",
+   "kind": "released",
+   "repo": "SYNWAVE-FPGA",
+   "tag": "v0.0.7"
+  },
+  {
+   "at": "2026-12-26T20:07:01Z",
+   "kind": "released",
+   "repo": "SYNWAVE-HMI",
+   "tag": "v0.1.1"
   }
  ],
  "health": {
-  "age_minutes": 10,
+  "age_minutes": 5,
   "build_queue_seconds": 0,
-  "gap_minutes": 510
+  "gap_minutes": 10
  },
  "hygiene": {
   "allowed_missing": [
@@ -390,15 +390,17 @@
    "EH3D-NODE-HMI-GUI",
    "EH3D-NODE-PNP-FEEDER"
   ],
-  "gaps": 171,
-  "ruleset_checked": 188,
+  "gaps": 180,
+  "ruleset_checked": 190,
   "ruleset_missing": [
    "EH3D-NODE-PNP-FEEDER",
    "EH3D-NODE-PNP-HEAD",
    "EH3D-SPEC",
+   "NEXUSWAVE-HMI-NETWORK",
+   "SYNWAVE-HMI-NETWORK",
    "SYNWAVE-IOS"
   ],
-  "settings_checked": 188,
+  "settings_checked": 190,
   "sha_missing": [
    "ARMOR-COMMON",
    "ARMOR-DEVOPS",
@@ -448,8 +450,8 @@
    "level": "bad",
    "p": {
     "bad": 0,
-    "cand": 4,
-    "hyg": 171,
+    "cand": 2,
+    "hyg": 180,
     "red": 1
    }
   },
@@ -469,11 +471,9 @@
    "p": {
     "list": [
      "ARMOR-IOS-CONTROL",
-     "NEXUSWAVE-HARDWARE",
-     "NEXUSWAVE-UI",
      "SYNWAVE-IOS"
     ],
-    "n": 4
+    "n": 2
    }
   },
   {
@@ -494,13 +494,15 @@
      "EH3D-NODE-PNP-FEEDER",
      "EH3D-NODE-PNP-HEAD",
      "EH3D-SPEC",
+     "NEXUSWAVE-HMI-NETWORK",
+     "SYNWAVE-HMI-NETWORK",
      "SYNWAVE-IOS"
     ],
-    "n": 4
+    "n": 6
    }
   }
  ],
- "read": 188,
+ "read": 190,
  "releases": {
   "candidates": [
    {
@@ -514,31 +516,19 @@
     "published": "2026-12-19T13:53:59Z",
     "repo": "ARMOR-IOS-CONTROL",
     "tag": "v0.1.6"
-   },
-   {
-    "entries": 6,
-    "published": "2026-12-23T11:19:38Z",
-    "repo": "NEXUSWAVE-HARDWARE",
-    "tag": "v0.0.1"
-   },
-   {
-    "entries": 5,
-    "published": "2026-12-24T09:26:21Z",
-    "repo": "NEXUSWAVE-UI",
-    "tag": "v0.0.3"
    }
   ],
   "days": 2.0,
   "min_entries": 5,
-  "total": 4
+  "total": 2
  },
- "repos": 188,
+ "repos": 190,
  "schema": 1,
  "signatures": {
   "invalid": 0,
   "invalid_repos": [],
   "none": 92,
-  "norelease": 3,
+  "norelease": 5,
   "unverifiable": 55,
   "unverified": 0,
   "verified": 38
@@ -668,54 +658,54 @@
   "HYDRA-UMC-VLA-ENGINE": "v0.2.8",
   "HYDRA-UMC-VOICE-UI": "v0.2.9",
   "HYDRA-UMC-WATCH": "v0.3.9",
-  "NEXUSWAVE-ANDROID": "v0.0.5",
-  "NEXUSWAVE-API": "v0.0.5",
-  "NEXUSWAVE-AUDIO-DSP": "v0.0.5",
-  "NEXUSWAVE-CORE": "v0.0.5",
-  "NEXUSWAVE-DOCS": "v0.0.5",
-  "NEXUSWAVE-FIRMWARE": "v0.0.6",
-  "NEXUSWAVE-HARDWARE": "v0.0.1",
-  "NEXUSWAVE-HMI-LOCAL": "v0.0.9",
-  "NEXUSWAVE-MONITORING": "v0.0.6",
-  "NEXUSWAVE-NETWORK": "v0.0.2",
-  "NEXUSWAVE-NODE-AUDIO-PROCESSOR": "v0.0.5",
-  "NEXUSWAVE-NODE-IP-MPX": "v0.0.7",
-  "NEXUSWAVE-NODE-MONITOR": "v0.0.6",
-  "NEXUSWAVE-NODE-RDS": "v0.0.7",
-  "NEXUSWAVE-NODE-TRANSMITTER-CONTROL": "v0.0.5",
-  "NEXUSWAVE-SDK": "v0.0.6",
-  "NEXUSWAVE-SERVER": "v0.0.9",
-  "NEXUSWAVE-STUDIO": "v0.1.0",
-  "NEXUSWAVE-TEST": "v0.0.3",
-  "NEXUSWAVE-TOOLS": "v0.0.4",
-  "NEXUSWAVE-UI": "v0.0.3",
-  "NEXUSWAVE-UPDATER": "v0.0.4",
-  "NEXUSWAVE-WATCH-ANDROID": "v0.0.2",
-  "SYNWAVE-ANDROID": "v0.0.6",
-  "SYNWAVE-BROADCAST": "v0.0.4",
+  "NEXUSWAVE-ANDROID": "v0.0.6",
+  "NEXUSWAVE-API": "v0.0.7",
+  "NEXUSWAVE-AUDIO-DSP": "v0.0.6",
+  "NEXUSWAVE-CORE": "v0.0.6",
+  "NEXUSWAVE-DOCS": "v0.0.6",
+  "NEXUSWAVE-FIRMWARE": "v0.0.7",
+  "NEXUSWAVE-HARDWARE": "v0.0.2",
+  "NEXUSWAVE-HMI-LOCAL": "v0.1.0",
+  "NEXUSWAVE-MONITORING": "v0.0.7",
+  "NEXUSWAVE-NETWORK": "v0.0.3",
+  "NEXUSWAVE-NODE-AUDIO-PROCESSOR": "v0.0.6",
+  "NEXUSWAVE-NODE-IP-MPX": "v0.0.8",
+  "NEXUSWAVE-NODE-MONITOR": "v0.0.7",
+  "NEXUSWAVE-NODE-RDS": "v0.0.8",
+  "NEXUSWAVE-NODE-TRANSMITTER-CONTROL": "v0.0.6",
+  "NEXUSWAVE-SDK": "v0.0.7",
+  "NEXUSWAVE-SERVER": "v0.1.0",
+  "NEXUSWAVE-STUDIO": "v0.1.2",
+  "NEXUSWAVE-TEST": "v0.0.4",
+  "NEXUSWAVE-TOOLS": "v0.0.5",
+  "NEXUSWAVE-UI": "v0.0.4",
+  "NEXUSWAVE-UPDATER": "v0.0.5",
+  "NEXUSWAVE-WATCH-ANDROID": "v0.0.3",
+  "SYNWAVE-ANDROID": "v0.0.7",
+  "SYNWAVE-BROADCAST": "v0.0.5",
   "SYNWAVE-CONTROL": "v0.0.7",
-  "SYNWAVE-CORE": "v0.0.7",
-  "SYNWAVE-DOCS": "v0.0.8",
-  "SYNWAVE-ENCODER": "v0.0.8",
+  "SYNWAVE-CORE": "v0.0.8",
+  "SYNWAVE-DOCS": "v0.0.9",
+  "SYNWAVE-ENCODER": "v0.0.9",
   "SYNWAVE-FIRMWARE": "v0.0.3",
-  "SYNWAVE-FPGA": "v0.0.6",
+  "SYNWAVE-FPGA": "v0.0.7",
   "SYNWAVE-HARDWARE": "v0.0.1",
-  "SYNWAVE-HMI": "v0.0.9",
+  "SYNWAVE-HMI": "v0.1.1",
   "SYNWAVE-INFRA": "v0.0.2",
   "SYNWAVE-MEDIA": "v0.0.5",
-  "SYNWAVE-MUX": "v0.1.1",
-  "SYNWAVE-OS": "v0.0.8",
+  "SYNWAVE-MUX": "v0.1.2",
+  "SYNWAVE-OS": "v0.0.9",
   "SYNWAVE-PA": "v0.0.2",
   "SYNWAVE-POWER": "v0.0.2",
-  "SYNWAVE-RF": "v0.0.2",
-  "SYNWAVE-RF-ANALYZER": "v0.0.6",
+  "SYNWAVE-RF": "v0.0.3",
+  "SYNWAVE-RF-ANALYZER": "v0.0.7",
   "SYNWAVE-SDK": "v0.0.7",
-  "SYNWAVE-SERVER": "v0.1.6",
-  "SYNWAVE-STUDIO": "v0.1.5",
-  "SYNWAVE-TEST": "v0.0.6",
+  "SYNWAVE-SERVER": "v0.1.7",
+  "SYNWAVE-STUDIO": "v0.1.7",
+  "SYNWAVE-TEST": "v0.0.7",
   "SYNWAVE-TOOLS": "v0.0.7",
-  "SYNWAVE-UPDATER": "v0.0.3",
-  "SYNWAVE-WATCH-ANDROID": "v0.0.2",
+  "SYNWAVE-UPDATER": "v0.0.4",
+  "SYNWAVE-WATCH-ANDROID": "v0.0.3",
   "TOOLS-GITHUB-ACTIONS-MONITOR": "v2.2.7",
   "TOOLS-GITHUB-ACTIONS-MONITOR-WATCH": "v0.0.2",
   "URTC": "v0.5.7",
@@ -761,7 +751,7 @@
    6,
    13,
    2,
-   4
+   2
   ],
   "dates": [
    "2026-11-18",
@@ -825,7 +815,7 @@
    69,
    60,
    172,
-   171
+   180
   ],
   "min": [
    5009,
@@ -857,7 +847,7 @@
    17485,
    24465,
    6574,
-   5963
+   6312
   ],
   "red": [
    0,
