@@ -253,7 +253,7 @@ GENERATOR = _import_generator()
 CHECKLIST = (
     'id="health-total"', 'id="health-resolved"', 'id="health-errors"', 'id="health-percent"', 'id="project-table"', 'id="empty-results"',
     'id="project-search"', 'id="family-select"', 'id="reset-filters"', 'id="lang-select"', 'id="theme-toggle"', 'id="dashboard-freshness"',
-    "build-dashboard.yml/badge.svg", 'data-i18n="subtitle_v3"', 'data-i18n-template="subtitle_main"', 'data-i18n="architecture_intro"',
+    'data-i18n="subtitle_v3"', 'data-i18n-template="subtitle_main"', 'data-i18n="architecture_intro"',
     'data-i18n="architecture_section"', 'data-i18n="architecture_section_u"', 'data-i18n="architecture_section_a"', 'data-i18n="architecture_section_e"',
     'data-i18n="architecture_h_card7_title"', 'data-i18n="architecture_u_card7_title"', 'data-i18n="architecture_a_card7_title"',
     'data-i18n="architecture_flow_operator"', 'data-i18n="architecture_u_flow_1"', 'data-i18n="architecture_a_flow_1"', 'data-i18n="architecture_e_flow_1"',
@@ -262,7 +262,7 @@ CHECKLIST = (
     'data-i18n="section_role"', 'data-i18n="compat_section"', 'data-i18n="roadmap_section"', "data-filter-maturity=", "data-filter-deploy=", "data-filter-role=",
     "data-compat-view=", 'class="integrity', 'data-i18n="th_project"', 'data-i18n="th_type"', 'data-i18n="th_maturity"', 'data-i18n="th_stack"',
     'data-i18n="th_deploy"', 'data-i18n="th_version"', 'data-i18n="th_status"', 'data-i18n="th_commit"', 'data-i18n="footer_registry"',
-    'data-i18n="footer_generator"', 'data-i18n="footer_workflow"', 'data-i18n="footer_note"', "https://github.com/JuanenRac/HYDRA-UMC-UPDATER",
+    'data-i18n="footer_generator"', 'data-i18n="footer_note"', "https://github.com/JuanenRac/HYDRA-UMC-UPDATER",
     "data-ecosystem-banner=", 'class="project-row', "details-toggle", 'data-i18n="filter_ok"', 'data-i18n="filter_error"', 'data-i18n="family_label"',
     'data-i18n="reset_filters"', 'data-i18n="search_placeholder"' if False else 'data-i18n-placeholder="search_placeholder"',
 )

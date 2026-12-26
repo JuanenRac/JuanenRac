@@ -4,6 +4,8 @@ All notable changes to this profile repository are documented here.
 
 ## [Unreleased]
 
+- **The dashboard says when it was last updated:** it shows the date of the last published page instead of the result of a build workflow that no longer runs, and the badge and the footer no longer point to that workflow.
+
 - **Version index:** HYDRA-UMC-STUDIO shows the version of its manifest and of its latest release.
 - **EH3D-SPEC is listed in the eight READMEs:** the specification of the `.eh3d` project file joins the EH3D catalogue, with its description, its icon and the version of its release.
 
