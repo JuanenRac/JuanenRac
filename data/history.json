@@ -33451,11 +33451,11 @@
   },
   {
    "actions": {
-    "fail": 89,
-    "min": 12395,
-    "ok": 3225,
-    "other": 56,
-    "runs": 3370
+    "fail": 69,
+    "min": 6574,
+    "ok": 2129,
+    "other": 53,
+    "runs": 2251
    },
    "areas": {
     "armor": {
@@ -33509,7 +33509,7 @@
      "tests": 92
     },
     "synwave": {
-     "ci": 96,
+     "ci": 88,
      "docs": 100,
      "hardware": 0,
      "production": 0,
@@ -33682,7 +33682,7 @@
     ],
     "EH3D-IOS-CONTROL": [
      0,
-     "0.3.1"
+     "0.3.3"
     ],
     "EH3D-ISOCAM": [
      1,
@@ -33754,11 +33754,11 @@
     ],
     "EH3D-SERVER": [
      1,
-     "0.4.5"
+     "0.4.6"
     ],
     "EH3D-SPEC": [
      1,
-     "1.0.1"
+     "1.1.0"
     ],
     "EH3D-STENCILCAM": [
      1,
@@ -33766,7 +33766,7 @@
     ],
     "EH3D-STUDIO": [
      1,
-     "0.3.6"
+     "0.3.7"
     ],
     "EH3D-SUITE-LAUNCHER": [
      1,
@@ -34106,11 +34106,11 @@
     ],
     "NEXUSWAVE-SERVER": [
      0,
-     "0.0.7"
+     "0.0.8"
     ],
     "NEXUSWAVE-STUDIO": [
      0,
-     "0.0.7"
+     "0.0.8"
     ],
     "NEXUSWAVE-TEST": [
      0,
@@ -34134,7 +34134,7 @@
     ],
     "SYNWAVE-ANDROID": [
      0,
-     "0.0.4"
+     "0.0.5"
     ],
     "SYNWAVE-BROADCAST": [
      0,
@@ -34142,7 +34142,7 @@
     ],
     "SYNWAVE-CONTROL": [
      0,
-     "0.0.5"
+     "0.0.6"
     ],
     "SYNWAVE-CORE": [
      0,
@@ -34154,7 +34154,7 @@
     ],
     "SYNWAVE-ENCODER": [
      0,
-     "0.0.6"
+     "0.0.7"
     ],
     "SYNWAVE-FIRMWARE": [
      0,
@@ -34162,7 +34162,7 @@
     ],
     "SYNWAVE-FPGA": [
      0,
-     "0.0.3"
+     "0.0.4"
     ],
     "SYNWAVE-HARDWARE": [
      0,
@@ -34170,7 +34170,7 @@
     ],
     "SYNWAVE-HMI": [
      0,
-     "0.0.7"
+     "0.0.8"
     ],
     "SYNWAVE-INFRA": [
      0,
@@ -34186,11 +34186,11 @@
     ],
     "SYNWAVE-MUX": [
      0,
-     "0.0.7"
+     "0.0.9"
     ],
     "SYNWAVE-OS": [
      0,
-     "0.0.5"
+     "0.0.6"
     ],
     "SYNWAVE-PA": [
      0,
@@ -34206,7 +34206,7 @@
     ],
     "SYNWAVE-RF-ANALYZER": [
      0,
-     "0.0.5"
+     "0.0.6"
     ],
     "SYNWAVE-SDK": [
      0,
@@ -34214,11 +34214,11 @@
     ],
     "SYNWAVE-SERVER": [
      0,
-     "0.0.9"
+     "0.1.3"
     ],
     "SYNWAVE-STUDIO": [
      0,
-     "0.0.8"
+     "0.1.2"
     ],
     "SYNWAVE-TEST": [
      0,
@@ -34226,7 +34226,7 @@
     ],
     "SYNWAVE-TOOLS": [
      0,
-     "0.0.4"
+     "0.0.5"
     ],
     "SYNWAVE-UPDATER": [
      0,
@@ -34238,7 +34238,7 @@
     ],
     "TOOLS-GITHUB-ACTIONS-MONITOR": [
      1,
-     "2.2.5"
+     "2.2.6"
     ],
     "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID": [
      0,
@@ -34294,10 +34294,10 @@
     ]
    },
    "sentinel": {
-    "cand": 3,
-    "gaps": 180,
-    "min": 12395,
-    "red": 1
+    "cand": 2,
+    "gaps": 172,
+    "min": 6574,
+    "red": 2
    },
    "tests": {
     "ARMOR-ANDROID-CONTROL": 799,
@@ -34324,7 +34324,7 @@
     "EH3D-AUTOLEVEL": 355,
     "EH3D-BUNGARD-GUI": 793,
     "EH3D-CAM-DEBUGGER": 267,
-    "EH3D-COMMON": 1541,
+    "EH3D-COMMON": 1559,
     "EH3D-COMPONENT-INTELLIGENCE": 258,
     "EH3D-CORE-LIBS": 713,
     "EH3D-DESIGN-EXPLORER": 180,
@@ -34334,23 +34334,23 @@
     "EH3D-DRILLPRO": 568,
     "EH3D-GERBERVIEWER": 263,
     "EH3D-HYDRA-BRIDGE": 116,
-    "EH3D-IOS-CONTROL": 653,
+    "EH3D-IOS-CONTROL": 666,
     "EH3D-ISOCAM": 670,
     "EH3D-LAB-BRIDGE": 199,
     "EH3D-MANUFACTURING-PROFILE": 182,
-    "EH3D-NODE-PNP-FEEDER": 151,
-    "EH3D-NODE-PNP-HEAD": 165,
+    "EH3D-NODE-PNP-FEEDER": 184,
+    "EH3D-NODE-PNP-HEAD": 185,
     "EH3D-PHOENIX-3DP": 1751,
-    "EH3D-PHOENIX-CAD": 2254,
-    "EH3D-PHOENIX-CNC": 1578,
+    "EH3D-PHOENIX-CAD": 2261,
+    "EH3D-PHOENIX-CNC": 1582,
     "EH3D-PHOENIX-LASER": 1479,
     "EH3D-PHOENIX-PCB": 7197,
-    "EH3D-PHOENIX-PNP": 2325,
+    "EH3D-PHOENIX-PNP": 2337,
     "EH3D-PROJECT-PASSPORT": 177,
     "EH3D-ROUTEPRO": 227,
-    "EH3D-SERVER": 1668,
+    "EH3D-SERVER": 1694,
     "EH3D-STENCILCAM": 380,
-    "EH3D-STUDIO": 1065,
+    "EH3D-STUDIO": 1068,
     "EH3D-SUITE-LAUNCHER": 284,
     "EH3D-THERMAL-LAB": 182,
     "EH3D-TOOL-MANAGER": 332,
@@ -34446,7 +34446,7 @@
     "SYNWAVE-DOCS": 7,
     "SYNWAVE-ENCODER": 37,
     "SYNWAVE-FIRMWARE": 17,
-    "SYNWAVE-FPGA": 27,
+    "SYNWAVE-FPGA": 29,
     "SYNWAVE-HARDWARE": 17,
     "SYNWAVE-HMI": 32,
     "SYNWAVE-INFRA": 58,
@@ -34456,16 +34456,16 @@
     "SYNWAVE-OS": 98,
     "SYNWAVE-PA": 66,
     "SYNWAVE-POWER": 74,
-    "SYNWAVE-RF": 10,
+    "SYNWAVE-RF": 12,
     "SYNWAVE-RF-ANALYZER": 196,
     "SYNWAVE-SDK": 180,
-    "SYNWAVE-SERVER": 450,
+    "SYNWAVE-SERVER": 470,
     "SYNWAVE-STUDIO": 471,
     "SYNWAVE-TEST": 261,
-    "SYNWAVE-TOOLS": 137,
+    "SYNWAVE-TOOLS": 165,
     "SYNWAVE-UPDATER": 1117,
     "SYNWAVE-WATCH-ANDROID": 32,
-    "TOOLS-GITHUB-ACTIONS-MONITOR": 7077,
+    "TOOLS-GITHUB-ACTIONS-MONITOR": 7080,
     "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID": 153,
     "URTC": 403,
     "URTC-COMMON": 3863,
