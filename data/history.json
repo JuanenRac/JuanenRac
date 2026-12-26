@@ -34482,11 +34482,11 @@
   },
   {
    "actions": {
-    "fail": 62,
-    "min": 6922,
-    "ok": 2044,
-    "other": 42,
-    "runs": 2148
+    "fail": 70,
+    "min": 5963,
+    "ok": 1853,
+    "other": 36,
+    "runs": 1959
    },
    "areas": {
     "armor": {
@@ -34566,8 +34566,8 @@
     "eh3d": 50,
     "electro-hobby-3d": 50,
     "hydra-umc": 60,
-    "nexuswave": 30,
-    "synwave": 30,
+    "nexuswave": 31,
+    "synwave": 31,
     "urtc": 57
    },
    "repos": {
@@ -35069,7 +35069,7 @@
     ],
     "NEXUSWAVE-ANDROID": [
      0,
-     "0.0.4"
+     "0.0.5"
     ],
     "NEXUSWAVE-API": [
      0,
@@ -35089,7 +35089,7 @@
     ],
     "NEXUSWAVE-FIRMWARE": [
      0,
-     "0.0.5"
+     "0.0.6"
     ],
     "NEXUSWAVE-HARDWARE": [
      0,
@@ -35097,7 +35097,7 @@
     ],
     "NEXUSWAVE-HMI-LOCAL": [
      0,
-     "0.0.8"
+     "0.0.9"
     ],
     "NEXUSWAVE-IOS": [
      0,
@@ -35141,7 +35141,7 @@
     ],
     "NEXUSWAVE-STUDIO": [
      0,
-     "0.0.9"
+     "0.1.0"
     ],
     "NEXUSWAVE-TEST": [
      0,
@@ -35165,23 +35165,23 @@
     ],
     "SYNWAVE-ANDROID": [
      0,
-     "0.0.5"
+     "0.0.6"
     ],
     "SYNWAVE-BROADCAST": [
      0,
-     "0.0.3"
+     "0.0.4"
     ],
     "SYNWAVE-CONTROL": [
      0,
-     "0.0.6"
+     "0.0.7"
     ],
     "SYNWAVE-CORE": [
      0,
-     "0.0.6"
+     "0.0.7"
     ],
     "SYNWAVE-DOCS": [
      0,
-     "0.0.7"
+     "0.0.8"
     ],
     "SYNWAVE-ENCODER": [
      0,
@@ -35189,11 +35189,11 @@
     ],
     "SYNWAVE-FIRMWARE": [
      0,
-     "0.0.2"
+     "0.0.3"
     ],
     "SYNWAVE-FPGA": [
      0,
-     "0.0.5"
+     "0.0.6"
     ],
     "SYNWAVE-HARDWARE": [
      0,
@@ -35201,7 +35201,7 @@
     ],
     "SYNWAVE-HMI": [
      0,
-     "0.0.8"
+     "0.0.9"
     ],
     "SYNWAVE-INFRA": [
      0,
@@ -35217,11 +35217,11 @@
     ],
     "SYNWAVE-MUX": [
      0,
-     "0.1.0"
+     "0.1.1"
     ],
     "SYNWAVE-OS": [
      0,
-     "0.0.7"
+     "0.0.8"
     ],
     "SYNWAVE-PA": [
      0,
@@ -35241,23 +35241,23 @@
     ],
     "SYNWAVE-SDK": [
      0,
-     "0.0.6"
+     "0.0.7"
     ],
     "SYNWAVE-SERVER": [
      0,
-     "0.1.4"
+     "0.1.6"
     ],
     "SYNWAVE-STUDIO": [
      0,
-     "0.1.3"
+     "0.1.5"
     ],
     "SYNWAVE-TEST": [
      0,
-     "0.0.5"
+     "0.0.6"
     ],
     "SYNWAVE-TOOLS": [
      0,
-     "0.0.6"
+     "0.0.7"
     ],
     "SYNWAVE-UPDATER": [
      0,
@@ -35269,7 +35269,7 @@
     ],
     "TOOLS-GITHUB-ACTIONS-MONITOR": [
      1,
-     "2.2.6"
+     "2.2.7"
     ],
     "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID": [
      0,
@@ -35325,9 +35325,9 @@
     ]
    },
    "sentinel": {
-    "cand": 2,
-    "gaps": 177,
-    "min": 6922,
+    "cand": 4,
+    "gaps": 171,
+    "min": 5963,
     "red": 1
    },
    "tests": {
@@ -35461,7 +35461,7 @@
     "NEXUSWAVE-NODE-AUDIO-PROCESSOR": 9,
     "NEXUSWAVE-NODE-IP-MPX": 41,
     "NEXUSWAVE-NODE-MONITOR": 17,
-    "NEXUSWAVE-NODE-RDS": 11,
+    "NEXUSWAVE-NODE-RDS": 16,
     "NEXUSWAVE-NODE-TRANSMITTER-CONTROL": 9,
     "NEXUSWAVE-SDK": 103,
     "NEXUSWAVE-SERVER": 271,
@@ -35471,13 +35471,13 @@
     "NEXUSWAVE-UI": 42,
     "NEXUSWAVE-UPDATER": 1217,
     "SYNWAVE-ANDROID": 147,
-    "SYNWAVE-BROADCAST": 71,
+    "SYNWAVE-BROADCAST": 88,
     "SYNWAVE-CONTROL": 34,
-    "SYNWAVE-CORE": 250,
+    "SYNWAVE-CORE": 256,
     "SYNWAVE-DOCS": 7,
     "SYNWAVE-ENCODER": 39,
     "SYNWAVE-FIRMWARE": 17,
-    "SYNWAVE-FPGA": 32,
+    "SYNWAVE-FPGA": 40,
     "SYNWAVE-HARDWARE": 17,
     "SYNWAVE-HMI": 37,
     "SYNWAVE-INFRA": 58,
@@ -35489,14 +35489,14 @@
     "SYNWAVE-POWER": 74,
     "SYNWAVE-RF": 12,
     "SYNWAVE-RF-ANALYZER": 245,
-    "SYNWAVE-SDK": 180,
+    "SYNWAVE-SDK": 183,
     "SYNWAVE-SERVER": 487,
     "SYNWAVE-STUDIO": 509,
-    "SYNWAVE-TEST": 261,
+    "SYNWAVE-TEST": 271,
     "SYNWAVE-TOOLS": 166,
     "SYNWAVE-UPDATER": 1117,
     "SYNWAVE-WATCH-ANDROID": 32,
-    "TOOLS-GITHUB-ACTIONS-MONITOR": 7107,
+    "TOOLS-GITHUB-ACTIONS-MONITOR": 7116,
     "TOOLS-GITHUB-ACTIONS-MONITOR-ANDROID": 153,
     "URTC": 403,
     "URTC-COMMON": 3863,
