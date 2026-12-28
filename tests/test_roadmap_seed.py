@@ -286,6 +286,32 @@ class PlanningTests(unittest.TestCase):
         self.assertIn("software-only", text)
 
 
+class WritingTests(unittest.TestCase):
+    def setUp(self):
+        self.module, _ = load("tools")
+
+    def test_only_the_fields_that_differ_are_written(self):
+        item = self.module.SEED_ITEMS[0]
+        same = {"values": self.module.wanted_values(item)}
+        self.assertEqual(self.module.pending_values(item, same), {})
+        other = {"values": dict(self.module.wanted_values(item), Maturity="Scaffolding", Priority=None)}
+        self.assertEqual(set(self.module.pending_values(item, other)), {"Maturity", "Priority"})
+        self.assertEqual(self.module.pending_values(item, None), self.module.wanted_values(item))
+
+    def test_the_releases_table_lists_each_repository_once_in_order(self):
+        text = self.module.releases_section({"B-TWO": "v0.2.0", "A-ONE": "v0.1.0"})
+        self.assertIn("## Published releases", text)
+        self.assertLess(text.index("| A-ONE | v0.1.0 |"), text.index("| B-TWO | v0.2.0 |"))
+        self.assertEqual(self.module.releases_section({}), "")
+
+    def test_private_repositories_are_on_no_board(self):
+        private = re.compile(r"NEXUSWAVE-NODE-RVR|NEXUSWAVE-RVR|DT-CENTRAL")
+        for board in BOARDS:
+            module, _ = load(board)
+            for item in module.SEED_ITEMS:
+                self.assertIsNone(private.search(" ".join(item.values())), (board, item["title"]))
+
+
 class WorkflowTests(unittest.TestCase):
     def test_the_workflow_offers_the_reconcile_input_and_passes_the_flag(self):
         text = (ROOT / ".github" / "workflows" / "seed-ecosystem-roadmap.yml").read_text(encoding="utf-8")
