@@ -626,7 +626,7 @@ Calculé pour tout l'écosystème à partir de données réelles, jamais à la m
 **Outil de mise à jour :** [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) (version initiale) détecte, installe et met à jour les dépôts de cet écosystème, et [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) lui passe la main. Tous les dépôts n'ont pas encore de version publiée : sur son canal par défaut, il n'y a rien à installer pour ceux qui n'en ont pas.
 
 <!-- progress:synwave -->
-`\[█████████░░░░░░░░░░░] 45%` — Calculé à partir de données réelles : la maturité et la preuve que chacun de ses 26 dépôts déclare dans son propre manifeste, plus ses versions publiées, ses tests, son CI au vert et sa documentation en huit langues. Le jalon de 100 % est un écosystème entièrement intégré fonctionnant sur du matériel réel.
+`\[█████████░░░░░░░░░░░] 45%` — Calculé à partir de données réelles : la maturité et la preuve que chacun de ses 27 dépôts déclare dans son propre manifeste, plus ses versions publiées, ses tests, son CI au vert et sa documentation en huit langues. Le jalon de 100 % est un écosystème entièrement intégré fonctionnant sur du matériel réel.
 <!-- /progress:synwave -->
 
 <!-- status:synwave -->
@@ -636,14 +636,14 @@ Calculé pour tout l'écosystème à partir de données réelles, jamais à la m
 
 | Domaine | État | Avancement | Note |
 | --- | :---: | --- | --- |
-| Logiciel | 🟠 | `█████░░░░░ 50%` | 13 dépôts sur 26 sont au moins fonctionnels, selon la maturité que chacun déclare dans son propre manifeste. |
-| Tests | 🟡 | `███████▊░░ 77%` | 20 dépôts sur 26 ont des tests automatiques. |
-| Intégration continue | 🟢 | `██████████ 100%` | 26 dépôts sur 26 ont la dernière exécution de la CI sur la branche principale au vert. |
-| Versions publiées | 🟢 | `█████████▋ 96%` | 25 dépôts sur 26 ont publié au moins une version. |
-| Documentation | 🟢 | `██████████ 100%` | 26 dépôts sur 26 ont le README dans les huit langues. |
-| Simulation | 🟡 | `████████▏░ 81%` | 21 dépôts sur 26 ont été vérifiés au moins dans un simulateur. |
-| Matériel réel | 🔴 | `█▊░░░░░░░░ 17%` | 1 des 6 dépôts qui dépendent du matériel ont été vérifiés au banc ou sur le terrain ; les autres n'ont jamais fonctionné avec l'équipement réel. |
-| Production | 🔴 | `░░░░░░░░░░ 0%` | 0 dépôts sur 26 sont établis ou en production. |
+| Logiciel | 🟠 | `████▊░░░░░ 48%` | 13 dépôts sur 27 sont au moins fonctionnels, selon la maturité que chacun déclare dans son propre manifeste. |
+| Tests | 🟡 | `███████▊░░ 78%` | 21 dépôts sur 27 ont des tests automatiques. |
+| Intégration continue | 🟢 | `██████████ 100%` | 27 dépôts sur 27 ont la dernière exécution de la CI sur la branche principale au vert. |
+| Versions publiées | 🟢 | `█████████▎ 93%` | 25 dépôts sur 27 ont publié au moins une version. |
+| Documentation | 🟢 | `██████████ 100%` | 27 dépôts sur 27 ont le README dans les huit langues. |
+| Simulation | 🟡 | `████████▏░ 81%` | 22 dépôts sur 27 ont été vérifiés au moins dans un simulateur. |
+| Matériel réel | 🔴 | `█▍░░░░░░░░ 14%` | 1 des 7 dépôts qui dépendent du matériel ont été vérifiés au banc ou sur le terrain ; les autres n'ont jamais fonctionné avec l'équipement réel. |
+| Production | 🔴 | `░░░░░░░░░░ 0%` | 0 dépôts sur 27 sont établis ou en production. |
 <!-- /status:synwave -->
 
 > [!IMPORTANT]
@@ -666,7 +666,7 @@ Calculé pour tout l'écosystème à partir de données réelles, jamais à la m
 | <img src="icons/repos/SYNWAVE-SERVER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑SERVER](https://github.com/JuanenRac/SYNWAVE-SERVER) | 0.1.7 | Le serveur de SYNWAVE : le point unique auquel les clients s'adressent pour l'API, l'état et l'orchestration. |
 | <img src="icons/repos/SYNWAVE-STUDIO.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑STUDIO](https://github.com/JuanenRac/SYNWAVE-STUDIO) | 0.1.7 | L'application web pour configurer et exploiter SYNWAVE depuis un ordinateur. |
 | <img src="icons/repos/SYNWAVE-HMI.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑HMI](https://github.com/JuanenRac/SYNWAVE-HMI) | 0.1.1 | La console locale de l'équipement, sur un écran tactile ESP32-P4. |
-| <img src="icons/repos/SYNWAVE-HMI-NETWORK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑HMI‑NETWORK](https://github.com/JuanenRac/SYNWAVE-HMI-NETWORK) | 0.0.1 | La version réseau de l'écran local, sur un écran tactile ESP32-P4 avec Ethernet. |
+| <img src="icons/repos/SYNWAVE-HMI-NETWORK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑HMI‑NETWORK](https://github.com/JuanenRac/SYNWAVE-HMI-NETWORK) | 0.0.1* | La version réseau de l'écran local, sur un écran tactile ESP32-P4 avec Ethernet. |
 | <img src="icons/repos/SYNWAVE-ANDROID.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑ANDROID](https://github.com/JuanenRac/SYNWAVE-ANDROID) | 0.0.7 | L'application Android pour superviser et piloter SYNWAVE depuis un téléphone ou une tablette. |
 | <img src="icons/repos/SYNWAVE-IOS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑IOS](https://github.com/JuanenRac/SYNWAVE-IOS) | 0.0.1* | L'application iPhone pour superviser et piloter SYNWAVE ; pas encore essayée sur un appareil. |
 | <img src="icons/repos/SYNWAVE-WATCH-ANDROID.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑WATCH‑ANDROID](https://github.com/JuanenRac/SYNWAVE-WATCH-ANDROID) | 0.0.3 | L'application Wear OS pour les alertes et un bref résumé de l'état au poignet. |
@@ -720,7 +720,7 @@ Calculé pour tout l'écosystème à partir de données réelles, jamais à la m
 **Outil de mise à jour :** [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) (version initiale) détecte, installe et met à jour les dépôts de cet écosystème, et [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) lui passe la main. Tous les dépôts n'ont pas encore de version publiée : sur son canal par défaut, il n'y a rien à installer pour ceux qui n'en ont pas.
 
 <!-- progress:nexuswave -->
-`\[██████████▍░░░░░░░░░] 52%` — Calculé à partir de données réelles : la maturité et la preuve que chacun de ses 24 dépôts déclare dans son propre manifeste, plus ses versions publiées, ses tests, son CI au vert et sa documentation en huit langues. Le jalon de 100 % est un écosystème entièrement intégré fonctionnant sur du matériel réel.
+`\[██████████▎░░░░░░░░░] 51%` — Calculé à partir de données réelles : la maturité et la preuve que chacun de ses 25 dépôts déclare dans son propre manifeste, plus ses versions publiées, ses tests, son CI au vert et sa documentation en huit langues. Le jalon de 100 % est un écosystème entièrement intégré fonctionnant sur du matériel réel.
 <!-- /progress:nexuswave -->
 
 <!-- status:nexuswave -->
@@ -730,14 +730,14 @@ Calculé pour tout l'écosystème à partir de données réelles, jamais à la m
 
 | Domaine | État | Avancement | Note |
 | --- | :---: | --- | --- |
-| Logiciel | 🟡 | `███████▉░░ 79%` | 19 dépôts sur 24 sont au moins fonctionnels, selon la maturité que chacun déclare dans son propre manifeste. |
-| Tests | 🟢 | `█████████▎ 92%` | 22 dépôts sur 24 ont des tests automatiques. |
-| Intégration continue | 🟢 | `██████████ 100%` | 24 dépôts sur 24 ont la dernière exécution de la CI sur la branche principale au vert. |
-| Versions publiées | 🟢 | `█████████▋ 96%` | 23 dépôts sur 24 ont publié au moins une version. |
-| Documentation | 🟢 | `██████████ 100%` | 24 dépôts sur 24 ont le README dans les huit langues. |
-| Simulation | 🟢 | `█████████▎ 92%` | 22 dépôts sur 24 ont été vérifiés au moins dans un simulateur. |
-| Matériel réel | 🔴 | `█▎░░░░░░░░ 13%` | 1 des 8 dépôts qui dépendent du matériel ont été vérifiés au banc ou sur le terrain ; les autres n'ont jamais fonctionné avec l'équipement réel. |
-| Production | 🔴 | `░░░░░░░░░░ 0%` | 0 dépôts sur 24 sont établis ou en production. |
+| Logiciel | 🟡 | `███████▋░░ 76%` | 19 dépôts sur 25 sont au moins fonctionnels, selon la maturité que chacun déclare dans son propre manifeste. |
+| Tests | 🟢 | `█████████▎ 92%` | 23 dépôts sur 25 ont des tests automatiques. |
+| Intégration continue | 🟢 | `██████████ 100%` | 25 dépôts sur 25 ont la dernière exécution de la CI sur la branche principale au vert. |
+| Versions publiées | 🟢 | `█████████▎ 92%` | 23 dépôts sur 25 ont publié au moins une version. |
+| Documentation | 🟢 | `██████████ 100%` | 25 dépôts sur 25 ont le README dans les huit langues. |
+| Simulation | 🟡 | `████████▊░ 88%` | 22 dépôts sur 25 ont été vérifiés au moins dans un simulateur. |
+| Matériel réel | 🔴 | `█▏░░░░░░░░ 11%` | 1 des 9 dépôts qui dépendent du matériel ont été vérifiés au banc ou sur le terrain ; les autres n'ont jamais fonctionné avec l'équipement réel. |
+| Production | 🔴 | `░░░░░░░░░░ 0%` | 0 dépôts sur 25 sont établis ou en production. |
 <!-- /status:nexuswave -->
 
 > [!IMPORTANT]
@@ -773,7 +773,7 @@ Calculé pour tout l'écosystème à partir de données réelles, jamais à la m
 | <img src="icons/repos/NEXUSWAVE-NODE-TRANSMITTER-CONTROL.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑NODE‑TRANSMITTER‑CONTROL](https://github.com/JuanenRac/NEXUSWAVE-NODE-TRANSMITTER-CONTROL) | 0.0.6 | Télémétrie, alarmes et contrôle autorisé d'émetteurs. |
 | <img src="icons/repos/NEXUSWAVE-HARDWARE.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑HARDWARE](https://github.com/JuanenRac/NEXUSWAVE-HARDWARE) | 0.0.2 | Électronique, mécanique et chaîne MPX analogique. |
 | <img src="icons/repos/NEXUSWAVE-HMI.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑HMI](https://github.com/JuanenRac/NEXUSWAVE-HMI) | 0.1.0 | Écran tactile local d'exploitation. |
-| <img src="icons/repos/NEXUSWAVE-HMI-NETWORK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑HMI‑NETWORK](https://github.com/JuanenRac/NEXUSWAVE-HMI-NETWORK) | 0.0.1 | La version réseau de l'écran local, sur un écran tactile ESP32-P4 avec Ethernet. |
+| <img src="icons/repos/NEXUSWAVE-HMI-NETWORK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑HMI‑NETWORK](https://github.com/JuanenRac/NEXUSWAVE-HMI-NETWORK) | 0.0.1* | La version réseau de l'écran local, sur un écran tactile ESP32-P4 avec Ethernet. |
 
 ### Serveur et services
 | Dépôt&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version&nbsp;&nbsp; | Description&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="icons/spacer.svg" width="1400" height="1" alt=""> |

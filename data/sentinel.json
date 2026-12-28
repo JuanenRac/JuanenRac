@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-26T20:14:08Z",
+ "asof": "2026-12-28T09:14:13Z",
  "ci": {
   "checked": 918,
   "red": [
@@ -15,38 +15,38 @@
  "compute": {
   "top": [
    {
-    "min24": 1005,
+    "min24": 0,
+    "min7": 3755,
+    "repo": "ARMOR-DOCS"
+   },
+   {
+    "min24": 0,
+    "min7": 1568,
+    "repo": "EH3D-STENCILCAM"
+   },
+   {
+    "min24": 0,
+    "min7": 1564,
+    "repo": "EH3D-ISOCAM"
+   },
+   {
+    "min24": 0,
+    "min7": 1497,
+    "repo": "EH3D-PHOENIX-PCB"
+   },
+   {
+    "min24": 0,
+    "min7": 1114,
+    "repo": "EH3D-SERVER"
+   },
+   {
+    "min24": 0,
     "min7": 1057,
     "repo": "TOOLS-GITHUB-ACTIONS-MONITOR"
-   },
-   {
-    "min24": 438,
-    "min7": 438,
-    "repo": "SYNWAVE-FPGA"
-   },
-   {
-    "min24": 420,
-    "min7": 420,
-    "repo": "SYNWAVE-OS"
-   },
-   {
-    "min24": 409,
-    "min7": 409,
-    "repo": "NEXUSWAVE-ANDROID"
-   },
-   {
-    "min24": 355,
-    "min7": 355,
-    "repo": "SYNWAVE-HMI"
-   },
-   {
-    "min24": 293,
-    "min7": 293,
-    "repo": "SYNWAVE-MUX"
    }
   ],
-  "total24": 6312,
-  "total7": 42799,
+  "total24": 0,
+  "total7": 41178,
   "warn": false
  },
  "delivery": {
@@ -162,6 +162,12 @@
  },
  "events": [
   {
+   "at": "2026-12-28T09:14:13Z",
+   "kind": "released",
+   "repo": "NEXUSWAVE-HMI",
+   "tag": "v0.1.0"
+  },
+  {
    "at": "2026-12-26T20:14:08Z",
    "kind": "released",
    "repo": "NEXUSWAVE-AUDIO-DSP",
@@ -220,12 +226,6 @@
    "kind": "released",
    "repo": "NEXUSWAVE-FIRMWARE",
    "tag": "v0.0.7"
-  },
-  {
-   "at": "2026-12-26T20:07:01Z",
-   "kind": "released",
-   "repo": "NEXUSWAVE-HMI-LOCAL",
-   "tag": "v0.1.0"
   },
   {
    "at": "2026-12-26T20:07:01Z",
@@ -343,9 +343,9 @@
   }
  ],
  "health": {
-  "age_minutes": 5,
+  "age_minutes": 10,
   "build_queue_seconds": 0,
-  "gap_minutes": 10
+  "gap_minutes": 2225
  },
  "hygiene": {
   "allowed_missing": [
@@ -665,7 +665,7 @@
   "NEXUSWAVE-DOCS": "v0.0.6",
   "NEXUSWAVE-FIRMWARE": "v0.0.7",
   "NEXUSWAVE-HARDWARE": "v0.0.2",
-  "NEXUSWAVE-HMI-LOCAL": "v0.1.0",
+  "NEXUSWAVE-HMI": "v0.1.0",
   "NEXUSWAVE-MONITORING": "v0.0.7",
   "NEXUSWAVE-NETWORK": "v0.0.3",
   "NEXUSWAVE-NODE-AUDIO-PROCESSOR": "v0.0.6",
@@ -722,7 +722,6 @@
  },
  "trend": {
   "cand": [
-   47,
    8,
    4,
    0,
@@ -751,10 +750,10 @@
    6,
    13,
    2,
+   2,
    2
   ],
   "dates": [
-   "2026-11-18",
    "2026-11-19",
    "2026-11-20",
    "2026-11-21",
@@ -783,10 +782,10 @@
    "2026-12-23",
    "2026-12-24",
    "2026-12-25",
-   "2026-12-26"
+   "2026-12-26",
+   "2026-12-28"
   ],
   "gaps": [
-   0,
    1,
    2,
    4,
@@ -815,10 +814,10 @@
    69,
    60,
    172,
+   180,
    180
   ],
   "min": [
-   5009,
    6712,
    4279,
    13511,
@@ -847,10 +846,10 @@
    17485,
    24465,
    6574,
-   6312
+   6312,
+   0
   ],
   "red": [
-   0,
    0,
    0,
    0,
@@ -879,6 +878,7 @@
    1,
    1,
    2,
+   1,
    1
   ]
  },

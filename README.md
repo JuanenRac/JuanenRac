@@ -628,7 +628,7 @@ Calculated for the whole ecosystem from real data, never typed by hand; a light 
 **Updater:** [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) (early version) finds, installs and updates the repositories of this ecosystem, and [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) hands over to it. Not every repository has a release yet; on its default channel there is nothing to install for those that have none.
 
 <!-- progress:synwave -->
-`[█████████░░░░░░░░░░░] 45%` — Calculated from real data: the maturity and the evidence that each of its 26 repositories declares in its own manifest, plus its published releases, its tests, its green CI and its documentation in eight languages. The 100% milestone is a fully integrated ecosystem operating on real hardware.
+`[█████████░░░░░░░░░░░] 45%` — Calculated from real data: the maturity and the evidence that each of its 27 repositories declares in its own manifest, plus its published releases, its tests, its green CI and its documentation in eight languages. The 100% milestone is a fully integrated ecosystem operating on real hardware.
 <!-- /progress:synwave -->
 
 <!-- status:synwave -->
@@ -638,14 +638,14 @@ Calculated for the whole ecosystem from real data, never typed by hand; a light 
 
 | Area | Status | Progress | Note |
 | --- | :---: | --- | --- |
-| Software | 🟠 | `█████░░░░░ 50%` | 13 of 26 repositories are at least functional, by the maturity each declares in its own manifest. |
-| Tests | 🟡 | `███████▊░░ 77%` | 20 of 26 repositories have automated tests. |
-| Continuous integration | 🟢 | `██████████ 100%` | 26 of 26 repositories have the last CI run on the main branch green. |
-| Releases | 🟢 | `█████████▋ 96%` | 25 of 26 repositories have published at least one release. |
-| Documentation | 🟢 | `██████████ 100%` | 26 of 26 repositories have the README in the eight languages. |
-| Simulation | 🟡 | `████████▏░ 81%` | 21 of 26 repositories have been checked at least in a simulator. |
-| Real hardware | 🔴 | `█▊░░░░░░░░ 17%` | 1 of the 6 repositories that depend on hardware have been checked on a bench or in the field; the rest have never run on the real thing. |
-| Production | 🔴 | `░░░░░░░░░░ 0%` | 0 of 26 repositories are established or in production. |
+| Software | 🟠 | `████▊░░░░░ 48%` | 13 of 27 repositories are at least functional, by the maturity each declares in its own manifest. |
+| Tests | 🟡 | `███████▊░░ 78%` | 21 of 27 repositories have automated tests. |
+| Continuous integration | 🟢 | `██████████ 100%` | 27 of 27 repositories have the last CI run on the main branch green. |
+| Releases | 🟢 | `█████████▎ 93%` | 25 of 27 repositories have published at least one release. |
+| Documentation | 🟢 | `██████████ 100%` | 27 of 27 repositories have the README in the eight languages. |
+| Simulation | 🟡 | `████████▏░ 81%` | 22 of 27 repositories have been checked at least in a simulator. |
+| Real hardware | 🔴 | `█▍░░░░░░░░ 14%` | 1 of the 7 repositories that depend on hardware have been checked on a bench or in the field; the rest have never run on the real thing. |
+| Production | 🔴 | `░░░░░░░░░░ 0%` | 0 of 27 repositories are established or in production. |
 <!-- /status:synwave -->
 
 > [!IMPORTANT]
@@ -668,7 +668,7 @@ Calculated for the whole ecosystem from real data, never typed by hand; a light 
 | <img src="icons/repos/SYNWAVE-SERVER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑SERVER](https://github.com/JuanenRac/SYNWAVE-SERVER) | 0.1.7 | The server of SYNWAVE: the single point that clients talk to for API, state and orchestration. |
 | <img src="icons/repos/SYNWAVE-STUDIO.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑STUDIO](https://github.com/JuanenRac/SYNWAVE-STUDIO) | 0.1.7 | The web application to configure and operate SYNWAVE from a computer. |
 | <img src="icons/repos/SYNWAVE-HMI.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑HMI](https://github.com/JuanenRac/SYNWAVE-HMI) | 0.1.1 | The local console of the equipment, on an ESP32-P4 touch display. |
-| <img src="icons/repos/SYNWAVE-HMI-NETWORK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑HMI‑NETWORK](https://github.com/JuanenRac/SYNWAVE-HMI-NETWORK) | 0.0.1 | The network version of the local screen, on an ESP32-P4 touch display with Ethernet. |
+| <img src="icons/repos/SYNWAVE-HMI-NETWORK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑HMI‑NETWORK](https://github.com/JuanenRac/SYNWAVE-HMI-NETWORK) | 0.0.1* | The network version of the local screen, on an ESP32-P4 touch display with Ethernet. |
 | <img src="icons/repos/SYNWAVE-ANDROID.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑ANDROID](https://github.com/JuanenRac/SYNWAVE-ANDROID) | 0.0.7 | The Android application to supervise and control SYNWAVE from a phone or tablet. |
 | <img src="icons/repos/SYNWAVE-IOS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑IOS](https://github.com/JuanenRac/SYNWAVE-IOS) | 0.0.1* | The iPhone application to supervise and control SYNWAVE; not tried on a device. |
 | <img src="icons/repos/SYNWAVE-WATCH-ANDROID.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑WATCH‑ANDROID](https://github.com/JuanenRac/SYNWAVE-WATCH-ANDROID) | 0.0.3 | The Wear OS application for alerts and a short status summary on the wrist. |
@@ -722,7 +722,7 @@ Calculated for the whole ecosystem from real data, never typed by hand; a light 
 **Updater:** [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) (early version) finds, installs and updates the repositories of this ecosystem, and [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) hands over to it. Not every repository has a release yet; on its default channel there is nothing to install for those that have none.
 
 <!-- progress:nexuswave -->
-`[██████████▍░░░░░░░░░] 52%` — Calculated from real data: the maturity and the evidence that each of its 24 repositories declares in its own manifest, plus its published releases, its tests, its green CI and its documentation in eight languages. The 100% milestone is a fully integrated ecosystem operating on real hardware.
+`[██████████▎░░░░░░░░░] 51%` — Calculated from real data: the maturity and the evidence that each of its 25 repositories declares in its own manifest, plus its published releases, its tests, its green CI and its documentation in eight languages. The 100% milestone is a fully integrated ecosystem operating on real hardware.
 <!-- /progress:nexuswave -->
 
 <!-- status:nexuswave -->
@@ -732,14 +732,14 @@ Calculated for the whole ecosystem from real data, never typed by hand; a light 
 
 | Area | Status | Progress | Note |
 | --- | :---: | --- | --- |
-| Software | 🟡 | `███████▉░░ 79%` | 19 of 24 repositories are at least functional, by the maturity each declares in its own manifest. |
-| Tests | 🟢 | `█████████▎ 92%` | 22 of 24 repositories have automated tests. |
-| Continuous integration | 🟢 | `██████████ 100%` | 24 of 24 repositories have the last CI run on the main branch green. |
-| Releases | 🟢 | `█████████▋ 96%` | 23 of 24 repositories have published at least one release. |
-| Documentation | 🟢 | `██████████ 100%` | 24 of 24 repositories have the README in the eight languages. |
-| Simulation | 🟢 | `█████████▎ 92%` | 22 of 24 repositories have been checked at least in a simulator. |
-| Real hardware | 🔴 | `█▎░░░░░░░░ 13%` | 1 of the 8 repositories that depend on hardware have been checked on a bench or in the field; the rest have never run on the real thing. |
-| Production | 🔴 | `░░░░░░░░░░ 0%` | 0 of 24 repositories are established or in production. |
+| Software | 🟡 | `███████▋░░ 76%` | 19 of 25 repositories are at least functional, by the maturity each declares in its own manifest. |
+| Tests | 🟢 | `█████████▎ 92%` | 23 of 25 repositories have automated tests. |
+| Continuous integration | 🟢 | `██████████ 100%` | 25 of 25 repositories have the last CI run on the main branch green. |
+| Releases | 🟢 | `█████████▎ 92%` | 23 of 25 repositories have published at least one release. |
+| Documentation | 🟢 | `██████████ 100%` | 25 of 25 repositories have the README in the eight languages. |
+| Simulation | 🟡 | `████████▊░ 88%` | 22 of 25 repositories have been checked at least in a simulator. |
+| Real hardware | 🔴 | `█▏░░░░░░░░ 11%` | 1 of the 9 repositories that depend on hardware have been checked on a bench or in the field; the rest have never run on the real thing. |
+| Production | 🔴 | `░░░░░░░░░░ 0%` | 0 of 25 repositories are established or in production. |
 <!-- /status:nexuswave -->
 
 > [!IMPORTANT]
@@ -775,7 +775,7 @@ Calculated for the whole ecosystem from real data, never typed by hand; a light 
 | <img src="icons/repos/NEXUSWAVE-NODE-TRANSMITTER-CONTROL.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑NODE‑TRANSMITTER‑CONTROL](https://github.com/JuanenRac/NEXUSWAVE-NODE-TRANSMITTER-CONTROL) | 0.0.6 | Transmitter telemetry, alarms and authorised control. |
 | <img src="icons/repos/NEXUSWAVE-HARDWARE.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑HARDWARE](https://github.com/JuanenRac/NEXUSWAVE-HARDWARE) | 0.0.2 | Electronics, mechanics and analog MPX chain. |
 | <img src="icons/repos/NEXUSWAVE-HMI.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑HMI](https://github.com/JuanenRac/NEXUSWAVE-HMI) | 0.1.0 | Local touch screen of operation. |
-| <img src="icons/repos/NEXUSWAVE-HMI-NETWORK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑HMI‑NETWORK](https://github.com/JuanenRac/NEXUSWAVE-HMI-NETWORK) | 0.0.1 | The network version of the local screen, on an ESP32-P4 touch display with Ethernet. |
+| <img src="icons/repos/NEXUSWAVE-HMI-NETWORK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑HMI‑NETWORK](https://github.com/JuanenRac/NEXUSWAVE-HMI-NETWORK) | 0.0.1* | The network version of the local screen, on an ESP32-P4 touch display with Ethernet. |
 
 ### Server and services
 | Repository&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version&nbsp;&nbsp; | Description&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="icons/spacer.svg" width="1400" height="1" alt=""> |

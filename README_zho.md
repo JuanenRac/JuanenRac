@@ -626,7 +626,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 **更新器:**[SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER)(早期版本)负责发现、安装和更新该生态系统的仓库,[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 把工作交给它。并非所有仓库都已发布版本;对于尚未发布版本的仓库,它在默认通道上没有可安装的内容。
 
 <!-- progress:synwave -->
-`\[█████████░░░░░░░░░░░] 45%` — 根据真实数据计算：其 26 个仓库各自在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档。100% 的里程碑是一个完全集成并在真实硬件上运行的生态系统。
+`\[█████████░░░░░░░░░░░] 45%` — 根据真实数据计算：其 27 个仓库各自在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档。100% 的里程碑是一个完全集成并在真实硬件上运行的生态系统。
 <!-- /progress:synwave -->
 
 <!-- status:synwave -->
@@ -636,14 +636,14 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 
 | 领域 | 状态 | 进度 | 说明 |
 | --- | :---: | --- | --- |
-| 软件 | 🟠 | `█████░░░░░ 50%` | 26 个仓库中有 13 个至少达到可用阶段，依据是各自清单中声明的成熟度。 |
-| 测试 | 🟡 | `███████▊░░ 77%` | 26 个仓库中有 20 个有自动化测试。 |
-| 持续集成 | 🟢 | `██████████ 100%` | 26 个仓库中有 26 个在主分支上最近一次 CI 运行为绿色。 |
-| 已发布版本 | 🟢 | `█████████▋ 96%` | 26 个仓库中有 25 个至少发布过一个版本。 |
-| 文档 | 🟢 | `██████████ 100%` | 26 个仓库中有 26 个提供八种语言的 README。 |
-| 仿真 | 🟡 | `████████▏░ 81%` | 26 个仓库中有 21 个至少在仿真器中验证过。 |
-| 真实硬件 | 🔴 | `█▊░░░░░░░░ 17%` | 依赖硬件的 6 个仓库中有 1 个在台架或现场验证过；其余从未在真实设备上运行。 |
-| 生产 | 🔴 | `░░░░░░░░░░ 0%` | 26 个仓库中有 0 个已成熟或已投入生产。 |
+| 软件 | 🟠 | `████▊░░░░░ 48%` | 27 个仓库中有 13 个至少达到可用阶段，依据是各自清单中声明的成熟度。 |
+| 测试 | 🟡 | `███████▊░░ 78%` | 27 个仓库中有 21 个有自动化测试。 |
+| 持续集成 | 🟢 | `██████████ 100%` | 27 个仓库中有 27 个在主分支上最近一次 CI 运行为绿色。 |
+| 已发布版本 | 🟢 | `█████████▎ 93%` | 27 个仓库中有 25 个至少发布过一个版本。 |
+| 文档 | 🟢 | `██████████ 100%` | 27 个仓库中有 27 个提供八种语言的 README。 |
+| 仿真 | 🟡 | `████████▏░ 81%` | 27 个仓库中有 22 个至少在仿真器中验证过。 |
+| 真实硬件 | 🔴 | `█▍░░░░░░░░ 14%` | 依赖硬件的 7 个仓库中有 1 个在台架或现场验证过；其余从未在真实设备上运行。 |
+| 生产 | 🔴 | `░░░░░░░░░░ 0%` | 27 个仓库中有 0 个已成熟或已投入生产。 |
 <!-- /status:synwave -->
 
 > [!IMPORTANT]
@@ -666,7 +666,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 | <img src="icons/repos/SYNWAVE-SERVER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑SERVER](https://github.com/JuanenRac/SYNWAVE-SERVER) | 0.1.7 | SYNWAVE 的服务器：客户端获取 API、状态和编排功能的唯一入口。 |
 | <img src="icons/repos/SYNWAVE-STUDIO.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑STUDIO](https://github.com/JuanenRac/SYNWAVE-STUDIO) | 0.1.7 | 用于在电脑上配置和操作 SYNWAVE 的 Web 应用。 |
 | <img src="icons/repos/SYNWAVE-HMI.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑HMI](https://github.com/JuanenRac/SYNWAVE-HMI) | 0.1.1 | 设备的本地控制台，运行在 ESP32-P4 触摸屏上。 |
-| <img src="icons/repos/SYNWAVE-HMI-NETWORK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑HMI‑NETWORK](https://github.com/JuanenRac/SYNWAVE-HMI-NETWORK) | 0.0.1 | 本地屏幕的网络版本，运行在带以太网的 ESP32-P4 触摸屏上。 |
+| <img src="icons/repos/SYNWAVE-HMI-NETWORK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑HMI‑NETWORK](https://github.com/JuanenRac/SYNWAVE-HMI-NETWORK) | 0.0.1* | 本地屏幕的网络版本，运行在带以太网的 ESP32-P4 触摸屏上。 |
 | <img src="icons/repos/SYNWAVE-ANDROID.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑ANDROID](https://github.com/JuanenRac/SYNWAVE-ANDROID) | 0.0.7 | 用手机或平板监控和控制 SYNWAVE 的 Android 应用。 |
 | <img src="icons/repos/SYNWAVE-IOS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑IOS](https://github.com/JuanenRac/SYNWAVE-IOS) | 0.0.1* | 用于监控和操作 SYNWAVE 的 iPhone 应用；尚未在设备上试用。 |
 | <img src="icons/repos/SYNWAVE-WATCH-ANDROID.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑WATCH‑ANDROID](https://github.com/JuanenRac/SYNWAVE-WATCH-ANDROID) | 0.0.3 | 在手腕上查看警报和简要状态的 Wear OS 应用。 |
@@ -720,7 +720,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 **更新器:**[NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER)(早期版本)负责发现、安装和更新该生态系统的仓库,[ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) 把工作交给它。并非所有仓库都已发布版本;对于尚未发布版本的仓库,它在默认通道上没有可安装的内容。
 
 <!-- progress:nexuswave -->
-`\[██████████▍░░░░░░░░░] 52%` — 根据真实数据计算：其 24 个仓库各自在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档。100% 的里程碑是一个完全集成并在真实硬件上运行的生态系统。
+`\[██████████▎░░░░░░░░░] 51%` — 根据真实数据计算：其 25 个仓库各自在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档。100% 的里程碑是一个完全集成并在真实硬件上运行的生态系统。
 <!-- /progress:nexuswave -->
 
 <!-- status:nexuswave -->
@@ -730,14 +730,14 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 
 | 领域 | 状态 | 进度 | 说明 |
 | --- | :---: | --- | --- |
-| 软件 | 🟡 | `███████▉░░ 79%` | 24 个仓库中有 19 个至少达到可用阶段，依据是各自清单中声明的成熟度。 |
-| 测试 | 🟢 | `█████████▎ 92%` | 24 个仓库中有 22 个有自动化测试。 |
-| 持续集成 | 🟢 | `██████████ 100%` | 24 个仓库中有 24 个在主分支上最近一次 CI 运行为绿色。 |
-| 已发布版本 | 🟢 | `█████████▋ 96%` | 24 个仓库中有 23 个至少发布过一个版本。 |
-| 文档 | 🟢 | `██████████ 100%` | 24 个仓库中有 24 个提供八种语言的 README。 |
-| 仿真 | 🟢 | `█████████▎ 92%` | 24 个仓库中有 22 个至少在仿真器中验证过。 |
-| 真实硬件 | 🔴 | `█▎░░░░░░░░ 13%` | 依赖硬件的 8 个仓库中有 1 个在台架或现场验证过；其余从未在真实设备上运行。 |
-| 生产 | 🔴 | `░░░░░░░░░░ 0%` | 24 个仓库中有 0 个已成熟或已投入生产。 |
+| 软件 | 🟡 | `███████▋░░ 76%` | 25 个仓库中有 19 个至少达到可用阶段，依据是各自清单中声明的成熟度。 |
+| 测试 | 🟢 | `█████████▎ 92%` | 25 个仓库中有 23 个有自动化测试。 |
+| 持续集成 | 🟢 | `██████████ 100%` | 25 个仓库中有 25 个在主分支上最近一次 CI 运行为绿色。 |
+| 已发布版本 | 🟢 | `█████████▎ 92%` | 25 个仓库中有 23 个至少发布过一个版本。 |
+| 文档 | 🟢 | `██████████ 100%` | 25 个仓库中有 25 个提供八种语言的 README。 |
+| 仿真 | 🟡 | `████████▊░ 88%` | 25 个仓库中有 22 个至少在仿真器中验证过。 |
+| 真实硬件 | 🔴 | `█▏░░░░░░░░ 11%` | 依赖硬件的 9 个仓库中有 1 个在台架或现场验证过；其余从未在真实设备上运行。 |
+| 生产 | 🔴 | `░░░░░░░░░░ 0%` | 25 个仓库中有 0 个已成熟或已投入生产。 |
 <!-- /status:nexuswave -->
 
 > [!IMPORTANT]
@@ -773,7 +773,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 | <img src="icons/repos/NEXUSWAVE-NODE-TRANSMITTER-CONTROL.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑NODE‑TRANSMITTER‑CONTROL](https://github.com/JuanenRac/NEXUSWAVE-NODE-TRANSMITTER-CONTROL) | 0.0.6 | 发射机遥测、告警与授权控制。 |
 | <img src="icons/repos/NEXUSWAVE-HARDWARE.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑HARDWARE](https://github.com/JuanenRac/NEXUSWAVE-HARDWARE) | 0.0.2 | 电子、结构与模拟 MPX 链路。 |
 | <img src="icons/repos/NEXUSWAVE-HMI.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑HMI](https://github.com/JuanenRac/NEXUSWAVE-HMI) | 0.1.0 | 本地操作触摸屏。 |
-| <img src="icons/repos/NEXUSWAVE-HMI-NETWORK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑HMI‑NETWORK](https://github.com/JuanenRac/NEXUSWAVE-HMI-NETWORK) | 0.0.1 | 本地屏幕的网络版本，运行在带以太网的 ESP32-P4 触摸屏上。 |
+| <img src="icons/repos/NEXUSWAVE-HMI-NETWORK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑HMI‑NETWORK](https://github.com/JuanenRac/NEXUSWAVE-HMI-NETWORK) | 0.0.1* | 本地屏幕的网络版本，运行在带以太网的 ESP32-P4 触摸屏上。 |
 
 ### 服务器与服务
 | 仓⁠库⁠&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 版⁠本⁠&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 说⁠明⁠&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="icons/spacer.svg" width="1400" height="1" alt=""> |

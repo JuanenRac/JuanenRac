@@ -626,7 +626,7 @@ Calculado para todo o ecossistema com dados reais, nunca à mão; uma luz passa 
 **Atualizador:** [SYNWAVE-UPDATER](https://github.com/JuanenRac/SYNWAVE-UPDATER) (versão inicial) deteta, instala e atualiza os repositórios deste ecossistema, e o [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) passa-lhe o trabalho. Nem todos os repositórios têm ainda uma release; no canal por omissão não há nada para instalar dos que não a têm.
 
 <!-- progress:synwave -->
-`\[█████████░░░░░░░░░░░] 45%` — Calculado a partir de dados reais: a maturidade e a evidência que cada um dos seus 26 repositórios declara no seu próprio manifesto, mais as suas versões publicadas, os seus testes, o seu CI em verde e a documentação em oito idiomas. O marco de 100% é um ecossistema totalmente integrado a funcionar em hardware real.
+`\[█████████░░░░░░░░░░░] 45%` — Calculado a partir de dados reais: a maturidade e a evidência que cada um dos seus 27 repositórios declara no seu próprio manifesto, mais as suas versões publicadas, os seus testes, o seu CI em verde e a documentação em oito idiomas. O marco de 100% é um ecossistema totalmente integrado a funcionar em hardware real.
 <!-- /progress:synwave -->
 
 <!-- status:synwave -->
@@ -636,14 +636,14 @@ Calculado para todo o ecossistema com dados reais, nunca à mão; uma luz passa 
 
 | Área | Estado | Progresso | Nota |
 | --- | :---: | --- | --- |
-| Software | 🟠 | `█████░░░░░ 50%` | 13 de 26 repositórios são pelo menos funcionais, segundo a maturidade que cada um declara no seu próprio manifesto. |
-| Testes | 🟡 | `███████▊░░ 77%` | 20 de 26 repositórios têm testes automáticos. |
-| Integração contínua | 🟢 | `██████████ 100%` | 26 de 26 repositórios têm a última execução do CI no ramo principal em verde. |
-| Versões publicadas | 🟢 | `█████████▋ 96%` | 25 de 26 repositórios publicaram pelo menos uma versão. |
-| Documentação | 🟢 | `██████████ 100%` | 26 de 26 repositórios têm o README nas oito línguas. |
-| Simulação | 🟡 | `████████▏░ 81%` | 21 de 26 repositórios foram verificados pelo menos num simulador. |
-| Hardware real | 🔴 | `█▊░░░░░░░░ 17%` | 1 dos 6 repositórios que dependem de hardware foram verificados em bancada ou no terreno; os restantes nunca funcionaram com o equipamento real. |
-| Produção | 🔴 | `░░░░░░░░░░ 0%` | 0 de 26 repositórios estão consolidados ou em produção. |
+| Software | 🟠 | `████▊░░░░░ 48%` | 13 de 27 repositórios são pelo menos funcionais, segundo a maturidade que cada um declara no seu próprio manifesto. |
+| Testes | 🟡 | `███████▊░░ 78%` | 21 de 27 repositórios têm testes automáticos. |
+| Integração contínua | 🟢 | `██████████ 100%` | 27 de 27 repositórios têm a última execução do CI no ramo principal em verde. |
+| Versões publicadas | 🟢 | `█████████▎ 93%` | 25 de 27 repositórios publicaram pelo menos uma versão. |
+| Documentação | 🟢 | `██████████ 100%` | 27 de 27 repositórios têm o README nas oito línguas. |
+| Simulação | 🟡 | `████████▏░ 81%` | 22 de 27 repositórios foram verificados pelo menos num simulador. |
+| Hardware real | 🔴 | `█▍░░░░░░░░ 14%` | 1 dos 7 repositórios que dependem de hardware foram verificados em bancada ou no terreno; os restantes nunca funcionaram com o equipamento real. |
+| Produção | 🔴 | `░░░░░░░░░░ 0%` | 0 de 27 repositórios estão consolidados ou em produção. |
 <!-- /status:synwave -->
 
 > [!IMPORTANT]
@@ -666,7 +666,7 @@ Calculado para todo o ecossistema com dados reais, nunca à mão; uma luz passa 
 | <img src="icons/repos/SYNWAVE-SERVER.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑SERVER](https://github.com/JuanenRac/SYNWAVE-SERVER) | 0.1.7 | O servidor do SYNWAVE: o ponto único com que os clientes falam para a API, o estado e a orquestração. |
 | <img src="icons/repos/SYNWAVE-STUDIO.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑STUDIO](https://github.com/JuanenRac/SYNWAVE-STUDIO) | 0.1.7 | A aplicação web para configurar e operar o SYNWAVE a partir de um computador. |
 | <img src="icons/repos/SYNWAVE-HMI.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑HMI](https://github.com/JuanenRac/SYNWAVE-HMI) | 0.1.1 | A consola local do equipamento, num ecrã tátil ESP32-P4. |
-| <img src="icons/repos/SYNWAVE-HMI-NETWORK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑HMI‑NETWORK](https://github.com/JuanenRac/SYNWAVE-HMI-NETWORK) | 0.0.1 | A versão de rede do ecrã local, num ecrã tátil ESP32-P4 com Ethernet. |
+| <img src="icons/repos/SYNWAVE-HMI-NETWORK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑HMI‑NETWORK](https://github.com/JuanenRac/SYNWAVE-HMI-NETWORK) | 0.0.1* | A versão de rede do ecrã local, num ecrã tátil ESP32-P4 com Ethernet. |
 | <img src="icons/repos/SYNWAVE-ANDROID.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑ANDROID](https://github.com/JuanenRac/SYNWAVE-ANDROID) | 0.0.7 | A aplicação Android para supervisionar e controlar o SYNWAVE a partir de um telemóvel ou tablet. |
 | <img src="icons/repos/SYNWAVE-IOS.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑IOS](https://github.com/JuanenRac/SYNWAVE-IOS) | 0.0.1* | A aplicação para iPhone para supervisionar e controlar o SYNWAVE; ainda não testada num dispositivo. |
 | <img src="icons/repos/SYNWAVE-WATCH-ANDROID.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[SYNWAVE‑WATCH‑ANDROID](https://github.com/JuanenRac/SYNWAVE-WATCH-ANDROID) | 0.0.3 | A aplicação Wear OS para alertas e um resumo breve do estado no pulso. |
@@ -720,7 +720,7 @@ Calculado para todo o ecossistema com dados reais, nunca à mão; uma luz passa 
 **Atualizador:** [NEXUSWAVE-UPDATER](https://github.com/JuanenRac/NEXUSWAVE-UPDATER) (versão inicial) deteta, instala e atualiza os repositórios deste ecossistema, e o [ELECTRO-HOBBY-3D-UPDATER](https://github.com/JuanenRac/ELECTRO-HOBBY-3D-UPDATER) passa-lhe o trabalho. Nem todos os repositórios têm ainda uma release; no canal por omissão não há nada para instalar dos que não a têm.
 
 <!-- progress:nexuswave -->
-`\[██████████▍░░░░░░░░░] 52%` — Calculado a partir de dados reais: a maturidade e a evidência que cada um dos seus 24 repositórios declara no seu próprio manifesto, mais as suas versões publicadas, os seus testes, o seu CI em verde e a documentação em oito idiomas. O marco de 100% é um ecossistema totalmente integrado a funcionar em hardware real.
+`\[██████████▎░░░░░░░░░] 51%` — Calculado a partir de dados reais: a maturidade e a evidência que cada um dos seus 25 repositórios declara no seu próprio manifesto, mais as suas versões publicadas, os seus testes, o seu CI em verde e a documentação em oito idiomas. O marco de 100% é um ecossistema totalmente integrado a funcionar em hardware real.
 <!-- /progress:nexuswave -->
 
 <!-- status:nexuswave -->
@@ -730,14 +730,14 @@ Calculado para todo o ecossistema com dados reais, nunca à mão; uma luz passa 
 
 | Área | Estado | Progresso | Nota |
 | --- | :---: | --- | --- |
-| Software | 🟡 | `███████▉░░ 79%` | 19 de 24 repositórios são pelo menos funcionais, segundo a maturidade que cada um declara no seu próprio manifesto. |
-| Testes | 🟢 | `█████████▎ 92%` | 22 de 24 repositórios têm testes automáticos. |
-| Integração contínua | 🟢 | `██████████ 100%` | 24 de 24 repositórios têm a última execução do CI no ramo principal em verde. |
-| Versões publicadas | 🟢 | `█████████▋ 96%` | 23 de 24 repositórios publicaram pelo menos uma versão. |
-| Documentação | 🟢 | `██████████ 100%` | 24 de 24 repositórios têm o README nas oito línguas. |
-| Simulação | 🟢 | `█████████▎ 92%` | 22 de 24 repositórios foram verificados pelo menos num simulador. |
-| Hardware real | 🔴 | `█▎░░░░░░░░ 13%` | 1 dos 8 repositórios que dependem de hardware foram verificados em bancada ou no terreno; os restantes nunca funcionaram com o equipamento real. |
-| Produção | 🔴 | `░░░░░░░░░░ 0%` | 0 de 24 repositórios estão consolidados ou em produção. |
+| Software | 🟡 | `███████▋░░ 76%` | 19 de 25 repositórios são pelo menos funcionais, segundo a maturidade que cada um declara no seu próprio manifesto. |
+| Testes | 🟢 | `█████████▎ 92%` | 23 de 25 repositórios têm testes automáticos. |
+| Integração contínua | 🟢 | `██████████ 100%` | 25 de 25 repositórios têm a última execução do CI no ramo principal em verde. |
+| Versões publicadas | 🟢 | `█████████▎ 92%` | 23 de 25 repositórios publicaram pelo menos uma versão. |
+| Documentação | 🟢 | `██████████ 100%` | 25 de 25 repositórios têm o README nas oito línguas. |
+| Simulação | 🟡 | `████████▊░ 88%` | 22 de 25 repositórios foram verificados pelo menos num simulador. |
+| Hardware real | 🔴 | `█▏░░░░░░░░ 11%` | 1 dos 9 repositórios que dependem de hardware foram verificados em bancada ou no terreno; os restantes nunca funcionaram com o equipamento real. |
+| Produção | 🔴 | `░░░░░░░░░░ 0%` | 0 de 25 repositórios estão consolidados ou em produção. |
 <!-- /status:nexuswave -->
 
 > [!IMPORTANT]
@@ -773,7 +773,7 @@ Calculado para todo o ecossistema com dados reais, nunca à mão; uma luz passa 
 | <img src="icons/repos/NEXUSWAVE-NODE-TRANSMITTER-CONTROL.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑NODE‑TRANSMITTER‑CONTROL](https://github.com/JuanenRac/NEXUSWAVE-NODE-TRANSMITTER-CONTROL) | 0.0.6 | Telemetria, alarmes e controlo autorizado de transmissores. |
 | <img src="icons/repos/NEXUSWAVE-HARDWARE.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑HARDWARE](https://github.com/JuanenRac/NEXUSWAVE-HARDWARE) | 0.0.2 | Eletrónica, mecânica e cadeia MPX analógica. |
 | <img src="icons/repos/NEXUSWAVE-HMI.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑HMI](https://github.com/JuanenRac/NEXUSWAVE-HMI) | 0.1.0 | Ecrã tátil local de operação. |
-| <img src="icons/repos/NEXUSWAVE-HMI-NETWORK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑HMI‑NETWORK](https://github.com/JuanenRac/NEXUSWAVE-HMI-NETWORK) | 0.0.1 | A versão de rede do ecrã local, num ecrã tátil ESP32-P4 com Ethernet. |
+| <img src="icons/repos/NEXUSWAVE-HMI-NETWORK.svg" width="32" height="36" align="absmiddle" alt="">&nbsp;[NEXUSWAVE‑HMI‑NETWORK](https://github.com/JuanenRac/NEXUSWAVE-HMI-NETWORK) | 0.0.1* | A versão de rede do ecrã local, num ecrã tátil ESP32-P4 com Ethernet. |
 
 ### Servidor e serviços
 | Repositório&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Versão&nbsp;&nbsp;&nbsp; | Descrição&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="icons/spacer.svg" width="1400" height="1" alt=""> |
