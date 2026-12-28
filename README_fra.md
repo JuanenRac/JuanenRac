@@ -40,6 +40,8 @@ Chaque ligne est une partie de ce dépôt et le feu dit où elle en est aujourd'
 | Matériel réel | 🟢 | Sans objet : ce dépôt contient le profil et son automatisation, rien ici ne tourne sur du matériel. |
 | Documentation | 🟢 | README en huit langues avec les six écosystèmes, le guide de collaboration sur GitHub et les fichiers de communauté. |
 
+**Essayé sur du vrai matériel, au-delà de ce que comptent les tableaux d'état :** HYDRA-UMC a été essayé au banc, pas en usage quotidien. Le firmware et les outils d'URTC ont été essayés sur une carte STM32F303. L'application Android du moniteur a été utilisée sur un vrai téléphone. Non essayé ou non confirmé : iOS et Hailo. Aucune carte électronique de notre conception n'a été montée, et rien n'est certifié.
+
 ## 🧭 À propos d'Electro Hobby 3D et de son outil de mise à jour
 
 **Electro Hobby 3D** est l'atelier de JuanenRac : de l'électronique, de la robotique et du logiciel conçus, construits, programmés et testés au même endroit. Chaque dépôt se décrit par un manifeste, a sa propre documentation et dit ce qui a été essayé ou non sur du matériel réel.

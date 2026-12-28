@@ -40,6 +40,8 @@ Ogni riga è una parte di questo repository e il semaforo dice a che punto è og
 | Hardware reale | 🟢 | Non applicabile: questo repository contiene il profilo e la sua automazione, nulla qui gira su hardware. |
 | Documentazione | 🟢 | README in otto lingue con i sei ecosistemi, la guida alla collaborazione su GitHub e i file della community. |
 
+**Provato su hardware reale, oltre a ciò che contano le tabelle di stato:** HYDRA-UMC è stato provato al banco, non nell'uso quotidiano. Il firmware e gli strumenti di URTC sono stati provati su una scheda STM32F303. L'app Android del monitor è stata usata su un telefono reale. Non provato o non confermato: iOS e Hailo. Nessuna scheda elettronica di nostro progetto è stata montata e nulla è certificato.
+
 ## 🧭 Su Electro Hobby 3D e il suo aggiornatore
 
 **Electro Hobby 3D** è il laboratorio di JuanenRac: elettronica, robotica e software progettati, costruiti, programmati e provati nello stesso posto. Ogni repository si descrive con un manifest, ha la propria documentazione e dice cosa è stato provato e cosa no su hardware reale.

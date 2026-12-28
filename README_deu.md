@@ -40,6 +40,8 @@ Jede Zeile ist ein Teil dieses Repositorys, und die Ampel sagt, wie weit er heut
 | Echte Hardware | 🟢 | Nicht zutreffend: Dieses Repository enthält das Profil und seine Automatisierung, nichts hier läuft auf Hardware. |
 | Dokumentation | 🟢 | README in acht Sprachen mit den sechs Ökosystemen, die Anleitung zur Zusammenarbeit auf GitHub und die Community-Dateien. |
 
+**Auf echter Hardware erprobt, über die Zählung der Statustabellen hinaus:** HYDRA-UMC wurde am Prüfstand erprobt, nicht im täglichen Gebrauch. Die Firmware und die Werkzeuge von URTC wurden auf einer STM32F303-Platine erprobt. Die Android-App des Monitors wurde auf einem echten Telefon benutzt. Nicht erprobt oder nicht bestätigt: iOS und Hailo. Keine selbst entworfene Leiterplatte wurde bestückt, und nichts ist zertifiziert.
+
 ## 🧭 Über Electro Hobby 3D und seinen Updater
 
 **Electro Hobby 3D** ist die Werkstatt von JuanenRac: Elektronik, Robotik und Software, die an einem Ort entworfen, gebaut, programmiert und getestet werden. Jedes Repository beschreibt sich mit einem Manifest, hat seine eigene Dokumentation und sagt, was auf echter Hardware erprobt wurde und was nicht.
