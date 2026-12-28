@@ -737,24 +737,24 @@
       "pt": "Nó e painel de alarme: zonas com fios, sirene, dispositivos Zigbee e regras de armar, atrasos, alarme e PIN; continua a vigiar sem o servidor."
     },
     "ARMOR-NODE-HMI": {
-      "en": "Touch panel for the Waveshare ESP32-S3-Touch-LCD-7C-BOX: system state on a wall screen, arm/disarm/acknowledge and push-to-talk voice.",
-      "es": "Panel táctil para la Waveshare ESP32-S3-Touch-LCD-7C-BOX: estado del sistema en una pantalla de pared, armar, desarmar, confirmar y voz con pulsador.",
-      "de": "Touch-Panel für das Waveshare ESP32-S3-Touch-LCD-7C-BOX: Systemzustand auf einem Wandbildschirm, Scharf-/Unscharfschalten, Quittieren und Push-to-talk-Sprache.",
-      "fr": "Panneau tactile pour la Waveshare ESP32-S3-Touch-LCD-7C-BOX : état du système sur un écran mural, armer, désarmer, acquitter et voix push-to-talk.",
-      "it": "Pannello touch per la Waveshare ESP32-S3-Touch-LCD-7C-BOX: stato del sistema su uno schermo a parete, inserire, disinserire, confermare e voce push-to-talk.",
-      "ja": "Waveshare ESP32-S3-Touch-LCD-7C-BOX 用のタッチパネル。壁面画面でのシステム状態表示、警戒の設定・解除・確認応答、プッシュトゥトークの音声。",
-      "zh": "适用于 Waveshare ESP32-S3-Touch-LCD-7C-BOX 的触摸面板：在壁挂屏幕上显示系统状态，布防、撤防、确认，以及按键通话语音。",
-      "pt": "Painel tátil para a Waveshare ESP32-S3-Touch-LCD-7C-BOX: estado do sistema num ecrã de parede, armar, desarmar, confirmar e voz com botão de pressão."
+      "en": "Touch panel for the Guition JC1060P470C (ESP32-P4): system state on a wall screen, arm/disarm/acknowledge and push-to-talk voice.",
+      "es": "Panel táctil para la Guition JC1060P470C (ESP32-P4): estado del sistema en una pantalla de pared, armar, desarmar, confirmar y voz con pulsador.",
+      "de": "Touch-Panel für das Guition JC1060P470C (ESP32-P4): Systemzustand auf einem Wandbildschirm, Scharf-/Unscharfschalten, Quittieren und Push-to-talk-Sprache.",
+      "fr": "Panneau tactile pour la Guition JC1060P470C (ESP32-P4) : état du système sur un écran mural, armer, désarmer, acquitter et voix push-to-talk.",
+      "it": "Pannello touch per la Guition JC1060P470C (ESP32-P4): stato del sistema su uno schermo a parete, inserire, disinserire, confermare e voce push-to-talk.",
+      "ja": "Guition JC1060P470C (ESP32-P4) 用のタッチパネル。壁面画面でのシステム状態表示、警戒の設定・解除・確認応答、プッシュトゥトークの音声。",
+      "zh": "适用于 Guition JC1060P470C (ESP32-P4) 的触摸面板：在壁挂屏幕上显示系统状态，布防、撤防、确认，以及按键通话语音。",
+      "pt": "Painel tátil para a Guition JC1060P470C (ESP32-P4): estado do sistema num ecrã de parede, armar, desarmar, confirmar e voz com botão de pressão."
     },
     "ARMOR-NODE-SOLAR-HMI": {
-      "en": "Solar touch screen: batteries and inverters on a 7-inch ESP32-P4 wall screen. The firmware compiles; never run on a board yet.",
-      "es": "Pantalla táctil solar: baterías e inversores en una pantalla de pared de 7 pulgadas con ESP32-P4. El firmware compila; nunca ha corrido en una placa.",
-      "de": "Solar-Touchscreen: Batterien und Wechselrichter auf einem 7-Zoll-Wandbildschirm mit ESP32-P4. Die Firmware wird übersetzt; sie lief noch nie auf einer Platine.",
-      "fr": "Écran tactile solaire : batteries et onduleurs sur un écran mural de 7 pouces à ESP32-P4. Le firmware se compile ; il n'a encore jamais tourné sur une carte.",
-      "it": "Schermo touch solare: batterie e inverter su uno schermo a parete da 7 pollici con ESP32-P4. Il firmware si compila; non è mai girato su una scheda.",
-      "ja": "ソーラータッチ画面。ESP32-P4 搭載の 7 インチ壁面画面にバッテリーとインバーターを表示します。ファームウェアはコンパイルできますが、基板で動かしたことはまだありません。",
-      "zh": "太阳能触摸屏：在基于 ESP32-P4 的 7 英寸壁挂屏上显示电池和逆变器。固件可以编译，但从未在电路板上运行过。",
-      "pt": "Ecrã tátil solar: baterias e inversores num ecrã de parede de 7 polegadas com ESP32-P4. O firmware compila; nunca correu numa placa."
+      "en": "Solar touch screen: batteries and inverters on a 7-inch ESP32-P4 wall screen. Runs on its real board, network updates and voice included.",
+      "es": "Pantalla táctil solar: baterías e inversores en una pantalla de pared de 7 pulgadas con ESP32-P4. Funciona en su placa real, con actualización por red y voz.",
+      "de": "Solar-Touchscreen: Batterien und Wechselrichter auf einem 7-Zoll-Wandbildschirm mit ESP32-P4. Läuft auf seiner echten Platine, mit Netzwerk-Update und Sprache.",
+      "fr": "Écran tactile solaire : batteries et onduleurs sur un écran mural de 7 pouces à ESP32-P4. Tourne sur sa vraie carte, avec mise à jour réseau et voix.",
+      "it": "Schermo touch solare: batterie e inverter su uno schermo a parete da 7 pollici con ESP32-P4. Funziona sulla sua scheda reale, con aggiornamento via rete e voce.",
+      "ja": "ソーラータッチ画面。ESP32-P4 搭載の 7 インチ壁面画面にバッテリーとインバーターを表示します。実機の基板で動作し、ネットワーク更新と音声にも対応します。",
+      "zh": "太阳能触摸屏：在基于 ESP32-P4 的 7 英寸壁挂屏上显示电池和逆变器。可在真实电路板上运行，包括网络更新和语音。",
+      "pt": "Ecrã tátil solar: baterias e inversores num ecrã de parede de 7 polegadas com ESP32-P4. Funciona na sua placa real, com atualização pela rede e voz."
     },
     "ARMOR-NETWORK": {
       "en": "Local network monitor: devices on the network, state of the internet and what changes; it only observes.",
