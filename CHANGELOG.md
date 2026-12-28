@@ -4,6 +4,8 @@ All notable changes to this profile repository are documented here.
 
 ## [Unreleased]
 
+- **A.R.M.O.R. roadmap cards** follow what has been tried on the bench. The eight READMEs say what of HYDRA-UMC, URTC and the monitor has been tried on real equipment and what has not.
+- **What has been proven on real hardware:** the descriptions of the wall screens (board and state) and the A.R.M.O.R. roadmap cards are brought in line with the bench.
 - **The dashboard says when it was last updated:** it shows the date of the last published page instead of the result of a build workflow that no longer runs, and the badge and the footer no longer point to that workflow.
 
 - **Version index:** HYDRA-UMC-STUDIO shows the version of its manifest and of its latest release.
