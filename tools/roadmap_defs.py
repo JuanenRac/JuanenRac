@@ -966,6 +966,230 @@ TOOLS_ITEMS = (
 TOOLS_STATUS_UPDATES: dict[str, dict[str, str]] = {}
 TOOLS_RENAMES: dict[str, str] = {}
 
+# ---- What is true today ---------------------------------------------------------------------------------------------------------------
+# A PROGRESS entry replaces the fields of one card (text, status, evidence) and counts as its status decision, so --reconcile-status brings the
+# card that already exists up to date. It states only what is released or was seen working; anything else is written as open.
+
+
+def _apply_progress(items: tuple, updates: dict, progress: dict) -> tuple:
+    merged = tuple(dict(item, **progress.get(item["title"], {})) for item in items)
+    decisions = dict(updates)
+    decisions.update({title: _status(entry["status"], entry.get("blocked_by", "None")) for title, entry in progress.items()})
+    return merged, decisions
+
+
+def _now(status: str, acceptance: str, blocked_by: str = "None", **fields: str) -> dict[str, str]:
+    return dict(fields, status=status, acceptance=acceptance, blocked_by=blocked_by)
+
+
+URTC_ITEMS = URTC_ITEMS + (
+    _item("Firmware and host tools used with a real STM32F303 board over USB-CAN", "URTC + URTC-FLASHER + URTC-TESTER + URTC-WEB-STUDIO + URTC-GATEWAY", "Tool Platform", "Functional", "MCU", "High",
+          "Run the firmware on a real board and talk to it with the host tools through a USB-CAN adapter.",
+          "Delivered: the firmware, the Flasher, the Tester, the web studio and the Gateway have been used with a real STM32F303 board. This is not a validation of the Smart Rack, of the expansion slave or of several heads on one bus.",
+          status="Done", hardware="STM32 / PCB"),
+)
+
+URTC_PROGRESS = {
+    "Validate the web studio against a real SLCAN adapter": _now("In progress",
+        "Done on a real STM32F303 board from the web page: connection, readings, tool control and firmware flashing. Open: the slave-data pacing has not been measured and written down.", evidence="Real tool"),
+    "Publish the web studio on GitHub Pages": _now("Done",
+        "The published page connects to a real board, reads it, controls a tool and flashes the firmware."),
+    "CAN integration of the vision tool with the STM32 firmware": _now("Ready",
+        "The protocol is specified, the host harness covers it, and a real board answers it. A real board already runs the firmware; the vision tool has not been tried against it."),
+    "Verify Ed25519 image signatures in the STM32 bootloaders: key table, signed counter, the master confirms the slave": _now("In progress",
+        "A board refuses an image with a bad signature or an old counter, accepts a signed one, survives a power cut in the log and the recovery path works. The firmware runs and is flashed on a real STM32F303 board; these signature checks have not been recorded there."),
+    "Official signed firmware: built in Actions, signed on the owner's machine, published": _now("In progress",
+        "The signed set is published, flashed on a board and the result written down. The set is published and the tools accept it, and firmware has been flashed on a real STM32F303 board; flashing the signed official set there is not recorded."),
+    "Test the bootloader and the expansion slave on a populated board": _now("In progress",
+        "A bench record per path with the board, the firmware version and the measured values. Flashing through the bootloader has worked on a real STM32F303 board; the watchdog window, the expansion slave, stop-all with loaded outputs and a power cut are not recorded."),
+    "Publish a production release and retire the bundled older firmware copy": _now("Ready",
+        "The image is flashed and run on a board, the result is written down, and the packaged copy is replaced by the release assets. Firmware has run on a real STM32F303 board; which image becomes the production one is still to be decided."),
+}
+
+ARMOR_PROGRESS = {
+    "Compare the simulator with the real radar": _now("Ready",
+        "The radar module exists and works on the RADAR board: perimeter, presence, alarm and the phone. Open: replay a recorded walk in the simulator and check that the tracks agree within a stated tolerance."),
+    "Every cell of every battery in the phone app and in Studio, with faults that stand out": _now("Done",
+        "Complete battery banks are shown with real packs in Studio and on the Android phone. The iPhone app has not run on a device."),
+    "Read an inverter that speaks PI30 over RS232": _now("Done",
+        "The solar node reads a real inverter."),
+    "Read a real Pylontech battery and an inverter, read-only": _now("Done",
+        "The solar node reads real Pylontech packs and a real inverter, and Studio and the phone show them."),
+    "Large battery banks: the solar node runs short of internal memory": _now("Done",
+        "Banks of three and four packs work on the real board."),
+    "Support the documented inverter and battery protocols in the node, the server and Studio": _now("In progress",
+        "Each protocol has parser tests from documented frames and says plainly whether real equipment has ever answered it. Real Pylontech batteries and a real inverter have answered, and the emulated ports were tried; the other protocols have not been confirmed on equipment."),
+    "Solar equipment: writing settings, not only reading": _now("Blocked",
+        "The first battery orders are in code behind switches that are off, with confirmation and audit. Only resetting the counters has been done on real batteries; no other write has been tried.",
+        blocked_by="No write other than resetting the counters has been tried on real equipment"),
+    "Flash and set the Wi-Fi from a web page": _now("Done",
+        "A node has been flashed and set up from a browser on a real board.", evidence="ESP32 board"),
+    "Check the node firmwares on boards beyond the one RADAR board": _now("Done",
+        "The radar, solar, solar screen, alarm, electrical and touch-panel boards start and run their firmware. What each one does with real wiring has its own card."),
+    "ARMOR-NODE-HMI: a touch panel that talks to the server": _now("In progress",
+        "The panel board starts. Open: showing the status, playing an alarm, saving its settings and registering against ARMOR-SERVER on the real panel.", evidence="ESP32 board"),
+    "A solar touch screen for the house: ARMOR-NODE-SOLAR-HMI": _now("Done",
+        "On the real board: updated over the network, the new pages work and so does the voice.", evidence="Real equipment", maturity="Functional"),
+    "Alarm node on real zones, a siren and a Zigbee coordinator": _now("Blocked",
+        "A wired zone, the siren and a Zigbee sensor behave as the host tests say, including a power cut while armed. The node board starts; nothing has been wired to it.",
+        blocked_by="Needs zones, a siren and a Zigbee coordinator wired to the alarm board"),
+    "Verify the Android app against a node on a real phone": _now("Done",
+        "A node has been configured by Bluetooth from the Android app on a real phone."),
+    "Alarm notices on a watch: Wear OS and Apple Watch": _now("In progress",
+        "A real watch receives a notice and its confirmation reaches the server. The Wear OS watch has been tried on a real watch; the Apple Watch part has not.", evidence="Real equipment"),
+    "Prototype and test the enclosure": _now("In progress",
+        "A printed prototype passes the bench acceptance matrix and the results are written down. Enclosures have been printed or measured; the matrix results are not written down.", evidence="Real equipment"),
+    "TLS for the LAN and the Internet at once": _now("In progress",
+        "The Android apps work on the LAN and from outside, and the browser warns about nothing at the domain. A node has used encrypted MQTT; making HTTPS the default is open.",
+        blocked_by="Decision: HTTPS by default obliges reinstalling the node panels"),
+    "Update A.R.M.O.R. from one place": _now("In progress",
+        "A signed registry of releases, the newest signed release by default and update profiles. The updater has been used for real; an evidence log of an update across the family on the CM5 is not written."),
+}
+ARMOR_ITEMS = ARMOR_ITEMS + (
+    _item("The server side services run on the Compute Module 5", "ARMOR-NETWORK + ARMOR-DEVOPS + ARMOR-SERVER-AI + ARMOR-VOICE-AI + ARMOR-COMMON", "Operations & Docs", "Functional", "CM5", "High",
+          "Install and run the network, operations, AI and voice pieces next to the server on the real module.",
+          "Delivered: all of them work on the Compute Module 5, and the operations benches were run. Real cameras and push notices have been tried. Nothing about the Jetson is covered.",
+          status="Done", hardware="CM5"),
+)
+
+SYNWAVE_PROGRESS = {
+    "Domain model and contracts": _now("In progress",
+        "The schemas and the OpenAPI file are versioned and the consumers validate against them in their tests. The draft contracts, schemas and conformance documents are released with tests.", maturity="Functional", evidence="Local test"),
+    "Documentation and architecture": _now("In progress",
+        "Architecture, interfaces and safety rules are written and the generated files match their sources. The generators and the architecture overview are released in eight languages; the writing continues with the design.", maturity="Functional", evidence="Local test"),
+    "API, state and orchestration": _now("Done",
+        "The server runs on a Compute Module 5 with its web console, users and API, against a simulated radio chain. No FPGA, RF stage or transmitter is connected.", maturity="Functional", evidence="Bench", hardware="CM5 server"),
+    "Web configuration and operation": _now("Done",
+        "Studio is installed and updated on a Compute Module 5 next to the server and works from a browser, with the radio part simulated.", maturity="Functional", evidence="Bench", hardware="CM5 server"),
+    "Local touch panel": _now("Done",
+        "On the real display: screen, touch, USB link with the compute module, the pages that change settings, monitoring through the speaker, the microSD card and its own update. The radio part is simulated.",
+        maturity="Functional", evidence="Bench"),
+    "Android client": _now("Done",
+        "The app has been used on a real phone against the server on a Compute Module 5, with the radio part simulated.", maturity="Functional", evidence="Bench", hardware="CM5 server"),
+    "Wear OS client": _now("In progress",
+        "The link is decided and the alerts are checked on a real watch. The app is released and tried against test doubles; no trial on a watch is recorded.", maturity="Functional", evidence="Local test"),
+    "Client libraries of the API": _now("In progress",
+        "Both clients pass the same conformance cases against the server. The Python and TypeScript clients are released with tests; a run against the installed server is not recorded.", maturity="Functional", evidence="Local test"),
+    "Source ingest and buffers": _now("In progress",
+        "Sources and failures are reproduced in tests and the buffers stay inside their limits. Buffer, resampler and drift correction are tested on synthetic signals; no physical audio input is recorded.", maturity="Functional", evidence="Host harness"),
+    "Encoding engines": _now("In progress",
+        "The output is checked against reference vectors of the standard. The own AAC encoder for DAB+ has been encoded, multiplexed and decoded by a receiver on a Compute Module 5, without RF.", maturity="Functional", evidence="Bench"),
+    "DAB and FM multiplex": _now("Done",
+        "On a Compute Module 5, without RF: DAB+ is multiplexed and decoded by a receiver, and FM with RDS runs with its output checked.", maturity="Functional", evidence="Bench", hardware="CM5 server"),
+    "Scheduling and continuity": _now("In progress",
+        "Schedules and failover rules run in simulation with their tests. Source supervision and the choice between primary, backup and silence are tested on a computer.", maturity="Functional", evidence="Host harness"),
+    "Hardware abstraction and supervision": _now("In progress",
+        "A stale or missing value is reported as unknown and the protections trip in simulation. The simulated backend and its scenarios are released; no module hardware has been driven.", maturity="Functional", evidence="Simulator"),
+    "Real-time logic and hardware guards": _now("In progress",
+        "The simulations pass and, on a board, the output stays off until it is armed and the inhibit is released. The guard and the modulators are compared with host models; nothing is synthesised or loaded on a board.", maturity="Functional", evidence="Simulator"),
+    "RF profiles and transmit permission": _now("Blocked",
+        "The permission rules pass their tests and are checked on a bench into a dummy load. The rule is tested on a computer.", blocked_by="Needs an RF bench with a dummy load", maturity="Functional", evidence="Host harness"),
+    "Measurements on a coupled sample": _now("Blocked",
+        "The metrics are compared with a calibrated instrument. The measurement models run on synthetic samples.", blocked_by="Needs a coupled sample of a real output and a calibrated instrument", maturity="Functional", evidence="Host harness"),
+    "Carrier board design": _now("Backlog",
+        "The design passes its review gates before anything is fabricated. The gate list and the checker of signals and pins exist; there are no schematics yet."),
+    "Amplifier and filter design": _now("In progress",
+        "A prototype is measured on a bench into a dummy load, harmonics included. Only level calculations and host models exist; the design folders are empty.", evidence="Host harness"),
+    "Power distribution and protection": _now("In progress",
+        "A prototype is measured under load and the protections are tripped on purpose. Only host models of the power-up order and supervision exist; the design folders are empty.", evidence="Host harness"),
+    "Firmware of the module controllers": _now("Blocked",
+        "The host tests pass and the firmware is run on a real module controller. The host tests pass; it has not run on a board.", blocked_by="Needs a module controller board", maturity="Functional", evidence="Host harness"),
+    "System image and recovery": _now("In progress",
+        "An image boots on the module, updates and recovers from a failed update. The server and Studio are installed and updated on a Compute Module 5 with the installer and packages; a built image and the recovery from a failed update are not recorded.", maturity="Functional", evidence="Bench"),
+    "Packaging and signing": _now("In progress",
+        "A release is built in Actions, verified and rolled back. Releases are built and signed; a rollback on a machine is not recorded.", maturity="Functional", evidence="Local test"),
+    "Developer tools": _now("In progress",
+        "The validators report every manifest problem with a test for each. The manifest, frequency and log tools are released with tests.", maturity="Functional", evidence="Local test"),
+    "Simulators and benches": _now("In progress",
+        "Every component under test can run without hardware. The telemetry and fault simulators and the seeded test bench are released; bench procedures for real hardware are open.", maturity="Functional", evidence="Simulator"),
+}
+SYNWAVE_ITEMS = SYNWAVE_ITEMS + (
+    _item("Updates from GitHub releases", "SYNWAVE-UPDATER", "Support", "Functional", "Local test", "Normal",
+          "Detect, install and update the repositories on a machine with a pinned release key.",
+          "A real machine is installed and updated with it. It is tried only with automated tests.", status="In progress"),
+    _item("iPhone client", "SYNWAVE-IOS", "Clients", "Scaffolding", "Simulator", "Low",
+          "The port of the Android app to the iPhone.",
+          "The app works against the server on a real iPhone. It builds for the iPhone simulator and has never run on a phone.", status="Blocked", blocked_by="Needs a trial on a real iPhone"),
+    _item("Network touch panel of 10.1 inches", "SYNWAVE-HMI-NETWORK", "Clients", "Scaffolding", "Host harness", "Low",
+          "A panel that works on its own against the server over Wi-Fi.",
+          "The panel shows the server on the real display. Host tests and compilation only; nothing has run on a board.",
+          status="Blocked", hardware="HMI panel ESP32-P4", blocked_by="Needs a trial on the real 10.1 inch panel"),
+)
+
+_SIMULATED_RADIO = "The radio part is simulated: no node, transmitter or RF hardware is connected and no order has reached a real node. Do not read this card as a validation of any of them."
+_NO_NODE_BOARD = "Needs a node board: no node firmware has run on one"
+NEXUSWAVE_PROGRESS = {
+    "Shared models and schemas": _now("In progress",
+        "The consumers validate the same cases in their tests. The message schemas, topics, chain contract and alarm catalogue are released with tests.", maturity="Functional", evidence="Local test"),
+    "Versioned HTTP, WebSocket and MQTT contract": _now("In progress",
+        "The contract is versioned and checked against the server and the nodes. The OpenAPI and AsyncAPI files are released; no node has been checked against them.", maturity="Functional", evidence="Local test"),
+    "Client libraries of the API": _now("In progress",
+        "Both clients pass the same conformance cases against the server. The TypeScript and Python clients are tried only against a stand-in server.", maturity="Functional", evidence="Local test"),
+    "MPX and RDS engines": _now("In progress",
+        "Both give the same signals on the test vectors and the MPX is measured. The stereo MPX and RDS engines only generate signals on a computer: no receiver or instrument has checked them.", maturity="Functional", evidence="Simulator"),
+    "Common firmware of the nodes": _now("Blocked",
+        "The host tests pass and the firmware runs on the chosen board. The host tests pass; it has not run on a board.", blocked_by=_NO_NODE_BOARD, maturity="Functional", evidence="Host harness"),
+    "Documentation and brand": _now("In progress",
+        "The generated files match their sources and the architecture is written. The generators and the manual are released in eight languages.", maturity="Functional", evidence="Local test"),
+    "Node simulators and test signals": _now("In progress",
+        "The server and the clients can be tested without hardware. The node simulator and the simulated chain with faults are released; there are no signal vectors and no bench yet.", maturity="Functional", evidence="Simulator"),
+    "IP audio to stereo MPX node": _now("Blocked",
+        "The MPX output of a real node is measured. The pipeline is tried only in simulation on a computer.", blocked_by=_NO_NODE_BOARD, maturity="Functional", evidence="Simulator"),
+    "RDS generation node": _now("Blocked",
+        "A receiver decodes the data from the output of a real node. The engine is tried with host tests; no receiver has decoded it.", blocked_by=_NO_NODE_BOARD, maturity="Functional", evidence="Host harness"),
+    "Audio processing and source redundancy": _now("Blocked",
+        "The change of source is measured on a real node. The silence detector and source selector are tried with host tests.", blocked_by=_NO_NODE_BOARD, maturity="Functional", evidence="Host harness"),
+    "Audio, MPX and RDS monitor": _now("Blocked",
+        "The readings are compared with a calibrated instrument. The limits and statistics are tried with host tests; no signal is measured.", blocked_by=_NO_NODE_BOARD, maturity="Functional", evidence="Host harness"),
+    "Transmitter telemetry and authorised control": _now("Blocked",
+        "Telemetry is read from a real transmitter and no command passes without authorisation. The interlock logic is tried with host tests; it drives no transmitter.",
+        blocked_by="Needs a node board and a transmitter", maturity="Functional", evidence="Host harness"),
+    "API server and node registry": _now("Done",
+        "The server runs on a Compute Module 5 and simulated nodes work through the documented API.", maturity="Functional", evidence="Bench", boundary=_SIMULATED_RADIO),
+    "Transport, discovery and security": _now("In progress",
+        "Nodes are discovered and an unauthenticated connection is refused. The address rules and the discovery model are tried with host tests; the audio transport is not decided.", maturity="Functional", evidence="Host harness"),
+    "Telemetry and alarms": _now("In progress",
+        "Alarms are raised and cleared from simulated telemetry. The service starts on a Compute Module 5; its readings and alarms have not been checked there.", maturity="Functional", evidence="Bench"),
+    "Web console": _now("Done",
+        "The console has been used from a browser against the server on a Compute Module 5.", maturity="Functional", evidence="Bench", boundary=_SIMULATED_RADIO),
+    "Shared web components": _now("In progress",
+        "The console uses the components and they pass their tests. The themes, components and texts are released with host tests.", maturity="Functional", evidence="Local test"),
+    "Local touch screen": _now("Done",
+        "On the real display: screen, touch, USB link with the compute module, changing settings, the microSD card and the firmware update.", maturity="Functional", evidence="Bench", boundary=_SIMULATED_RADIO),
+    "Android client": _now("Done",
+        "Used on a real phone against the server on a Compute Module 5: QR and network search, meters and history, the app lock and handing the session to the watch.", maturity="Functional", evidence="Bench", boundary=_SIMULATED_RADIO),
+    "Wear OS client": _now("In progress",
+        "The alarms are checked on a real watch. The session is handed from the phone to the watch app; alarms on the watch are not confirmed.", maturity="Functional", evidence="Bench"),
+    "Electronics and analog MPX chain": _now("Backlog",
+        "A design is reviewed and a prototype is measured. Only the interface and bench checklists exist; no board is designed."),
+    "Test and maintenance utilities": _now("In progress",
+        "The utilities work against simulated nodes with their tests. The manifest, signing and server reading commands are released with tests.", maturity="Functional", evidence="Local test"),
+}
+NEXUSWAVE_ITEMS = NEXUSWAVE_ITEMS + (
+    _item("Installation, update, backup and restore on a Compute Module 5", "NEXUSWAVE-SERVER + NEXUSWAVE-UPDATER", "Core Services", "Functional", "Bench", "High",
+          "Install and update the software on the real module and get a backup back.",
+          "Delivered: installation, update, backup and restore have been tried on a Compute Module 5, and the updater has been used against it.", status="Done"),
+    _item("iPhone client", "NEXUSWAVE-IOS", "Clients", "Scaffolding", "Simulator", "Low",
+          "The port of the Android app to the iPhone.",
+          "The app works against the server on a real iPhone. It builds for the iPhone simulator and has never run on a phone.", status="Blocked", blocked_by="Needs a trial on a real iPhone"),
+    _item("Network touch panel of 10.1 inches", "NEXUSWAVE-HMI-NETWORK", "Clients", "Scaffolding", "Host harness", "Low",
+          "A panel that works on its own against the server over Wi-Fi.",
+          "The panel shows the server on the real display. Host tests and compilation only; nothing has run on a board.",
+          status="Blocked", hardware="HMI display", blocked_by="Needs a trial on the real 10.1 inch panel"),
+)
+
+TOOLS_PROGRESS = {
+    "Release the fixes made after 2.2.4": _now("Done", "Released: the changelog entries are published and nothing is left unreleased."),
+    "Run the Android app on a real phone against a real monitor": _now("In progress",
+        "The app has been used on a real phone. Open: a written record of every screen with the app version and the findings.", evidence="Real device"),
+}
+
+URTC_ITEMS, URTC_STATUS_UPDATES = _apply_progress(URTC_ITEMS, URTC_STATUS_UPDATES, URTC_PROGRESS)
+ARMOR_ITEMS, ARMOR_STATUS_UPDATES = _apply_progress(ARMOR_ITEMS, ARMOR_STATUS_UPDATES, ARMOR_PROGRESS)
+SYNWAVE_ITEMS, SYNWAVE_STATUS_UPDATES = _apply_progress(SYNWAVE_ITEMS, SYNWAVE_STATUS_UPDATES, SYNWAVE_PROGRESS)
+NEXUSWAVE_ITEMS, NEXUSWAVE_STATUS_UPDATES = _apply_progress(NEXUSWAVE_ITEMS, NEXUSWAVE_STATUS_UPDATES, NEXUSWAVE_PROGRESS)
+TOOLS_ITEMS, TOOLS_STATUS_UPDATES = _apply_progress(TOOLS_ITEMS, TOOLS_STATUS_UPDATES, TOOLS_PROGRESS)
+
 ROADMAPS: dict[str, dict[str, Any]] = {
     "urtc": {
         "title": "URTC Roadmap",

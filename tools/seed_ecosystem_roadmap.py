@@ -32,6 +32,7 @@ import argparse
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -1128,9 +1129,101 @@ def apply_status_updates(items, updates):
 
 
 SEED_ITEMS = apply_status_updates(SEED_ITEMS, HYDRA_STATUS_UPDATES)
+
+
+def _now(status: str, acceptance: str, blocked_by: str = "None", **fields: str) -> dict:
+    return dict(fields, status=status, acceptance=acceptance, blocked_by=blocked_by)
+
+
+# What is true today for the HYDRA-UMC cards: only what is released or was seen working; the rest stays written as open.
+HYDRA_PROGRESS = {
+    "Run each bridge against its real machine": _now("In progress",
+        "A recorded session per bridge showing each action, the stop and the refusal of what is not allowed. A real robot arm, 3D printer, CNC or laser and pick-and-place machine have been moved and stopped from the ecosystem, and the bridges and services talk through a real MQTT broker. The other bridges have not met a real machine and no session record is written."),
+    "Mobile control apps: a connection manager, a queue per robot and pairing by link": _now("In progress",
+        "Delivered and published. The Android app works on a real phone against the server and a real Wear OS watch has been used. Open: the iPhone app has not run on a device, and one rule for accepting a pairing link without a fingerprint."),
+}
+SEED_ITEMS = SEED_ITEMS + (
+    _item("Run the controller firmware on development boards at the bench", "HYDRA-UMC", "Platform Foundation", "Functional", "MCU", "High",
+          "Run the firmware on real development boards before the custom PCBs exist.",
+          "Delivered: the firmware has been tried at the bench on a Nucleo and a G474 board. The custom PCBs are not built and nothing here is a safety validation.", status="Done", hardware="MCU"),
+    _item("Use the Android control app on a real phone against the server", "HYDRA-UMC-ANDROID-CONTROL", "Applications", "Functional", "CM5", "High",
+          "Check the published app on a real phone against the real server.",
+          "Delivered: tried on a real phone against the server and it works.", status="Done", hardware="CM5"),
+    _item("Run the OS agent and the display app on the Compute Module 5", "HYDRA-UMC-OS + HYDRA-UMC-DSI", "Platform Foundation", "Functional", "CM5", "High",
+          "Run the system agent and the display application on the real module.",
+          "Delivered: both work on the Compute Module 5.", status="Done", hardware="CM5"),
+    _item("Every installed service starts and answers on the Compute Module 5", "HYDRA-UMC-SERVER + HYDRA-UMC-MQTT-BROKER", "SDK & Server", "Functional", "CM5", "High",
+          "Check each installed service on the real module.",
+          "Most installed services start and answer, and a real camera and voice have been used. Open: a list of the ones that do not, and the Hailo accelerator is not confirmed.", status="In progress", hardware="CM5"),
+)
+SEED_ITEMS = tuple(dict(item, **HYDRA_PROGRESS.get(item["title"], {})) for item in SEED_ITEMS)
+HYDRA_STATUS_UPDATES.update({title: _status(entry["status"], entry["blocked_by"]) for title, entry in HYDRA_PROGRESS.items()})
 STATUS_UPDATES: dict = HYDRA_STATUS_UPDATES
 RENAMES: dict = HYDRA_RENAMES
 
+
+
+COMPARED_FIELDS = ("Affected repositories", "Family", "Maturity", "Evidence", "Hardware dependency", "Priority")
+
+
+def wanted_values(item: dict) -> dict[str, str]:
+    return {"Affected repositories": item["repository"], "Family": item["family"], "Maturity": item["maturity"], "Evidence": item["evidence"],
+            "Hardware dependency": item.get("hardware", "None"), "Priority": item["priority"]}
+
+
+def pending_values(item: dict, entry: dict | None) -> dict[str, str]:
+    """The fields of a card that differ from its definition (all of them for a new card): only those are written."""
+    current = (entry or {}).get("values", {})
+    return {name: value for name, value in wanted_values(item).items() if current.get(name) != value}
+
+
+def releases_section(releases: dict[str, str]) -> str:
+    """The published versions of the repositories of one board, as a table for the text of the board."""
+    if not releases:
+        return ""
+    rows = "".join(f"| {name} | {tag} |\n" for name, tag in sorted(releases.items()))
+    return f"\n## Published releases\n\n| Repository | Latest release |\n| --- | --- |\n{rows}"
+
+
+def published_releases(token: str) -> dict[str, str]:
+    """The newest release of every public repository of the board."""
+    found: dict[str, str] = {}
+    after = None
+    while True:
+        page = graphql(token, """
+            query($after: String) { viewer { repositories(first: 100, after: $after, privacy: PUBLIC, ownerAffiliations: OWNER, isFork: false) {
+              pageInfo { hasNextPage endCursor }
+              nodes { name isArchived releases(first: 1, orderBy: {field: CREATED_AT, direction: DESC}) { nodes { tagName isDraft } } } } } }
+            """, {"after": after})["viewer"]["repositories"]
+        for node in page["nodes"]:
+            release = next((entry for entry in node["releases"]["nodes"] if not entry["isDraft"]), None)
+            if release and not node["isArchived"] and _belongs(node["name"]):
+                found[node["name"]] = release["tagName"]
+        if not page["pageInfo"]["hasNextPage"]:
+            return found
+        after = page["pageInfo"]["endCursor"]
+
+
+def publish_releases(token: str, project_id: str) -> None:
+    releases = published_releases(token)
+    readme = bootstrap.PROJECT_README + releases_section(releases)
+    current = graphql(token, "query($id: ID!) { node(id: $id) { ... on ProjectV2 { readme } } }", {"id": project_id})["node"]["readme"] or ""
+    if current.strip() == readme.strip():
+        print("ROADMAP_RELEASES=UNCHANGED")
+        return
+    _write(token, "mutation($input: UpdateProjectV2Input!) { updateProjectV2(input: $input) { projectV2 { id } } }",
+           {"input": {"projectId": project_id, "readme": readme}})
+    print(f"ROADMAP_RELEASES=WRITTEN repositories={len(releases)}")
+
+
+def _write(token: str, query: str, variables: dict) -> dict:
+    """One mutation, followed by a pause so that a long seeding stays far from the limits of the API."""
+    result = graphql(token, query, variables)
+    time.sleep(PAUSE)
+    return result
+
+
+PAUSE = 1.5
 
 
 def resolve(state: dict[str, dict], title: str, renames: dict[str, str]) -> dict | None:
@@ -1334,7 +1427,9 @@ def fetch_state(token: str, project_id: str) -> dict[str, dict]:
         project_id,
         'id content { ... on DraftIssue { id title body } } '
         'status: fieldValueByName(name: "Status") { ... on ProjectV2ItemFieldSingleSelectValue { name } } '
-        'blocked: fieldValueByName(name: "Blocked by") { ... on ProjectV2ItemFieldTextValue { text } }',
+        'blocked: fieldValueByName(name: "Blocked by") { ... on ProjectV2ItemFieldTextValue { text } } '
+        + " ".join(f'f{index}: fieldValueByName(name: "{name}") {{ ... on ProjectV2ItemFieldTextValue {{ text }} ... on ProjectV2ItemFieldSingleSelectValue {{ name }} }}'
+                   for index, name in enumerate(COMPARED_FIELDS)),
     )
     return parse_state(nodes)
 
@@ -1353,12 +1448,16 @@ def parse_state(nodes: list[dict]) -> dict[str, dict]:
             "body": content.get("body") or "",
             "status": (node.get("status") or {}).get("name"),
             "blocked_by": (node.get("blocked") or {}).get("text") or "None",
+            "values": {name: (node.get(f"f{index}") or {}).get("name") or (node.get(f"f{index}") or {}).get("text")
+                       for index, name in enumerate(COMPARED_FIELDS)},
         }
     return state
 
 
 def item_body(item: dict) -> str:
-    if item.get("hardware", "None") == "None":
+    if item.get("boundary"):
+        boundary = item["boundary"]
+    elif item.get("hardware", "None") == "None":
         boundary = (
             "This is software-only work. It must not connect to, command or claim validation "
             "of physical hardware, external machinery or safety systems."
@@ -1380,7 +1479,7 @@ def item_body(item: dict) -> str:
 
 
 def create_draft_item(token: str, project_id: str, item: dict) -> str:
-    data = graphql(
+    data = _write(
         token,
         """
         mutation CreateDraft($input: AddProjectV2DraftIssueInput!) {
@@ -1393,7 +1492,7 @@ def create_draft_item(token: str, project_id: str, item: dict) -> str:
 
 
 def update_draft_item(token: str, draft_id: str, title: str, body: str) -> None:
-    graphql(
+    _write(
         token,
         """
         mutation UpdateDraft($input: UpdateProjectV2DraftIssueInput!) {
@@ -1405,7 +1504,7 @@ def update_draft_item(token: str, draft_id: str, title: str, body: str) -> None:
 
 
 def set_text(token: str, project_id: str, item_id: str, field_id: str, value: str) -> None:
-    graphql(
+    _write(
         token,
         """
         mutation SetText($input: UpdateProjectV2ItemFieldValueInput!) {
@@ -1420,7 +1519,7 @@ def set_select(token: str, project_id: str, item_id: str, field: dict, option_na
     option = next((candidate for candidate in field.get("options", []) if candidate["name"] == option_name), None)
     if option is None:
         raise RuntimeError(f"Project field {field['name']!r} has no option {option_name!r}.")
-    graphql(
+    _write(
         token,
         """
         mutation SetSelect($input: UpdateProjectV2ItemFieldValueInput!) {
@@ -1444,6 +1543,8 @@ def main() -> int:
     parser.add_argument("--reconcile-status", action="store_true",
                         help="Also apply the board's explicit STATUS_UPDATES (Status, Blocked by and the refreshed text) and RENAMES to cards that already exist. Cards that are not listed are never touched.")
     parser.add_argument("--roadmap", choices=ROADMAP_NAMES, default="hydra-umc", help="Which board to seed.")
+    parser.add_argument("--releases", action="store_true", help="Also write the table of published releases into the text of the board.")
+    parser.add_argument("--releases-only", action="store_true", help="Write only that table: no card is created or changed.")
     args = parser.parse_args()
     configure(args.roadmap)
     token = os.environ.get("HYDRA_UMC_PROJECTS_TOKEN", "")
@@ -1460,6 +1561,12 @@ def main() -> int:
 
     viewer, _ = viewer_projects(token)
     target = project(token)
+    if args.releases_only:
+        if args.apply:
+            publish_releases(token, target["id"])
+        else:
+            print(f"ROADMAP_RELEASES=PLAN repositories={len(published_releases(token))}")
+        return 0
     state = fetch_state(token, target["id"])
     missing = plan_creation(state, SEED_ITEMS, RENAMES)
     renames = plan_renames(state, RENAMES) if args.reconcile_status else []
@@ -1536,12 +1643,13 @@ def main() -> int:
                 if entry["title"] != title:
                     renamed += 1
                     print(f"ROADMAP_ITEM=RENAMED from={entry['title']} to={title}")
-        set_text(token, target["id"], item_id, fields["Affected repositories"]["id"], item["repository"])
-        set_select(token, target["id"], item_id, fields["Family"], item["family"])
-        set_select(token, target["id"], item_id, fields["Maturity"], item["maturity"])
-        set_select(token, target["id"], item_id, fields["Evidence"], item["evidence"])
-        set_select(token, target["id"], item_id, fields["Hardware dependency"], item.get("hardware", "None"))
-        set_select(token, target["id"], item_id, fields["Priority"], item["priority"])
+        for name, value in pending_values(item, entry).items():
+            if name == "Affected repositories":
+                set_text(token, target["id"], item_id, fields[name]["id"], value)
+            else:
+                set_select(token, target["id"], item_id, fields[name], value)
+    if args.releases:
+        publish_releases(token, target["id"])
     print(f"ROADMAP_SEED=PASS created={created} reconciled={reconciled} status_updated={status_updated} renamed={renamed} url={target['url']}")
     return 0
 
