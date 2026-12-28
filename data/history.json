@@ -35523,11 +35523,11 @@
   },
   {
    "actions": {
-    "fail": 0,
-    "min": 0,
-    "ok": 0,
-    "other": 0,
-    "runs": 0
+    "fail": 77,
+    "min": 2237,
+    "ok": 1003,
+    "other": 15,
+    "runs": 1095
    },
    "areas": {
     "armor": {
@@ -35573,22 +35573,22 @@
     "nexuswave": {
      "ci": 100,
      "docs": 100,
-     "hardware": 13,
+     "hardware": 11,
      "production": 0,
-     "releases": 96,
-     "simulation": 92,
-     "software": 79,
+     "releases": 92,
+     "simulation": 88,
+     "software": 76,
      "tests": 92
     },
     "synwave": {
      "ci": 100,
      "docs": 100,
-     "hardware": 17,
+     "hardware": 14,
      "production": 0,
-     "releases": 96,
+     "releases": 93,
      "simulation": 81,
-     "software": 50,
-     "tests": 77
+     "software": 48,
+     "tests": 78
     },
     "urtc": {
      "ci": 100,
@@ -35607,7 +35607,7 @@
     "eh3d": 50,
     "electro-hobby-3d": 50,
     "hydra-umc": 60,
-    "nexuswave": 52,
+    "nexuswave": 51,
     "synwave": 45,
     "urtc": 57
    },
@@ -35850,11 +35850,11 @@
     ],
     "EH3D-TOOL-MANAGER": [
      1,
-     "0.1.9"
+     "0.2.0"
     ],
     "EH3D-UPDATER": [
      1,
-     "0.1.5"
+     "0.1.6"
     ],
     "EH3D-VALIDATION-LAB": [
      0,
@@ -36182,7 +36182,7 @@
     ],
     "NEXUSWAVE-SERVER": [
      1,
-     "0.1.0"
+     "0.1.1"
     ],
     "NEXUSWAVE-STUDIO": [
      1,
@@ -36294,7 +36294,7 @@
     ],
     "SYNWAVE-SERVER": [
      1,
-     "0.1.7"
+     "0.1.8"
     ],
     "SYNWAVE-STUDIO": [
      1,
@@ -36306,7 +36306,7 @@
     ],
     "SYNWAVE-TOOLS": [
      1,
-     "0.0.7"
+     "0.0.8"
     ],
     "SYNWAVE-UPDATER": [
      1,
@@ -36374,9 +36374,9 @@
     ]
    },
    "sentinel": {
-    "cand": 2,
-    "gaps": 180,
-    "min": 0,
+    "cand": 9,
+    "gaps": 171,
+    "min": 2237,
     "red": 1
    },
    "tests": {
@@ -36421,17 +36421,17 @@
     "EH3D-NODE-PNP-FEEDER": 184,
     "EH3D-NODE-PNP-HEAD": 185,
     "EH3D-PHOENIX-3DP": 1751,
-    "EH3D-PHOENIX-CAD": 2261,
-    "EH3D-PHOENIX-CNC": 1582,
+    "EH3D-PHOENIX-CAD": 2263,
+    "EH3D-PHOENIX-CNC": 1595,
     "EH3D-PHOENIX-LASER": 1479,
-    "EH3D-PHOENIX-PCB": 7197,
-    "EH3D-PHOENIX-PNP": 2337,
+    "EH3D-PHOENIX-PCB": 7209,
+    "EH3D-PHOENIX-PNP": 2341,
     "EH3D-PROJECT-PASSPORT": 177,
     "EH3D-ROUTEPRO": 227,
-    "EH3D-SERVER": 1694,
+    "EH3D-SERVER": 1712,
     "EH3D-STENCILCAM": 380,
-    "EH3D-STUDIO": 1068,
-    "EH3D-SUITE-LAUNCHER": 284,
+    "EH3D-STUDIO": 1128,
+    "EH3D-SUITE-LAUNCHER": 290,
     "EH3D-THERMAL-LAB": 182,
     "EH3D-TOOL-MANAGER": 332,
     "EH3D-UPDATER": 887,
@@ -36527,7 +36527,7 @@
     "SYNWAVE-DOCS": 7,
     "SYNWAVE-ENCODER": 39,
     "SYNWAVE-FIRMWARE": 17,
-    "SYNWAVE-FPGA": 40,
+    "SYNWAVE-FPGA": 44,
     "SYNWAVE-HARDWARE": 17,
     "SYNWAVE-HMI": 37,
     "SYNWAVE-HMI-NETWORK": 32,
@@ -36535,12 +36535,12 @@
     "SYNWAVE-IOS": 64,
     "SYNWAVE-MEDIA": 14,
     "SYNWAVE-MUX": 38,
-    "SYNWAVE-OS": 106,
+    "SYNWAVE-OS": 157,
     "SYNWAVE-PA": 66,
     "SYNWAVE-POWER": 74,
-    "SYNWAVE-RF": 12,
-    "SYNWAVE-RF-ANALYZER": 245,
-    "SYNWAVE-SDK": 183,
+    "SYNWAVE-RF": 13,
+    "SYNWAVE-RF-ANALYZER": 254,
+    "SYNWAVE-SDK": 190,
     "SYNWAVE-SERVER": 487,
     "SYNWAVE-STUDIO": 509,
     "SYNWAVE-TEST": 271,
