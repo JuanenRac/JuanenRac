@@ -4,6 +4,8 @@ All notable changes to this profile repository are documented here.
 
 ## [Unreleased]
 
+## [0.0.5] - Roadmap boards that say what is true, dashboard date and early-stage wording
+
 - **The roadmap boards say what is true today:** the cards of all the boards state what is released, what was seen working on real equipment and what is still open; SYNWAVE, NEXUSWAVE and their new repositories are no longer all in the backlog. The seeder writes only what differs, pauses between writes and can add the table of published releases to the text of a board.
 
 - **The dashboard says when it was last updated:** it shows the date of the last published page instead of the result of a build workflow that no longer runs, and the badge and the footer no longer point to that workflow.
