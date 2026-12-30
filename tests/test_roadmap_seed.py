@@ -304,12 +304,15 @@ class WritingTests(unittest.TestCase):
         self.assertLess(text.index("| A-ONE | v0.1.0 |"), text.index("| B-TWO | v0.2.0 |"))
         self.assertEqual(self.module.releases_section({}), "")
 
-    def test_private_repositories_are_on_no_board(self):
-        private = re.compile(r"NEXUSWAVE-NODE-RVR|NEXUSWAVE-RVR|DT-CENTRAL")
+    def test_the_boards_name_only_repositories_of_the_profile(self):
+        """The profile README links the public repositories; a board must not name any repository outside it."""
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        listed = set(re.findall(r"github\.com/JuanenRac/([A-Za-z0-9._-]+)", readme))
+        name = re.compile(r"\b(?:SYNWAVE|NEXUSWAVE|DT|SPECTRAWAVE)(?:-[A-Z0-9]+)+\b")
         for board in BOARDS:
             module, _ = load(board)
             for item in module.SEED_ITEMS:
-                self.assertIsNone(private.search(" ".join(item.values())), (board, item["title"]))
+                self.assertEqual(set(name.findall(" ".join(item.values()))) - listed, set(), (board, item["title"]))
 
 
 class WorkflowTests(unittest.TestCase):
