@@ -8,6 +8,8 @@ All notable changes to this profile repository are documented here.
 - **What was read is not lost:** the saved copy of the conditional reads is written while the run goes and when it ends early or fails, and a `304` renews the age of the copy it confirms.
 - **"Not checked" is not "up to date":** `--check` of the version index, the progress bars and the status rows ends with code 2 when the data could not be read; the version index asks for each repository once.
 - **The inventory applies its pause** before every request.
+- **Nothing that writes starts by itself:** the label synchronization and the dashboard build no longer run on a push; the label run is a dry run unless that is cleared, one repository at a time; only a run on `main` publishes, and it stops when a README or an icon changed while it was building.
+- **The community templates reach every repository:** the whole list is read and checked against the account, the Tools manifest counts, and a run touches a bounded number of repositories with a pause between writes.
 - Roadmap test: a board may name only repositories that the profile README links; the test lists no repository by name.
 
 ## [0.0.5] - Roadmap boards that say what is true, dashboard date and early-stage wording

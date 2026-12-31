@@ -35,14 +35,8 @@
 
 name: Sync labels across the ecosystem
 
+# It writes to many repositories, so it never starts by itself: by hand only, and a dry run unless the box is cleared.
 on:
-
-  push:
-    branches:
-      - main
-    paths:
-      - ".github/labels.yml"
-      - ".github/workflows/sync-labels.yml"
 
   workflow_dispatch:
     inputs:
@@ -73,7 +67,7 @@ jobs:
 
       fail-fast: false
 
-      max-parallel: 4
+      max-parallel: 1      # one repository after another
 
       matrix:
 
@@ -220,7 +214,7 @@ jobs:
 
           TARGET_REPO: JuanenRac/${{ matrix.repo }}
 
-          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+          DRY_RUN: ${{ inputs.dry_run != false }}
 
         shell: bash
 

@@ -6,12 +6,12 @@ repository publishes.
 
 ## Update paths
 
-No workflow of this repository runs on a timer, and no other repository
-starts the build any more.
+No workflow of this repository runs on a timer, a push starts none of them and
+no other repository starts the build any more.
 
-1. **A change of the dashboard itself.** A push to `main` that touches the
-   generator, its settings or the workflow rebuilds and publishes the page.
-2. **By hand.** Run `Build ecosystem status dashboard` from the Actions page, or
+1. **On the maintainer's computer (the normal way).** The generator runs there
+   and the result is committed and pushed.
+2. **By hand in Actions.** Run `Build ecosystem status dashboard` from the Actions page, or
    `gh workflow run build-dashboard.yml -R JuanenRac/JuanenRac --ref main`.
    The figures of the Code and Scripts tabs come from `code-stats.yml`, which is
    also started by hand and must finish first.

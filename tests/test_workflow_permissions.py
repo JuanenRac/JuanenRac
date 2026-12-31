@@ -96,11 +96,11 @@ class BuildDashboardTests(unittest.TestCase):
     def triggers(self) -> str:
         return self.text.split("\npermissions:", 1)[0]
 
-    def test_it_runs_on_changes_and_by_hand_only(self):
+    def test_it_runs_on_pull_requests_and_by_hand_only(self):
         triggers = self.triggers()
-        for trigger in ("pull_request:", "push:", "workflow_dispatch:"):
+        for trigger in ("pull_request:", "workflow_dispatch:"):
             self.assertIn(f"\n  {trigger}", triggers)
-        for trigger in ("schedule:", "repository_dispatch:", "workflow_run:"):
+        for trigger in ("push:", "schedule:", "repository_dispatch:", "workflow_run:"):
             self.assertNotIn(f"\n  {trigger}", triggers)
 
     def test_two_jobs_and_only_the_publishing_one_writes(self):
@@ -110,7 +110,7 @@ class BuildDashboardTests(unittest.TestCase):
         self.assertEqual(permissions_of(self.jobs["publish"]), {"contents": "write"})
 
     def test_the_publishing_job_never_runs_on_a_pull_request(self):
-        self.assertRegex(self.jobs["publish"], r"(?m)^    if: github\.event_name != 'pull_request'$")
+        self.assertRegex(self.jobs["publish"], r"(?m)^    if: github\.event_name != 'pull_request' && github\.ref == 'refs/heads/main'$")
         self.assertRegex(self.jobs["publish"], r"(?m)^    needs: build$")
 
     def test_nothing_that_writes_to_the_repository_is_outside_the_publishing_job(self):
