@@ -32,7 +32,7 @@
 
 | 领域 | 状态 | 在这里的含义 |
 |---|---|---|
-| 仪表板与监控 | 🟡 | 当仪表板自身代码发生变化或有人手动启动构建时，GitHub Actions 才会重新生成它。没有任何工作流定时运行：CI 监控、健康矩阵、链接检查和发布摘要只能手动运行。 |
+| 仪表板与监控 | 🟡 | 仪表板在维护者的电脑上生成并手动发布；没有任何工作流会自行启动它。没有任何工作流定时运行：CI 监控、健康矩阵、链接检查和发布摘要只能手动运行。 |
 | 测试 | 🟢 | 965 项测试通过（`python -m unittest discover -s tests`）：目录、监控、横幅、七个看板（HYDRA-UMC、URTC、A.R.M.O.R.、EH3D、SYNWAVE、NEXUSWAVE 和 Tools）的路线图初始化、README 一致性，以及仪表盘（各标签页、图表、哨兵和同一水平的七个分组）。 |
 | 目录与版本 | 🟢 | 每张项目表的版本（最近发布的版本；`*` 表示尚无发布版本的仓库的清单版本）和说明都由脚本填写；任何一项出现偏差，CI 就会失败。 |
 | 进度条 | 🟢 | 每个生态系统的百分比由 `scripts/ecosystem_progress.py` 根据各仓库在自己的清单中声明的成熟度和验证依据，以及已发布的版本、测试、通过的 CI 和八种语言的文档计算，并随仪表盘一起刷新；100% 的里程碑仍然是一个完全集成并在真实硬件上运行的生态系统。 |
@@ -847,7 +847,7 @@ A.R.M.O.R. 遵循 HYDRA-UMC 自身仪表板已经应用的相同规则：一项�
 
 Issue 标签在所有 HYDRA-UMC 仓库中都是统一标准化的，其来源是本仓库中的 [`.github/labels.yml`](.github/labels.yml)，并通过 [`.github/workflows/sync-labels.yml`](.github/workflows/sync-labels.yml) 进行同步——只需修改这单个文件即可同时更改所有地方的标签，而无需在每个仓库中手动修改。与下方的仪表板不同，此列表是静态的（真正的 GitHub Actions 矩阵，而非动态发现）——新添加的仓库不仅需要真实的 `hydra-umc.project.json`，还需要在那里添加一个条目。
 
-一个覆盖六个生态系统所有公共仓库的实时状态仪表板——每个仓库通过其自身的清单（`hydra-umc.project.json`、`urtc.project.json`、`armor.project.json`、`eh3d.project.json`、`synwave.project.json`、`nexuswave.project.json`，以及用于跨生态系统仓库的 `electro-hobby-3d.project.json`）被自律发现，直接从每个仓库自身的默认分支读取，没有固定列表——由 [`.github/workflows/build-dashboard.yml`](.github/workflows/build-dashboard.yml) 在项目推送时（通过每个仓库自身的 `dashboard-dispatch.yml`）立即重新生成，并且作为安全网每小时运行两次，通过 GitHub Pages 从 `docs/` 提供服务：[**juanenrac.github.io/JuanenRac**](https://juanenrac.github.io/JuanenRac/)。它展示了技术栈、部署目标和当前版本、每个项目的真实成熟度分类（scaffolding / functional / established / production，每个分类根据该项目自身的 CHANGELOG 决定——参见 [`HYDRA-UMC-UPDATER/registry.py`](https://github.com/JuanenRac/HYDRA-UMC-UPDATER/blob/main/src/hydra_umc_updater/registry.py)）、其角色（API / UI / CLI / 固件 / 库 / 服务 / 工具）、家族/父子树以及关于当前已实现功能的按项目注释。[ecosystem-catalog.json](ecosystem-catalog.json) 在一个地方列出了这些生态系统及其清单，如果两者不一致，仪表板构建将拒绝运行。
+一个覆盖六个生态系统所有公共仓库的实时状态仪表板——每个仓库通过其自身的清单（`hydra-umc.project.json`、`urtc.project.json`、`armor.project.json`、`eh3d.project.json`、`synwave.project.json`、`nexuswave.project.json`，以及用于跨生态系统仓库的 `electro-hobby-3d.project.json`）被自律发现，直接从每个仓库自身的默认分支读取，没有固定列表——在维护者的电脑上生成并手动发布（[`.github/workflows/build-dashboard.yml`](.github/workflows/build-dashboard.yml) 只检查拉取请求，也可手动启动），通过 GitHub Pages 从 `docs/` 提供服务：[**juanenrac.github.io/JuanenRac**](https://juanenrac.github.io/JuanenRac/)。它展示了技术栈、部署目标和当前版本、每个项目的真实成熟度分类（scaffolding / functional / established / production，每个分类根据该项目自身的 CHANGELOG 决定——参见 [`HYDRA-UMC-UPDATER/registry.py`](https://github.com/JuanenRac/HYDRA-UMC-UPDATER/blob/main/src/hydra_umc_updater/registry.py)）、其角色（API / UI / CLI / 固件 / 库 / 服务 / 工具）、家族/父子树以及关于当前已实现功能的按项目注释。[ecosystem-catalog.json](ecosystem-catalog.json) 在一个地方列出了这些生态系统及其清单，如果两者不一致，仪表板构建将拒绝运行。
 
 仪表板的 **代码** 标签页显示每个仓库的代码、注释、测试和文档行数,包括代码、测试与文档的堆叠条形图、编程语言构成、每日历史,以及可按仓库、生态系统和类型排序与筛选的表格。其 **变更** 视图读取每个仓库的 CHANGELOG:版本、条目、按可编辑关键词判定的每个条目的类型(修复、新增、安全、文档等)、GitHub 标签的发布节奏、排名、各版本的条目,以及将表格导出为 CSV 或 JSON。[`.github/workflows/code-stats.yml`](.github/workflows/code-stats.yml) 每天使用 [`scripts/code_stats.py`](scripts/code_stats.py) 和 [`code-stats-config.json`](code-stats-config.json) 中的规则在浅克隆上统计一次;详见 [`docs/CODE_STATS.md`](docs/CODE_STATS.md)。 代码行数按七个分组统计：六个生态系统和 Tools（Actions 监控器与套件的更新程序），Tools 同时是一个筛选项和图表中的一个系列。
 

@@ -12,8 +12,9 @@
 #            dashboard and the README files, then reconciles the figures of the
 #            ecosystem (scripts/ecosystem_integrity_test.py). On a pull request
 #            this is all that runs: nothing is published.
-#   publish  (only main, the schedule, a dispatch and a manual run; the only job
-#            with contents: write) commits what the build job generated.
+#   publish  (only a run started by hand on main; the only job with contents:
+#            write) commits what the build job generated. Nothing starts it by
+#            itself: the page is normally generated on the maintainer's computer.
 #
 # Architecture:
 #
@@ -59,28 +60,6 @@ name: Build ecosystem status dashboard
 
 on:
   workflow_dispatch:
-
-  push:
-    branches:
-      - main
-    paths:
-      - "scripts/generate_dashboard.py"
-      - "scripts/dashboard_*.py"
-      - "scripts/gh_http.py"
-      - "scripts/ci_rules.py"
-      - "scripts/sync_readme_versions.py"
-      - "scripts/ecosystem_progress.py"
-      - "scripts/ecosystem_integrity_test.py"
-      - "scripts/sync_readme_descriptions.py"
-      - "scripts/repo_icons.py"
-      - "scripts/repo_icon_glyphs.py"
-      - "ecosystem-descriptions.json"
-      - "scripts/catalog_check.py"
-      - "ecosystem-catalog.json"
-      - "dashboard-config.json"
-      - "code-stats-config.json"
-      - "docs/evidence-schema.json"
-      - ".github/workflows/build-dashboard.yml"
 
   # The same build, never published: it proves that a change still generates the dashboard and passes the tests.
   pull_request:
@@ -387,6 +366,7 @@ jobs:
           set -euo pipefail
           out="$RUNNER_TEMP/dashboard-out"
           mkdir -p "$out/extras/data" "$out/extras/docs"
+          git rev-parse HEAD > "$out/base-sha"
           cp docs/index.html "$out/index.html"
           cp docs/.nojekyll "$out/nojekyll"
           for extra in data/history.json data/actions-cache.json data/delivery-cache.json data/sentinel.json docs/og-image.png; do
@@ -420,7 +400,7 @@ jobs:
   publish:
     name: Publish the dashboard
     needs: build
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -455,6 +435,12 @@ jobs:
           for attempt in $(seq 1 "$max_attempts"); do
             git fetch origin main
             git reset --hard origin/main
+            base="$(cat "$workdir/base-sha")"
+            git fetch --depth=1 origin "$base"
+            if ! git diff --quiet "$base" origin/main -- "${readmes[@]}" icons/repos; then
+              echo "::error::README files or icons changed on main while the dashboard was being built. Nothing was published: run the build again."
+              exit 1
+            fi
             cp "$workdir/index.html" docs/index.html
             cp "$workdir/nojekyll" docs/.nojekyll
             mkdir -p data
