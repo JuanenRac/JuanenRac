@@ -32,6 +32,7 @@ from pathlib import Path
 from typing import Callable, Iterable, Mapping, Sequence
 
 import ci_rules
+import gh_http  # noqa: E402,F401 - installs the quota brake of the run
 
 CACHE_PATH = Path(__file__).resolve().parent.parent / "data" / "actions-cache.json"
 CONFIG_PATH = Path(__file__).resolve().parent.parent / "dashboard-config.json"

@@ -53,6 +53,7 @@ from typing import Callable, Iterable, Mapping, Sequence
 import changelog_stats
 import scripts_stats
 import workflow_lint
+import gh_http  # noqa: E402,F401 - installs the quota brake of the run
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "code-stats-config.json"

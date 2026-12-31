@@ -16,6 +16,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 import ci_rules
 from ecosystem_inventory import Api, Repo, inventory, of_ecosystems, sync_issue, write_summary
+import gh_http  # noqa: E402,F401 - installs the quota brake of the run
 
 RED = set(ci_rules.RED_CONCLUSIONS)
 LABEL = "ci-watch"

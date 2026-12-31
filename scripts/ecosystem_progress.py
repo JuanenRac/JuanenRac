@@ -362,7 +362,7 @@ def main(argv: list[str]) -> int:
             raise
         # The bars keep their last values (nothing is written), the build goes on, and the next run reads again.
         print(f"WARNING: {exc} ({exc.reason}; the progress bars keep their last values).", file=sys.stderr)
-        return 0
+        return 2 if "--check" in argv else 0      # with --check, "not checked" must not read as "up to date"
     finally:
         gh_http.shared().save()
     if "--show" in argv:

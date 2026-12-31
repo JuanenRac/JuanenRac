@@ -26,6 +26,7 @@ from dataclasses import dataclass
 from typing import Callable, Iterable, Mapping, Sequence
 
 import dashboard_delivery
+import gh_http  # noqa: E402,F401 - installs the quota brake of the run
 
 AREAS = ("software", "tests", "ci", "releases", "docs", "simulation", "hardware", "production")
 ECOSYSTEM_KEYS = ("hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d")

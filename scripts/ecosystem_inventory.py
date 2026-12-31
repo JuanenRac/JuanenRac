@@ -19,6 +19,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from pathlib import Path
+import gh_http  # noqa: E402,F401 - installs the quota brake of the run
 
 API = "https://api.github.com"
 CATALOG = Path(__file__).resolve().parent.parent / "ecosystem-catalog.json"
@@ -39,6 +40,8 @@ class Api:
         )
         last: Exception | None = None
         for attempt in range(3):
+            if self.pause_s > 0:
+                time.sleep(self.pause_s)
             try:
                 with urllib.request.urlopen(request, timeout=30) as reply:
                     return json.loads(reply.read().decode("utf-8"))

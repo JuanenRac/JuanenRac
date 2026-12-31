@@ -37,9 +37,10 @@ import urllib.error
 import urllib.request
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Callable, Iterable, Mapping
+from typing import Iterable, Mapping
 
 import dashboard_ed25519
+import gh_http  # noqa: E402,F401 - installs the quota brake of the run
 
 SIGNATURE_SUFFIXES = (".sig", ".sig2", ".asc", ".minisig")
 CACHE_PATH = Path(__file__).resolve().parent.parent / "data" / "delivery-cache.json"

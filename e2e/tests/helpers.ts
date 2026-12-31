@@ -17,7 +17,8 @@ export async function stubNetwork(page: Page, options: { freshnessFails?: boolea
         status: 200,
         contentType: "application/json",
         headers: { "access-control-allow-origin": "*" },
-        body: JSON.stringify({ workflow_runs: [{ conclusion: "success", updated_at: new Date().toISOString() }] }),
+        // the page asks for the last commit of its own file (how long ago it was published)
+        body: JSON.stringify([{ commit: { committer: { date: new Date().toISOString() } } }]),
       });
     }
     if (url.includes("fonts.googleapis.com")) return route.fulfill({ status: 200, contentType: "text/css", body: "" });

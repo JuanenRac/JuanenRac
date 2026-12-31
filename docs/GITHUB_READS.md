@@ -16,7 +16,17 @@ it with the Actions cache. The generation card of the page shows the reads made,
   never hidden by the copy.
 
 The limits live in the `http_cache` block of [`dashboard-config.json`](../dashboard-config.json): `enabled` (switch it off and every read goes to GitHub as before),
-`max_entries`, `max_body_bytes`, `stale_max_hours`, `unchanged_margin_seconds` (how much newer than the push the saved answer must be) and `path`.
+`max_entries`, `max_body_bytes`, `stale_max_hours`, `unchanged_margin_seconds` (how much newer than the push the saved answer must be) and `path`, plus the three of the brake below.
+
+## The quota brake
+
+The first time GitHub refuses a read for quota, the run stops asking that host: every later request is answered locally, without the network, until the moment
+GitHub names (`Retry-After` or the reset of the quota; `brake_default_seconds`, 900, when it names none). It holds for every reader of the run, the updater
+packages included. A `Retry-After` of at most `brake_wait_max_seconds` (30) is left to the reader to sit out. A file of `raw.githubusercontent.com` is downloaded
+once per run however many readers want it. `request_pause_ms` (0) adds a pause before every request.
+
+The saved copy is written every 25 new answers and when the run ends, also when it fails; a `304` renews the date of the copy it confirms. With `--check`,
+`sync_readme_versions.py`, `ecosystem_progress.py` and `ecosystem_status.py` end with code 2 when they could not read what they had to check.
 
 ## The progress bars and the status rows
 

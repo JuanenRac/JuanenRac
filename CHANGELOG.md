@@ -4,6 +4,10 @@ All notable changes to this profile repository are documented here.
 
 ## [Unreleased]
 
+- **The generators stop asking when GitHub refuses:** the first refusal for quota holds every further request to that host until the moment GitHub names, instead of going on repository by repository, and each raw file is downloaded once per run.
+- **What was read is not lost:** the saved copy of the conditional reads is written while the run goes and when it ends early or fails, and a `304` renews the age of the copy it confirms.
+- **"Not checked" is not "up to date":** `--check` of the version index, the progress bars and the status rows ends with code 2 when the data could not be read; the version index asks for each repository once.
+- **The inventory applies its pause** before every request.
 - Roadmap test: a board may name only repositories that the profile README links; the test lists no repository by name.
 
 ## [0.0.5] - Roadmap boards that say what is true, dashboard date and early-stage wording
