@@ -16,17 +16,28 @@
     it is used without any request at all, which is the saving that works with the token of a workflow (GitHub keys an ETag to the token that read it, so a new token
     in every run never gets a 304 for what another token read).
 
+Importing this module also installs the brake of the run (`QuotaBrake`) in `urllib`: after the first refusal for quota no further request goes to that host until the
+moment GitHub names, so a generation that reads hundreds of repositories stops asking instead of insisting; and a file of raw.githubusercontent.com is downloaded once
+per run, however many readers want it. `brake_default_seconds` (wait when GitHub names none), `brake_wait_max_seconds` (a shorter wait is left to the caller to sit
+out) and `request_pause_ms` (pause before every request) are read from `http_cache` too.
+
 The saved copy is a small JSON file (`data/etag-cache.json`, not committed: the build restores and stores it with the Actions cache). Its limits (entries, size of a
 body, age) are read from `http_cache` in dashboard-config.json. Stdlib only; the network is only touched through the `opener` argument, so the tests use none.
 """
 from __future__ import annotations
 
+import atexit
+import email.message
+import io
 import json
 import os
+import sys
 import threading
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
+import urllib.response
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable, Mapping
@@ -35,7 +46,8 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "dashboard-config.json"
 CACHE_PATH = ROOT / "data" / "etag-cache.json"
 SCHEMA = 1
-DEFAULT_CONFIG: dict = {"enabled": True, "max_entries": 600, "max_body_bytes": 400000, "stale_max_hours": 72, "path": "data/etag-cache.json", "unchanged_margin_seconds": 120}
+DEFAULT_CONFIG: dict = {"enabled": True, "max_entries": 600, "max_body_bytes": 400000, "stale_max_hours": 72, "path": "data/etag-cache.json", "unchanged_margin_seconds": 120,
+                        "brake_default_seconds": 900, "brake_wait_max_seconds": 30, "request_pause_ms": 0}
 QUOTA_WORDS = ("rate limit", "abuse", "secondary", "quota")
 
 
@@ -51,7 +63,8 @@ def check_config(raw: object) -> tuple[dict, list[str]]:
             config["enabled"] = raw["enabled"]
         else:
             problems.append("http_cache.enabled: needs true or false")
-    for key, low, high in (("max_entries", 10, 5000), ("max_body_bytes", 1000, 1_000_000), ("stale_max_hours", 1, 24 * 30), ("unchanged_margin_seconds", 0, 86400)):
+    for key, low, high in (("max_entries", 10, 5000), ("max_body_bytes", 1000, 1_000_000), ("stale_max_hours", 1, 24 * 30), ("unchanged_margin_seconds", 0, 86400),
+                           ("brake_default_seconds", 30, 3600), ("brake_wait_max_seconds", 0, 120), ("request_pause_ms", 0, 10000)):
         if key in raw:
             value = raw[key]
             if isinstance(value, int) and not isinstance(value, bool) and low <= value <= high:
@@ -88,6 +101,136 @@ def is_quota_refusal(code: int, headers: Mapping | None, body: str = "") -> bool
         return True
     text = body.lower()
     return any(word in text for word in QUOTA_WORDS)
+
+
+BRAKE_HEADER = "X-Quota-Brake"
+RAW_HOST = "raw.githubusercontent.com"
+API_HOST = "api.github.com"
+MEMO_MAX_BYTES = 3_000_000
+SAVE_EVERY = 25          # fresh answers between two writes of the saved copy, so that a killed run keeps what it read
+
+
+def _number(value: object) -> "float | None":
+    try:
+        return float(str(value))
+    except ValueError:
+        return None
+
+
+def _headers(pairs: Mapping[str, str]) -> "email.message.Message":
+    message = email.message.Message()
+    for key, value in pairs.items():
+        message[key] = value
+    return message
+
+
+def _reply(body: bytes, headers: "email.message.Message", url: str, code: int, reason: str = ""):
+    response = urllib.response.addinfourl(io.BytesIO(body), headers, url, code)
+    response.msg = reason
+    return response
+
+
+class QuotaBrake(urllib.request.BaseHandler):
+    """A urllib handler that stops the requests of the whole run once GitHub refuses one for quota, and downloads each raw file once.
+
+    It works below `urllib.request.urlopen`, so it covers every reader of the run, those of the updater packages too. While it holds, a request is answered with a
+    429 made here (no network) that carries no `Retry-After`: no caller sleeps and insists. A wait shorter than `brake_wait_max_seconds` is left in the answer of
+    GitHub for the caller to sit out."""
+
+    handler_order = 200      # before the transport (500) and before the processor that turns an answer into an HTTPError (1000)
+
+    def __init__(self, config: Mapping | None = None, clock: Callable[[], float] = time.time, sleep: Callable[[float], None] = time.sleep):
+        self.config = dict(DEFAULT_CONFIG, **(config or {}))
+        self.clock = clock
+        self.sleep = sleep
+        self.lock = threading.Lock()
+        self.until: dict[str, float] = {}
+        self.memo: dict[str, tuple[int, bytes, list]] = {}
+        self.held = 0
+
+    @staticmethod
+    def _bucket(url: str) -> tuple[str, str]:
+        parts = urllib.parse.urlsplit(url)
+        host = parts.hostname or ""
+        resource = "graphql" if parts.path == "/graphql" else "search" if parts.path.startswith("/search/") else "core"
+        return host, f"{host}#{resource}" if host == API_HOST else host
+
+    def waiting(self, url: str) -> float:
+        """Seconds the brake still holds requests to this address (0 when it does not)."""
+        with self.lock:
+            return max(0.0, max((self.until.get(key, 0.0) for key in self._bucket(url)), default=0.0) - self.clock())
+
+    def _trip(self, key: str, until: float) -> None:
+        with self.lock:
+            new = until > self.until.get(key, 0.0) and self.until.get(key, 0.0) <= self.clock()
+            self.until[key] = max(until, self.until.get(key, 0.0))
+        if new:
+            print(f"GH_QUOTA_BRAKE: {key.split('#')[0]} refused for quota; no more requests to it for {max(0, int(until - self.clock()))} s", file=sys.stderr)
+
+    def https_open(self, request):
+        url = request.full_url
+        left = self.waiting(url)
+        if left:
+            with self.lock:
+                self.held += 1
+            headers = _headers({BRAKE_HEADER: "1", "X-RateLimit-Remaining": "0", "X-RateLimit-Reset": str(int(self.clock() + left))})
+            raise urllib.error.HTTPError(url, 429, "rate limit: held by the quota brake", headers, io.BytesIO(b'{"message":"rate limit: held by the quota brake"}'))
+        if request.get_method() == "GET":
+            with self.lock:
+                saved = self.memo.get(url)
+            if saved is not None:
+                code, body, pairs = saved
+                return _reply(body, _headers(dict(pairs)), url, code)
+        if self.config["request_pause_ms"]:
+            self.sleep(self.config["request_pause_ms"] / 1000)
+        return None
+
+    def https_response(self, request, response):
+        url = request.full_url
+        host, bucket = self._bucket(url)
+        code = response.code
+        lowered = {str(k).lower(): str(v) for k, v in response.headers.items()}
+        now = self.clock()
+        reset = _number(lowered.get("x-ratelimit-reset"))
+        spent = lowered.get("x-ratelimit-remaining") == "0"
+        if code in (403, 429):
+            body = response.read()
+            headers = response.headers
+            if is_quota_refusal(code, lowered, body.decode("utf-8", errors="replace")):
+                retry = _number(lowered.get("retry-after"))
+                if retry is not None:
+                    self._trip(host, now + max(0.0, retry))
+                    if retry > self.config["brake_wait_max_seconds"]:
+                        del headers["Retry-After"]
+                elif spent and reset and reset > now:
+                    self._trip(bucket, reset)
+                else:
+                    self._trip(host, now + self.config["brake_default_seconds"])
+            return _reply(body, headers, url, code, getattr(response, "msg", ""))
+        if spent and reset and reset > now:
+            self._trip(bucket, reset)
+        if host == RAW_HOST and code in (200, 404) and request.get_method() == "GET" and url not in self.memo:
+            body = response.read()
+            if len(body) <= MEMO_MAX_BYTES:
+                with self.lock:
+                    self.memo[url] = (code, body, list(response.headers.items()))
+            return _reply(body, response.headers, url, code, getattr(response, "msg", ""))
+        return response
+
+
+_brake: QuotaBrake | None = None
+
+
+def install_brake(brake: "QuotaBrake | None" = None) -> QuotaBrake:
+    """Makes `brake` (or a new one with the configuration of the repository) the brake of every `urllib.request.urlopen` of the process."""
+    global _brake
+    _brake = brake or QuotaBrake(load_config()[0])
+    urllib.request.install_opener(urllib.request.build_opener(_brake))
+    return _brake
+
+
+def brake() -> "QuotaBrake | None":
+    return _brake
 
 
 @dataclass(frozen=True)
@@ -179,6 +322,11 @@ class ConditionalGet:
                 return Reply(data, "unchanged", 0)
         if item is not None:
             sent["If-None-Match"] = item["etag"]
+        held = brake()
+        if opener is urllib.request.urlopen and held is not None and held.waiting(url):
+            with self.lock:
+                self.stats["refused"] += 1
+            return self._stale_reply(url, "HTTP 429 (quota, held)")
         with self.lock:
             self.stats["requests"] += 1
         request = urllib.request.Request(url, headers=sent, method="GET")
@@ -190,6 +338,8 @@ class ConditionalGet:
             if exc.code == 304 and item is not None:
                 with self.lock:
                     self.stats["not_modified"] += 1
+                    item["at"] = int(self.clock())     # GitHub has just confirmed the copy: its age starts again
+                    self.dirty = True
                 try:
                     return Reply(json.loads(item["body"]), "not_modified", 0)
                 except ValueError:
@@ -220,6 +370,9 @@ class ConditionalGet:
             if etag and self.config["enabled"] and len(raw) <= self.config["max_body_bytes"]:
                 self.entries[url] = {"etag": etag, "body": raw.decode("utf-8", errors="replace"), "at": int(self.clock())}
                 self.dirty = True
+            due = self.dirty and self.stats["fresh"] % SAVE_EVERY == 0
+        if due:
+            self.save()
         return Reply(data, "fresh", 0)
 
     def summary(self) -> dict:
@@ -237,9 +390,21 @@ def shared() -> ConditionalGet:
     if _shared is None:
         config, _problems = load_config()
         _shared = ConditionalGet(ROOT / config["path"], config)
+        atexit.register(_save_shared, _shared)      # a run that ends early or fails keeps what it read
     return _shared
+
+
+def _save_shared(store: ConditionalGet) -> None:
+    if store is _shared:
+        try:
+            store.save()
+        except OSError:
+            pass
 
 
 def reset_shared() -> None:
     global _shared
     _shared = None
+
+
+install_brake()

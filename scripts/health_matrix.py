@@ -14,6 +14,7 @@ import argparse
 import sys
 
 from ecosystem_inventory import Api, Repo, inventory, of_ecosystems, sync_issue, write_summary
+import gh_http  # noqa: E402,F401 - installs the quota brake of the run
 
 LABEL = "repo-health"
 TITLE = "Repository health: files that are missing"

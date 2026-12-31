@@ -19,6 +19,7 @@ from concurrent.futures import ThreadPoolExecutor
 from posixpath import normpath
 
 from ecosystem_inventory import Api, Repo, inventory, of_ecosystems, sync_issue, write_summary
+import gh_http  # noqa: E402,F401 - installs the quota brake of the run
 
 README_NAMES = ["README.md", "README_spa.md", "README_deu.md", "README_fra.md", "README_ita.md", "README_jpn.md", "README_zho.md", "README_por.md"]
 LABEL = "link-check"

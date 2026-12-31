@@ -28,6 +28,7 @@ from datetime import date, datetime, timedelta, timezone
 from typing import Callable, Iterable, Mapping, Sequence
 
 from dashboard_charts import AREAS, MATURITY_KEYS, Poster, _post
+import gh_http  # noqa: E402,F401 - installs the quota brake of the run
 
 WEEKS = 12
 BASELINE_DAYS = 30

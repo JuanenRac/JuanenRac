@@ -38,6 +38,7 @@ import sys
 import urllib.error
 import urllib.request
 from pathlib import Path
+import gh_http  # noqa: E402,F401 - installs the quota brake of the run
 
 ROOT = Path(__file__).resolve().parent.parent
 SIBLINGS = ROOT.parent  # the GitHub/ folder: every ecosystem repo is a sibling of JuanenRac, on a dev machine
@@ -116,6 +117,7 @@ def repo_version(name: str) -> str | None:
 
 NO_RELEASE_MARK = "*"       # after a version that comes from the manifest: the repository has no release yet
 _release_cache: dict[str, str | None] = {}
+UNREAD_RELEASES: set[str] = set()     # asked once per run: a failure is not asked again for the next README
 
 
 class ReleaseUnreadable(Exception):
@@ -126,6 +128,8 @@ def latest_release(name: str) -> str | None:
     """The version of the last published release (pre-releases included, drafts not), or None when there is none."""
     if name in _release_cache:
         return _release_cache[name]
+    if name in UNREAD_RELEASES:
+        raise ReleaseUnreadable(name)
     path = f"repos/JuanenRac/{name}/releases?per_page=10"
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     try:
@@ -137,10 +141,15 @@ def latest_release(name: str) -> str | None:
         else:
             out = subprocess.run(["gh", "api", path], capture_output=True, text=True, encoding="utf-8", timeout=60)
             if out.returncode != 0:
+                UNREAD_RELEASES.add(name)
                 raise ReleaseUnreadable(name)
             releases = json.loads(out.stdout)
     except (OSError, ValueError, subprocess.SubprocessError) as exc:
+        UNREAD_RELEASES.add(name)
         raise ReleaseUnreadable(name) from exc
+    if not isinstance(releases, list):
+        UNREAD_RELEASES.add(name)
+        raise ReleaseUnreadable(name)
     published = [r for r in releases if isinstance(r, dict) and not r.get("draft") and r.get("tag_name")]
     published.sort(key=lambda r: str(r.get("published_at") or ""), reverse=True)
     version = str(published[0]["tag_name"]).removeprefix("v") if published else None
@@ -150,10 +159,12 @@ def latest_release(name: str) -> str | None:
 
 def shown_version(name: str) -> str | None:
     """What the Version cell says, or None to leave the cell as it is."""
+    first = name not in UNREAD_RELEASES
     try:
         released = latest_release(name)
     except ReleaseUnreadable:
-        print(f"SYNC_README_VERSIONS=UNREAD releases of {name}; its cell is kept")
+        if first:
+            print(f"SYNC_README_VERSIONS=UNREAD releases of {name}; its cell is kept")
         return None
     if released:
         return released
@@ -238,6 +249,9 @@ def main() -> int:
         if stale:
             print("SYNC_README_VERSIONS=STALE " + ", ".join(stale))
             return 1
+        if UNREAD_RELEASES:
+            print(f"SYNC_README_VERSIONS=UNCHECKED {len(UNREAD_RELEASES)} repositories could not be read")
+            return 2
         print("SYNC_README_VERSIONS=CURRENT")
         return 0
     print(f"SYNC_README_VERSIONS=DONE rows_updated={total_changed}")

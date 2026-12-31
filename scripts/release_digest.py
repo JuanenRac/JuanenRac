@@ -14,6 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 
 from ecosystem_inventory import Api, Repo, inventory, of_ecosystems, write_summary
+import gh_http  # noqa: E402,F401 - installs the quota brake of the run
 
 LABELS = {"hydra-umc": "HYDRA-UMC", "urtc": "URTC", "armor": "A.R.M.O.R.", "eh3d": "EH3D", "synwave": "SYNWAVE", "nexuswave": "NEXUSWAVE", "electro-hobby-3d": "Electro Hobby 3D"}
 

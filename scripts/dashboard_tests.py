@@ -28,6 +28,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Callable, Iterable, Mapping, Sequence
+import gh_http  # noqa: E402,F401 - installs the quota brake of the run
 
 CONFIG_PATH = Path(__file__).resolve().parent.parent / "dashboard-config.json"
 ECOSYSTEMS: tuple[str, ...] = ("hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d")

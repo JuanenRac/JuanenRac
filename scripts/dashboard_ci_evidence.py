@@ -28,6 +28,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from typing import Callable, Iterable, Mapping
+import gh_http  # noqa: E402,F401 - installs the quota brake of the run
 
 SCHEMA_VERSION = "1.0"
 LEVELS = ("none", "host-test", "simulator", "bench", "field")
