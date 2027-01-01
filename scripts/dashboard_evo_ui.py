@@ -13,7 +13,6 @@ from __future__ import annotations
 
 import public_scope
 
-from typing import Sequence
 
 import dashboard_evo
 import dashboard_evo_texts
