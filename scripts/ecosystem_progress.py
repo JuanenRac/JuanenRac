@@ -28,6 +28,8 @@
 # =============================================================================
 from __future__ import annotations
 
+import public_scope
+
 import json
 import re
 import sys
@@ -53,7 +55,7 @@ README_FILES = [
 ]
 
 # The order of the ecosystem sections (one H1 each) after the title of the profile.
-ECOSYSTEMS = ("hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d")
+ECOSYSTEMS = public_scope.shown_keys()
 MANIFEST_CANDIDATES = (
     "hydra-umc.project.json", "urtc.project.json", "armor.project.json",
     "eh3d.project.json", "synwave.project.json", "nexuswave.project.json", "electro-hobby-3d.project.json",

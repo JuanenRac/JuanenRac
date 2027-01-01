@@ -15,6 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import dashboard_app as app  # noqa: E402
 import dashboard_toolspanel as tp  # noqa: E402
 import dashboard_toolspanel_texts as texts  # noqa: E402
+import public_scope  # noqa: E402
 
 ECO = {"TOOLS-GITHUB-ACTIONS-MONITOR": "electro-hobby-3d", "ELECTRO-HOBBY-3D-UPDATER": "electro-hobby-3d", "ARMOR-SERVER": "armor"}
 MANIFESTS = {"TOOLS-GITHUB-ACTIONS-MONITOR": {"maturity": "functional", "evidence": "host-test"}, "ELECTRO-HOBBY-3D-UPDATER": {"maturity": "functional"}}
@@ -114,8 +115,8 @@ class TextsTests(unittest.TestCase):
 
 class ShellTests(unittest.TestCase):
     def test_tools_are_the_seventh_ecosystem_with_a_tab_after_nexuswave(self):
-        self.assertEqual([k for k, _ in app.ECOSYSTEMS], ["hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"])
-        self.assertEqual(app.TAB_IDS[app.TAB_IDS.index("nexuswave") + 1], "electro-hobby-3d")
+        self.assertEqual(tuple(k for k, _ in app.ECOSYSTEMS), public_scope.shown_keys())
+        self.assertEqual(app.TAB_IDS[app.TAB_IDS.index(app.ECOSYSTEMS[-2][0]) + 1], "electro-hobby-3d")
         self.assertEqual(app.ECOSYSTEM_FILTERS, app.ECOSYSTEMS)
 
 

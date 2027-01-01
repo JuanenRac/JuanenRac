@@ -166,12 +166,12 @@ retain least-privilege permissions.
 
 ## One board for each ecosystem
 
-There are seven boards with the same fields and views, so whoever knows one knows
+The boards have the same fields and views, so whoever knows one knows
 all of them: **HYDRA-UMC Roadmap**, **URTC Roadmap**, **A.R.M.O.R. Roadmap**,
-**EH3D Fabrication Suite Roadmap**, **SYNWAVE Roadmap**, **NEXUSWAVE Roadmap** and
+**EH3D Fabrication Suite Roadmap**, and
 **TOOLS Roadmap** (the Actions monitor, its phone and watch apps and the updater of
 the suite). Both workflows above take a `roadmap` input
-(`hydra-umc`, `urtc`, `armor`, `eh3d`, `synwave`, `nexuswave` or `tools`). Every board except the HYDRA-UMC one has
+(`hydra-umc`, `urtc`, `armor`, `eh3d` or `tools`). Every board except the HYDRA-UMC one has
 their own families, hardware dependencies and evidence levels and their own curated
 list of items (`tools/roadmap_defs.py`); the coverage report of a run only lists the
 repositories that belong to the chosen board.

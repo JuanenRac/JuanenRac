@@ -4,6 +4,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import sync_readme_descriptions as desc  # noqa: E402
+import public_scope  # noqa: E402
 
 TEXTS = {lang: f"text {lang}" for lang in desc.LANGUAGES}
 SOURCE = {"HYDRA-UMC-X": TEXTS}
@@ -77,7 +78,7 @@ class SourceTest(unittest.TestCase):
             _, changed, problems = desc.process(lines, lang, descriptions, exempt, seen)
             self.assertEqual(problems, [], filename)
             self.assertEqual(changed, 0, filename)
-        self.assertEqual(seen, set(descriptions))
+        self.assertEqual(seen, {n for n in descriptions if not public_scope.hidden_name(n)})
 
 
 if __name__ == "__main__":

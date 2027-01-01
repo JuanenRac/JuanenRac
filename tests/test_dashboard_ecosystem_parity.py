@@ -24,10 +24,12 @@ import dashboard_evo  # noqa: E402
 import dashboard_pins as pins  # noqa: E402
 import dashboard_tests as tests_mod  # noqa: E402
 import ecosystem_progress as progress  # noqa: E402
+import public_scope  # noqa: E402
 
 CATALOG = json.loads((ROOT / "ecosystem-catalog.json").read_text(encoding="utf-8"))
-KEYS = [e["key"] for e in CATALOG["ecosystems"]]
-LABELS = {e["key"]: e["label"] for e in CATALOG["ecosystems"]}
+ALL_KEYS = [e["key"] for e in CATALOG["ecosystems"]]
+KEYS = [k for k in ALL_KEYS if public_scope.visible(k)]          # what is shown
+LABELS = {e["key"]: e["label"] for e in CATALOG["ecosystems"] if public_scope.visible(e["key"])}
 
 
 def source(name: str) -> str:
@@ -42,7 +44,7 @@ def js_list(text: str, name: str) -> list[str]:
 
 class CatalogTests(unittest.TestCase):
     def test_the_catalogue_has_the_seven_groups(self):
-        self.assertEqual(KEYS, ["hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"])
+        self.assertEqual(ALL_KEYS, [e["key"] for e in public_scope.ALL])
 
     def test_the_python_lists_hold_the_catalogue(self):
         self.assertEqual([k for k, _ in app.ECOSYSTEMS], KEYS)
@@ -51,7 +53,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(list(tests_mod.ECOSYSTEMS), KEYS)
         self.assertEqual(list(progress.ECOSYSTEMS), KEYS)
         self.assertEqual([k for k, *_ in app.SCOPES if k != "all"], KEYS)
-        self.assertEqual(sorted(dashboard_evo.ECO_RGB), sorted(KEYS))
+        self.assertEqual(sorted(dashboard_evo.ECO_RGB), sorted(ALL_KEYS))
 
     def test_every_group_has_a_tab_a_colour_and_a_class(self):
         for key in KEYS:
@@ -68,7 +70,7 @@ class ScriptListTests(unittest.TestCase):
     def test_each_chart_script_lists_the_catalogue_in_order(self):
         for name, const in (("dashboard_evo_ui.py", "EVO_ECOS"), ("dashboard_evo_ui.py", "EV_ECOS"), ("dashboard_insight_ui.py", "INS_ECOS"),
                             ("dashboard_tests_ui.py", "TS_ECOS"), ("dashboard_actions_ui.py", "AC_ECOS"), ("dashboard_sentinel_ui.py", "SN_ECO_ORDER")):
-            self.assertEqual(js_list(source(name), const), KEYS, f"{name} {const}")
+            self.assertEqual(js_list(source(name), const), ALL_KEYS, f"{name} {const}")
 
     def test_each_label_map_names_every_group(self):
         for name, const in (("dashboard_evo_ui.py", "EVO_LABEL"), ("dashboard_insight_ui.py", "INS_LABEL"), ("dashboard_tests_ui.py", "TS_LABEL"),
@@ -76,7 +78,7 @@ class ScriptListTests(unittest.TestCase):
             found = re.search(r"const " + const + r" = \{([^}]*)\};", source(name))
             self.assertTrue(found, f"{name} {const}")
             pairs = dict(re.findall(r'"?([a-z0-9-]+)"?: "([^"]+)"', found.group(1)))
-            self.assertEqual(pairs, LABELS, f"{name} {const}")
+            self.assertEqual(pairs, {e["key"]: e["label"] for e in CATALOG["ecosystems"]}, f"{name} {const}")
 
     def test_the_series_of_the_evolution_charts_have_a_colour_each(self):
         css = source("dashboard_evo_ui.py")
@@ -87,10 +89,10 @@ class ScriptListTests(unittest.TestCase):
         found = re.search(r"const ECO_KEYS = \{([^}]*)\};", source("dashboard_nav_ui.py"))
         self.assertTrue(found)
         mapping = dict(re.findall(r'"(\d)": "([a-z0-9-]+)"', found.group(1)))
-        self.assertEqual([mapping[str(i)] for i in range(1, len(KEYS) + 1)], KEYS)
+        self.assertEqual([mapping[str(i)] for i in range(1, len(ALL_KEYS) + 1)], ALL_KEYS)
         import dashboard_nav_ui
         listed = [keys for keys, key in dashboard_nav_ui.SHORTCUTS if key == "help_k_eco"][0]
-        self.assertEqual(list(listed), [str(i) for i in range(1, len(KEYS) + 1)])
+        self.assertEqual(list(listed), [str(i) for i in range(1, len(ALL_KEYS) + 1)])
 
     def test_the_markers_of_the_charts_are_not_the_same_for_two_groups(self):
         for name, marker in (("dashboard_evo_ui.py", "kind === 3"), ("dashboard_insight_ui.py", "kind === 3")):
@@ -142,6 +144,9 @@ class ArchitectureTests(unittest.TestCase):
             self.assertEqual(len(set(listed)), total)
             self.assertTrue(all(name.startswith(prefix) for name in listed))
             section = app.radio_architecture_section(code)
+            if not public_scope.visible(public_scope.key_of_letter(code)):
+                self.assertEqual(section, "")
+                continue
             for part in ("architecture-grid", "architecture-flow", "relationship-note", "architecture-card"):
                 self.assertIn(part, section)
 

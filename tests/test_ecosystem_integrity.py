@@ -16,6 +16,7 @@ sys.path.insert(0, str(HERE.parent / "scripts"))
 
 import ecosystem_integrity_test as it  # noqa: E402
 import ecosystem_progress as progress  # noqa: E402
+import public_scope  # noqa: E402
 
 ECOS4 = ("hydra-umc", "urtc", "armor", "eh3d")
 PREFIX = {"hydra-umc": "HYDRA-UMC", "urtc": "URTC", "armor": "ARMOR", "eh3d": "EH3D", "electro-hobby-3d": "TOOLS"}
@@ -272,7 +273,7 @@ class ReadmeAndCatalogueTests(unittest.TestCase):
         src.dashboard_cover = (9, 10)
         for file in progress.README_FILES:
             rows = {eco: {n: "0.1.0" for n in names_of(eco)} for eco in ECOS4}
-            rows.update({"synwave": {}, "nexuswave": {}})      # the progress sections are matched by position
+            rows.update({e["key"]: {} for e in public_scope.ALL if e["key"] not in ECOS4 and e["label"] != "Tools" and public_scope.visible(e["key"])})      # the progress sections are matched by position
             rows["electro-hobby-3d"] = {name: "0.1.0"}
             src.readmes[file] = readme(file, rows)
         report = it.reconcile(src)

@@ -17,6 +17,8 @@ A value that is not known is None or absent and the page says "no data"; nothing
 """
 from __future__ import annotations
 
+import public_scope
+
 import html
 import json
 import re
@@ -29,7 +31,7 @@ import dashboard_delivery
 import gh_http  # noqa: E402,F401 - installs the quota brake of the run
 
 AREAS = ("software", "tests", "ci", "releases", "docs", "simulation", "hardware", "production")
-ECOSYSTEM_KEYS = ("hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d")
+ECOSYSTEM_KEYS = public_scope.shown_keys()
 MATURITY_KEYS = ("scaffolding", "functional", "established", "production")
 EVIDENCE_KEYS = ("none", "host-test", "simulator", "bench", "field")
 CI_KEYS = ("success", "failure", "pending", "none")
