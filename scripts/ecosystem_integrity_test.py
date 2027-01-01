@@ -496,7 +496,7 @@ def explain(src: Sources, names: dict, ecosystem_repos: dict, manifest_repos: se
                           + (f"; valid by the rules above but not listed: {detail}" if not_listed else "")))
     else:
         out.append(Figure("Listed by the dashboard", "not verified", "the dashboard data could not be read"))
-    for key in ("hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "electro-hobby-3d"):
+    for key in (k for k in di.MANIFEST_FILES):
         members = sorted(n for n, e in ecosystem_repos.items() if e == key)
         if not members and key == "electro-hobby-3d":
             continue

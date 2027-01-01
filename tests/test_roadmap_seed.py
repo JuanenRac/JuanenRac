@@ -15,6 +15,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 import bootstrap_ecosystem_project as bootstrap  # noqa: E402
 import seed_ecosystem_roadmap as seed  # noqa: E402
+import public_scope  # noqa: E402
 
 BOARDS = ("hydra-umc", "urtc", "armor", "eh3d", "synwave", "nexuswave", "tools")
 
@@ -312,7 +313,8 @@ class WritingTests(unittest.TestCase):
         for board in BOARDS:
             module, _ = load(board)
             for item in module.SEED_ITEMS:
-                self.assertEqual(set(name.findall(" ".join(item.values()))) - listed, set(), (board, item["title"]))
+                named = {n for n in name.findall(" ".join(item.values())) if not public_scope.hidden_name(n)}
+                self.assertEqual(named - listed, set(), (board, item["title"]))
 
 
 class WorkflowTests(unittest.TestCase):

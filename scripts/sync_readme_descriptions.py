@@ -34,6 +34,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import public_scope  # noqa: E402
 import sync_readme_versions as versions  # noqa: E402  (same table reading as the Version column)
 
 ROOT = versions.ROOT
@@ -140,7 +141,7 @@ def main() -> int:
                 new_text = "\n".join(new_lines)
                 path.write_bytes((new_text.replace("\n", "\r\n") if crlf else new_text).encode("utf-8"))
                 written += changed
-    for name in sorted(set(descriptions) - seen):
+    for name in sorted(n for n in set(descriptions) - seen if not public_scope.hidden_name(n)):
         problems.append(f"{name}: in {SOURCE.name} but listed in no catalogue table")
     problems = sorted(set(problems))
     if check:

@@ -11,16 +11,17 @@ Markup comes from this module; the tables, the line chart and the notices are dr
 """
 from __future__ import annotations
 
-from typing import Sequence
+import public_scope
+
 
 import dashboard_evo
 import dashboard_evo_texts
 from dashboard_charts import esc
 
 EN = dashboard_evo_texts.TEXTS["en"]
-ECOSYSTEM_CHIPS: tuple[tuple[str, str, str], ...] = (
+ECOSYSTEM_CHIPS: tuple[tuple[str, str, str], ...] = public_scope.only_visible((
     ("hydra-umc", "", "HYDRA-UMC"), ("urtc", "", "URTC"), ("armor", "", "A.R.M.O.R."), ("eh3d", "", "EH3D"), ("synwave", "", "SYNWAVE"), ("nexuswave", "", "NEXUSWAVE"), ("electro-hobby-3d", "scope_cross", "Tools"),
-)
+))
 
 
 def _t(key: str) -> str:

@@ -46,7 +46,7 @@ The file carries a `health` block of numbers (`gap_minutes`, `age_minutes`, `bui
 ## Supply chain and delivery
 
 Two cards of the tab take the ideas of the supply chain and delivery sentinels of the local monitor (see below) and keep to what is safe to publish: counts by ecosystem
-for the seven groups (HYDRA-UMC, URTC, A.R.M.O.R., EH3D, SYNWAVE, NEXUSWAVE and Tools), never a line, a value or a person. A group with nothing read is shown as not verified, never as in order.
+for every group shown, never a line, a value or a person. A group with nothing read is shown as not verified, never as in order.
 
 ### Supply chain
 

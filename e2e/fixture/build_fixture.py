@@ -27,6 +27,12 @@ for sibling in ("HYDRA-UMC-UPDATER", "URTC-UPDATER", "ARMOR-UPDATER"):
     if candidate.is_dir():
         sys.path.append(str(candidate))
 
+import public_scope  # noqa: E402
+
+# The browser tests cover the interface with every ecosystem of the configuration, whatever is public today.
+if __name__ == "__main__":
+    public_scope._PUBLIC = None
+
 import changelog_stats  # noqa: E402
 import code_stats  # noqa: E402
 import dashboard_actions as actions_mod  # noqa: E402

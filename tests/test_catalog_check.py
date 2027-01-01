@@ -11,6 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 from catalog_check import CATALOG_PATH, catalog_ecosystems, mismatches  # noqa: E402
+import public_scope  # noqa: E402
 
 DASHBOARD = [
     ("hydra-umc", "HYDRA-UMC", "hydra-umc.project.json"),
@@ -25,7 +26,8 @@ DASHBOARD = [
 
 class CatalogCheckTests(unittest.TestCase):
     def test_the_real_catalog_lists_every_ecosystem_the_dashboard_reports(self):
-        self.assertEqual(mismatches(catalog_ecosystems(CATALOG_PATH.read_text(encoding="utf-8")), DASHBOARD), [])
+        shown = [item for item in DASHBOARD if public_scope.visible(item[0])]
+        self.assertEqual(mismatches(catalog_ecosystems(CATALOG_PATH.read_text(encoding="utf-8")), shown), [])
 
     def test_the_real_catalog_keeps_the_hydra_umc_discovery_fields(self):
         data = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))

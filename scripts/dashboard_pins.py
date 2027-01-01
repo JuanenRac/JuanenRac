@@ -16,6 +16,8 @@ A pin that cannot be read is "unknown", never "current". Stdlib only; the page m
 """
 from __future__ import annotations
 
+import public_scope
+
 import base64
 import json
 import re
@@ -97,15 +99,16 @@ def read_urtc(fetch: Fetch, owner: str, repos: "list[str]") -> dict:
 def read_all(owner: str, ecosystem_of: Mapping[str, str], fetch: Fetch) -> dict:
     """The pins of every ecosystem that publishes them. ``fetch`` is the REST helper of the dashboard (dashboard_signatures.LiveFetch.rest)."""
     urtc_repos = [n for n, eco in ecosystem_of.items() if eco == "urtc"]
-    return {
+    doc = {
         "armor": read_armor(fetch, owner),
         "urtc": read_urtc(fetch, owner, urtc_repos),
         "hydra-umc": {"source": "none", "read": True, "current": None, "rows": []},
         "eh3d": {"source": "none", "read": True, "current": None, "rows": []},
-        "synwave": {"source": "none", "read": True, "current": None, "rows": []},
-        "nexuswave": {"source": "none", "read": True, "current": None, "rows": []},
         "electro-hobby-3d": {"source": "none", "read": True, "current": None, "rows": []},
     }
+    for key in public_scope.shown_keys():
+        doc.setdefault(key, {"source": "none", "read": True, "current": None, "rows": []})
+    return {key: value for key, value in doc.items() if public_scope.visible(key)}
 
 
 def build(doc: "Mapping | None") -> dict:

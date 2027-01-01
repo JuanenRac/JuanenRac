@@ -33,12 +33,13 @@ from datetime import datetime, timezone
 from typing import Callable, Iterable
 
 import gh_http
+import public_scope
 
 MATURITIES = ("scaffolding", "functional", "established", "production")
 EVIDENCES = ("none", "host-test", "simulator", "bench", "field")
 
 # The manifest file each ecosystem key of the dashboard is discovered from.
-MANIFEST_FILES: dict[str, str] = {
+MANIFEST_FILES: dict[str, str] = {key: name for key, name in {
     "hydra-umc": "hydra-umc.project.json",
     "urtc": "urtc.project.json",
     "armor": "armor.project.json",
@@ -46,7 +47,7 @@ MANIFEST_FILES: dict[str, str] = {
     "synwave": "synwave.project.json",
     "nexuswave": "nexuswave.project.json",
     "electro-hobby-3d": "electro-hobby-3d.project.json",
-}
+}.items() if public_scope.visible(key)}
 
 # The kinds of problem, in the order the dashboard shows them.
 KINDS = (

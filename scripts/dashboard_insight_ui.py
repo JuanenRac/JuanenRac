@@ -11,6 +11,8 @@ request of its own. Every chart has a table or a list with the same figures, not
 """
 from __future__ import annotations
 
+import public_scope
+
 import dashboard_insight_texts
 from dashboard_charts import esc
 
@@ -28,7 +30,7 @@ def panel_html() -> str:
         for view in VIEWS)
     deps_eco = "".join(
         f'<button type="button" class="chip" data-ins-deps-eco="{key}" aria-pressed="{"true" if key == "hydra-umc" else "false"}" data-testid="ins-deps-eco-{key}"><span>{esc(label)}</span></button>'
-        for key, label in (("hydra-umc", "HYDRA-UMC"), ("urtc", "URTC"), ("armor", "A.R.M.O.R."), ("eh3d", "EH3D"), ("synwave", "SYNWAVE"), ("nexuswave", "NEXUSWAVE"), ("electro-hobby-3d", "Tools")))
+        for key, label in public_scope.shown_labels({"armor": "A.R.M.O.R."}))
     return (
         '<section class="ins" id="ins-root" aria-labelledby="ins-title" data-testid="insight-root">'
         f'<header class="ins-head"><h2 class="card-title" id="ins-title" {_t("in_title")}</h2>'

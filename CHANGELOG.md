@@ -4,6 +4,7 @@ All notable changes to this profile repository are documented here.
 
 ## [Unreleased]
 
+- **The profile shows only what is public:** an ecosystem appears in the eight READMEs, the banners, the icons and the dashboard only while it has at least one public repository (`scripts/public_scope.py`, `scripts/sync_readme_scope.py`). Publishing repositories again brings their ecosystem back on the next regeneration, and no repository that is not public is named.
 - **The generators stop asking when GitHub refuses:** the first refusal for quota holds every further request to that host until the moment GitHub names, instead of going on repository by repository, and each raw file is downloaded once per run.
 - **What was read is not lost:** the saved copy of the conditional reads is written while the run goes and when it ends early or fails, and a `304` renews the age of the copy it confirms.
 - **"Not checked" is not "up to date":** `--check` of the version index, the progress bars and the status rows ends with code 2 when the data could not be read; the version index asks for each repository once.
@@ -14,7 +15,7 @@ All notable changes to this profile repository are documented here.
 
 ## [0.0.5] - Roadmap boards that say what is true, dashboard date and early-stage wording
 
-- **The roadmap boards say what is true today:** the cards of all the boards state what is released, what was seen working on real equipment and what is still open; SYNWAVE, NEXUSWAVE and their new repositories are no longer all in the backlog. The seeder writes only what differs, pauses between writes and can add the table of published releases to the text of a board.
+- **The roadmap boards say what is true today:** the cards of all the boards state what is released, what was seen working on real equipment and what is still open; new repositories are no longer all in the backlog. The seeder writes only what differs, pauses between writes and can add the table of published releases to the text of a board.
 
 - **The dashboard says when it was last updated:** it shows the date of the last published page instead of the result of a build workflow that no longer runs, and the badge and the footer no longer point to that workflow.
 
@@ -23,21 +24,19 @@ All notable changes to this profile repository are documented here.
 
 - **The version index names the iPhone app correctly:** `VERSION.md` shows HYDRA-UMC-IOS-CONTROL as a SwiftUI app and takes its version from its manifest, since the file it named no longer exists.
 
-- The dashboard and the status notes of the eight READMEs say that SYNWAVE and NEXUSWAVE are in early development, with their software built without hardware and nothing run on real hardware, instead of calling them skeletons. Maturity does not change.
-- The eight READMEs and the ecosystem descriptions present SYNWAVE, NEXUSWAVE and their updaters as early stage projects in place of calling them skeletons.
 
 ## [0.0.4] - New repositories, versions from the last release and uniform project tables
 
 - **The Version column shows the last published release:** every project table takes the tag of the newest release of each repository (pre-releases count); a repository with no release yet shows the version of its manifest followed by `*`. The reconciliation compares the table with the release in the same way.
-- **New repositories in the catalogues:** SYNWAVE-IOS, NEXUSWAVE-IOS and EH3D-WATCH are listed in the eight READMEs, with their descriptions, and the two iPhone apps join the client cards of the dashboard architecture.
-- **Profile texts brought up to date:** SYNWAVE and NEXUSWAVE no longer say that no repository has a release or that everything is at 0.0.1, the monitor and its Android app are described as they are released, and `VERSION.md` shows the versions of today.
+- **New repositories in the catalogues:** EH3D-WATCH and other phone apps are listed in the eight READMEs, with their descriptions, and the two iPhone apps join the client cards of the dashboard architecture.
+- **Profile texts brought up to date:** the monitor and its Android app are described as they are released, and `VERSION.md` shows the versions of today.
 
 - **Version index and two roadmap cards brought up to date:** `VERSION.md` shows the versions that the sources and manifests declare today, and the cards of the tool-head emergency stop and of the watch notices say what is released.
 - **The profile says how it is refreshed today:** the status row of the eight READMEs, the notices of the Sentinel and Tools tabs and the dashboard documents no longer speak of timers; the dashboard is rebuilt when its code changes or by hand. The updater sentences of every ecosystem say six ecosystems instead of four, and the test count is current.
 - **The project tables of the profile have the same width in every ecosystem:** the icon is smaller and centred on the line of the repository name, a name no longer wraps onto two lines, and the Repository, Version and Description columns are equal in every table of the eight README files.
 - **An icon in front of every repository of the project catalogues:** the eight READMEs show a small raised tile before each name, whose colour says the ecosystem and whose drawing says what the repository does. `scripts/repo_icons.py` draws them into `icons/repos` and the dashboard build runs it, so a repository new in a table gets its icon from its name; the scripts that read the catalogue accept a row with its icon.
 
-## [0.0.3] - Seven ecosystem groups with SYNWAVE and NEXUSWAVE, the Tools roadmap board, no timed workflows
+## [0.0.3] - Ecosystem groups, the Tools roadmap board, no timed workflows
 
 - **Signatures of the CM5 component packages:** the dashboard now checks `hydra-<component>-<version>.tgz` with their own
   scheme, so their releases are no longer reported as having an invalid signature.
@@ -46,11 +45,7 @@ All notable changes to this profile repository are documented here.
 - **The core of the profile banner has seven points:** one for each ecosystem group, in its colour, where there were four.
 
 - **Status of six cards of the EH3D roadmap board:** the 2D geometry card is done, four cards are in progress and the installation with the updater from the real GitHub is blocked until there is a clean computer of each operating system.
-- **Two new ecosystems, SYNWAVE (fifth) and NEXUSWAVE (sixth); Tools is now the seventh:** the eight READMEs carry their sections (banner, honest first-stage note, progress and status blocks and the catalogue of 24 and 22 repositories with their descriptions in the eight languages), the updater table lists them without an updater and the badge says six ecosystems plus Tools.
-- **Dashboard for seven groups:** tabs, filters, colours, markers, number keys 1 to 7, insight views, sentinel, code and test figures, architecture panels and texts in eight languages cover SYNWAVE and NEXUSWAVE, and every table by ecosystem follows the order of the tabs. Their repositories are discovered by their own manifests (`synwave.project.json`, `nexuswave.project.json`), and they have their own roadmap board definitions.
-- **Banners:** new `SYNWAVE_BANNER.svg` and `NEXUSWAVE_BANNER.svg`; the general banner is taller and shows the six ecosystems and Tools.
 - **No workflow of this repository starts by itself any more:** the timers (the dashboard twice an hour, the refresh keeper every fifteen minutes, the code counter, the CI watch, the health matrix, the link check, the release digest, the roadmap seeding and the label sync) and the notices that other repositories sent to rebuild the dashboard are removed. GitHub Actions works on this repository's own software when it changes, or when a person starts a task.
-- **SYNWAVE and NEXUSWAVE have their own updaters:** SYNWAVE-UPDATER and NEXUSWAVE-UPDATER (0.0.1, skeletons) are in the eight READMEs (table of updaters, the section of each ecosystem and its project catalogue, 25 and 23 repositories), in the ecosystem catalogue, the descriptions file, the architecture and Tools panels of the dashboard and the profile banner. ELECTRO-HOBBY-3D-UPDATER hands over to them; no repository of either family has a release, so nothing is installed by default.
 
 ## [0.0.2] - Dashboard parity across all five groups, Sentinel supply chain and delivery cards, updater pins
 

@@ -12,6 +12,8 @@ scripts/dashboard_charts.py. The style sheet and the script are plain strings, n
 """
 from __future__ import annotations
 
+import public_scope
+
 import json
 from dataclasses import dataclass, field
 from typing import Mapping, Sequence
@@ -36,7 +38,7 @@ import dashboard_toolspanel_texts
 import dashboard_robust_texts
 from dashboard_charts import Activity, Area, esc
 
-ECOSYSTEMS: tuple[tuple[str, str], ...] = (
+ECOSYSTEMS: tuple[tuple[str, str], ...] = public_scope.only_visible((
     ("hydra-umc", "HYDRA-UMC"),
     ("urtc", "URTC"),
     ("armor", "A.R.M.O.R."),
@@ -44,11 +46,11 @@ ECOSYSTEMS: tuple[tuple[str, str], ...] = (
     ("synwave", "SYNWAVE"),
     ("nexuswave", "NEXUSWAVE"),
     ("electro-hobby-3d", "Tools"),
-)
+))
 ECOSYSTEM_FILTERS: tuple[tuple[str, str], ...] = ECOSYSTEMS
 
 # (id, i18n key of the label, literal label when it is a name and not a word)
-TABS: tuple[tuple[str, str, str], ...] = (
+TABS: tuple[tuple[str, str, str], ...] = public_scope.only_visible((
     ("summary", "tab_summary", ""),
     ("hydra-umc", "", "HYDRA-UMC"),
     ("urtc", "", "URTC"),
@@ -70,7 +72,7 @@ TABS: tuple[tuple[str, str, str], ...] = (
     ("rack", "tab_rack", ""),
     ("architecture", "tab_architecture", ""),
     ("errors", "tab_errors", ""),
-)
+))
 TAB_IDS = tuple(tab[0] for tab in TABS)
 ENGLISH = {"tab_summary": "Summary", "tab_projects": "Projects", "tab_evidence": "Evidence", "tab_tests": "Tests", "tab_code": "Code", "tab_changelog": "Changelog", "tab_scripts": "Scripts", "tab_actions": "Builds", "tab_sentinel": "Sentinel", "tab_insight": "Analysis", "tab_inventory": "Inventory", "tab_rack": "Rack",
            "tab_architecture": "Architecture", "tab_errors": "Errors / unknown"}
@@ -551,7 +553,7 @@ def sidebar(maturity_keys: Sequence[tuple[str, str, int]], roles: Sequence[tuple
     """
 
 
-SCOPES: tuple[tuple[str, str, str], ...] = (
+SCOPES: tuple[tuple[str, str, str], ...] = public_scope.only_visible((
     ("all", "scope_all", "All"),
     ("hydra-umc", "", "HYDRA-UMC"),
     ("urtc", "", "URTC"),
@@ -560,7 +562,7 @@ SCOPES: tuple[tuple[str, str, str], ...] = (
     ("synwave", "", "SYNWAVE"),
     ("nexuswave", "", "NEXUSWAVE"),
     ("electro-hobby-3d", "scope_cross", "Tools"),
-)
+))
 
 
 def scope_bar(eco_counts: Mapping[str, int], total: int) -> str:
@@ -1931,6 +1933,8 @@ def radio_architecture_section(code: str) -> str:
     """The architecture of SYNWAVE ("s") or NEXUSWAVE ("n") as cards, a flow and an honest note; every text is looked up by key."""
     import dashboard_app_texts
     en = dashboard_app_texts.TEXTS["en"]
+    if not public_scope.visible(public_scope.key_of_letter(code)):
+        return ""
 
     def text(tag: str, suffix: str) -> str:
         key = f"architecture_{code}_{suffix}"
@@ -1963,7 +1967,7 @@ def tools_architecture_section() -> str:
     en = dashboard_app_texts.TEXTS["en"]
     cards = []
     for index, items in enumerate(TOOLS_CARD_LISTS, start=1):
-        lis = "".join(f"<li>{esc(item)}</li>" for item in items)
+        lis = "".join(f"<li>{esc(item)}</li>" for item in items if not public_scope.hidden_name(item))
         cards.append(
             f'<article class="architecture-card"><h3 data-i18n="architecture_t_card{index}_title">{esc(en[f"architecture_t_card{index}_title"])}</h3>'
             f'<p data-i18n="architecture_t_card{index}_body">{esc(en[f"architecture_t_card{index}_body"])}</p><ul>{lis}</ul></article>'
