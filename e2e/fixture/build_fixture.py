@@ -30,7 +30,8 @@ for sibling in ("HYDRA-UMC-UPDATER", "URTC-UPDATER", "ARMOR-UPDATER"):
 import public_scope  # noqa: E402
 
 # The browser tests cover the interface with every ecosystem of the configuration, whatever is public today.
-public_scope._PUBLIC = None
+if __name__ == "__main__":
+    public_scope._PUBLIC = None
 
 import changelog_stats  # noqa: E402
 import code_stats  # noqa: E402
